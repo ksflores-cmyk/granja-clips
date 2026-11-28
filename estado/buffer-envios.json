@@ -4667,7 +4667,8 @@
     "largo": 128
    },
    "ficha_id": "t-welchelas"
-  }
+  },
+  "ruta_borrada": true
  },
  {
   "id": "reels|34|2026-11-28T17:00:00.000Z",
@@ -4720,6 +4721,166 @@
     "largo": 131
    },
    "ficha_id": "t-welchelas"
+  },
+  "ruta_borrada": true
+ },
+ {
+  "id": "shorts|35|2026-11-28T19:30:00.000Z",
+  "plataforma": "shorts",
+  "toma": 35,
+  "dueAt": "2026-11-28T19:30:00.000Z",
+  "canal": "6afd248cece6dfde5f047187",
+  "ruta": "tomas/2026-11-28/toma-035-3f6a0e2f.mp4",
+  "estado": "creado",
+  "post_id": "6b0b26471a50ad40505d3054",
+  "intento": "857bf91b4c744b0fbeec71a0ffe23c92",
+  "registrado": true,
+  "texto": "El tráfico de la ciudad siempre busca la forma de amargarle el día a cualquiera.\n\n🎥 twitch.tv/sinapsisyt\n#GTA6 #GTAVI #GrandTheftAutoVI",
+  "datos": {
+   "toma": {
+    "numero": 35,
+    "gancho": "Atascos y broncas frente al casino",
+    "pilar": "primeras_veces",
+    "fuente_id": "t-sinapsisyt",
+    "caption": "El tráfico de la ciudad siempre busca la forma de amargarle el día a cualquiera.",
+    "frase": "¡Coño!",
+    "hablante": "SINAPSISYT",
+    "campana": "",
+    "duracion_s": 30.0,
+    "historia": "",
+    "prueba": "corta-10-14:control",
+    "prueba_nota": "",
+    "nota_edicion": "",
+    "creador": "twitch.tv/sinapsisyt",
+    "id_origen": "TawdryScaryFerretPunchTrees-7eV2EIqY6MTcEtBH",
+    "claves": [
+     "TawdryScaryFerretPunchTrees-7eV2EIqY6MTcEtBH"
+    ]
+   },
+   "textos": {
+    "texto": "El tráfico de la ciudad siempre busca la forma de amargarle el día a cualquiera.\n\n🎥 twitch.tv/sinapsisyt\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "titulo": "El tráfico de la ciudad siempre busca la forma de amargarle el día a cualquiera.",
+    "credito": "🎥 twitch.tv/sinapsisyt",
+    "etiquetas": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "descripcion": "El tráfico de la ciudad siempre busca la forma de amargarle el día a cualquiera.\n\n🎥 twitch.tv/sinapsisyt\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "hashtags": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "largo": 136
+   },
+   "ficha_id": "t-sinapsisyt"
+  }
+ },
+ {
+  "id": "tiktok|35|2026-11-28T19:30:00.000Z",
+  "plataforma": "tiktok",
+  "toma": 35,
+  "dueAt": "2026-11-28T19:30:00.000Z",
+  "canal": "6afd2436ece6dfde5f046c7f",
+  "ruta": "tomas/2026-11-28/toma-035-3f6a0e2f.mp4",
+  "estado": "creado",
+  "post_id": "6b0b26485e276ead9fc7fc45",
+  "intento": "5a2eb93a73cd4afebaa7a6aa09269285",
+  "registrado": true,
+  "texto": "El tráfico de la ciudad siempre busca la forma de amargarle el día a cualquiera.\n\n🎥 twitch.tv/sinapsisyt\n#GTA6 #GTAVI #GrandTheftAutoVI",
+  "datos": {
+   "toma": {
+    "numero": 35,
+    "gancho": "Atascos y broncas frente al casino",
+    "pilar": "primeras_veces",
+    "fuente_id": "t-sinapsisyt",
+    "caption": "El tráfico de la ciudad siempre busca la forma de amargarle el día a cualquiera.",
+    "frase": "¡Coño!",
+    "hablante": "SINAPSISYT",
+    "campana": "",
+    "duracion_s": 30.0,
+    "historia": "",
+    "prueba": "corta-10-14:control",
+    "prueba_nota": "",
+    "nota_edicion": "",
+    "creador": "twitch.tv/sinapsisyt",
+    "id_origen": "TawdryScaryFerretPunchTrees-7eV2EIqY6MTcEtBH",
+    "claves": [
+     "TawdryScaryFerretPunchTrees-7eV2EIqY6MTcEtBH"
+    ]
+   },
+   "textos": {
+    "texto": "El tráfico de la ciudad siempre busca la forma de amargarle el día a cualquiera.\n\n🎥 twitch.tv/sinapsisyt\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "titulo": null,
+    "credito": "🎥 twitch.tv/sinapsisyt",
+    "etiquetas": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "descripcion": "El tráfico de la ciudad siempre busca la forma de amargarle el día a cualquiera.\n\n🎥 twitch.tv/sinapsisyt\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "hashtags": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "largo": 136
+   },
+   "ficha_id": "t-sinapsisyt"
+  }
+ },
+ {
+  "id": "reels|35|2026-11-28T19:30:00.000Z",
+  "plataforma": "reels",
+  "toma": 35,
+  "dueAt": "2026-11-28T19:30:00.000Z",
+  "canal": "6afd2350ece6dfde5f045b08",
+  "ruta": "tomas/2026-11-28/toma-035-3f6a0e2f.mp4",
+  "estado": "creado",
+  "post_id": "6b0b264964285fb3372cddb0",
+  "intento": "f2870a4bc87a43428f5ae843397b1d7d",
+  "registrado": true,
+  "texto": "El tráfico de la ciudad siempre busca la forma de amargarle el día a cualquiera.\n\n🎥 twitch.tv/sinapsisyt\n#GTA6 #GTAVI #GrandTheftAutoVI",
+  "datos": {
+   "toma": {
+    "numero": 35,
+    "gancho": "Atascos y broncas frente al casino",
+    "pilar": "primeras_veces",
+    "fuente_id": "t-sinapsisyt",
+    "caption": "El tráfico de la ciudad siempre busca la forma de amargarle el día a cualquiera.",
+    "frase": "¡Coño!",
+    "hablante": "SINAPSISYT",
+    "campana": "",
+    "duracion_s": 30.0,
+    "historia": "",
+    "prueba": "corta-10-14:control",
+    "prueba_nota": "",
+    "nota_edicion": "",
+    "creador": "twitch.tv/sinapsisyt",
+    "id_origen": "TawdryScaryFerretPunchTrees-7eV2EIqY6MTcEtBH",
+    "claves": [
+     "TawdryScaryFerretPunchTrees-7eV2EIqY6MTcEtBH"
+    ]
+   },
+   "textos": {
+    "texto": "El tráfico de la ciudad siempre busca la forma de amargarle el día a cualquiera.\n\n🎥 twitch.tv/sinapsisyt\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "titulo": null,
+    "credito": "🎥 twitch.tv/sinapsisyt",
+    "etiquetas": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "descripcion": "El tráfico de la ciudad siempre busca la forma de amargarle el día a cualquiera.\n\n🎥 twitch.tv/sinapsisyt\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "hashtags": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "largo": 139
+   },
+   "ficha_id": "t-sinapsisyt"
   }
  }
 ]
