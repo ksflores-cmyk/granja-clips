@@ -4775,7 +4775,8 @@
     "largo": 136
    },
    "ficha_id": "t-sinapsisyt"
-  }
+  },
+  "ruta_borrada": true
  },
  {
   "id": "tiktok|35|2026-11-28T19:30:00.000Z",
@@ -4828,7 +4829,8 @@
     "largo": 136
    },
    "ficha_id": "t-sinapsisyt"
-  }
+  },
+  "ruta_borrada": true
  },
  {
   "id": "reels|35|2026-11-28T19:30:00.000Z",
@@ -4881,6 +4883,166 @@
     "largo": 139
    },
    "ficha_id": "t-sinapsisyt"
+  },
+  "ruta_borrada": true
+ },
+ {
+  "id": "shorts|36|2026-11-28T22:00:00.000Z",
+  "plataforma": "shorts",
+  "toma": 36,
+  "dueAt": "2026-11-28T22:00:00.000Z",
+  "canal": "6afd248cece6dfde5f047187",
+  "ruta": "tomas/2026-11-28/toma-036-c5448842.mp4",
+  "estado": "creado",
+  "post_id": "6b0b42a3c2c05b6cf4a11a50",
+  "intento": "ac88ca5443114987a7d879a6fd6fbf93",
+  "registrado": true,
+  "texto": "MIRREYTV demuestra que las leyes de la física en Vice City son solo sugerencias.\n\n🎥 twitch.tv/mirreytv\n#GTA6 #GTAVI #GrandTheftAutoVI",
+  "datos": {
+   "toma": {
+    "numero": 36,
+    "gancho": "Accidente de moto en la persecución",
+    "pilar": "primeras_veces",
+    "fuente_id": "t-mirreytv",
+    "caption": "MIRREYTV demuestra que las leyes de la física en Vice City son solo sugerencias.",
+    "frase": "¡No! ¡No!",
+    "hablante": "MIRREYTV",
+    "campana": "",
+    "duracion_s": 12.0,
+    "historia": "",
+    "prueba": "corta-10-14:corta",
+    "prueba_nota": "",
+    "nota_edicion": "",
+    "creador": "twitch.tv/mirreytv",
+    "id_origen": "AdventurousDistinctLyrebirdCurseLit-X-EGPuSXSg0BImBx",
+    "claves": [
+     "AdventurousDistinctLyrebirdCurseLit-X-EGPuSXSg0BImBx"
+    ]
+   },
+   "textos": {
+    "texto": "MIRREYTV demuestra que las leyes de la física en Vice City son solo sugerencias.\n\n🎥 twitch.tv/mirreytv\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "titulo": "MIRREYTV demuestra que las leyes de la física en Vice City son solo sugerencias.",
+    "credito": "🎥 twitch.tv/mirreytv",
+    "etiquetas": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "descripcion": "MIRREYTV demuestra que las leyes de la física en Vice City son solo sugerencias.\n\n🎥 twitch.tv/mirreytv\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "hashtags": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "largo": 134
+   },
+   "ficha_id": "t-mirreytv"
+  }
+ },
+ {
+  "id": "tiktok|36|2026-11-28T22:00:00.000Z",
+  "plataforma": "tiktok",
+  "toma": 36,
+  "dueAt": "2026-11-28T22:00:00.000Z",
+  "canal": "6afd2436ece6dfde5f046c7f",
+  "ruta": "tomas/2026-11-28/toma-036-c5448842.mp4",
+  "estado": "creado",
+  "post_id": "6b0b42a55d4376bde3db1a6e",
+  "intento": "e51f2863994a4acead06246a8da17f3b",
+  "registrado": true,
+  "texto": "MIRREYTV demuestra que las leyes de la física en Vice City son solo sugerencias.\n\n🎥 twitch.tv/mirreytv\n#GTA6 #GTAVI #GrandTheftAutoVI",
+  "datos": {
+   "toma": {
+    "numero": 36,
+    "gancho": "Accidente de moto en la persecución",
+    "pilar": "primeras_veces",
+    "fuente_id": "t-mirreytv",
+    "caption": "MIRREYTV demuestra que las leyes de la física en Vice City son solo sugerencias.",
+    "frase": "¡No! ¡No!",
+    "hablante": "MIRREYTV",
+    "campana": "",
+    "duracion_s": 12.0,
+    "historia": "",
+    "prueba": "corta-10-14:corta",
+    "prueba_nota": "",
+    "nota_edicion": "",
+    "creador": "twitch.tv/mirreytv",
+    "id_origen": "AdventurousDistinctLyrebirdCurseLit-X-EGPuSXSg0BImBx",
+    "claves": [
+     "AdventurousDistinctLyrebirdCurseLit-X-EGPuSXSg0BImBx"
+    ]
+   },
+   "textos": {
+    "texto": "MIRREYTV demuestra que las leyes de la física en Vice City son solo sugerencias.\n\n🎥 twitch.tv/mirreytv\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "titulo": null,
+    "credito": "🎥 twitch.tv/mirreytv",
+    "etiquetas": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "descripcion": "MIRREYTV demuestra que las leyes de la física en Vice City son solo sugerencias.\n\n🎥 twitch.tv/mirreytv\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "hashtags": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "largo": 134
+   },
+   "ficha_id": "t-mirreytv"
+  }
+ },
+ {
+  "id": "reels|36|2026-11-28T22:00:00.000Z",
+  "plataforma": "reels",
+  "toma": 36,
+  "dueAt": "2026-11-28T22:00:00.000Z",
+  "canal": "6afd2350ece6dfde5f045b08",
+  "ruta": "tomas/2026-11-28/toma-036-c5448842.mp4",
+  "estado": "creado",
+  "post_id": "6b0b42a56deb644351dc7321",
+  "intento": "f62645a8abe74ee8ad3c64de11492378",
+  "registrado": true,
+  "texto": "MIRREYTV demuestra que las leyes de la física en Vice City son solo sugerencias.\n\n🎥 twitch.tv/mirreytv\n#GTA6 #GTAVI #GrandTheftAutoVI",
+  "datos": {
+   "toma": {
+    "numero": 36,
+    "gancho": "Accidente de moto en la persecución",
+    "pilar": "primeras_veces",
+    "fuente_id": "t-mirreytv",
+    "caption": "MIRREYTV demuestra que las leyes de la física en Vice City son solo sugerencias.",
+    "frase": "¡No! ¡No!",
+    "hablante": "MIRREYTV",
+    "campana": "",
+    "duracion_s": 12.0,
+    "historia": "",
+    "prueba": "corta-10-14:corta",
+    "prueba_nota": "",
+    "nota_edicion": "",
+    "creador": "twitch.tv/mirreytv",
+    "id_origen": "AdventurousDistinctLyrebirdCurseLit-X-EGPuSXSg0BImBx",
+    "claves": [
+     "AdventurousDistinctLyrebirdCurseLit-X-EGPuSXSg0BImBx"
+    ]
+   },
+   "textos": {
+    "texto": "MIRREYTV demuestra que las leyes de la física en Vice City son solo sugerencias.\n\n🎥 twitch.tv/mirreytv\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "titulo": null,
+    "credito": "🎥 twitch.tv/mirreytv",
+    "etiquetas": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "descripcion": "MIRREYTV demuestra que las leyes de la física en Vice City son solo sugerencias.\n\n🎥 twitch.tv/mirreytv\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "hashtags": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "largo": 137
+   },
+   "ficha_id": "t-mirreytv"
   }
  }
 ]

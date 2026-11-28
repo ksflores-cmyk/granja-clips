@@ -85,3 +85,4 @@
 - 2026-11-28 10:07 GT · ciclo: toma 34 (primeras_veces) programada en tiktok, reels; falló shorts
 - 2026-11-28 12:08 GT · ciclo: sin toma
 - 2026-11-28 13:06 GT · ciclo: toma 35 (primeras_veces) programada en shorts, tiktok, reels
+- 2026-11-28 15:07 GT · ciclo: toma 36 (primeras_veces) programada en shorts, tiktok, reels
