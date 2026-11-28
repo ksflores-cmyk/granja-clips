@@ -4559,7 +4559,8 @@
     "largo": 148
    },
    "ficha_id": "t-miriam-petricor"
-  }
+  },
+  "ruta_borrada": true
  },
  {
   "id": "reels|33|2026-11-28T15:30:00.000Z",
@@ -4612,6 +4613,113 @@
     "largo": 151
    },
    "ficha_id": "t-miriam-petricor"
+  },
+  "ruta_borrada": true
+ },
+ {
+  "id": "tiktok|34|2026-11-28T17:00:00.000Z",
+  "plataforma": "tiktok",
+  "toma": 34,
+  "dueAt": "2026-11-28T17:00:00.000Z",
+  "canal": "6afd2436ece6dfde5f046c7f",
+  "ruta": "tomas/2026-11-28/toma-034-1e0c956a.mp4",
+  "estado": "creado",
+  "post_id": "6b0afc4d4ebef2b6d4ea78de",
+  "intento": "8e8014dce48146f489b92d6ddfbf1546",
+  "registrado": true,
+  "texto": "WELCHELAS presencia un extraño fallo físico en el rostro de su personaje.\n\n🎥 twitch.tv/welchelas\n#GTA6 #GTAVI #GrandTheftAutoVI",
+  "datos": {
+   "toma": {
+    "numero": 34,
+    "gancho": "Golpe invisible en la cara",
+    "pilar": "primeras_veces",
+    "fuente_id": "t-welchelas",
+    "caption": "WELCHELAS presencia un extraño fallo físico en el rostro de su personaje.",
+    "frase": "¡Qué rayos!",
+    "hablante": "WELCHELAS",
+    "campana": "",
+    "duracion_s": 13.0,
+    "historia": "",
+    "prueba": "corta-10-14:corta",
+    "prueba_nota": "",
+    "nota_edicion": "",
+    "creador": "twitch.tv/welchelas",
+    "id_origen": "SuspiciousSpeedyWheelGingerPower-XZI0t5lK_3I9YPQt",
+    "claves": [
+     "SuspiciousSpeedyWheelGingerPower-XZI0t5lK_3I9YPQt"
+    ]
+   },
+   "textos": {
+    "texto": "WELCHELAS presencia un extraño fallo físico en el rostro de su personaje.\n\n🎥 twitch.tv/welchelas\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "titulo": null,
+    "credito": "🎥 twitch.tv/welchelas",
+    "etiquetas": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "descripcion": "WELCHELAS presencia un extraño fallo físico en el rostro de su personaje.\n\n🎥 twitch.tv/welchelas\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "hashtags": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "largo": 128
+   },
+   "ficha_id": "t-welchelas"
+  }
+ },
+ {
+  "id": "reels|34|2026-11-28T17:00:00.000Z",
+  "plataforma": "reels",
+  "toma": 34,
+  "dueAt": "2026-11-28T17:00:00.000Z",
+  "canal": "6afd2350ece6dfde5f045b08",
+  "ruta": "tomas/2026-11-28/toma-034-1e0c956a.mp4",
+  "estado": "creado",
+  "post_id": "6b0afc4d4922b25e3fc7f74f",
+  "intento": "d413972b08df4f6a89cd765c040b6abe",
+  "registrado": true,
+  "texto": "WELCHELAS presencia un extraño fallo físico en el rostro de su personaje.\n\n🎥 twitch.tv/welchelas\n#GTA6 #GTAVI #GrandTheftAutoVI",
+  "datos": {
+   "toma": {
+    "numero": 34,
+    "gancho": "Golpe invisible en la cara",
+    "pilar": "primeras_veces",
+    "fuente_id": "t-welchelas",
+    "caption": "WELCHELAS presencia un extraño fallo físico en el rostro de su personaje.",
+    "frase": "¡Qué rayos!",
+    "hablante": "WELCHELAS",
+    "campana": "",
+    "duracion_s": 13.0,
+    "historia": "",
+    "prueba": "corta-10-14:corta",
+    "prueba_nota": "",
+    "nota_edicion": "",
+    "creador": "twitch.tv/welchelas",
+    "id_origen": "SuspiciousSpeedyWheelGingerPower-XZI0t5lK_3I9YPQt",
+    "claves": [
+     "SuspiciousSpeedyWheelGingerPower-XZI0t5lK_3I9YPQt"
+    ]
+   },
+   "textos": {
+    "texto": "WELCHELAS presencia un extraño fallo físico en el rostro de su personaje.\n\n🎥 twitch.tv/welchelas\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "titulo": null,
+    "credito": "🎥 twitch.tv/welchelas",
+    "etiquetas": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "descripcion": "WELCHELAS presencia un extraño fallo físico en el rostro de su personaje.\n\n🎥 twitch.tv/welchelas\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "hashtags": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "largo": 131
+   },
+   "ficha_id": "t-welchelas"
   }
  }
 ]
