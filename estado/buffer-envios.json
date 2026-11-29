@@ -5207,7 +5207,8 @@
     "largo": 141
    },
    "ficha_id": "t-jeohmx"
-  }
+  },
+  "ruta_borrada": true
  },
  {
   "id": "reels|38|2026-11-29T04:00:00.000Z",
@@ -5260,6 +5261,7 @@
     "largo": 144
    },
    "ficha_id": "t-jeohmx"
-  }
+  },
+  "ruta_borrada": true
  }
 ]
