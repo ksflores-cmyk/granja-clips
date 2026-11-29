@@ -5263,5 +5263,111 @@
    "ficha_id": "t-jeohmx"
   },
   "ruta_borrada": true
+ },
+ {
+  "id": "tiktok|39|2026-11-29T15:30:00.000Z",
+  "plataforma": "tiktok",
+  "toma": 39,
+  "dueAt": "2026-11-29T15:30:00.000Z",
+  "canal": "6afd2436ece6dfde5f046c7f",
+  "ruta": "tomas/2026-11-29/toma-039-fd80f45d.mp4",
+  "estado": "creado",
+  "post_id": "6b0c405accd88670280538cf",
+  "intento": "29e5b65cd9ec45b2a978f4d116248f1f",
+  "registrado": true,
+  "texto": "SOFIG demuestra sus habilidades al volante en las autopistas de Vice City.\n\n🎥 twitch.tv/sofig\n#GTA6 #GTAVI #GrandTheftAutoVI",
+  "datos": {
+   "toma": {
+    "numero": 39,
+    "gancho": "Conducción fluida en Vice City",
+    "pilar": "primeras_veces",
+    "fuente_id": "t-sofig",
+    "caption": "SOFIG demuestra sus habilidades al volante en las autopistas de Vice City.",
+    "frase": "¡Oh! ¡Oh!",
+    "hablante": "SOFIG",
+    "campana": "",
+    "duracion_s": 22.9,
+    "historia": "",
+    "prueba": "corta-10-14:control",
+    "prueba_nota": "",
+    "nota_edicion": "mods: Gemini marcó mods: true",
+    "creador": "twitch.tv/sofig",
+    "id_origen": "DepressedFastDragonfruitMau5-XsR0aho1IUnI4IQK",
+    "claves": [
+     "DepressedFastDragonfruitMau5-XsR0aho1IUnI4IQK"
+    ]
+   },
+   "textos": {
+    "texto": "SOFIG demuestra sus habilidades al volante en las autopistas de Vice City.\n\n🎥 twitch.tv/sofig\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "titulo": null,
+    "credito": "🎥 twitch.tv/sofig",
+    "etiquetas": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "descripcion": "SOFIG demuestra sus habilidades al volante en las autopistas de Vice City.\n\n🎥 twitch.tv/sofig\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "hashtags": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "largo": 125
+   },
+   "ficha_id": "t-sofig"
+  }
+ },
+ {
+  "id": "reels|39|2026-11-29T15:30:00.000Z",
+  "plataforma": "reels",
+  "toma": 39,
+  "dueAt": "2026-11-29T15:30:00.000Z",
+  "canal": "6afd2350ece6dfde5f045b08",
+  "ruta": "tomas/2026-11-29/toma-039-fd80f45d.mp4",
+  "estado": "creado",
+  "post_id": "6b0c405b3e3c740122bfb44a",
+  "intento": "c35775f0615844f283f3bff0f2a43cb1",
+  "registrado": true,
+  "texto": "SOFIG demuestra sus habilidades al volante en las autopistas de Vice City.\n\n🎥 twitch.tv/sofig\n#GTA6 #GTAVI #GrandTheftAutoVI",
+  "datos": {
+   "toma": {
+    "numero": 39,
+    "gancho": "Conducción fluida en Vice City",
+    "pilar": "primeras_veces",
+    "fuente_id": "t-sofig",
+    "caption": "SOFIG demuestra sus habilidades al volante en las autopistas de Vice City.",
+    "frase": "¡Oh! ¡Oh!",
+    "hablante": "SOFIG",
+    "campana": "",
+    "duracion_s": 22.9,
+    "historia": "",
+    "prueba": "corta-10-14:control",
+    "prueba_nota": "",
+    "nota_edicion": "mods: Gemini marcó mods: true",
+    "creador": "twitch.tv/sofig",
+    "id_origen": "DepressedFastDragonfruitMau5-XsR0aho1IUnI4IQK",
+    "claves": [
+     "DepressedFastDragonfruitMau5-XsR0aho1IUnI4IQK"
+    ]
+   },
+   "textos": {
+    "texto": "SOFIG demuestra sus habilidades al volante en las autopistas de Vice City.\n\n🎥 twitch.tv/sofig\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "titulo": null,
+    "credito": "🎥 twitch.tv/sofig",
+    "etiquetas": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "descripcion": "SOFIG demuestra sus habilidades al volante en las autopistas de Vice City.\n\n🎥 twitch.tv/sofig\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "hashtags": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "largo": 128
+   },
+   "ficha_id": "t-sofig"
+  }
  }
 ]

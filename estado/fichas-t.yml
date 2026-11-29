@@ -212,7 +212,7 @@
   origen: twitch
   twitch_login: sajonarco
   broadcaster_id: '93191106'
-  seguidores: 67500
+  seguidores: 67504
   seguidores_leidos: '2026-11-29'
   juego: GTA 6
   reglas:
@@ -253,7 +253,7 @@
   origen: twitch
   twitch_login: lamejorclase
   broadcaster_id: '598808171'
-  seguidores: 66923
+  seguidores: 66932
   seguidores_leidos: '2026-11-29'
   juego: GTA 6
   reglas:
@@ -741,7 +741,7 @@
   origen: twitch
   twitch_login: miriam_petricor
   broadcaster_id: '577594813'
-  seguidores: 87940
+  seguidores: 87942
   seguidores_leidos: '2026-11-29'
   juego: GTA 6
   reglas:
@@ -902,7 +902,7 @@
   origen: twitch
   twitch_login: l0k0hgaming
   broadcaster_id: '52642922'
-  seguidores: 28459
+  seguidores: 28460
   seguidores_leidos: '2026-11-29'
   juego: GTA 6
   reglas:
@@ -3677,7 +3677,7 @@
   origen: twitch
   twitch_login: sofig
   broadcaster_id: '500081308'
-  seguidores: 110247
+  seguidores: 110248
   seguidores_leidos: '2026-11-29'
   juego: GTA 6
   reglas:
@@ -5112,7 +5112,7 @@
   origen: twitch
   twitch_login: jennsanli
   broadcaster_id: '547235609'
-  seguidores: 172849
+  seguidores: 172851
   seguidores_leidos: '2026-11-29'
   juego: GTA 6
   reglas:
@@ -5973,7 +5973,7 @@
   origen: twitch
   twitch_login: joelusfitness
   broadcaster_id: '613710521'
-  seguidores: 51062
+  seguidores: 51063
   seguidores_leidos: '2026-11-29'
   juego: GTA 6
   reglas:
@@ -6752,7 +6752,7 @@
   origen: twitch
   twitch_login: eljosecilloo
   broadcaster_id: '925133545'
-  seguidores: 3318
+  seguidores: 3316
   seguidores_leidos: '2026-11-29'
   juego: GTA 6
   reglas:
@@ -10032,7 +10032,7 @@
   origen: twitch
   twitch_login: lomaurii
   broadcaster_id: '101435534'
-  seguidores: 27059
+  seguidores: 27061
   seguidores_leidos: '2026-11-29'
   juego: GTA 6
   reglas:
@@ -10073,7 +10073,7 @@
   origen: twitch
   twitch_login: nuriapikotre
   broadcaster_id: '243696791'
-  seguidores: 3058
+  seguidores: 3063
   seguidores_leidos: '2026-11-29'
   juego: GTA 6
   reglas:
@@ -10230,3 +10230,44 @@
   notas: 'Ficha T generada por el buscador: sin permiso, con crédito. Sólo el clip
     de Twitch.'
   nombre_visible: AlexDaimaoh
+- id: t-rutynaval
+  tipo: T
+  creador: twitch.tv/rutynaval
+  credito: twitch.tv/rutynaval
+  origen: twitch
+  twitch_login: rutynaval
+  broadcaster_id: '185191354'
+  seguidores: 2577
+  seguidores_leidos: '2026-11-29'
+  juego: GTA 6
+  reglas:
+    duracion_s:
+    - 10
+    - 45
+    plataformas:
+    - shorts
+    - tiktok
+    - reels
+    permite_descarga: true
+    solo_clip: true
+    etiquetas_obligatorias:
+    - '#GTA6'
+    - '#GTAVI'
+    - '#GrandTheftAutoVI'
+    divulgacion: ninguna
+    audiencia: sin restricción
+  pilares:
+  - primeras_veces
+  - momentos
+  campana: null
+  tarifa_usd_por_mil: null
+  minimo_por_clip_usd: null
+  tope_por_clip_usd: null
+  presupuesto_restante: null
+  vence: '2026-12-01'
+  estado: vigente
+  uso: produccion
+  publicable: true
+  notas: 'Ficha T generada por el buscador: sin permiso, con crédito. Sólo el clip
+    de Twitch.'
+  nombre_visible: rutynaval
