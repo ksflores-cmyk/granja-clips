@@ -5531,7 +5531,8 @@
     "largo": 148
    },
    "ficha_id": "t-itsmidnaa"
-  }
+  },
+  "ruta_borrada": true
  },
  {
   "id": "reels|41|2026-11-29T19:00:00.000Z",
@@ -5584,6 +5585,166 @@
     "largo": 151
    },
    "ficha_id": "t-itsmidnaa"
+  },
+  "ruta_borrada": true
+ },
+ {
+  "id": "shorts|42|2026-11-29T22:00:00.000Z",
+  "plataforma": "shorts",
+  "toma": 42,
+  "dueAt": "2026-11-29T22:00:00.000Z",
+  "canal": "6afd248cece6dfde5f047187",
+  "ruta": "tomas/2026-11-29/toma-042-82c03565.mp4",
+  "estado": "creado",
+  "post_id": "6b0c93f5f3fb620256695115",
+  "intento": "d68de75189df4b5883e51b358024b554",
+  "registrado": true,
+  "texto": "IKIIMARTIN intenta dominar el sistema de esquive en el metro de Vice City.\n\n🎥 twitch.tv/ikiimartin\n#GTA6 #GTAVI #GrandTheftAutoVI",
+  "datos": {
+   "toma": {
+    "numero": 42,
+    "gancho": "Pelea a puñetazos en metro",
+    "pilar": "primeras_veces",
+    "fuente_id": "t-ikiimartin",
+    "caption": "IKIIMARTIN intenta dominar el sistema de esquive en el metro de Vice City.",
+    "frase": "Iyo, ¿pero por qué no esquiva?",
+    "hablante": "IKIIMARTIN",
+    "campana": "",
+    "duracion_s": 12.0,
+    "historia": "",
+    "prueba": "corta-10-14:corta",
+    "prueba_nota": "",
+    "nota_edicion": "",
+    "creador": "twitch.tv/ikiimartin",
+    "id_origen": "StupidMagnificentSwanTBTacoLeft-0xCldSrHyWepcqRF",
+    "claves": [
+     "StupidMagnificentSwanTBTacoLeft-0xCldSrHyWepcqRF"
+    ]
+   },
+   "textos": {
+    "texto": "IKIIMARTIN intenta dominar el sistema de esquive en el metro de Vice City.\n\n🎥 twitch.tv/ikiimartin\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "titulo": "IKIIMARTIN intenta dominar el sistema de esquive en el metro de Vice City.",
+    "credito": "🎥 twitch.tv/ikiimartin",
+    "etiquetas": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "descripcion": "IKIIMARTIN intenta dominar el sistema de esquive en el metro de Vice City.\n\n🎥 twitch.tv/ikiimartin\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "hashtags": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "largo": 130
+   },
+   "ficha_id": "t-ikiimartin"
+  }
+ },
+ {
+  "id": "tiktok|42|2026-11-29T22:00:00.000Z",
+  "plataforma": "tiktok",
+  "toma": 42,
+  "dueAt": "2026-11-29T22:00:00.000Z",
+  "canal": "6afd2436ece6dfde5f046c7f",
+  "ruta": "tomas/2026-11-29/toma-042-82c03565.mp4",
+  "estado": "creado",
+  "post_id": "6b0c93f53e3c740122e825da",
+  "intento": "c0d5e6b5f9394aee9213bd68a0981392",
+  "registrado": true,
+  "texto": "IKIIMARTIN intenta dominar el sistema de esquive en el metro de Vice City.\n\n🎥 twitch.tv/ikiimartin\n#GTA6 #GTAVI #GrandTheftAutoVI",
+  "datos": {
+   "toma": {
+    "numero": 42,
+    "gancho": "Pelea a puñetazos en metro",
+    "pilar": "primeras_veces",
+    "fuente_id": "t-ikiimartin",
+    "caption": "IKIIMARTIN intenta dominar el sistema de esquive en el metro de Vice City.",
+    "frase": "Iyo, ¿pero por qué no esquiva?",
+    "hablante": "IKIIMARTIN",
+    "campana": "",
+    "duracion_s": 12.0,
+    "historia": "",
+    "prueba": "corta-10-14:corta",
+    "prueba_nota": "",
+    "nota_edicion": "",
+    "creador": "twitch.tv/ikiimartin",
+    "id_origen": "StupidMagnificentSwanTBTacoLeft-0xCldSrHyWepcqRF",
+    "claves": [
+     "StupidMagnificentSwanTBTacoLeft-0xCldSrHyWepcqRF"
+    ]
+   },
+   "textos": {
+    "texto": "IKIIMARTIN intenta dominar el sistema de esquive en el metro de Vice City.\n\n🎥 twitch.tv/ikiimartin\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "titulo": null,
+    "credito": "🎥 twitch.tv/ikiimartin",
+    "etiquetas": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "descripcion": "IKIIMARTIN intenta dominar el sistema de esquive en el metro de Vice City.\n\n🎥 twitch.tv/ikiimartin\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "hashtags": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "largo": 130
+   },
+   "ficha_id": "t-ikiimartin"
+  }
+ },
+ {
+  "id": "reels|42|2026-11-29T22:00:00.000Z",
+  "plataforma": "reels",
+  "toma": 42,
+  "dueAt": "2026-11-29T22:00:00.000Z",
+  "canal": "6afd2350ece6dfde5f045b08",
+  "ruta": "tomas/2026-11-29/toma-042-82c03565.mp4",
+  "estado": "creado",
+  "post_id": "6b0c93f6fdca5b48940339e3",
+  "intento": "737bc7d816fc43129447d5a084ec1d10",
+  "registrado": true,
+  "texto": "IKIIMARTIN intenta dominar el sistema de esquive en el metro de Vice City.\n\n🎥 twitch.tv/ikiimartin\n#GTA6 #GTAVI #GrandTheftAutoVI",
+  "datos": {
+   "toma": {
+    "numero": 42,
+    "gancho": "Pelea a puñetazos en metro",
+    "pilar": "primeras_veces",
+    "fuente_id": "t-ikiimartin",
+    "caption": "IKIIMARTIN intenta dominar el sistema de esquive en el metro de Vice City.",
+    "frase": "Iyo, ¿pero por qué no esquiva?",
+    "hablante": "IKIIMARTIN",
+    "campana": "",
+    "duracion_s": 12.0,
+    "historia": "",
+    "prueba": "corta-10-14:corta",
+    "prueba_nota": "",
+    "nota_edicion": "",
+    "creador": "twitch.tv/ikiimartin",
+    "id_origen": "StupidMagnificentSwanTBTacoLeft-0xCldSrHyWepcqRF",
+    "claves": [
+     "StupidMagnificentSwanTBTacoLeft-0xCldSrHyWepcqRF"
+    ]
+   },
+   "textos": {
+    "texto": "IKIIMARTIN intenta dominar el sistema de esquive en el metro de Vice City.\n\n🎥 twitch.tv/ikiimartin\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "titulo": null,
+    "credito": "🎥 twitch.tv/ikiimartin",
+    "etiquetas": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "descripcion": "IKIIMARTIN intenta dominar el sistema de esquive en el metro de Vice City.\n\n🎥 twitch.tv/ikiimartin\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "hashtags": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "largo": 133
+   },
+   "ficha_id": "t-ikiimartin"
   }
  }
 ]
