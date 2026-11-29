@@ -5099,7 +5099,8 @@
     "largo": 123
    },
    "ficha_id": "t-paolaprimera"
-  }
+  },
+  "ruta_borrada": true
  },
  {
   "id": "reels|37|2026-11-29T01:00:00.000Z",
@@ -5152,6 +5153,113 @@
     "largo": 126
    },
    "ficha_id": "t-paolaprimera"
+  },
+  "ruta_borrada": true
+ },
+ {
+  "id": "tiktok|38|2026-11-29T04:00:00.000Z",
+  "plataforma": "tiktok",
+  "toma": 38,
+  "dueAt": "2026-11-29T04:00:00.000Z",
+  "canal": "6afd2436ece6dfde5f046c7f",
+  "ruta": "tomas/2026-11-28/toma-038-103235e3.mp4",
+  "estado": "creado",
+  "post_id": "6b0b96bb5e276ead9ff57c28",
+  "intento": "82302eb1495443969e3aa7af4d667e67",
+  "registrado": true,
+  "texto": "Cuando tratas de huir de la policia pero el destino tiene otros planes para tu camioneta.\n\n🎥 twitch.tv/jeohmx\n#GTA6 #GTAVI #GrandTheftAutoVI",
+  "datos": {
+   "toma": {
+    "numero": 38,
+    "gancho": "Choque contra autobús policial nocturno",
+    "pilar": "primeras_veces",
+    "fuente_id": "t-jeohmx",
+    "caption": "Cuando tratas de huir de la policia pero el destino tiene otros planes para tu camioneta.",
+    "frase": "Ay, no arranca esta madre.",
+    "hablante": "JEOHMX",
+    "campana": "",
+    "duracion_s": 14.0,
+    "historia": "",
+    "prueba": "corta-10-14:corta",
+    "prueba_nota": "recorte ajustado de 23.0 s a 14.0 s (sin estirar)",
+    "nota_edicion": "",
+    "creador": "twitch.tv/jeohmx",
+    "id_origen": "FlaccidSmoggyStinkbugRitzMitz-S0prpA1e3sZlB1Ex",
+    "claves": [
+     "FlaccidSmoggyStinkbugRitzMitz-S0prpA1e3sZlB1Ex"
+    ]
+   },
+   "textos": {
+    "texto": "Cuando tratas de huir de la policia pero el destino tiene otros planes para tu camioneta.\n\n🎥 twitch.tv/jeohmx\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "titulo": null,
+    "credito": "🎥 twitch.tv/jeohmx",
+    "etiquetas": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "descripcion": "Cuando tratas de huir de la policia pero el destino tiene otros planes para tu camioneta.\n\n🎥 twitch.tv/jeohmx\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "hashtags": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "largo": 141
+   },
+   "ficha_id": "t-jeohmx"
+  }
+ },
+ {
+  "id": "reels|38|2026-11-29T04:00:00.000Z",
+  "plataforma": "reels",
+  "toma": 38,
+  "dueAt": "2026-11-29T04:00:00.000Z",
+  "canal": "6afd2350ece6dfde5f045b08",
+  "ruta": "tomas/2026-11-28/toma-038-103235e3.mp4",
+  "estado": "creado",
+  "post_id": "6b0b96bc5e276ead9ff57c71",
+  "intento": "fb9c191b0d9b4e91ae987391525a76c1",
+  "registrado": true,
+  "texto": "Cuando tratas de huir de la policia pero el destino tiene otros planes para tu camioneta.\n\n🎥 twitch.tv/jeohmx\n#GTA6 #GTAVI #GrandTheftAutoVI",
+  "datos": {
+   "toma": {
+    "numero": 38,
+    "gancho": "Choque contra autobús policial nocturno",
+    "pilar": "primeras_veces",
+    "fuente_id": "t-jeohmx",
+    "caption": "Cuando tratas de huir de la policia pero el destino tiene otros planes para tu camioneta.",
+    "frase": "Ay, no arranca esta madre.",
+    "hablante": "JEOHMX",
+    "campana": "",
+    "duracion_s": 14.0,
+    "historia": "",
+    "prueba": "corta-10-14:corta",
+    "prueba_nota": "recorte ajustado de 23.0 s a 14.0 s (sin estirar)",
+    "nota_edicion": "",
+    "creador": "twitch.tv/jeohmx",
+    "id_origen": "FlaccidSmoggyStinkbugRitzMitz-S0prpA1e3sZlB1Ex",
+    "claves": [
+     "FlaccidSmoggyStinkbugRitzMitz-S0prpA1e3sZlB1Ex"
+    ]
+   },
+   "textos": {
+    "texto": "Cuando tratas de huir de la policia pero el destino tiene otros planes para tu camioneta.\n\n🎥 twitch.tv/jeohmx\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "titulo": null,
+    "credito": "🎥 twitch.tv/jeohmx",
+    "etiquetas": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "descripcion": "Cuando tratas de huir de la policia pero el destino tiene otros planes para tu camioneta.\n\n🎥 twitch.tv/jeohmx\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "hashtags": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "largo": 144
+   },
+   "ficha_id": "t-jeohmx"
   }
  }
 ]
