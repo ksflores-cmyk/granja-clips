@@ -5423,7 +5423,8 @@
     "largo": 144
    },
    "ficha_id": "t-itsmoura"
-  }
+  },
+  "ruta_borrada": true
  },
  {
   "id": "reels|40|2026-11-29T17:00:00.000Z",
@@ -5476,6 +5477,113 @@
     "largo": 147
    },
    "ficha_id": "t-itsmoura"
+  },
+  "ruta_borrada": true
+ },
+ {
+  "id": "tiktok|41|2026-11-29T19:00:00.000Z",
+  "plataforma": "tiktok",
+  "toma": 41,
+  "dueAt": "2026-11-29T19:00:00.000Z",
+  "canal": "6afd2436ece6dfde5f046c7f",
+  "ruta": "tomas/2026-11-29/toma-041-cf3cb53a.mp4",
+  "estado": "creado",
+  "post_id": "6b0c6a2729c771e720c5f20f",
+  "intento": "a21664ef94714d65af8406e8bbf91e73",
+  "registrado": true,
+  "texto": "ITSMIDNAA descubre por qué no es buena idea revisar el mapa mientras manejas en la autopista.\n\n🎥 twitch.tv/itsmidnaa\n#GTA6 #GTAVI #GrandTheftAutoVI",
+  "datos": {
+   "toma": {
+    "numero": 41,
+    "gancho": "Choque por mirar el mapa",
+    "pilar": "primeras_veces",
+    "fuente_id": "t-itsmidnaa",
+    "caption": "ITSMIDNAA descubre por qué no es buena idea revisar el mapa mientras manejas en la autopista.",
+    "frase": "Ya. En una licorería vamos a robar...",
+    "hablante": "ITSMIDNAA",
+    "campana": "",
+    "duracion_s": 17.0,
+    "historia": "",
+    "prueba": "corta-10-14:control",
+    "prueba_nota": "",
+    "nota_edicion": "",
+    "creador": "twitch.tv/itsmidnaa",
+    "id_origen": "ResoluteCogentSalsifyRickroll-wDl9ZM-7TaFJr0T4",
+    "claves": [
+     "ResoluteCogentSalsifyRickroll-wDl9ZM-7TaFJr0T4"
+    ]
+   },
+   "textos": {
+    "texto": "ITSMIDNAA descubre por qué no es buena idea revisar el mapa mientras manejas en la autopista.\n\n🎥 twitch.tv/itsmidnaa\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "titulo": null,
+    "credito": "🎥 twitch.tv/itsmidnaa",
+    "etiquetas": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "descripcion": "ITSMIDNAA descubre por qué no es buena idea revisar el mapa mientras manejas en la autopista.\n\n🎥 twitch.tv/itsmidnaa\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "hashtags": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "largo": 148
+   },
+   "ficha_id": "t-itsmidnaa"
+  }
+ },
+ {
+  "id": "reels|41|2026-11-29T19:00:00.000Z",
+  "plataforma": "reels",
+  "toma": 41,
+  "dueAt": "2026-11-29T19:00:00.000Z",
+  "canal": "6afd2350ece6dfde5f045b08",
+  "ruta": "tomas/2026-11-29/toma-041-cf3cb53a.mp4",
+  "estado": "creado",
+  "post_id": "6b0c6a2729c771e720c5f248",
+  "intento": "a4902d100dfe48ff833820d44bf79113",
+  "registrado": true,
+  "texto": "ITSMIDNAA descubre por qué no es buena idea revisar el mapa mientras manejas en la autopista.\n\n🎥 twitch.tv/itsmidnaa\n#GTA6 #GTAVI #GrandTheftAutoVI",
+  "datos": {
+   "toma": {
+    "numero": 41,
+    "gancho": "Choque por mirar el mapa",
+    "pilar": "primeras_veces",
+    "fuente_id": "t-itsmidnaa",
+    "caption": "ITSMIDNAA descubre por qué no es buena idea revisar el mapa mientras manejas en la autopista.",
+    "frase": "Ya. En una licorería vamos a robar...",
+    "hablante": "ITSMIDNAA",
+    "campana": "",
+    "duracion_s": 17.0,
+    "historia": "",
+    "prueba": "corta-10-14:control",
+    "prueba_nota": "",
+    "nota_edicion": "",
+    "creador": "twitch.tv/itsmidnaa",
+    "id_origen": "ResoluteCogentSalsifyRickroll-wDl9ZM-7TaFJr0T4",
+    "claves": [
+     "ResoluteCogentSalsifyRickroll-wDl9ZM-7TaFJr0T4"
+    ]
+   },
+   "textos": {
+    "texto": "ITSMIDNAA descubre por qué no es buena idea revisar el mapa mientras manejas en la autopista.\n\n🎥 twitch.tv/itsmidnaa\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "titulo": null,
+    "credito": "🎥 twitch.tv/itsmidnaa",
+    "etiquetas": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "descripcion": "ITSMIDNAA descubre por qué no es buena idea revisar el mapa mientras manejas en la autopista.\n\n🎥 twitch.tv/itsmidnaa\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "hashtags": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "largo": 151
+   },
+   "ficha_id": "t-itsmidnaa"
   }
  }
 ]
