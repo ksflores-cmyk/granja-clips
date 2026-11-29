@@ -4937,7 +4937,8 @@
     "largo": 134
    },
    "ficha_id": "t-mirreytv"
-  }
+  },
+  "ruta_borrada": true
  },
  {
   "id": "tiktok|36|2026-11-28T22:00:00.000Z",
@@ -4990,7 +4991,8 @@
     "largo": 134
    },
    "ficha_id": "t-mirreytv"
-  }
+  },
+  "ruta_borrada": true
  },
  {
   "id": "reels|36|2026-11-28T22:00:00.000Z",
@@ -5043,6 +5045,113 @@
     "largo": 137
    },
    "ficha_id": "t-mirreytv"
+  },
+  "ruta_borrada": true
+ },
+ {
+  "id": "tiktok|37|2026-11-29T01:00:00.000Z",
+  "plataforma": "tiktok",
+  "toma": 37,
+  "dueAt": "2026-11-29T01:00:00.000Z",
+  "canal": "6afd2436ece6dfde5f046c7f",
+  "ruta": "tomas/2026-11-28/toma-037-9a73d6b8.mp4",
+  "estado": "creado",
+  "post_id": "6b0b6d6c64285fb3374a3a48",
+  "intento": "282d011b97c7479099118610e214ee22",
+  "registrado": true,
+  "texto": "Paolaprimera sube a la torre y el NPC la persigue hasta el borde.\n\n🎥 twitch.tv/paolaprimera\n#GTA6 #GTAVI #GrandTheftAutoVI",
+  "datos": {
+   "toma": {
+    "numero": 37,
+    "gancho": "Ataque sorpresa en la torre",
+    "pilar": "primeras_veces",
+    "fuente_id": "t-paolaprimera",
+    "caption": "Paolaprimera sube a la torre y el NPC la persigue hasta el borde.",
+    "frase": "Espera, ¿por qué está corriendo hacia mí, güey?",
+    "hablante": "PAOLAPRIMERA",
+    "campana": "",
+    "duracion_s": 25.0,
+    "historia": "",
+    "prueba": "corta-10-14:control",
+    "prueba_nota": "",
+    "nota_edicion": "",
+    "creador": "twitch.tv/paolaprimera",
+    "id_origen": "BelovedEndearingDillMcaT-2mYlM3RGuL0HcywO",
+    "claves": [
+     "BelovedEndearingDillMcaT-2mYlM3RGuL0HcywO"
+    ]
+   },
+   "textos": {
+    "texto": "Paolaprimera sube a la torre y el NPC la persigue hasta el borde.\n\n🎥 twitch.tv/paolaprimera\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "titulo": null,
+    "credito": "🎥 twitch.tv/paolaprimera",
+    "etiquetas": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "descripcion": "Paolaprimera sube a la torre y el NPC la persigue hasta el borde.\n\n🎥 twitch.tv/paolaprimera\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "hashtags": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "largo": 123
+   },
+   "ficha_id": "t-paolaprimera"
+  }
+ },
+ {
+  "id": "reels|37|2026-11-29T01:00:00.000Z",
+  "plataforma": "reels",
+  "toma": 37,
+  "dueAt": "2026-11-29T01:00:00.000Z",
+  "canal": "6afd2350ece6dfde5f045b08",
+  "ruta": "tomas/2026-11-28/toma-037-9a73d6b8.mp4",
+  "estado": "creado",
+  "post_id": "6b0b6d6d6deb644351ee0ff4",
+  "intento": "c328f01b44b048569c31b98bb86feaa2",
+  "registrado": true,
+  "texto": "Paolaprimera sube a la torre y el NPC la persigue hasta el borde.\n\n🎥 twitch.tv/paolaprimera\n#GTA6 #GTAVI #GrandTheftAutoVI",
+  "datos": {
+   "toma": {
+    "numero": 37,
+    "gancho": "Ataque sorpresa en la torre",
+    "pilar": "primeras_veces",
+    "fuente_id": "t-paolaprimera",
+    "caption": "Paolaprimera sube a la torre y el NPC la persigue hasta el borde.",
+    "frase": "Espera, ¿por qué está corriendo hacia mí, güey?",
+    "hablante": "PAOLAPRIMERA",
+    "campana": "",
+    "duracion_s": 25.0,
+    "historia": "",
+    "prueba": "corta-10-14:control",
+    "prueba_nota": "",
+    "nota_edicion": "",
+    "creador": "twitch.tv/paolaprimera",
+    "id_origen": "BelovedEndearingDillMcaT-2mYlM3RGuL0HcywO",
+    "claves": [
+     "BelovedEndearingDillMcaT-2mYlM3RGuL0HcywO"
+    ]
+   },
+   "textos": {
+    "texto": "Paolaprimera sube a la torre y el NPC la persigue hasta el borde.\n\n🎥 twitch.tv/paolaprimera\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "titulo": null,
+    "credito": "🎥 twitch.tv/paolaprimera",
+    "etiquetas": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "descripcion": "Paolaprimera sube a la torre y el NPC la persigue hasta el borde.\n\n🎥 twitch.tv/paolaprimera\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "hashtags": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "largo": 126
+   },
+   "ficha_id": "t-paolaprimera"
   }
  }
 ]
