@@ -5315,7 +5315,8 @@
     "largo": 125
    },
    "ficha_id": "t-sofig"
-  }
+  },
+  "ruta_borrada": true
  },
  {
   "id": "reels|39|2026-11-29T15:30:00.000Z",
@@ -5368,6 +5369,113 @@
     "largo": 128
    },
    "ficha_id": "t-sofig"
+  },
+  "ruta_borrada": true
+ },
+ {
+  "id": "tiktok|40|2026-11-29T17:00:00.000Z",
+  "plataforma": "tiktok",
+  "toma": 40,
+  "dueAt": "2026-11-29T17:00:00.000Z",
+  "canal": "6afd2436ece6dfde5f046c7f",
+  "ruta": "tomas/2026-11-29/toma-040-0e086be0.mp4",
+  "estado": "creado",
+  "post_id": "6b0c4d70f3fb620256471ca6",
+  "intento": "4d07ae4553b845e58de92dcd33e7b306",
+  "registrado": true,
+  "texto": "Un camión con remolque decide desafiar las leyes de la física en plena calle de Vice City.\n\n🎥 twitch.tv/itsmoura\n#GTA6 #GTAVI #GrandTheftAutoVI",
+  "datos": {
+   "toma": {
+    "numero": 40,
+    "gancho": "Remolque girando sin control",
+    "pilar": "primeras_veces",
+    "fuente_id": "t-itsmoura",
+    "caption": "Un camión con remolque decide desafiar las leyes de la física en plena calle de Vice City.",
+    "frase": "¿Estás bien, Billy?",
+    "hablante": "ITSMOURA",
+    "campana": "",
+    "duracion_s": 11.27,
+    "historia": "",
+    "prueba": "corta-10-14:corta",
+    "prueba_nota": "",
+    "nota_edicion": "",
+    "creador": "twitch.tv/itsmoura",
+    "id_origen": "ModernKitschyNeanderthalPipeHype-WTFVFSCxk3twH5ce",
+    "claves": [
+     "ModernKitschyNeanderthalPipeHype-WTFVFSCxk3twH5ce"
+    ]
+   },
+   "textos": {
+    "texto": "Un camión con remolque decide desafiar las leyes de la física en plena calle de Vice City.\n\n🎥 twitch.tv/itsmoura\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "titulo": null,
+    "credito": "🎥 twitch.tv/itsmoura",
+    "etiquetas": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "descripcion": "Un camión con remolque decide desafiar las leyes de la física en plena calle de Vice City.\n\n🎥 twitch.tv/itsmoura\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "hashtags": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "largo": 144
+   },
+   "ficha_id": "t-itsmoura"
+  }
+ },
+ {
+  "id": "reels|40|2026-11-29T17:00:00.000Z",
+  "plataforma": "reels",
+  "toma": 40,
+  "dueAt": "2026-11-29T17:00:00.000Z",
+  "canal": "6afd2350ece6dfde5f045b08",
+  "ruta": "tomas/2026-11-29/toma-040-0e086be0.mp4",
+  "estado": "creado",
+  "post_id": "6b0c4d71f3fb620256471cdd",
+  "intento": "ba726c4fdca24deb99750ba99311a396",
+  "registrado": true,
+  "texto": "Un camión con remolque decide desafiar las leyes de la física en plena calle de Vice City.\n\n🎥 twitch.tv/itsmoura\n#GTA6 #GTAVI #GrandTheftAutoVI",
+  "datos": {
+   "toma": {
+    "numero": 40,
+    "gancho": "Remolque girando sin control",
+    "pilar": "primeras_veces",
+    "fuente_id": "t-itsmoura",
+    "caption": "Un camión con remolque decide desafiar las leyes de la física en plena calle de Vice City.",
+    "frase": "¿Estás bien, Billy?",
+    "hablante": "ITSMOURA",
+    "campana": "",
+    "duracion_s": 11.27,
+    "historia": "",
+    "prueba": "corta-10-14:corta",
+    "prueba_nota": "",
+    "nota_edicion": "",
+    "creador": "twitch.tv/itsmoura",
+    "id_origen": "ModernKitschyNeanderthalPipeHype-WTFVFSCxk3twH5ce",
+    "claves": [
+     "ModernKitschyNeanderthalPipeHype-WTFVFSCxk3twH5ce"
+    ]
+   },
+   "textos": {
+    "texto": "Un camión con remolque decide desafiar las leyes de la física en plena calle de Vice City.\n\n🎥 twitch.tv/itsmoura\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "titulo": null,
+    "credito": "🎥 twitch.tv/itsmoura",
+    "etiquetas": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "descripcion": "Un camión con remolque decide desafiar las leyes de la física en plena calle de Vice City.\n\n🎥 twitch.tv/itsmoura\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "hashtags": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "largo": 147
+   },
+   "ficha_id": "t-itsmoura"
   }
  }
 ]
