@@ -6019,5 +6019,111 @@
    "ficha_id": "t-ag-deivi"
   },
   "ruta_borrada": true
+ },
+ {
+  "id": "tiktok|45|2026-11-30T17:00:00.000Z",
+  "plataforma": "tiktok",
+  "toma": 45,
+  "dueAt": "2026-11-30T17:00:00.000Z",
+  "canal": "6afd2436ece6dfde5f046c7f",
+  "ruta": "tomas/2026-11-30/toma-045-bf8423d1.mp4",
+  "estado": "creado",
+  "post_id": "6b0d9eeec60fbc46ed506bac",
+  "intento": "fdc26735278a469e908d5668de57cbbb",
+  "registrado": true,
+  "texto": "Así se escapa (o no) de la policía\n\n🎥 twitch.tv/lacaluni\n#GTA6 #GTAVI #GrandTheftAutoVI",
+  "datos": {
+   "toma": {
+    "numero": 45,
+    "gancho": "Escapa de la policía con altura",
+    "pilar": "primeras_veces",
+    "fuente_id": "t-lacaluni",
+    "caption": "Así se escapa (o no) de la policía",
+    "frase": "¡De los cuatro!",
+    "hablante": "LACALUNI",
+    "campana": "",
+    "duracion_s": 27.0,
+    "historia": "",
+    "prueba": "corta-10-14:control",
+    "prueba_nota": "",
+    "nota_edicion": "",
+    "creador": "twitch.tv/lacaluni",
+    "id_origen": "SourEncouragingSharkDAESuppy-1po_IIqIHUQByXoX",
+    "claves": [
+     "SourEncouragingSharkDAESuppy-1po_IIqIHUQByXoX"
+    ]
+   },
+   "textos": {
+    "texto": "Así se escapa (o no) de la policía\n\n🎥 twitch.tv/lacaluni\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "titulo": null,
+    "credito": "🎥 twitch.tv/lacaluni",
+    "etiquetas": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "descripcion": "Así se escapa (o no) de la policía\n\n🎥 twitch.tv/lacaluni\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "hashtags": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "largo": 88
+   },
+   "ficha_id": "t-lacaluni"
+  }
+ },
+ {
+  "id": "reels|45|2026-11-30T17:00:00.000Z",
+  "plataforma": "reels",
+  "toma": 45,
+  "dueAt": "2026-11-30T17:00:00.000Z",
+  "canal": "6afd2350ece6dfde5f045b08",
+  "ruta": "tomas/2026-11-30/toma-045-bf8423d1.mp4",
+  "estado": "creado",
+  "post_id": "6b0d9eefacb67564556a23d5",
+  "intento": "729d2f427d004d7c9064b0d5b2c9521f",
+  "registrado": true,
+  "texto": "Así se escapa (o no) de la policía\n\n🎥 twitch.tv/lacaluni\n#GTA6 #GTAVI #GrandTheftAutoVI",
+  "datos": {
+   "toma": {
+    "numero": 45,
+    "gancho": "Escapa de la policía con altura",
+    "pilar": "primeras_veces",
+    "fuente_id": "t-lacaluni",
+    "caption": "Así se escapa (o no) de la policía",
+    "frase": "¡De los cuatro!",
+    "hablante": "LACALUNI",
+    "campana": "",
+    "duracion_s": 27.0,
+    "historia": "",
+    "prueba": "corta-10-14:control",
+    "prueba_nota": "",
+    "nota_edicion": "",
+    "creador": "twitch.tv/lacaluni",
+    "id_origen": "SourEncouragingSharkDAESuppy-1po_IIqIHUQByXoX",
+    "claves": [
+     "SourEncouragingSharkDAESuppy-1po_IIqIHUQByXoX"
+    ]
+   },
+   "textos": {
+    "texto": "Así se escapa (o no) de la policía\n\n🎥 twitch.tv/lacaluni\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "titulo": null,
+    "credito": "🎥 twitch.tv/lacaluni",
+    "etiquetas": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "descripcion": "Así se escapa (o no) de la policía\n\n🎥 twitch.tv/lacaluni\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "hashtags": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "largo": 91
+   },
+   "ficha_id": "t-lacaluni"
+  }
  }
 ]
