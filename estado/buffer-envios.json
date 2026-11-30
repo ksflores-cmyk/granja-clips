@@ -6071,7 +6071,8 @@
     "largo": 88
    },
    "ficha_id": "t-lacaluni"
-  }
+  },
+  "ruta_borrada": true
  },
  {
   "id": "reels|45|2026-11-30T17:00:00.000Z",
@@ -6124,6 +6125,113 @@
     "largo": 91
    },
    "ficha_id": "t-lacaluni"
+  },
+  "ruta_borrada": true
+ },
+ {
+  "id": "tiktok|46|2026-11-30T19:30:00.000Z",
+  "plataforma": "tiktok",
+  "toma": 46,
+  "dueAt": "2026-11-30T19:30:00.000Z",
+  "canal": "6afd2436ece6dfde5f046c7f",
+  "ruta": "tomas/2026-11-30/toma-046-542b2813.mp4",
+  "estado": "creado",
+  "post_id": "6b0dc930359e7c090361338d",
+  "intento": "75c206802ea64f99bde157730c21a927",
+  "registrado": true,
+  "texto": "MIRREYTV descubre por qué chocó solo\n\n🎥 twitch.tv/mirreytv\n#GTA6 #GTAVI #GrandTheftAutoVI",
+  "datos": {
+   "toma": {
+    "numero": 46,
+    "gancho": "Choque contra un objeto invisible",
+    "pilar": "primeras_veces",
+    "fuente_id": "t-mirreytv",
+    "caption": "MIRREYTV descubre por qué chocó solo",
+    "frase": "A ver, explícame eso. Explíquenme eso, señores.",
+    "hablante": "MIRREYTV",
+    "campana": "",
+    "duracion_s": 13.0,
+    "historia": "",
+    "prueba": "corta-10-14:corta",
+    "prueba_nota": "",
+    "nota_edicion": "",
+    "creador": "twitch.tv/mirreytv",
+    "id_origen": "FuriousBlithePieRitzMitz-5VmQkBMcLkQD-ZYn",
+    "claves": [
+     "FuriousBlithePieRitzMitz-5VmQkBMcLkQD-ZYn"
+    ]
+   },
+   "textos": {
+    "texto": "MIRREYTV descubre por qué chocó solo\n\n🎥 twitch.tv/mirreytv\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "titulo": null,
+    "credito": "🎥 twitch.tv/mirreytv",
+    "etiquetas": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "descripcion": "MIRREYTV descubre por qué chocó solo\n\n🎥 twitch.tv/mirreytv\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "hashtags": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "largo": 90
+   },
+   "ficha_id": "t-mirreytv"
+  }
+ },
+ {
+  "id": "reels|46|2026-11-30T19:30:00.000Z",
+  "plataforma": "reels",
+  "toma": 46,
+  "dueAt": "2026-11-30T19:30:00.000Z",
+  "canal": "6afd2350ece6dfde5f045b08",
+  "ruta": "tomas/2026-11-30/toma-046-542b2813.mp4",
+  "estado": "creado",
+  "post_id": "6b0dc9311a7dc710c3ec9297",
+  "intento": "ed33e231a49b47d78e98b9d356b78b85",
+  "registrado": true,
+  "texto": "MIRREYTV descubre por qué chocó solo\n\n🎥 twitch.tv/mirreytv\n#GTA6 #GTAVI #GrandTheftAutoVI",
+  "datos": {
+   "toma": {
+    "numero": 46,
+    "gancho": "Choque contra un objeto invisible",
+    "pilar": "primeras_veces",
+    "fuente_id": "t-mirreytv",
+    "caption": "MIRREYTV descubre por qué chocó solo",
+    "frase": "A ver, explícame eso. Explíquenme eso, señores.",
+    "hablante": "MIRREYTV",
+    "campana": "",
+    "duracion_s": 13.0,
+    "historia": "",
+    "prueba": "corta-10-14:corta",
+    "prueba_nota": "",
+    "nota_edicion": "",
+    "creador": "twitch.tv/mirreytv",
+    "id_origen": "FuriousBlithePieRitzMitz-5VmQkBMcLkQD-ZYn",
+    "claves": [
+     "FuriousBlithePieRitzMitz-5VmQkBMcLkQD-ZYn"
+    ]
+   },
+   "textos": {
+    "texto": "MIRREYTV descubre por qué chocó solo\n\n🎥 twitch.tv/mirreytv\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "titulo": null,
+    "credito": "🎥 twitch.tv/mirreytv",
+    "etiquetas": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "descripcion": "MIRREYTV descubre por qué chocó solo\n\n🎥 twitch.tv/mirreytv\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "hashtags": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "largo": 93
+   },
+   "ficha_id": "t-mirreytv"
   }
  }
 ]
