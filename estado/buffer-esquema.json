@@ -1,5 +1,5 @@
 {
- "leido": "2026-11-23T06:00:43+00:00",
+ "leido": "2026-11-30T06:00:53+00:00",
  "esquema": {
   "tipos": {
    "CreatePostInput": {
@@ -176,9 +176,19 @@
      "tipo": "String",
      "lista": false,
      "obligatorio": false
+    },
+    "type": {
+     "tipo": "PostType",
+     "lista": false,
+     "obligatorio": false
     }
    },
    "InstagramPostMetadataInput": {
+    "collaborators": {
+     "tipo": "String",
+     "lista": true,
+     "obligatorio": false
+    },
     "firstComment": {
      "tipo": "String",
      "lista": false,
@@ -206,6 +216,11 @@
     },
     "stickerFields": {
      "tipo": "InstagramStickerFieldsInput",
+     "lista": false,
+     "obligatorio": false
+    },
+    "trialReelGraduationStrategy": {
+     "tipo": "InstagramTrialReelGraduationStrategy",
      "lista": false,
      "obligatorio": false
     },
@@ -271,6 +286,11 @@
   },
   "consultas": {
    "account": [],
+   "assets": [
+    "after",
+    "first",
+    "input"
+   ],
    "dailyPostingLimits": [
     "input"
    ],

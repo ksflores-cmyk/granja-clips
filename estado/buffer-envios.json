@@ -5963,7 +5963,8 @@
     "largo": 94
    },
    "ficha_id": "t-ag-deivi"
-  }
+  },
+  "ruta_borrada": true
  },
  {
   "id": "reels|44|2026-11-30T04:00:00.000Z",
@@ -6016,6 +6017,7 @@
     "largo": 97
    },
    "ficha_id": "t-ag-deivi"
-  }
+  },
+  "ruta_borrada": true
  }
 ]
