@@ -5639,7 +5639,8 @@
     "largo": 130
    },
    "ficha_id": "t-ikiimartin"
-  }
+  },
+  "ruta_borrada": true
  },
  {
   "id": "tiktok|42|2026-11-29T22:00:00.000Z",
@@ -5692,7 +5693,8 @@
     "largo": 130
    },
    "ficha_id": "t-ikiimartin"
-  }
+  },
+  "ruta_borrada": true
  },
  {
   "id": "reels|42|2026-11-29T22:00:00.000Z",
@@ -5745,6 +5747,166 @@
     "largo": 133
    },
    "ficha_id": "t-ikiimartin"
+  },
+  "ruta_borrada": true
+ },
+ {
+  "id": "shorts|43|2026-11-30T01:30:00.000Z",
+  "plataforma": "shorts",
+  "toma": 43,
+  "dueAt": "2026-11-30T01:30:00.000Z",
+  "canal": "6afd248cece6dfde5f047187",
+  "ruta": "tomas/2026-11-29/toma-043-743e5d4d.mp4",
+  "estado": "creado",
+  "post_id": "6b0cccce3e3c74012202fd69",
+  "intento": "5f1e4d8db23144509942c991639a5ea7",
+  "registrado": true,
+  "texto": "Cuando entras a robar una tienda y la empleada te saca la grabadora\n\n🎥 twitch.tv/densitta\n#GTA6 #GTAVI #GrandTheftAutoVI",
+  "datos": {
+   "toma": {
+    "numero": 43,
+    "gancho": "Robo a la cajera",
+    "pilar": "primeras_veces",
+    "fuente_id": "t-densitta",
+    "caption": "Cuando entras a robar una tienda y la empleada te saca la grabadora",
+    "frase": "Ábrela, idiota.",
+    "hablante": "DENSITTA",
+    "campana": "",
+    "duracion_s": 17.8,
+    "historia": "",
+    "prueba": "corta-10-14:control",
+    "prueba_nota": "",
+    "nota_edicion": "",
+    "creador": "twitch.tv/densitta",
+    "id_origen": "ObservantTrappedLEDDoubleRainbow-QFRGLWePrPc-CFl3",
+    "claves": [
+     "ObservantTrappedLEDDoubleRainbow-QFRGLWePrPc-CFl3"
+    ]
+   },
+   "textos": {
+    "texto": "Cuando entras a robar una tienda y la empleada te saca la grabadora\n\n🎥 twitch.tv/densitta\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "titulo": "Cuando entras a robar una tienda y la empleada te saca la grabadora",
+    "credito": "🎥 twitch.tv/densitta",
+    "etiquetas": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "descripcion": "Cuando entras a robar una tienda y la empleada te saca la grabadora\n\n🎥 twitch.tv/densitta\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "hashtags": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "largo": 121
+   },
+   "ficha_id": "t-densitta"
+  }
+ },
+ {
+  "id": "tiktok|43|2026-11-30T01:30:00.000Z",
+  "plataforma": "tiktok",
+  "toma": 43,
+  "dueAt": "2026-11-30T01:30:00.000Z",
+  "canal": "6afd2436ece6dfde5f046c7f",
+  "ruta": "tomas/2026-11-29/toma-043-743e5d4d.mp4",
+  "estado": "creado",
+  "post_id": "6b0cccce7409e3e862cbaaf6",
+  "intento": "329d5db20ec445718a9e2f5a683a8e17",
+  "registrado": true,
+  "texto": "Cuando entras a robar una tienda y la empleada te saca la grabadora\n\n🎥 twitch.tv/densitta\n#GTA6 #GTAVI #GrandTheftAutoVI",
+  "datos": {
+   "toma": {
+    "numero": 43,
+    "gancho": "Robo a la cajera",
+    "pilar": "primeras_veces",
+    "fuente_id": "t-densitta",
+    "caption": "Cuando entras a robar una tienda y la empleada te saca la grabadora",
+    "frase": "Ábrela, idiota.",
+    "hablante": "DENSITTA",
+    "campana": "",
+    "duracion_s": 17.8,
+    "historia": "",
+    "prueba": "corta-10-14:control",
+    "prueba_nota": "",
+    "nota_edicion": "",
+    "creador": "twitch.tv/densitta",
+    "id_origen": "ObservantTrappedLEDDoubleRainbow-QFRGLWePrPc-CFl3",
+    "claves": [
+     "ObservantTrappedLEDDoubleRainbow-QFRGLWePrPc-CFl3"
+    ]
+   },
+   "textos": {
+    "texto": "Cuando entras a robar una tienda y la empleada te saca la grabadora\n\n🎥 twitch.tv/densitta\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "titulo": null,
+    "credito": "🎥 twitch.tv/densitta",
+    "etiquetas": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "descripcion": "Cuando entras a robar una tienda y la empleada te saca la grabadora\n\n🎥 twitch.tv/densitta\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "hashtags": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "largo": 121
+   },
+   "ficha_id": "t-densitta"
+  }
+ },
+ {
+  "id": "reels|43|2026-11-30T01:30:00.000Z",
+  "plataforma": "reels",
+  "toma": 43,
+  "dueAt": "2026-11-30T01:30:00.000Z",
+  "canal": "6afd2350ece6dfde5f045b08",
+  "ruta": "tomas/2026-11-29/toma-043-743e5d4d.mp4",
+  "estado": "creado",
+  "post_id": "6b0ccccfccd8867028490f75",
+  "intento": "5908d4b68c864e5dbbca66cfc239baa4",
+  "registrado": true,
+  "texto": "Cuando entras a robar una tienda y la empleada te saca la grabadora\n\n🎥 twitch.tv/densitta\n#GTA6 #GTAVI #GrandTheftAutoVI",
+  "datos": {
+   "toma": {
+    "numero": 43,
+    "gancho": "Robo a la cajera",
+    "pilar": "primeras_veces",
+    "fuente_id": "t-densitta",
+    "caption": "Cuando entras a robar una tienda y la empleada te saca la grabadora",
+    "frase": "Ábrela, idiota.",
+    "hablante": "DENSITTA",
+    "campana": "",
+    "duracion_s": 17.8,
+    "historia": "",
+    "prueba": "corta-10-14:control",
+    "prueba_nota": "",
+    "nota_edicion": "",
+    "creador": "twitch.tv/densitta",
+    "id_origen": "ObservantTrappedLEDDoubleRainbow-QFRGLWePrPc-CFl3",
+    "claves": [
+     "ObservantTrappedLEDDoubleRainbow-QFRGLWePrPc-CFl3"
+    ]
+   },
+   "textos": {
+    "texto": "Cuando entras a robar una tienda y la empleada te saca la grabadora\n\n🎥 twitch.tv/densitta\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "titulo": null,
+    "credito": "🎥 twitch.tv/densitta",
+    "etiquetas": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "descripcion": "Cuando entras a robar una tienda y la empleada te saca la grabadora\n\n🎥 twitch.tv/densitta\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "hashtags": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "largo": 124
+   },
+   "ficha_id": "t-densitta"
   }
  }
 ]
