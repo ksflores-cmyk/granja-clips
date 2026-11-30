@@ -95,24 +95,26 @@ jobs:
       - name: Guardar el estado (episodios y recetas)
         if: ${{ always() && steps.compuerta.outputs.activo == 'si' && github.ref == 'refs/heads/main' }}
         run: |
-          fuera=$(git status --porcelain --untracked-files=all | cut -c4- | grep -Ev '^estado/(largos\.json|recetas\.jsonl|modelos-cuota\.json)$' || true)
-          if [ -n "$fuera" ]; then
-            echo "Archivos fuera de la lista permitida (no se guardan):"
-            echo "$fuera"
-          fi
-          for ruta in estado/largos.json estado/recetas.jsonl; do
-            [ -e "$ruta" ] && git add -- "$ruta"
-          done
-          if git diff --cached --quiet; then
-            echo "Nada que guardar."
-            exit 0
-          fi
+          # El ciclo de la fábrica también escribe en estado/ (y añade recetas) mientras esto corre: en vez de
+          # rebase (choca al añadir líneas al final), se parte de main de nuevo y se re-aplica lo nuestro.
+          # Sólo se guardan largos.json (lo escribe sólo este workflow) y las recetas nuevas (por número de toma).
+          cp estado/largos.json "$RUNNER_TEMP/largos.json" 2>/dev/null || true
+          cp estado/recetas.jsonl "$RUNNER_TEMP/recetas.jsonl" 2>/dev/null || true
           git config user.name "fabrica"
           git config user.email "fabrica@users.noreply.github.com"
-          git commit -q -m "[skip ci] largo $(TZ=America/Guatemala date '+%Y-%m-%d %H:%M')"
           for intento in 1 2 3; do
+            git fetch -q origin "${GITHUB_REF_NAME}"
+            git reset -q --hard "origin/${GITHUB_REF_NAME}"
+            if [ -f "$RUNNER_TEMP/largos.json" ]; then cp "$RUNNER_TEMP/largos.json" estado/largos.json; fi
+            if [ -f "$RUNNER_TEMP/recetas.jsonl" ]; then python -m fabrica.recetas unir "$RUNNER_TEMP/recetas.jsonl"; fi
+            git add -- estado/largos.json estado/recetas.jsonl 2>/dev/null || true
+            if git diff --cached --quiet; then
+              echo "Nada que guardar."
+              exit 0
+            fi
+            git commit -q -m "[skip ci] largo $(TZ=America/Guatemala date '+%Y-%m-%d %H:%M')"
             if git push origin "HEAD:${GITHUB_REF_NAME}"; then exit 0; fi
-            git pull --rebase origin "${GITHUB_REF_NAME}" || git rebase --abort
+            sleep 10
           done
           echo "El push fue rechazado 3 veces."
           exit 1

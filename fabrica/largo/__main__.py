@@ -165,7 +165,8 @@ def armar(raiz, carpeta: Path, desde: date | None, hasta: date | None, con_memes
     modelos = mod_memes._modelos(raiz)
     if con_memes and cfg_m.get("activo") and clave:
         cand = mod_memes.populares(list(cfg_m.get("paises") or ["gt"]), salida=salida)[:int(cfg_m.get("max_candidatos", 80))]
-        elegidos = mod_memes.filtrar(cand, clave, modelos, int(cfg_m.get("max_biblioteca", 16)), salida=salida)
+        elegidos = mod_memes.filtrar(cand, clave, modelos, int(cfg_m.get("max_biblioteca", 16)), salida=salida,
+                                     excluir=list(cfg_m.get("excluir") or []))
         biblioteca = mod_memes.bajar(elegidos, carpeta / "memes", cfg_m, salida=salida)
         salida(f"memes: {len(biblioteca)} en la biblioteca de la semana: " + ", ".join(m.nombre for m in biblioteca))
     textos = [{"texto": f"{e.gancho}. {e.caption}"} for e, _, _ in crudos]
@@ -315,7 +316,7 @@ def main(argv: list[str] | None = None) -> int:
     cfg_m = seleccion.config(raiz).get("memes") or {}
     cand = mod_memes.populares(list(cfg_m.get("paises") or ["gt"]))[:int(cfg_m.get("max_candidatos", 80))]
     elegidos = mod_memes.filtrar(cand, os.environ.get("GEMINI_API_KEY", ""), mod_memes._modelos(raiz),
-                                 int(cfg_m.get("max_biblioteca", 16)))
+                                 int(cfg_m.get("max_biblioteca", 16)), excluir=list(cfg_m.get("excluir") or []))
     for m in elegidos:
         print(f"{m.categoria:9} {m.nombre} ({', '.join(m.paises)}) {m.pagina}")
     return 0

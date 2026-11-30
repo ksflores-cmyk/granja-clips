@@ -371,3 +371,24 @@ def test_no_repite_episodio_en_la_misma_semana(repo):
     assert cli.armar(repo, repo / "ep", None, None, ahora=ahora, env={}, salida=salida.append) == 0
     assert any("ya salió" in s for s in salida)
     assert cli.numero_episodio(repo) == 2
+
+
+def test_excluir_clasicos_y_canciones_antes_de_gemini():
+    ls = [memes.Meme("VINE BOOM SOUND", "u"), memes.Meme("Metal pipe clang", "u"), memes.Meme("spiderman meme song", "u"),
+          memes.Meme("FAAAH", "u")]
+    cfg = seleccion.config()
+    assert [m.nombre for m in memes.sin_excluidos(ls, cfg["memes"]["excluir"])] == ["FAAAH"]
+    vistos = []
+
+    def abrir(req, timeout=None):
+        vistos.append(json.loads(req.data)["contents"][0]["parts"][0]["text"])
+        return _gemini({"elegidos": [{"i": 0, "categoria": "fail"}]})(req)
+    elegidos = memes.filtrar(ls, "k", ["m"], 5, abrir=abrir, salida=lambda *_: None, excluir=cfg["memes"]["excluir"])
+    assert [m.nombre for m in elegidos] == ["FAAAH"] and "VINE BOOM" not in vistos[0].split("LISTA:")[1]
+
+
+def test_unir_recetas_solo_las_nuevas(repo, tmp_path):
+    recetas.guardar(repo, {"numero": 1, "fecha": "2026-11-29"})
+    otro = tmp_path / "r.jsonl"
+    otro.write_text("\n".join(json.dumps({"numero": n}) for n in (1, 2, 3)) + "\nbasura\n", encoding="utf-8")
+    assert recetas.unir(repo, otro) == 2 and sorted(recetas.por_numero(repo)) == [1, 2, 3]
