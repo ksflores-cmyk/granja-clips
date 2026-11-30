@@ -48,8 +48,8 @@
   origen: twitch
   twitch_login: stephaniemx_
   broadcaster_id: '449091900'
-  seguidores: 124890
-  seguidores_leidos: '2026-11-28'
+  seguidores: 125074
+  seguidores_leidos: '2026-11-29'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -75,7 +75,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-11-30'
+  vence: '2026-12-01'
   estado: vigente
   uso: produccion
   publicable: true
@@ -1719,8 +1719,8 @@
   origen: twitch
   twitch_login: skyshocktv
   broadcaster_id: '29249710'
-  seguidores: 156026
-  seguidores_leidos: '2026-11-23'
+  seguidores: 156034
+  seguidores_leidos: '2026-11-29'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -1746,7 +1746,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-11-25'
+  vence: '2026-12-01'
   estado: vigente
   uso: produccion
   publicable: true
@@ -1883,8 +1883,8 @@
   origen: twitch
   twitch_login: delt4forc3
   broadcaster_id: '31894912'
-  seguidores: 165483
-  seguidores_leidos: '2026-11-26'
+  seguidores: 165489
+  seguidores_leidos: '2026-11-29'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -1910,7 +1910,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-11-28'
+  vence: '2026-12-01'
   estado: vigente
   uso: produccion
   publicable: true
@@ -2168,7 +2168,7 @@
   origen: twitch
   twitch_login: ikiimartin
   broadcaster_id: '484249913'
-  seguidores: 110988
+  seguidores: 110991
   seguidores_leidos: '2026-11-29'
   juego: GTA 6
   reglas:
@@ -2329,7 +2329,7 @@
   origen: twitch
   twitch_login: aleowens
   broadcaster_id: '279595162'
-  seguidores: 9321
+  seguidores: 9327
   seguidores_leidos: '2026-11-29'
   juego: GTA 6
   reglas:
@@ -2411,8 +2411,8 @@
   origen: twitch
   twitch_login: ag_deivi
   broadcaster_id: '66455112'
-  seguidores: 12091
-  seguidores_leidos: '2026-11-27'
+  seguidores: 12092
+  seguidores_leidos: '2026-11-29'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -2438,7 +2438,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-11-29'
+  vence: '2026-12-01'
   estado: vigente
   uso: produccion
   publicable: true
@@ -2452,7 +2452,7 @@
   origen: twitch
   twitch_login: 13steg
   broadcaster_id: '257878446'
-  seguidores: 35124
+  seguidores: 35129
   seguidores_leidos: '2026-11-29'
   juego: GTA 6
   reglas:
@@ -2493,8 +2493,8 @@
   origen: twitch
   twitch_login: mirreytv
   broadcaster_id: '105827290'
-  seguidores: 277104
-  seguidores_leidos: '2026-11-28'
+  seguidores: 277122
+  seguidores_leidos: '2026-11-29'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -2520,7 +2520,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-11-30'
+  vence: '2026-12-01'
   estado: vigente
   uso: produccion
   publicable: true
@@ -2534,7 +2534,7 @@
   origen: twitch
   twitch_login: metapodparapresidente
   broadcaster_id: '564302532'
-  seguidores: 88182
+  seguidores: 88184
   seguidores_leidos: '2026-11-29'
   juego: GTA 6
   reglas:
@@ -2616,8 +2616,8 @@
   origen: twitch
   twitch_login: checoche14
   broadcaster_id: '611255972'
-  seguidores: 43927
-  seguidores_leidos: '2026-11-24'
+  seguidores: 43988
+  seguidores_leidos: '2026-11-29'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -2643,7 +2643,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-11-26'
+  vence: '2026-12-01'
   estado: vigente
   uso: produccion
   publicable: true
@@ -4088,8 +4088,8 @@
   origen: twitch
   twitch_login: elultimocirculo
   broadcaster_id: '558806680'
-  seguidores: 229550
-  seguidores_leidos: '2026-11-26'
+  seguidores: 229657
+  seguidores_leidos: '2026-11-29'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -4115,7 +4115,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-11-28'
+  vence: '2026-12-01'
   estado: vigente
   uso: produccion
   publicable: true
@@ -5236,8 +5236,8 @@
   origen: twitch
   twitch_login: el_arcade_del_wero
   broadcaster_id: '1494446366'
-  seguidores: 10160
-  seguidores_leidos: '2026-11-24'
+  seguidores: 10514
+  seguidores_leidos: '2026-11-29'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -5263,7 +5263,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-11-26'
+  vence: '2026-12-01'
   estado: vigente
   uso: produccion
   publicable: true
@@ -5400,8 +5400,8 @@
   origen: twitch
   twitch_login: villha_
   broadcaster_id: '476087037'
-  seguidores: 211845
-  seguidores_leidos: '2026-11-27'
+  seguidores: 211958
+  seguidores_leidos: '2026-11-29'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -5427,7 +5427,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-11-29'
+  vence: '2026-12-01'
   estado: vigente
   uso: produccion
   publicable: true
@@ -7163,7 +7163,7 @@
   origen: twitch
   twitch_login: densitta
   broadcaster_id: '727834726'
-  seguidores: 23240
+  seguidores: 23241
   seguidores_leidos: '2026-11-29'
   juego: GTA 6
   reglas:
@@ -7327,8 +7327,8 @@
   origen: twitch
   twitch_login: mariemoone
   broadcaster_id: '415006721'
-  seguidores: 164130
-  seguidores_leidos: '2026-11-27'
+  seguidores: 164114
+  seguidores_leidos: '2026-11-29'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -7354,7 +7354,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-11-29'
+  vence: '2026-12-01'
   estado: vigente
   uso: produccion
   publicable: true
@@ -7409,8 +7409,8 @@
   origen: twitch
   twitch_login: fervonlaiho
   broadcaster_id: '191504975'
-  seguidores: 71721
-  seguidores_leidos: '2026-11-27'
+  seguidores: 71728
+  seguidores_leidos: '2026-11-29'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -7436,7 +7436,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-11-29'
+  vence: '2026-12-01'
   estado: vigente
   uso: produccion
   publicable: true
@@ -7614,8 +7614,8 @@
   origen: twitch
   twitch_login: valtymorta1
   broadcaster_id: '499022960'
-  seguidores: 26489
-  seguidores_leidos: '2026-11-27'
+  seguidores: 26529
+  seguidores_leidos: '2026-11-29'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -7641,7 +7641,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-11-29'
+  vence: '2026-12-01'
   estado: vigente
   uso: produccion
   publicable: true
@@ -9500,7 +9500,7 @@
   origen: twitch
   twitch_login: relyk
   broadcaster_id: '204080849'
-  seguidores: 44085
+  seguidores: 44089
   seguidores_leidos: '2026-11-29'
   juego: GTA 6
   reglas:
@@ -10484,7 +10484,7 @@
   origen: twitch
   twitch_login: jazcooo
   broadcaster_id: '430264847'
-  seguidores: 8103
+  seguidores: 8105
   seguidores_leidos: '2026-11-29'
   juego: GTA 6
   reglas:
@@ -10648,7 +10648,7 @@
   origen: twitch
   twitch_login: fkcristina
   broadcaster_id: '524060718'
-  seguidores: 85815
+  seguidores: 85817
   seguidores_leidos: '2026-11-29'
   juego: GTA 6
   reglas:
@@ -10812,7 +10812,7 @@
   origen: twitch
   twitch_login: lacaluni
   broadcaster_id: '671922574'
-  seguidores: 43924
+  seguidores: 43946
   seguidores_leidos: '2026-11-29'
   juego: GTA 6
   reglas:
@@ -10853,7 +10853,7 @@
   origen: twitch
   twitch_login: viperpr
   broadcaster_id: '222988787'
-  seguidores: 36862
+  seguidores: 36866
   seguidores_leidos: '2026-11-29'
   juego: GTA 6
   reglas:
@@ -10928,3 +10928,85 @@
   notas: 'Ficha T generada por el buscador: sin permiso, con crédito. Sólo el clip
     de Twitch.'
   nombre_visible: KissuVT
+- id: t-hatzukihoshi
+  tipo: T
+  creador: twitch.tv/hatzukihoshi
+  credito: twitch.tv/hatzukihoshi
+  origen: twitch
+  twitch_login: hatzukihoshi
+  broadcaster_id: '273182530'
+  seguidores: 2601
+  seguidores_leidos: '2026-11-29'
+  juego: GTA 6
+  reglas:
+    duracion_s:
+    - 10
+    - 45
+    plataformas:
+    - shorts
+    - tiktok
+    - reels
+    permite_descarga: true
+    solo_clip: true
+    etiquetas_obligatorias:
+    - '#GTA6'
+    - '#GTAVI'
+    - '#GrandTheftAutoVI'
+    divulgacion: ninguna
+    audiencia: sin restricción
+  pilares:
+  - primeras_veces
+  - momentos
+  campana: null
+  tarifa_usd_por_mil: null
+  minimo_por_clip_usd: null
+  tope_por_clip_usd: null
+  presupuesto_restante: null
+  vence: '2026-12-01'
+  estado: vigente
+  uso: produccion
+  publicable: true
+  notas: 'Ficha T generada por el buscador: sin permiso, con crédito. Sólo el clip
+    de Twitch.'
+  nombre_visible: HatzukiHoshi
+- id: t-ariplaytc
+  tipo: T
+  creador: twitch.tv/ariplaytc
+  credito: twitch.tv/ariplaytc
+  origen: twitch
+  twitch_login: ariplaytc
+  broadcaster_id: '136956910'
+  seguidores: 27941
+  seguidores_leidos: '2026-11-29'
+  juego: GTA 6
+  reglas:
+    duracion_s:
+    - 10
+    - 45
+    plataformas:
+    - shorts
+    - tiktok
+    - reels
+    permite_descarga: true
+    solo_clip: true
+    etiquetas_obligatorias:
+    - '#GTA6'
+    - '#GTAVI'
+    - '#GrandTheftAutoVI'
+    divulgacion: ninguna
+    audiencia: sin restricción
+  pilares:
+  - primeras_veces
+  - momentos
+  campana: null
+  tarifa_usd_por_mil: null
+  minimo_por_clip_usd: null
+  tope_por_clip_usd: null
+  presupuesto_restante: null
+  vence: '2026-12-01'
+  estado: vigente
+  uso: produccion
+  publicable: true
+  notas: 'Ficha T generada por el buscador: sin permiso, con crédito. Sólo el clip
+    de Twitch.'
+  nombre_visible: AriPlayTC

@@ -5801,7 +5801,8 @@
     "largo": 121
    },
    "ficha_id": "t-densitta"
-  }
+  },
+  "ruta_borrada": true
  },
  {
   "id": "tiktok|43|2026-11-30T01:30:00.000Z",
@@ -5854,7 +5855,8 @@
     "largo": 121
    },
    "ficha_id": "t-densitta"
-  }
+  },
+  "ruta_borrada": true
  },
  {
   "id": "reels|43|2026-11-30T01:30:00.000Z",
@@ -5907,6 +5909,113 @@
     "largo": 124
    },
    "ficha_id": "t-densitta"
+  },
+  "ruta_borrada": true
+ },
+ {
+  "id": "tiktok|44|2026-11-30T04:00:00.000Z",
+  "plataforma": "tiktok",
+  "toma": 44,
+  "dueAt": "2026-11-30T04:00:00.000Z",
+  "canal": "6afd2436ece6dfde5f046c7f",
+  "ruta": "tomas/2026-11-29/toma-044-b9059c7d.mp4",
+  "estado": "creado",
+  "post_id": "6b0ce921f3fb620256915981",
+  "intento": "ef28224eaf434bcca0db048272abb59d",
+  "registrado": true,
+  "texto": "¿Habías visto algo así desde el estreno?\n\n🎥 twitch.tv/ag_deivi\n#GTA6 #GTAVI #GrandTheftAutoVI",
+  "datos": {
+   "toma": {
+    "numero": 44,
+    "gancho": "safiro fursona",
+    "pilar": "primeras_veces",
+    "fuente_id": "t-ag-deivi",
+    "caption": "",
+    "frase": "",
+    "hablante": "AG DEIVI",
+    "campana": "",
+    "duracion_s": 12.0,
+    "historia": "",
+    "prueba": "corta-10-14:corta",
+    "prueba_nota": "",
+    "nota_edicion": "",
+    "creador": "twitch.tv/ag_deivi",
+    "id_origen": "JoyousGorgeousMelonTriHard-Ghu0CbwmtMfcxYHq",
+    "claves": [
+     "JoyousGorgeousMelonTriHard-Ghu0CbwmtMfcxYHq"
+    ]
+   },
+   "textos": {
+    "texto": "¿Habías visto algo así desde el estreno?\n\n🎥 twitch.tv/ag_deivi\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "titulo": null,
+    "credito": "🎥 twitch.tv/ag_deivi",
+    "etiquetas": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "descripcion": "¿Habías visto algo así desde el estreno?\n\n🎥 twitch.tv/ag_deivi\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "hashtags": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "largo": 94
+   },
+   "ficha_id": "t-ag-deivi"
+  }
+ },
+ {
+  "id": "reels|44|2026-11-30T04:00:00.000Z",
+  "plataforma": "reels",
+  "toma": 44,
+  "dueAt": "2026-11-30T04:00:00.000Z",
+  "canal": "6afd2350ece6dfde5f045b08",
+  "ruta": "tomas/2026-11-29/toma-044-b9059c7d.mp4",
+  "estado": "creado",
+  "post_id": "6b0ce922f861a56d874f7a93",
+  "intento": "f9026df91a5f4bdf94631ed0462e6a58",
+  "registrado": true,
+  "texto": "¿Habías visto algo así desde el estreno?\n\n🎥 twitch.tv/ag_deivi\n#GTA6 #GTAVI #GrandTheftAutoVI",
+  "datos": {
+   "toma": {
+    "numero": 44,
+    "gancho": "safiro fursona",
+    "pilar": "primeras_veces",
+    "fuente_id": "t-ag-deivi",
+    "caption": "",
+    "frase": "",
+    "hablante": "AG DEIVI",
+    "campana": "",
+    "duracion_s": 12.0,
+    "historia": "",
+    "prueba": "corta-10-14:corta",
+    "prueba_nota": "",
+    "nota_edicion": "",
+    "creador": "twitch.tv/ag_deivi",
+    "id_origen": "JoyousGorgeousMelonTriHard-Ghu0CbwmtMfcxYHq",
+    "claves": [
+     "JoyousGorgeousMelonTriHard-Ghu0CbwmtMfcxYHq"
+    ]
+   },
+   "textos": {
+    "texto": "¿Habías visto algo así desde el estreno?\n\n🎥 twitch.tv/ag_deivi\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "titulo": null,
+    "credito": "🎥 twitch.tv/ag_deivi",
+    "etiquetas": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "descripcion": "¿Habías visto algo así desde el estreno?\n\n🎥 twitch.tv/ag_deivi\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "hashtags": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "largo": 97
+   },
+   "ficha_id": "t-ag-deivi"
   }
  }
 ]
