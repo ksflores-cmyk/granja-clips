@@ -534,6 +534,8 @@ def validar_pantalla_completa(m, inf: Informe) -> None:
 
 CLAVES_DIVIDIDA = ["activa", "alto_facecam", "tolerancia_alto", "cara_centro_y", "holgura_cara", "max_cara_panel",
                    "margen_cara", "max_escala_facecam", "zona_accion", "placas_alterna", "deteccion"]
+CLAVES_APILADA = ["borde_inferior_juego", "max_alto_juego", "separacion", "hueco_dialogo", "min_alto_facecam",
+                  "min_cara_dentro", "ancho_max_facecam", "fondo", "tapar_facecam_en_juego"]
 CLAVES_DETECCION = ["fotogramas", "fotogramas_cara", "ancho_analisis", "haar", "min_fraccion_cara", "max_dispersion",
                     "max_area_cara", "centro_excluido", "expansion", "borde_persistente", "umbral_borde", "rejilla",
                     "banda", "banda_chat", "densidad_logo", "variacion_estatica", "densidad_chat", "min_celdas_chat",
@@ -560,7 +562,38 @@ def validar_dividida(m, inf: Informe) -> None:
                 inf.error(f"{rel}.deteccion: falta la clave '{c}'")
     elif "deteccion" in d:
         inf.error(f"{rel}.deteccion debe ser un diccionario")
-    _positivos({k: v for k, v in d.items() if k != "activa"}, "dividida", inf)
+    est = d.get("estilo", "panel")
+    if est not in ("panel", "apilada"):
+        inf.error(f"{rel}.estilo debe ser panel o apilada")
+    if est == "apilada":
+        ap = d.get("apilada")
+        if not isinstance(ap, dict):
+            inf.error(f"{rel}: con estilo apilada falta la sección apilada")
+        else:
+            for c in CLAVES_APILADA:
+                if c not in ap:
+                    inf.error(f"{rel}.apilada: falta la clave '{c}'")
+            br = (ap.get("fondo") or {}).get("brillo")
+            if isinstance(br, (int, float)) and not isinstance(br, bool) and not 0 < br <= 1:
+                inf.error(f"{rel}.apilada.fondo.brillo debe ir de 0 a 1")
+            res_ = m.get("resolucion")
+            bj = ap.get("borde_inferior_juego")
+            seg = (m.get("pantalla_completa") or {}).get("zona_segura") or {}
+            if isinstance(bj, (int, float)) and isinstance(seg.get("y1"), (int, float)) and bj > seg["y1"]:
+                inf.error(f"{rel}.apilada.borde_inferior_juego {bj}: el juego entraría en la franja de las apps "
+                          f"(zona segura hasta {seg['y1']})")
+            if isinstance(res_, list) and len(res_) == 2 and isinstance(ap.get("ancho_max_facecam"), (int, float)):
+                if ap["ancho_max_facecam"] > res_[0]:
+                    inf.error(f"{rel}.apilada.ancho_max_facecam pasa del ancho del cuadro ({res_[0]})")
+    haar = (d.get("deteccion") or {}).get("haar") or {}
+    cl = haar.get("clasificadores")
+    if cl is not None:
+        if not (isinstance(cl, list) and cl and all(isinstance(x, str) and x.strip() for x in cl)):
+            inf.error(f"{rel}.deteccion.haar.clasificadores debe ser una lista de nombres")
+    _positivos({k: (v if k != "deteccion" else {**v, "haar": {kk: vv for kk, vv in (v.get("haar") or {}).items()
+                                                               if kk != "clasificadores"}})
+                for k, v in d.items() if k not in ("activa", "estilo")} if isinstance(d.get("deteccion"), dict)
+               else {k: v for k, v in d.items() if k not in ("activa", "estilo")}, "dividida", inf)
     res = m.get("resolucion")
     alto_f = d.get("alto_facecam")
     if isinstance(res, list) and len(res) == 2 and isinstance(alto_f, (int, float)) and not isinstance(alto_f, bool):

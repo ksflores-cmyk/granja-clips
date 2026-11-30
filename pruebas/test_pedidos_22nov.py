@@ -77,7 +77,7 @@ def test_subtitulos_quemados_esta_en_el_esquema_y_vale_false_por_defecto(marca, 
 
 def test_el_prompt_pide_subtitulos_quemados_y_caption(marca, temporada):
     p = ojos.instruccion(marca, temporada, 12.0, streamer="MIRIAM PETRICOR")
-    assert "`subtitulos_quemados`" in p and "`caption`" in p and "MIRIAM PETRICOR" in p and "120" in p
+    assert "`subtitulos_quemados`" in p and "`caption`" in p and "MIRIAM PETRICOR" in p and "30 a 60 caracteres" in p   # 30 nov: el caption es el título del Short
 
 
 def toma_sub(**kw):
