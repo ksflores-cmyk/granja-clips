@@ -252,7 +252,10 @@ def orden_ffmpeg_pantalla_completa(*, salida: str, duracion: float, ancho: int, 
     d_in = _n(tramos[-1][1]) if tramos else d
     entradas = ["-ss", f"{video['inicio']:g}", "-t", d_in, "-i", video["ruta"]]
     quitar = (f"select='{_expresion_tramos(tramos)}',setpts=N/FRAME_RATE/TB," if tramos else "")
-    if video.get("paneles"):
+    if video.get("paneles") and video.get("apilada"):
+        filtros = _filtros_apilada(video["paneles"], ancho, alto, quitar, video["apilada"]["fondo"],
+                                   video["apilada"].get("tapar") or [])
+    elif video.get("paneles"):
         filtros = _filtros_paneles(video["paneles"], ancho, alto, quitar)
     else:
         r = video["recorte"]
@@ -376,6 +379,44 @@ def aplicar_cierre(marca: Marca, mp4: Path, duracion: float, ficha: dict | None,
     if motivo:
         out["motivo_sin_sonido"] = motivo
     return out
+
+
+def _radio(r: int, w: int, h: int) -> int:
+    """boxblur exige un radio menor que la mitad del lado más corto."""
+    return max(1, min(int(r), (min(int(w), int(h)) - 1) // 2))
+
+
+def _filtros_apilada(paneles: list[dict], ancho: int, alto: int, quitar: str, fondo: dict,
+                     tapar: list[dict]) -> list[str]:
+    """Filtros de la apilada (función pura): fondo = el cuadro de la fuente que cubre el lienzo, reducido
+    `fondo.reduccion` veces, desenfocado (`boxblur`), vuelto a su tamaño y oscurecido; encima el juego (con la facecam
+    que trae desenfocada) y la cámara. Paneles: [facecam, juego] en ese orden, cada uno {recorte, destino}."""
+    if len(paneles) != 2:
+        raise ValueError("la apilada lleva 2 paneles: facecam y juego")
+    pf, pj = paneles
+    red = max(1, int(fondo["reduccion"]))
+    bw, bh = max(2, ancho // red // 2 * 2), max(2, alto // red // 2 * 2)
+    br = float(fondo["brillo"])
+    filtros = [f"[0:v]fps=30,{quitar}split=3[sb][sf][sj]",
+               f"[sb]scale={bw}:{bh}:force_original_aspect_ratio=increase,crop={bw}:{bh},"
+               f"boxblur={_radio(fondo['desenfoque'], bw, bh)}:{int(fondo['pasadas'])},"
+               f"scale={ancho}:{alto},colorchannelmixer=rr={br:g}:gg={br:g}:bb={br:g},setsar=1[bg]"]
+    r, d = pf["recorte"], pf["destino"]
+    filtros.append(f"[sf]crop={r['ancho']}:{r['alto']}:{r['x']}:{r['y']},"
+                   f"scale={d['ancho']}:{d['alto']}:flags=lanczos,setsar=1[pf]")
+    r, d = pj["recorte"], pj["destino"]
+    filtros.append(f"[sj]crop={r['ancho']}:{r['alto']}:{r['x']}:{r['y']},"
+                   f"scale={d['ancho']}:{d['alto']}:flags=lanczos,setsar=1[pj0]")
+    actual = "pj0"
+    for i, t in enumerate(tapar):
+        filtros.append(f"[{actual}]split=2[pa{i}][pb{i}]")
+        filtros.append(f"[pb{i}]crop={t['ancho']}:{t['alto']}:{t['x']}:{t['y']},"
+                       f"boxblur={_radio(t['desenfoque'], t['ancho'], t['alto'])}:{int(t['pasadas'])}[pt{i}]")
+        filtros.append(f"[pa{i}][pt{i}]overlay={t['x']}:{t['y']}[pj{i + 1}]")
+        actual = f"pj{i + 1}"
+    filtros.append(f"[bg][{actual}]overlay={pj['destino']['x']}:{pj['destino']['y']}[b1]")
+    filtros.append(f"[b1][pf]overlay={pf['destino']['x']}:{pf['destino']['y']}[c0]")
+    return filtros
 
 
 def _filtros_paneles(paneles: list[dict], ancho: int, alto: int, quitar: str = "") -> list[str]:
@@ -594,6 +635,10 @@ def _disposicion_dividida(marca: Marca, t: Toma, lineas: list[Linea], duracion: 
         return None
     det = mod_dividida.detectar(fuente_video, inicio, lectura or duracion, info["ancho"], info["alto"],
                                 ajustes=mod_dividida.ajustes_de(marca))
+    if det["modo"] != mod_dividida.DIVIDIDA and not (det.get("cara") and det.get("facecam")):
+        return {"modo": mod_dividida.COMPLETA, "deteccion": det}
+    if mod_dividida.estilo(marca) == "apilada":
+        return _disposicion_apilada(marca, t, lineas, duracion, logo, det, info)
     if det["modo"] != mod_dividida.DIVIDIDA:
         return {"modo": mod_dividida.COMPLETA, "deteccion": det}
     try:
@@ -612,6 +657,42 @@ def _disposicion_dividida(marca: Marca, t: Toma, lineas: list[Linea], duracion: 
         motivos.append(f"{posicion}: " + "; ".join(malas))
     motivo = "ninguna posición de las placas evita la cara y la zona de acción de la división (" + " | ".join(motivos) + ")"
     return {"modo": mod_dividida.COMPLETA, "deteccion": {**det, "modo": mod_dividida.COMPLETA, "motivo": motivo}}
+
+
+def _disposicion_apilada(marca: Marca, t: Toma, lineas: list[Linea], duracion: float, logo, det: dict,
+                         info: dict) -> dict:
+    """Apilada (Kevin, 30 nov): la cámara entera arriba y todo el juego abajo. La facecam se acepta aunque la del panel
+    de la #16 no cupiera (sólo hace falta la cara y su caja); la cara no puede quedar bajo ninguna placa."""
+    juego = mod_dividida.juego_apilada(marca, info["ancho"], info["alto"])
+    borde = int(juego["destino"]["y"] - float(mod_dividida.cfg_apilada(marca)["hueco_dialogo"]))
+    borde -= borde % 2
+    try:
+        todas = placas.construir(marca, t, lineas, duracion, logo, "apilada", borde)
+    except ValueError as e:
+        return {"modo": mod_dividida.COMPLETA, "deteccion": {**det, "modo": mod_dividida.COMPLETA,
+                                                               "motivo": f"apilada: las placas no caben ({e})"}}
+    fila = next(p for p in todas if p.tipo == "fila")
+    mosca = [p for p in todas if p.tipo == "mosca"]
+    y_min = max([fila.y + fila.alto] + [p.y + p.alto for p in mosca]) + float(mod_dividida.cfg_apilada(marca)["separacion"])
+    bandas = [{"x": p.x, "y": p.y, "ancho": p.ancho, "alto": p.alto} for p in todas
+              if p.tipo in ("cabecera", "alerta", "marca_agua")]
+    reserva = max([p.alto for p in todas if p.tipo.startswith("dialogo")] or [0])
+    try:
+        geo = mod_dividida.paneles_apilada(marca, det, info["ancho"], info["alto"], y_min=y_min,
+                                           reserva_dialogo=reserva, bandas=bandas)
+    except ValueError as e:
+        return {"modo": mod_dividida.COMPLETA, "deteccion": {**det, "modo": mod_dividida.COMPLETA,
+                                                               "motivo": f"apilada: {e}"}}
+    capas = [p.capa() for p in todas]
+    accion = mod_dividida.accion_apilada(geo)
+    malas = (placas.problemas_capas(capas, marca, accion) + mod_dividida.problemas_placas(capas, geo["cara"], marca)
+             + mod_dividida.problemas_apilada(geo, marca, info["ancho"], info["alto"]))
+    if malas:
+        return {"modo": mod_dividida.COMPLETA, "deteccion": {**det, "modo": mod_dividida.COMPLETA,
+                                                               "motivo": "apilada: " + "; ".join(malas)}}
+    det_ok = {**det, "modo": mod_dividida.DIVIDIDA, "cara": geo["cara_fuente"]}
+    return {"modo": mod_dividida.DIVIDIDA, "placas": todas, "capas": capas, "paneles": geo["paneles"],
+            "cara": geo["cara"], "deteccion": det_ok, "posicion": "apilada", "apilada": geo}
 
 
 def _componer_pantalla_completa(marca: Marca, t: Toma, lineas: list[Linea], salida: Path, *, duracion: float,
@@ -638,7 +719,14 @@ def _componer_pantalla_completa(marca: Marca, t: Toma, lineas: list[Linea], sali
         if not logo.is_file():
             raise ValueError(f"marca de agua ausente: {ficha['marca_agua']}")
     tramos_h, motivo_h, cfg_h, sfx_d = None, None, None, {}
-    if historia is not None:
+    div_previa = None
+    if mod_dividida.activa(marca, ficha) and mod_dividida.estilo(marca) == "apilada":
+        # Kevin, 30 nov: con cámara, SIEMPRE arriba y el juego entero abajo; la historia (un solo recorte) se apaga
+        div_previa = _disposicion_dividida(marca, t, lineas, duracion, logo, ficha, fuente_video, inicio, info,
+                                           fin_fuente)
+    if div_previa is not None and div_previa["modo"] == mod_dividida.DIVIDIDA and historia is not None:
+        motivo_h = "hay facecam: la cámara va arriba y el juego entero abajo (Kevin, 30 nov); historia apagada"
+    elif historia is not None:
         if tramos:
             motivo_h = "hay silencios cortados (voces): historia apagada"
         elif historia.plan is None:
@@ -660,8 +748,11 @@ def _componer_pantalla_completa(marca: Marca, t: Toma, lineas: list[Linea], sali
     lineas_p = (mod_historia.remapear_lineas(lineas, tramos_h, tope=dur_sal - float(marca.m("cierre_s")))
                 if tramos_h else lineas)
     # la historia usa un solo recorte (sin paneles): con ella la pantalla dividida no se decide
-    div = (None if tramos_h else
-           _disposicion_dividida(marca, t, lineas, duracion, logo, ficha, fuente_video, inicio, info, fin_fuente))
+    if div_previa is not None:
+        div = div_previa
+    else:
+        div = (None if tramos_h else
+               _disposicion_dividida(marca, t, lineas, duracion, logo, ficha, fuente_video, inicio, info, fin_fuente))
     if div is not None and div["modo"] == mod_dividida.DIVIDIDA:
         todas, capas, paneles = div["placas"], div["capas"], div["paneles"]
         recorte = None
@@ -690,6 +781,8 @@ def _componer_pantalla_completa(marca: Marca, t: Toma, lineas: list[Linea], sali
     video = {"ruta": str(fuente_video), "inicio": inicio, "recorte": recorte, "audio": info["audio"]}
     if paneles is not None:
         video["paneles"] = [{"recorte": p["recorte"], "destino": p["destino"]} for p in paneles]
+        if div.get("apilada"):
+            video["apilada"] = {"fondo": div["apilada"]["fondo"], "tapar": div["apilada"]["tapar"]}
     efectos = []
     if tramos_h:
         usados = {tr.sfx for tr in tramos_h if tr.sfx}
@@ -720,6 +813,10 @@ def _componer_pantalla_completa(marca: Marca, t: Toma, lineas: list[Linea], sali
     if paneles is not None:
         geo = {"cuerpo": cuerpo, "disposicion": mod_dividida.DIVIDIDA, "paneles": paneles, "cara": div["cara"],
                "deteccion": div["deteccion"], "posicion_placas": div["posicion"], "capas": capas}
+        if div.get("apilada"):
+            ap = div["apilada"]
+            geo.update({"estilo": "apilada", "fondo": ap["fondo"], "tapar": ap["tapar"],
+                        "borde_dialogo": ap["borde_dialogo"]})
     else:
         geo = {"cuerpo": cuerpo, "recorte": recorte, "capas": capas}
         if div is not None:                      # dividida activa pero sin facecam (o sin sitio): pantalla completa

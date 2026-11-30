@@ -35,6 +35,13 @@ def ajustes_de(marca) -> dict:
     return aj
 
 
+def estilo(marca) -> str:
+    """`dividida.estilo`: "apilada" (Kevin, 30 nov: la cámara entera arriba y TODO el juego abajo, sobre un fondo
+    desenfocado) o "panel" (la #16: dos paneles que llenan el cuadro, con el juego recortado)."""
+    cfg = config(marca) or {}
+    return str(cfg.get("estilo") or "panel")
+
+
 def activa(marca, ficha: dict | None) -> bool:
     """Interruptores: `dividida.activa` de marca.yml y, por ficha, `reglas.dividida: false`."""
     cfg = config(marca)
@@ -75,26 +82,54 @@ class SinCv2(Exception):
     """No se puede usar OpenCV: el motivo va en el mensaje."""
 
 
+def _iou(a: tuple, b: tuple) -> float:
+    ax1, ay1, bx1, by1 = a[0] + a[2], a[1] + a[3], b[0] + b[2], b[1] + b[3]
+    iw, ih = max(0, min(ax1, bx1) - max(a[0], b[0])), max(0, min(ay1, by1) - max(a[1], b[1]))
+    inter = iw * ih
+    union = a[2] * a[3] + b[2] * b[3] - inter
+    return inter / union if union > 0 else 0.0
+
+
 def detector_haar(aj: dict):
-    """Detector por omisión: función gris (uint8, alto x ancho) -> [(x, y, ancho, alto)] en sus píxeles."""
+    """Detector por omisión: función gris (uint8, alto x ancho) -> [(x, y, ancho, alto)] en sus píxeles.
+
+    Junta varios clasificadores Haar del paquete (`haar.clasificadores`, por omisión sólo el frontal de siempre): el
+    frontal falla con caras de lado o con capucha (toma 041, 29 nov), así que se suman el alt2 y el de perfil, también
+    en espejo (`:espejo`, para el perfil del otro lado). Las cajas casi iguales de dos clasificadores cuentan una vez."""
     try:
         import cv2
     except ImportError as e:
         raise SinCv2("no se puede importar cv2 (opencv-python-headless)") from e
-    try:
-        ruta = Path(cv2.data.haarcascades) / "haarcascade_frontalface_default.xml"
-        clasificador = cv2.CascadeClassifier(str(ruta))
-        if clasificador.empty():
-            raise RuntimeError("clasificador vacío")
-    except Exception as e:
-        raise SinCv2(f"cv2 {getattr(cv2, '__version__', '?')} no trae el clasificador Haar de caras") from e
     h = aj["haar"]
+    nombres = list(h.get("clasificadores") or ["frontalface_default"])
+    clasificadores = []
+    for nombre in nombres:
+        base, _, modo = str(nombre).partition(":")
+        try:
+            ruta = Path(cv2.data.haarcascades) / f"haarcascade_{base}.xml"
+            clasificador = cv2.CascadeClassifier(str(ruta))
+            if clasificador.empty():
+                raise RuntimeError("clasificador vacío")
+        except Exception as e:
+            raise SinCv2(f"cv2 {getattr(cv2, '__version__', '?')} no trae el clasificador Haar {base}") from e
+        clasificadores.append((clasificador, modo == "espejo"))
+    fusion = float(h.get("fusion_iou", 0.3))
 
     def detectar_caras(gris: np.ndarray) -> list[tuple[int, int, int, int]]:
         lado = max(int(aj["min_lado_px"]), int(round(float(h["min_lado"]) * gris.shape[1])))
-        cajas = clasificador.detectMultiScale(gris, scaleFactor=float(h["escala"]), minNeighbors=int(h["vecinos"]),
-                                              minSize=(lado, lado))
-        return [tuple(int(v) for v in c) for c in cajas]
+        ancho = gris.shape[1]
+        cajas: list[tuple[int, int, int, int]] = []
+        for clasificador, espejo in clasificadores:
+            img = gris[:, ::-1].copy() if espejo else gris
+            for c in clasificador.detectMultiScale(img, scaleFactor=float(h["escala"]),
+                                                   minNeighbors=int(h["vecinos"]), minSize=(lado, lado)):
+                x, y, w, hh = (int(v) for v in c)
+                if espejo:
+                    x = ancho - x - w
+                caja_n = (x, y, w, hh)
+                if all(_iou(caja_n, otra) < fusion for otra in cajas):
+                    cajas.append(caja_n)
+        return cajas
     return detectar_caras
 
 
@@ -131,6 +166,27 @@ def _cara_estable(pila: np.ndarray, detector, aj: dict) -> tuple[tuple | None, s
     dispersion = max(math.hypot(m[0] - med[0], m[1] - med[1]) for m in miembros) / ancho
     if dispersion > float(aj["max_dispersion"]) + 1e-9:
         return None, f"la cara no es estable: dispersión {dispersion:.3f} del ancho"
+    union = float(aj.get("union_caras", 0) or 0)
+    if union > 0:
+        # 30 nov (toma 041): con capucha, Haar ve dos «caras» estables una sobre otra (la de la capucha y la real). Se
+        # juntan las cajas estables vecinas para que la cara entera (y no sólo un trozo) quede dentro de la facecam.
+        x0, y0 = med[0] - med[2] / 2, med[1] - med[3] / 2
+        x1, y1 = med[0] + med[2] / 2, med[1] + med[3] / 2
+        lado = max(med[2], med[3])
+        vistos = [m for m in miembros]
+        for c in cuadros:
+            for cand in c:
+                if any(cand is v for v in vistos):
+                    continue
+                if math.hypot(cand[0] - med[0], cand[1] - med[1]) > union * lado:
+                    continue
+                cuenta = sum(1 for otros in cuadros
+                             if any(math.hypot(o[0] - cand[0], o[1] - cand[1]) <= radio for o in otros))
+                if cuenta < necesarios:
+                    continue
+                x0, y0 = min(x0, cand[0] - cand[2] / 2), min(y0, cand[1] - cand[3] / 2)
+                x1, y1 = max(x1, cand[0] + cand[2] / 2), max(y1, cand[1] + cand[3] / 2)
+        med = ((x0 + x1) / 2, (y0 + y1) / 2, x1 - x0, y1 - y0)
     return med, ""
 
 
@@ -148,10 +204,13 @@ def _caja_facecam(pila: np.ndarray, cara: tuple, aj: dict) -> tuple[int, int, in
     gy = np.abs(np.diff(pila, axis=1, prepend=pila[:, :1, :]))
     px = gx.min(axis=0) > float(bp["umbral"])          # borde vertical presente en todos los fotogramas
     py = gy.min(axis=0) > float(bp["umbral"])          # borde horizontal presente en todos los fotogramas
-    frac = float(bp["fraccion"])
+    fracciones = [float(bp["fraccion"])]
+    if bp.get("fraccion_segunda"):
+        fracciones.append(float(bp["fraccion_segunda"]))   # 30 nov: bordes de poco contraste (facecam sobre la carretera)
     ys, ye = int(max(0, math.floor(fy0))), int(min(alto, math.ceil(fy1)))
     xs, xe = int(max(0, math.floor(fx0))), int(min(ancho, math.ceil(fx1)))
     cuales = []
+    frac = fracciones[0]
 
     def col(c):
         return px[ys:ye, c].mean() >= frac if ye > ys and 0 <= c < ancho else False
@@ -168,17 +227,23 @@ def _caja_facecam(pila: np.ndarray, cara: tuple, aj: dict) -> tuple[int, int, in
                 fx0 - d_fija * w, ancho),
         "aba": (int(math.ceil(fy1 + d_min * h)), int(min(alto - 1, math.floor(fy1 + d_max * h))), 1, fila,
                 fy1 + d_fija * h, alto),
-        "arr": (int(math.floor(fy0 - d_min * h)), int(max(0, math.ceil(fy0 - d_max * h))), -1, fila,
-                fy0 - d_fija * h, alto),
+        # arriba se empieza un poco DENTRO de la caja de la cara: Haar se pasa por arriba (pelo, capucha) y el borde
+        # de la facecam puede caer dentro de su caja (toma 041, 30 nov)
+        "arr": (int(math.floor(fy0 + float(ex.get("dentro_arriba", 0)) * h - d_min * h)),
+                int(max(0, math.ceil(fy0 - d_max * h))), -1, fila, fy0 - d_fija * h, alto),
     }
     res = {}
     for nombre, (desde, hasta, paso, prueba, fijo, limite) in lados.items():
         hallado = None
-        if (paso == 1 and desde <= hasta) or (paso == -1 and desde >= hasta):
-            for pos in range(desde, hasta + paso, paso):
-                if prueba(pos):
-                    hallado = pos
-                    break
+        for frac in fracciones:
+            if (paso == 1 and desde <= hasta) or (paso == -1 and desde >= hasta):
+                for pos in range(desde, hasta + paso, paso):
+                    if prueba(pos):
+                        hallado = pos
+                        break
+            if hallado is not None:
+                break
+        frac = fracciones[0]
         if hallado is not None:        # el borde se queda fuera de la caja: se entra unos píxeles
             res[nombre] = float(hallado - paso * max(1, int(round(float(ex["recorte_borde"]) * ancho))))
             cuales.append(nombre)
@@ -486,6 +551,168 @@ def paneles(marca, det: dict, ancho_v: int, alto_v: int) -> dict:
             "cara": cara_cuadro}
 
 
+# ---------------------------------------------------------------- apilada (Kevin, 30 nov 2026)
+#
+# «La cámara del streamer siempre tiene que cortarse y ponerse arriba, y el gameplay abajo: que se vea toda la cara y
+# todo el gameplay». La cámara (la caja de la facecam, entera) va centrada arriba y apoyada sobre el juego; el juego es
+# el cuadro ENTERO de la fuente a todo el ancho; detrás, una copia del juego desenfocada y oscurecida. La cámara que
+# trae el juego se desenfoca dentro del panel del juego para que la cara no se vea dos veces.
+
+def _par_abajo(n: float) -> int:
+    n = int(math.floor(n))
+    return n - n % 2
+
+
+def cfg_apilada(marca) -> dict:
+    return dict(config(marca)["apilada"])
+
+
+def juego_apilada(marca, ancho_v: int, alto_v: int) -> dict:
+    """Panel del juego: todo el cuadro de la fuente a todo el ancho, con el borde de abajo en
+    `apilada.borde_inferior_juego`. Una fuente más alta que `apilada.max_alto_juego` (vertical o 4:3 muy alta) se
+    recorta al centro en alto, nunca en ancho."""
+    a = cfg_apilada(marca)
+    W = marca.ancho
+    rec_w, rec_h, y0 = int(ancho_v) - int(ancho_v) % 2, int(alto_v) - int(alto_v) % 2, 0
+    hj = _par(W * rec_h / rec_w)
+    tope = _par(float(a["max_alto_juego"]))
+    if hj > tope:
+        hj = tope
+        rec_h = _par(rec_w * hj / W)
+        y0 = _par_abajo((alto_v - rec_h) / 2)
+    yj = _par_abajo(float(a["borde_inferior_juego"]) - hj)
+    return {"nombre": "juego",
+            "recorte": {"x": 0, "y": y0, "ancho": rec_w, "alto": rec_h, "escala": W / rec_w},
+            "destino": {"x": 0, "y": yj, "ancho": W, "alto": hj}}
+
+
+def paneles_apilada(marca, det: dict, ancho_v: int, alto_v: int, *, y_min: float, reserva_dialogo: float = 0.0,
+                    bandas: list[dict] | None = None) -> dict:
+    """Geometría de la disposición apilada. `y_min`: la cámara no sube de aquí (bajo la fila y la mosca).
+    `reserva_dialogo`: alto del bloque de diálogo más alto de la toma, que apoya su borde de abajo sobre el juego;
+    `bandas`: cajas del cuadro (cabecera, aviso) que la cara no debe tocar. Si la cara toca el diálogo o una banda, la
+    cámara se encoge y se aparta; ValueError con el motivo si así no cabe."""
+    cfg, a = config(marca), cfg_apilada(marca)
+    cara, fc = det.get("cara"), det.get("facecam")
+    if not (cara and fc):
+        raise ValueError("la detección no trae cara y facecam")
+    W = marca.ancho
+    juego = juego_apilada(marca, ancho_v, alto_v)
+    yj = juego["destino"]["y"]
+    x0, y0 = _par(fc["x"]), _par(fc["y"])
+    rw = max(2, min(_par(fc["ancho"]), ancho_v - x0) // 2 * 2)
+    rh = max(2, min(_par(fc["alto"]), alto_v - y0) // 2 * 2)
+    rec_f = {"x": x0, "y": y0, "ancho": rw, "alto": rh}
+    if not _dentro(cara, rec_f, tol=2):
+        # Haar se pasa de la facecam (pelo, capucha: toma 041): si casi toda la caja de la cara cae dentro, lo de
+        # fuera no es cara; se recorta al borde de la facecam
+        cx0, cy0 = max(cara["x"], x0), max(cara["y"], y0)
+        cx1, cy1 = min(cara["x"] + cara["ancho"], x0 + rw), min(cara["y"] + cara["alto"], y0 + rh)
+        dentro = max(0, cx1 - cx0) * max(0, cy1 - cy0) / max(1.0, float(cara["ancho"]) * float(cara["alto"]))
+        if dentro < float(a["min_cara_dentro"]):
+            raise ValueError(f"la cara no queda entera dentro de la caja de la facecam ({dentro:.0%} dentro)")
+        cara = caja(cx0, cy0, cx1 - cx0, cy1 - cy0)
+    margen = float(cfg["margen_cara"])
+    hueco = float(a["hueco_dialogo"])
+    sep = float(a["separacion"])
+
+    def encajar(arriba: float, abajo: float):
+        alto_zona = abajo - arriba
+        if alto_zona < float(a["min_alto_facecam"]):
+            raise ValueError(f"no queda sitio para la cámara: {alto_zona:.0f} px de alto (mínimo {a['min_alto_facecam']})")
+        s = min(float(a["ancho_max_facecam"]) / rw, alto_zona / rh, float(cfg["max_escala_facecam"]))
+        dw, dh = _par(rw * s), _par(rh * s)
+        dest = {"x": _par_abajo((W - dw) / 2), "y": _par_abajo(abajo - dh), "ancho": dw, "alto": dh}
+        cara_c = caja(dest["x"] + (cara["x"] - x0) * s, dest["y"] + (cara["y"] - y0) * s,
+                      cara["ancho"] * s, cara["alto"] * s)
+        return s, dest, cara_c
+
+    arriba, abajo = float(y_min), yj - sep
+    s, dest, cara_c = encajar(arriba, abajo)
+    franja_dialogo = None
+    if reserva_dialogo > 0:
+        franja_dialogo = caja(0, yj - hueco - reserva_dialogo, W, reserva_dialogo)
+        if _interseca(cara_c, franja_dialogo, margen):
+            abajo = franja_dialogo["y"] - margen
+            s, dest, cara_c = encajar(arriba, abajo)
+    for banda in bandas or []:
+        if _interseca(cara_c, banda, margen):
+            arriba = max(arriba, banda["y"] + banda["alto"] + margen)
+            s, dest, cara_c = encajar(arriba, abajo)
+    if any(_interseca(cara_c, b, margen) for b in (bandas or [])) or (
+            franja_dialogo is not None and _interseca(cara_c, franja_dialogo, margen)):
+        raise ValueError("la cara no queda libre de la cabecera y del diálogo")
+    sj = juego["recorte"]["escala"]
+    rj = juego["recorte"]
+    tapar = []
+    t = a.get("tapar_facecam_en_juego") or {}
+    if t:
+        tx0 = max(0.0, (fc["x"] - rj["x"]) * sj)
+        ty0 = max(0.0, (fc["y"] - rj["y"]) * sj)
+        tx1 = min(float(W), (fc["x"] + fc["ancho"] - rj["x"]) * sj)
+        ty1 = min(float(juego["destino"]["alto"]), (fc["y"] + fc["alto"] - rj["y"]) * sj)
+        if tx1 - tx0 >= 8 and ty1 - ty0 >= 8:
+            tapar.append({"x": _par_abajo(tx0), "y": _par_abajo(ty0),
+                          "ancho": _par_abajo(tx1 - _par_abajo(tx0)), "alto": _par_abajo(ty1 - _par_abajo(ty0)),
+                          "desenfoque": int(t["desenfoque"]), "pasadas": int(t["pasadas"])})
+    return {"estilo": "apilada",
+            "paneles": [{"nombre": "facecam", "recorte": {**rec_f, "escala": s}, "destino": dest}, juego],
+            "cara": cara_c, "cara_fuente": cara, "tapar": tapar, "fondo": dict(a["fondo"]),
+            "borde_dialogo": _par_abajo(yj - hueco)}
+
+
+def accion_apilada(geo: dict) -> dict:
+    """Zona de acción de la apilada (en el formato de `placas.problemas_capas`): todo el panel del juego."""
+    d = {p["nombre"]: p for p in geo["paneles"]}["juego"]["destino"]
+    return {"x0": d["x"], "y0": d["y"], "x1": d["x"] + d["ancho"], "y1": d["y"] + d["alto"]}
+
+
+def es_apilada(geo: dict) -> bool:
+    return (geo or {}).get("estilo") == "apilada"
+
+
+def problemas_apilada(geo: dict, marca, ancho_v: int, alto_v: int) -> list[str]:
+    """La cámara entera arriba y TODO el juego abajo: ninguno se sale del cuadro ni de la fuente, no se tocan, la
+    cámara va encima del juego, los dos a escala uniforme (sin deformar ni recortar la cámara) y el juego a todo el
+    ancho de la fuente."""
+    malas = []
+    try:
+        cfg, a = config(marca), cfg_apilada(marca)
+        ps = {p["nombre"]: p for p in geo["paneles"]}
+        pf, pj = ps["facecam"], ps["juego"]
+        for p in (pf, pj):
+            d, r = p["destino"], p["recorte"]
+            dx, dy, dw, dh = (float(d[k]) for k in ("x", "y", "ancho", "alto"))
+            x0, y0, w, h, esc = (float(r[k]) for k in ("x", "y", "ancho", "alto", "escala"))
+            if dx < 0 or dy < 0 or dx + dw > marca.ancho or dy + dh > marca.alto:
+                malas.append(f"el panel {p['nombre']} se sale del cuadro ({d})")
+            if abs(w * esc - dw) > 2 + esc or abs(h * esc - dh) > 2 + esc:
+                malas.append(f"el panel {p['nombre']} no está a escala uniforme (se deforma)")
+            if x0 < 0 or y0 < 0 or x0 + w > ancho_v or y0 + h > alto_v:
+                malas.append(f"el recorte del panel {p['nombre']} se sale de la fuente {ancho_v}x{alto_v}")
+        df, dj = pf["destino"], pj["destino"]
+        if float(df["y"]) + float(df["alto"]) > float(dj["y"]) + 1e-6:
+            malas.append("la cámara no va encima del juego (se tocan o va debajo)")
+        rj = pj["recorte"]
+        if float(rj["x"]) != 0 or abs(float(rj["ancho"]) - (ancho_v - ancho_v % 2)) > 1e-6:
+            malas.append("el juego no va entero: su recorte no ocupa todo el ancho de la fuente")
+        if float(dj["ancho"]) != marca.ancho:
+            malas.append("el juego no ocupa todo el ancho del cuadro")
+        seg = marca.pc["zona_segura"]
+        if float(dj["y"]) + float(dj["alto"]) > float(seg["y1"]) + 1e-6:
+            malas.append("el juego entra en la franja de las apps (abajo)")
+        if float(df["y"]) < float(seg["y0"]) - 1e-6:
+            malas.append("la cámara entra en la franja de las apps (arriba)")
+        if float(pf["recorte"]["escala"]) > float(cfg["max_escala_facecam"]) + 1e-6:
+            malas.append(f"la cámara se amplía a escala {float(pf['recorte']['escala']):.2f} y el tope es "
+                         f"{float(cfg['max_escala_facecam']):g}")
+        if float(df["alto"]) < float(a["min_alto_facecam"]) - 2:
+            malas.append(f"la cámara mide {df['alto']} px de alto (mínimo {a['min_alto_facecam']})")
+    except (KeyError, TypeError, ValueError) as e:
+        malas.append(f"paneles mal formados ({type(e).__name__}: {e})")
+    return malas
+
+
 def problemas_placas(capas: list[dict], cara: dict, marca) -> list[str]:
     """Placas (capas del plan) que tocan la cara con su margen: lista de motivos (vacía si ninguna la toca)."""
     margen = float(config(marca)["margen_cara"])
@@ -504,6 +731,8 @@ def problemas_paneles(geo: dict, marca, ancho_v: int, alto_v: int) -> list[str]:
     ps = geo.get("paneles")
     if not isinstance(ps, list) or len(ps) < 2:
         return [f"el plan no trae los paneles: {ps}"]
+    if es_apilada(geo):
+        return problemas_apilada(geo, marca, ancho_v, alto_v)
     malas = []
     try:
         orden = sorted(ps, key=lambda p: float(p["destino"]["y"]))
@@ -537,6 +766,8 @@ def problemas_division(plan: dict, marca) -> list[str]:
     la cara de la detección dentro del recorte de arriba y ninguna placa sobre ella."""
     geo = plan.get("geometria") or {}
     cfg = config(marca)
+    if es_apilada(geo):
+        return _problemas_division_apilada(geo, marca)
     malas = []
     try:
         ps = {p["nombre"]: p for p in geo["paneles"]}
@@ -568,6 +799,34 @@ def problemas_division(plan: dict, marca) -> list[str]:
         malas += problemas_placas(geo.get("capas") or [], c, marca)
     except (KeyError, TypeError, ValueError) as e:
         malas.append(f"el plan dividido está incompleto ({type(e).__name__}: {e})")
+    return malas
+
+
+def _problemas_division_apilada(geo: dict, marca) -> list[str]:
+    """Reglas de la apilada sobre el plan: la cámara de arriba es la facecam detectada (entera), la cara queda entera
+    dentro del panel de arriba y ninguna placa la toca; la cámara del juego va desenfocada."""
+    malas = []
+    try:
+        ps = {p["nombre"]: p for p in geo["paneles"]}
+        pf = ps["facecam"]
+        det = geo["deteccion"]
+        fc, cara = det["facecam"], det["cara"]
+        rf = {k: float(pf["recorte"][k]) for k in ("x", "y", "ancho", "alto")}
+        if not _dentro(cara, rf, tol=2):
+            malas.append("el panel de arriba no es la facecam: la cara detectada no está dentro de su recorte")
+        area_fc = float(fc["ancho"]) * float(fc["alto"])
+        ix = max(0.0, min(rf["x"] + rf["ancho"], fc["x"] + fc["ancho"]) - max(rf["x"], fc["x"]))
+        iy = max(0.0, min(rf["y"] + rf["alto"], fc["y"] + fc["alto"]) - max(rf["y"], fc["y"]))
+        if area_fc <= 0 or ix * iy < 0.95 * area_fc:
+            malas.append("la cámara no va entera: el recorte de arriba deja fuera parte de la facecam")
+        c, d = geo["cara"], pf["destino"]
+        if not _dentro(c, d, tol=1):
+            malas.append("la cara no queda entera dentro del panel de arriba")
+        if not geo.get("tapar"):
+            malas.append("la facecam que trae el juego no va desenfocada (la cara se vería dos veces)")
+        malas += problemas_placas(geo.get("capas") or [], c, marca)
+    except (KeyError, TypeError, ValueError) as e:
+        malas.append(f"el plan apilado está incompleto ({type(e).__name__}: {e})")
     return malas
 
 

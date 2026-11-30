@@ -231,9 +231,12 @@ def placa_mosca(marca: Marca, duracion: float) -> Placa:
 
 # ---------------------------------------------------------------- diálogo
 
-def placa_dialogo(marca: Marca, indice: int, linea) -> Placa:
+def placa_dialogo(marca: Marca, indice: int, linea, borde_inferior: int | None = None) -> Placa:
+    """`borde_inferior`: otro borde de abajo para el bloque (la apilada lo apoya sobre el juego, en la costura)."""
     nombre, frase, acotacion, t0, t1, voz = _lineas_dialogo(linea)
     cfg = marca.pc["dialogo"]
+    if borde_inferior is not None:
+        cfg = {**cfg, "borde_inferior": int(borde_inferior)}
     if cfg.get("estilo") == "contorno":
         return _dialogo_contorno(marca, indice, nombre, frase, acotacion, t0, t1, voz, cfg)
     lineas = mod_dialogo.validar_bloque(marca, nombre, frase, acotacion, cfg)
@@ -335,19 +338,34 @@ def placa_agua(marca: Marca, ruta_logo: Path, duracion: float) -> Placa:
 
 # ---------------------------------------------------------------- todo junto
 
+def gancho_s(marca: Marca, duracion: float) -> float:
+    """Segundos del gancho: `gancho_s` de siempre; en las tomas cortas (hasta `corta_max_s`), `gancho_s_corta`
+    (Kevin, 30 nov: «Gancho 2 s en cortas»: 3 s eran el 30 % de una toma de 10 s)."""
+    pc = marca.pc
+    if "gancho_s_corta" in pc and float(duracion) <= float(pc.get("corta_max_s", 0)):
+        return float(pc["gancho_s_corta"])
+    return float(pc["gancho_s"])
+
+
 def construir(marca: Marca, t: Toma, lineas: list, duracion: float, logo: Path | None = None,
-              posicion: str = "estandar") -> list[Placa]:
+              posicion: str = "estandar", borde_dialogo: int | None = None) -> list[Placa]:
     """Todas las placas de una toma, en el orden en que se pintan. ValueError con el motivo si algo no cabe.
 
-    `posicion`: "estandar" (la de siempre) o "alterna" (pantalla dividida: la fila, y con ella la cabecera, bajan a
-    `dividida.placas_alterna.y_fila` de marca.yml, sobre la costura entre los paneles).
+    `posicion`: "estandar" (la de siempre), "alterna" (pantalla dividida en panel: la fila, y con ella la cabecera,
+    bajan a `dividida.placas_alterna.y_fila` de marca.yml, sobre la costura entre los paneles) o "apilada" (la fila y
+    la cabecera en su sitio; el diálogo apoya su borde de abajo en `borde_dialogo`, sobre el juego).
     """
-    if posicion not in ("estandar", "alterna"):
+    if posicion not in ("estandar", "alterna", "apilada"):
         raise ValueError(f"posición de placas desconocida: {posicion!r}")
+    if posicion == "apilada" and borde_dialogo is None:
+        raise ValueError("la posición apilada necesita el borde del diálogo")
+    if posicion != "apilada":
+        borde_dialogo = None
     y_fila = int(marca.datos["dividida"]["placas_alterna"]["y_fila"]) if posicion == "alterna" else None
     fila = placa_fila(marca, t, duracion, y_fila)
     tope_cab = float(duracion) - float(marca.m("cierre_s"))
-    t1_cab = max(0.0, min(float(marca.pc["gancho_s"]), tope_cab))
+    g_s = gancho_s(marca, duracion)
+    t1_cab = max(0.0, min(g_s, tope_cab))
     placas = [fila]
     if t.avisos:
         # El aviso abre la toma en el lugar del gancho (0 a `duracion_s`, sin alargar la toma ni tapar la fila, la mosca ni
@@ -356,7 +374,7 @@ def construir(marca: Marca, t: Toma, lineas: list, duracion: float, logo: Path |
         if dur_a > tope_cab - 1.0:
             raise ValueError(f"la toma dura {duracion:g} s: no cabe el aviso de {dur_a:g} s")
         placas.append(placa_aviso(marca, t.avisos, fila.y + fila.alto, dur_a))
-        cab = placa_cabecera(marca, t, fila.y + fila.alto, max(0.0, min(dur_a + float(marca.pc["gancho_s"]), tope_cab)))
+        cab = placa_cabecera(marca, t, fila.y + fila.alto, max(0.0, min(dur_a + g_s, tope_cab)))
         cab.t0 = dur_a
         placas.append(cab)
     else:
@@ -366,7 +384,7 @@ def construir(marca: Marca, t: Toma, lineas: list, duracion: float, logo: Path |
         placas.append(placa_agua(marca, logo, duracion))
     tope = float(duracion) - float(marca.m("cierre_s"))        # un diálogo no convive con la placa de cierre
     for i, ln in enumerate([] if t.subtitulos_del_clip else lineas, 1):      # subtítulos ya quemados: sin bloque nuestro
-        p = placa_dialogo(marca, i, ln)
+        p = placa_dialogo(marca, i, ln, borde_dialogo)
         p.t1 = min(p.t1, tope)
         if p.t0 >= p.t1:
             raise ValueError(f"el diálogo {i} empieza en {p.t0:g} s, dentro del cierre (desde {tope:g} s)")

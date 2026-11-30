@@ -313,6 +313,13 @@ def sin_franjas(video: Path, plan: dict, marca, ficha: dict | None,
             ok_bo, det_bo = med.previos.get(PREVIO_BORDES) or estilo.bordes_coinciden(Path(video), plan, marca)
             ok &= ok_bo
             partes.append(f"{'bien' if ok_bo else 'FALLA'} bordes: {det_bo}")
+    geo = plan.get("geometria") or {}
+    if estilo.es_dividida(plan) and geo.get("estilo") == "apilada":
+        # Apilada (Kevin, 30 nov): alrededor de la cámara y del juego va el juego desenfocado y oscurecido, no una
+        # franja; en una escena de noche cropdetect lo tomaría por negro. Lo que vale aquí son el plan y los bordes de
+        # arriba, que comparan ese fondo con la fuente (un fondo negro o de papel falla).
+        partes.append("cropdetect no aplica a la apilada: el fondo es el juego desenfocado (lo miden los bordes)")
+        return ok, "; ".join(partes)
     # el cierre ocupa el último tramo con su propio fondo: la pasada mide la toma antes de él
     caja = _pasada(Path(video), plan, marca, med)["caja"]
     if caja is None:
@@ -332,10 +339,52 @@ def sin_franjas(video: Path, plan: dict, marca, ficha: dict | None,
     return ok, "; ".join(partes)
 
 
+def _corta_a_medias(x: float, ancho: float, fc: dict) -> bool:
+    """True si la ventana horizontal [x, x + ancho] deja la facecam a medias (ni entera dentro ni entera fuera)."""
+    a0, a1 = float(fc["x"]), float(fc["x"]) + float(fc["ancho"])
+    solape = min(x + ancho, a1) - max(x, a0)
+    return 0 < solape < (a1 - a0) - 1
+
+
+def camara_arriba(video: Path, plan: dict, marca, ficha: dict | None,
+                  med: "Medidas | None" = None) -> tuple[bool, str]:
+    """Kevin, 30 nov: con facecam, la cámara entera arriba y el juego entero abajo (apilada); sin facecam, el clip
+    normal. Si hubo facecam y la toma quedó a pantalla completa, el recorte (con su paneo) nunca la deja a medias."""
+    from . import estilo
+    from . import dividida as mod_dividida
+    if not plan.get("origen") or not estilo.es_v2(plan):
+        return True, "no aplica: toma sin video"
+    geo = plan.get("geometria") or {}
+    fc = (geo.get("deteccion") or {}).get("facecam")
+    if estilo.es_dividida(plan):
+        if geo.get("estilo") != "apilada":
+            return True, "dividida en panel (marca.yml dividida.estilo: panel)"
+        malas = mod_dividida.problemas_division(plan, marca)
+        return (not malas, "; ".join(malas) if malas else
+                "cámara entera arriba y juego entero abajo; la cara libre de placas")
+    if not fc:
+        return True, "sin facecam: el clip normal"
+    r = geo.get("recorte") or {}
+    try:
+        ancho = float(r["ancho"])
+        puntos_x = [float(x) for _, x in r["paneo"]] if r.get("paneo") else [float(r["x"])]
+    except (KeyError, TypeError, ValueError):
+        return False, f"el plan no trae el recorte: {r}"
+    xs = []
+    for a, b in zip(puntos_x, puntos_x[1:] or puntos_x):
+        xs += [a + (b - a) * i / 20 for i in range(21)]
+    malos = [x for x in xs if _corta_a_medias(x, ancho, fc)]
+    if malos:
+        return False, (f"hay facecam y quedó a pantalla completa con la cámara cortada en el borde (x {malos[0]:.0f} "
+                       f"de un recorte de {ancho:.0f} px; facecam en x {fc['x']} a {fc['x'] + fc['ancho']})")
+    return True, "hay facecam sin sitio para apilar: el recorte la deja entera o fuera, nunca a medias"
+
+
 REVISIONES = {
     "con_movimiento_y_audio": con_movimiento_y_audio,
     "musica_cc0_sin_audio_propio": musica_cc0_sin_audio_propio,
     "sin_franjas": sin_franjas,
+    "camara_arriba": camara_arriba,
 }
 
 

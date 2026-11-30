@@ -33,3 +33,10 @@ reglas:
     revision: sin_franjas
     estado: vigente
     contexto: "Decisión 5 del 19 nov."
+  - id: camara-arriba
+    fecha: 2026-11-30
+    queja: "la camara del streamer siempre tiene que cortarse y ponerse arriba, y el gameplay lo pones abajo. asi en el clip se ve siempre toda la cara del streamer y todo el gameplay"
+    regla: "Con facecam, la cámara va entera arriba y el juego entero abajo, sin taparse; la cara nunca queda bajo una placa. Sin facecam, el clip normal"
+    revision: camara_arriba
+    estado: vigente
+    contexto: "Tomas 039 y 041 (29 nov): la facecam salía cortada en el borde y el juego descentrado. Lo hace marca.yml dividida.estilo: apilada y lo mide la puerta de la división (pruebas/test_apilada.py)."

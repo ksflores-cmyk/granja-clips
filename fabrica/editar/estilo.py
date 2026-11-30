@@ -274,9 +274,11 @@ def _placas_del_plan(plan: dict, marca: Marca) -> list[placas.Placa]:
     logo = None
     if en_plan and (marca.raiz / en_plan["archivo"]).is_file():
         logo = marca.raiz / en_plan["archivo"]
-    posicion = (plan.get("geometria") or {}).get("posicion_placas", "estandar") if es_dividida(plan) else "estandar"
+    geo = plan.get("geometria") or {}
+    posicion = geo.get("posicion_placas", "estandar") if es_dividida(plan) else "estandar"
+    borde = geo.get("borde_dialogo") if posicion == "apilada" else None
     return placas.construir(marca, _toma(plan), plan.get("lineas", []), float(plan.get("duracion") or 0), logo,
-                            posicion)
+                            posicion, borde)
 
 
 def _comparar_placa(real: Image.Image, placa: placas.Placa, papel: Image.Image) -> dict[str, int]:
@@ -370,11 +372,59 @@ def _fuente_encuadrada(ruta: Path, t_fuente: float, recorte: dict, marca: Marca,
     return f.crop((x, y, x + w, y + h)).resize((marca.ancho, marca.alto), Image.LANCZOS).convert("RGBA")
 
 
-def _fuente_dividida(ruta: Path, t_fuente: float, paneles: list[dict], marca: Marca) -> Image.Image | None:
-    """Fotograma de la fuente compuesto con los paneles del plan: cada recorte, escalado a su destino, en el cuadro."""
+def _caja_desenfocada(img: Image.Image, radio: int, pasadas: int) -> Image.Image:
+    """Como `boxblur=radio:pasadas` de ffmpeg (el mismo radio acotado a la mitad del lado más corto)."""
+    from .componer import _radio
+    r = _radio(radio, img.width, img.height)
+    for _ in range(max(1, int(pasadas))):
+        img = img.filter(ImageFilter.BoxBlur(r))
+    return img
+
+
+def fondo_apilada(f: Image.Image, fondo: dict, marca: Marca) -> Image.Image:
+    """El fondo de la apilada tal como lo arma ffmpeg: el cuadro de la fuente que cubre el lienzo reducido, desenfocado,
+    vuelto a su tamaño y oscurecido."""
+    red = max(1, int(fondo["reduccion"]))
+    bw, bh = max(2, marca.ancho // red // 2 * 2), max(2, marca.alto // red // 2 * 2)
+    esc = max(bw / f.width, bh / f.height)
+    w, h = max(bw, round(f.width * esc)), max(bh, round(f.height * esc))
+    g = f.convert("RGB").resize((w, h), Image.BICUBIC)
+    g = g.crop(((w - bw) // 2, (h - bh) // 2, (w - bw) // 2 + bw, (h - bh) // 2 + bh))
+    g = _caja_desenfocada(g, int(fondo["desenfoque"]), int(fondo["pasadas"]))
+    g = g.resize((marca.ancho, marca.alto), Image.BICUBIC)
+    br = float(fondo["brillo"])
+    return g.point(lambda v: int(round(v * br))).convert("RGBA")
+
+
+def _fuente_dividida(ruta: Path, t_fuente: float, paneles: list[dict], marca: Marca,
+                     geo: dict | None = None) -> Image.Image | None:
+    """Fotograma de la fuente compuesto con los paneles del plan: cada recorte, escalado a su destino, en el cuadro.
+    Apilada: sobre su fondo desenfocado, con la facecam que trae el juego desenfocada."""
     f = _fotograma(ruta, t_fuente)
     if f is None:
         return None
+    if mod_dividida.es_apilada(geo or {}):
+        try:
+            lienzo_ = fondo_apilada(f, geo["fondo"], marca)
+            ps = {p["nombre"]: p for p in paneles}
+            orden = [ps["juego"], ps["facecam"]]
+            for p in orden:
+                r, d = p["recorte"], p["destino"]
+                x, y, w, h = (int(r[k]) for k in ("x", "y", "ancho", "alto"))
+                dx, dy, dw, dh = (int(d[k]) for k in ("x", "y", "ancho", "alto"))
+                if w <= 0 or h <= 0 or x < 0 or y < 0 or x + w > f.width or y + h > f.height or dw <= 0 or dh <= 0:
+                    return None
+                panel = f.crop((x, y, x + w, y + h)).resize((dw, dh), Image.LANCZOS).convert("RGBA")
+                if p["nombre"] == "juego":
+                    for t in geo.get("tapar") or []:
+                        tx, ty, tw, th = (int(t[k]) for k in ("x", "y", "ancho", "alto"))
+                        trozo = _caja_desenfocada(panel.crop((tx, ty, tx + tw, ty + th)), int(t["desenfoque"]),
+                                                  int(t["pasadas"]))
+                        panel.paste(trozo, (tx, ty))
+                lienzo_.paste(panel, (dx, dy))
+        except (KeyError, TypeError, ValueError):
+            return None
+        return lienzo_
     lienzo_ = Image.new("RGBA", (marca.ancho, marca.alto), (0, 0, 0, 255))
     try:
         for p in paneles:
@@ -409,7 +459,7 @@ def _fuente_esperada(plan: dict, marca: Marca, t: float, x_fija: int | None = No
     if tramos is not None:                    # historia (#20): el mapa de momentos manda sobre el instante simple
         t_f, zoom = mod_historia.fuente_en(tramos, t)
     if es_dividida(plan):
-        f = _fuente_dividida(ruta, t_f, geo.get("paneles") or [], marca)
+        f = _fuente_dividida(ruta, t_f, geo.get("paneles") or [], marca, geo)
     elif es_v2(plan):
         f = _fuente_encuadrada(ruta, t_f, geo.get("recorte") or {}, marca, float(origen.get("inicio") or 0.0),
                                x_fija)
@@ -505,7 +555,11 @@ def capas_fuera_de_la_accion(plan: dict, marca: Marca) -> tuple[bool, str]:
     capas = (plan.get("geometria") or {}).get("capas")
     if not isinstance(capas, list) or not capas:
         return False, "el plan no trae geometria.capas"
-    accion = marca.datos["dividida"]["zona_accion"] if es_dividida(plan) else None
+    geo = plan.get("geometria") or {}
+    if es_dividida(plan) and mod_dividida.es_apilada(geo):
+        accion = mod_dividida.accion_apilada(geo)
+    else:
+        accion = marca.datos["dividida"]["zona_accion"] if es_dividida(plan) else None
     malas = placas.problemas_capas(capas, marca, accion)
     return not malas, "; ".join(malas) if malas else f"{len(capas)} placas dentro de la zona segura y fuera de la zona de acción"
 

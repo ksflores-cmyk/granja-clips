@@ -32,7 +32,11 @@ DUR = 4.0
 
 @pytest.fixture(scope="module")
 def marca():
-    return Marca.cargar(RAIZ_REAL)
+    # Estas pruebas son las de la disposición en panel de la #16; desde el 30 nov marca.yml usa la apilada
+    # (pruebas/test_apilada.py), así que aquí se fija el estilo panel.
+    m = Marca.cargar(RAIZ_REAL)
+    m.datos["dividida"]["estilo"] = "panel"
+    return m
 
 
 @pytest.fixture(scope="module")
