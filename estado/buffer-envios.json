@@ -6179,7 +6179,8 @@
     "largo": 90
    },
    "ficha_id": "t-mirreytv"
-  }
+  },
+  "ruta_borrada": true
  },
  {
   "id": "reels|46|2026-11-30T19:30:00.000Z",
@@ -6232,6 +6233,113 @@
     "largo": 93
    },
    "ficha_id": "t-mirreytv"
+  },
+  "ruta_borrada": true
+ },
+ {
+  "id": "tiktok|47|2026-11-30T22:00:00.000Z",
+  "plataforma": "tiktok",
+  "toma": 47,
+  "dueAt": "2026-11-30T22:00:00.000Z",
+  "canal": "6afd2436ece6dfde5f046c7f",
+  "ruta": "tomas/2026-11-30/toma-047-30f28d09.mp4",
+  "estado": "creado",
+  "post_id": "6b0de5fc2b6c81256868a012",
+  "intento": "78d7bc707e4f42e3a8423966e3f6b888",
+  "registrado": true,
+  "texto": "Qué pasa si presumes tu coche nuevo en la calle\n\n🎥 twitch.tv/ikiimartin\n#GTA6 #GTAVI #GrandTheftAutoVI",
+  "datos": {
+   "toma": {
+    "numero": 47,
+    "gancho": "Presumiendo auto nuevo por la calle",
+    "pilar": "primeras_veces",
+    "fuente_id": "t-ikiimartin",
+    "caption": "Qué pasa si presumes tu coche nuevo en la calle",
+    "frase": "",
+    "hablante": "IKIIMARTIN",
+    "campana": "",
+    "duracion_s": 20.1,
+    "historia": "",
+    "prueba": "corta-10-14:control",
+    "prueba_nota": "",
+    "nota_edicion": "",
+    "creador": "twitch.tv/ikiimartin",
+    "id_origen": "MoistCleverShieldCharlieBitMe-xCUgYg-mDyR_u5wb",
+    "claves": [
+     "MoistCleverShieldCharlieBitMe-xCUgYg-mDyR_u5wb"
+    ]
+   },
+   "textos": {
+    "texto": "Qué pasa si presumes tu coche nuevo en la calle\n\n🎥 twitch.tv/ikiimartin\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "titulo": null,
+    "credito": "🎥 twitch.tv/ikiimartin",
+    "etiquetas": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "descripcion": "Qué pasa si presumes tu coche nuevo en la calle\n\n🎥 twitch.tv/ikiimartin\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "hashtags": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "largo": 103
+   },
+   "ficha_id": "t-ikiimartin"
+  }
+ },
+ {
+  "id": "reels|47|2026-11-30T22:00:00.000Z",
+  "plataforma": "reels",
+  "toma": 47,
+  "dueAt": "2026-11-30T22:00:00.000Z",
+  "canal": "6afd2350ece6dfde5f045b08",
+  "ruta": "tomas/2026-11-30/toma-047-30f28d09.mp4",
+  "estado": "creado",
+  "post_id": "6b0de5fc26969558971f6a63",
+  "intento": "74f1588632c049248f7dc328008b206f",
+  "registrado": true,
+  "texto": "Qué pasa si presumes tu coche nuevo en la calle\n\n🎥 twitch.tv/ikiimartin\n#GTA6 #GTAVI #GrandTheftAutoVI",
+  "datos": {
+   "toma": {
+    "numero": 47,
+    "gancho": "Presumiendo auto nuevo por la calle",
+    "pilar": "primeras_veces",
+    "fuente_id": "t-ikiimartin",
+    "caption": "Qué pasa si presumes tu coche nuevo en la calle",
+    "frase": "",
+    "hablante": "IKIIMARTIN",
+    "campana": "",
+    "duracion_s": 20.1,
+    "historia": "",
+    "prueba": "corta-10-14:control",
+    "prueba_nota": "",
+    "nota_edicion": "",
+    "creador": "twitch.tv/ikiimartin",
+    "id_origen": "MoistCleverShieldCharlieBitMe-xCUgYg-mDyR_u5wb",
+    "claves": [
+     "MoistCleverShieldCharlieBitMe-xCUgYg-mDyR_u5wb"
+    ]
+   },
+   "textos": {
+    "texto": "Qué pasa si presumes tu coche nuevo en la calle\n\n🎥 twitch.tv/ikiimartin\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "titulo": null,
+    "credito": "🎥 twitch.tv/ikiimartin",
+    "etiquetas": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "descripcion": "Qué pasa si presumes tu coche nuevo en la calle\n\n🎥 twitch.tv/ikiimartin\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "hashtags": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "largo": 106
+   },
+   "ficha_id": "t-ikiimartin"
   }
  }
 ]
