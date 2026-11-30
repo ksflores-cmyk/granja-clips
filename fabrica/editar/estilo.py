@@ -381,17 +381,18 @@ def _caja_desenfocada(img: Image.Image, radio: int, pasadas: int) -> Image.Image
     return img
 
 
-def fondo_apilada(f: Image.Image, fondo: dict, marca: Marca) -> Image.Image:
-    """El fondo de la apilada tal como lo arma ffmpeg: el cuadro de la fuente que cubre el lienzo reducido, desenfocado,
-    vuelto a su tamaño y oscurecido."""
+def fondo_apilada(f: Image.Image, fondo: dict, marca: Marca, tam: tuple[int, int] | None = None) -> Image.Image:
+    """El fondo de la apilada (o el relleno de la cámara contenida, de tamaño `tam`) tal como lo arma ffmpeg: la imagen
+    que cubre el lienzo reducido, desenfocada, vuelta a su tamaño y oscurecida."""
+    W, H = tam or (marca.ancho, marca.alto)
     red = max(1, int(fondo["reduccion"]))
-    bw, bh = max(2, marca.ancho // red // 2 * 2), max(2, marca.alto // red // 2 * 2)
+    bw, bh = max(2, W // red // 2 * 2), max(2, H // red // 2 * 2)
     esc = max(bw / f.width, bh / f.height)
     w, h = max(bw, round(f.width * esc)), max(bh, round(f.height * esc))
     g = f.convert("RGB").resize((w, h), Image.BICUBIC)
     g = g.crop(((w - bw) // 2, (h - bh) // 2, (w - bw) // 2 + bw, (h - bh) // 2 + bh))
     g = _caja_desenfocada(g, int(fondo["desenfoque"]), int(fondo["pasadas"]))
-    g = g.resize((marca.ancho, marca.alto), Image.BICUBIC)
+    g = g.resize((W, H), Image.BICUBIC)
     br = float(fondo["brillo"])
     return g.point(lambda v: int(round(v * br))).convert("RGBA")
 
@@ -433,7 +434,12 @@ def _fuente_dividida(ruta: Path, t_fuente: float, paneles: list[dict], marca: Ma
             dx, dy, dw, dh = (int(d[k]) for k in ("x", "y", "ancho", "alto"))
             if w <= 0 or h <= 0 or x < 0 or y < 0 or x + w > f.width or y + h > f.height or dw <= 0 or dh <= 0:
                 return None
-            lienzo_.paste(f.crop((x, y, x + w, y + h)).resize((dw, dh), Image.LANCZOS).convert("RGBA"), (dx, dy))
+            trozo = f.crop((x, y, x + w, y + h))
+            if p.get("marco"):          # cámara contenida: el relleno es ella misma desenfocada
+                m = p["marco"]
+                lienzo_.paste(fondo_apilada(trozo, p["relleno"], marca, (int(m["ancho"]), int(m["alto"]))),
+                              (int(m["x"]), int(m["y"])))
+            lienzo_.paste(trozo.resize((dw, dh), Image.LANCZOS).convert("RGBA"), (dx, dy))
     except (KeyError, TypeError, ValueError):
         return None
     return lienzo_

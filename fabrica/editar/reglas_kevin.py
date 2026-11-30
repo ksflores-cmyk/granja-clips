@@ -348,7 +348,7 @@ def _corta_a_medias(x: float, ancho: float, fc: dict) -> bool:
 
 def camara_arriba(video: Path, plan: dict, marca, ficha: dict | None,
                   med: "Medidas | None" = None) -> tuple[bool, str]:
-    """Kevin, 30 nov: con facecam, la cámara entera arriba y el juego entero abajo (apilada); sin facecam, el clip
+    """Kevin, 30 nov: con facecam, la cámara arriba (cara entera) y el juego abajo sin la facecam; sin facecam, el clip
     normal. Si hubo facecam y la toma quedó a pantalla completa, el recorte (con su paneo) nunca la deja a medias."""
     from . import estilo
     from . import dividida as mod_dividida
@@ -357,11 +357,9 @@ def camara_arriba(video: Path, plan: dict, marca, ficha: dict | None,
     geo = plan.get("geometria") or {}
     fc = (geo.get("deteccion") or {}).get("facecam")
     if estilo.es_dividida(plan):
-        if geo.get("estilo") != "apilada":
-            return True, "dividida en panel (marca.yml dividida.estilo: panel)"
         malas = mod_dividida.problemas_division(plan, marca)
         return (not malas, "; ".join(malas) if malas else
-                "cámara entera arriba y juego entero abajo; la cara libre de placas")
+                "cámara arriba con la cara entera y el juego abajo sin la facecam; la cara libre de placas")
     if not fc:
         return True, "sin facecam: el clip normal"
     r = geo.get("recorte") or {}

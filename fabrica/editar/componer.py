@@ -424,15 +424,28 @@ def _filtros_paneles(paneles: list[dict], ancho: int, alto: int, quitar: str = "
     n = len(paneles)
     if n < 2:
         raise ValueError("la pantalla dividida necesita al menos 2 paneles")
-    ps = sorted(paneles, key=lambda p: p["destino"]["y"])
+    ps = sorted(paneles, key=lambda p: (p.get("marco") or p["destino"])["y"])
     filtros = [f"[0:v]fps=30,{quitar}" + "split=%d%s" % (n, "".join(f"[s{i}]" for i in range(n)))]
     for i, p in enumerate(ps):
         r, d = p["recorte"], p["destino"]
+        if p.get("marco"):          # cámara contenida (Kevin, 30 nov): los lados, ella misma desenfocada
+            m, rel = p["marco"], p["relleno"]
+            red = max(1, int(rel["reduccion"]))
+            bw, bh = max(2, m["ancho"] // red // 2 * 2), max(2, m["alto"] // red // 2 * 2)
+            br = float(rel["brillo"])
+            filtros.append(f"[s{i}]crop={r['ancho']}:{r['alto']}:{r['x']}:{r['y']},split=2[m{i}a][m{i}b]")
+            filtros.append(f"[m{i}a]scale={bw}:{bh}:force_original_aspect_ratio=increase,crop={bw}:{bh},"
+                           f"boxblur={_radio(rel['desenfoque'], bw, bh)}:{int(rel['pasadas'])},"
+                           f"scale={m['ancho']}:{m['alto']},colorchannelmixer=rr={br:g}:gg={br:g}:bb={br:g},"
+                           f"setsar=1[m{i}f]")
+            filtros.append(f"[m{i}b]scale={d['ancho']}:{d['alto']}:flags=lanczos,setsar=1[m{i}c]")
+            filtros.append(f"[m{i}f][m{i}c]overlay={d['x'] - m['x']}:{d['y'] - m['y']}[p{i}]")
+            continue
         filtros.append(f"[s{i}]crop={r['ancho']}:{r['alto']}:{r['x']}:{r['y']},"
                        f"scale={d['ancho']}:{d['alto']}:flags=lanczos,setsar=1[p{i}]")
     apilados, y = True, 0
     for p in ps:
-        d = p["destino"]
+        d = p.get("marco") or p["destino"]
         apilados = apilados and d["x"] == 0 and d["ancho"] == ancho and d["y"] == y
         y += d["alto"]
     if apilados and y == alto:
@@ -440,7 +453,7 @@ def _filtros_paneles(paneles: list[dict], ancho: int, alto: int, quitar: str = "
         return filtros
     filtros.append(f"color=c=black:s={ancho}x{alto}:r=30,format=yuv420p[f0]")
     for i, p in enumerate(ps):
-        d = p["destino"]
+        d = p.get("marco") or p["destino"]
         filtros.append(f"[f{i}][p{i}]overlay={d['x']}:{d['y']}[f{i + 1}]")
     filtros.append(f"[f{n}]null[c0]")
     return filtros
@@ -652,8 +665,9 @@ def _disposicion_dividida(marca: Marca, t: Toma, lineas: list[Linea], duracion: 
         capas = [p.capa() for p in todas]
         malas = placas.problemas_capas(capas, marca, accion) + mod_dividida.problemas_placas(capas, geo["cara"], marca)
         if not malas:
+            det_ok = {**det, "cara": geo["cara_fuente"]} if geo.get("cara_fuente") else det
             return {"modo": mod_dividida.DIVIDIDA, "placas": todas, "capas": capas, "paneles": geo["paneles"],
-                    "cara": geo["cara"], "deteccion": det, "posicion": posicion}
+                    "cara": geo["cara"], "deteccion": det_ok, "posicion": posicion}
         motivos.append(f"{posicion}: " + "; ".join(malas))
     motivo = "ninguna posición de las placas evita la cara y la zona de acción de la división (" + " | ".join(motivos) + ")"
     return {"modo": mod_dividida.COMPLETA, "deteccion": {**det, "modo": mod_dividida.COMPLETA, "motivo": motivo}}
@@ -720,12 +734,12 @@ def _componer_pantalla_completa(marca: Marca, t: Toma, lineas: list[Linea], sali
             raise ValueError(f"marca de agua ausente: {ficha['marca_agua']}")
     tramos_h, motivo_h, cfg_h, sfx_d = None, None, None, {}
     div_previa = None
-    if mod_dividida.activa(marca, ficha) and mod_dividida.estilo(marca) == "apilada":
-        # Kevin, 30 nov: con cámara, SIEMPRE arriba y el juego entero abajo; la historia (un solo recorte) se apaga
+    if mod_dividida.activa(marca, ficha):
+        # Kevin, 30 nov: con cámara, SIEMPRE arriba y el juego abajo; la historia (un solo recorte) se apaga
         div_previa = _disposicion_dividida(marca, t, lineas, duracion, logo, ficha, fuente_video, inicio, info,
                                            fin_fuente)
     if div_previa is not None and div_previa["modo"] == mod_dividida.DIVIDIDA and historia is not None:
-        motivo_h = "hay facecam: la cámara va arriba y el juego entero abajo (Kevin, 30 nov); historia apagada"
+        motivo_h = "hay facecam: la cámara va arriba y el juego abajo (Kevin, 30 nov); historia apagada"
     elif historia is not None:
         if tramos:
             motivo_h = "hay silencios cortados (voces): historia apagada"
@@ -780,7 +794,7 @@ def _componer_pantalla_completa(marca: Marca, t: Toma, lineas: list[Linea], sali
         recorte = {k: v for k, v in recorte.items() if k != "paneo"}
     video = {"ruta": str(fuente_video), "inicio": inicio, "recorte": recorte, "audio": info["audio"]}
     if paneles is not None:
-        video["paneles"] = [{"recorte": p["recorte"], "destino": p["destino"]} for p in paneles]
+        video["paneles"] = [{k: p[k] for k in ("recorte", "destino", "marco", "relleno") if k in p} for p in paneles]
         if div.get("apilada"):
             video["apilada"] = {"fondo": div["apilada"]["fondo"], "tapar": div["apilada"]["tapar"]}
     efectos = []

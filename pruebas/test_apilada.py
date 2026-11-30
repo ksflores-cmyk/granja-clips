@@ -19,8 +19,17 @@ from fabrica.editar.marca import Marca
 
 @pytest.fixture(scope="module")
 def marca():
+    # La apilada (fondo desenfocado) quedó como alternativa: Kevin (30 nov, 5:20) eligió la de panel 30/70
+    # (pruebas de abajo, «30/70»). Estas fijan el estilo apilada.
     m = Marca.cargar(RAIZ_REAL)
-    assert m.datos["dividida"]["estilo"] == "apilada"
+    m.datos["dividida"]["estilo"] = "apilada"
+    return m
+
+
+@pytest.fixture(scope="module")
+def marca_real():
+    m = Marca.cargar(RAIZ_REAL)
+    assert m.datos["dividida"]["estilo"] == "panel" and m.datos["dividida"]["alto_facecam"] == 576
     return m
 
 
@@ -185,7 +194,7 @@ def test_el_detector_lee_los_clasificadores_de_marca_yml(marca):
 
 
 def test_validar_exige_la_seccion_apilada(repo, editar_yaml):
-    editar_yaml(repo, "marca.yml", lambda d: (d["dividida"].pop("apilada"), None)[1])
+    editar_yaml(repo, "marca.yml", lambda d: (d["dividida"].pop("apilada"), d["dividida"].__setitem__("estilo", "apilada"))[1])
     assert any("apilada" in e for e in validar.validar(repo).errores)
 
 
@@ -299,7 +308,98 @@ def test_regla_camara_arriba_sin_facecam_y_con_facecam_cortada(marca, tmp_path):
 
 @td.necesita_ffmpeg
 @pytest.mark.slow
-def test_regla_camara_arriba_en_verde_en_la_apilada(apilada, marca):
+def test_regla_camara_arriba_en_verde_en_la_apilada(apilada, marca):  # noqa: D103
     from fabrica.editar import reglas_kevin
     ok, det = reglas_kevin.camara_arriba(apilada["mp4"], apilada["plan"], marca, None)
+    assert ok, det
+
+
+# ---------------------------------------------------------------- 30/70 (Kevin, 30 nov, 5:20): lo de producción
+
+def test_30_70_la_camara_hasta_arriba_y_el_juego_con_zoom_sin_la_facecam(marca_real):
+    aj = dividida.ajustes_de(marca_real)
+    assert aj["proporcion_juego"] == [1080, 1344]
+    det = det_1080p()
+    # la zona del juego que da la detección: proporción 1080x1344, sin tocar la facecam
+    det["juego"] = {"x": 600, "y": 0, "ancho": 868, "alto": 1080}
+    geo = dividida.paneles(marca_real, det, 1920, 1080)
+    pf, pj = geo["paneles"]
+    assert pf["marco"] == {"x": 0, "y": 0, "ancho": 1080, "alto": 576}            # hasta arriba, 30 %
+    assert pj["destino"] == {"x": 0, "y": 576, "ancho": 1080, "alto": 1344}       # 70 %, juego con zoom
+    assert not dividida._interseca(pj["recorte"], det["facecam"])                 # sin la facecam dentro
+    assert pj["recorte"]["ancho"] < 1920                                           # los lados recortados
+    assert dentro(geo["cara"], pf["destino"])
+    assert dividida.problemas_paneles(geo, marca_real, 1920, 1080) == []
+
+
+def test_30_70_camara_vertical_va_entera_y_centrada_sin_juego_dentro(marca_real):
+    # la facecam de itsmidnaa (toma 041): vertical; recortarla a 1080x576 cortaría la cara → entera, contenida
+    det = det_1080p(fc=(1524, 306, 396, 495), cara=(1668, 294, 156, 279))
+    det["juego"] = {"x": 438, "y": 0, "ancho": 868, "alto": 1080}
+    geo = dividida.paneles(marca_real, det, 1920, 1080)
+    pf = geo["paneles"][0]
+    assert pf["modo"] == "contener"
+    r, d, m = pf["recorte"], pf["destino"], pf["marco"]
+    assert dentro(r, det["facecam"], tol=2)                                         # sólo la cámara, nada de juego
+    assert dentro(d, m) and d["y"] == 0 and d["alto"] == 576                        # llena el alto del panel
+    assert abs((d["x"] + d["ancho"] / 2) - 540) <= 2                                # centrada
+    assert abs(r["ancho"] / r["alto"] - d["ancho"] / d["alto"]) < 0.02              # sin deformar
+    assert dentro(geo["cara"], d) and geo["cara_fuente"]["y"] >= 306                # la cara entera, recortada a la caja
+    assert dividida.problemas_paneles(geo, marca_real, 1920, 1080) == []
+
+
+def test_30_70_camara_ancha_llena_el_panel_sin_ampliar_de_mas(marca_real):
+    det = det_1080p(fc=(1280, 0, 640, 360), cara=(1520, 80, 110, 110))
+    det["juego"] = {"x": 300, "y": 0, "ancho": 868, "alto": 1080}
+    geo = dividida.paneles(marca_real, det, 1920, 1080)
+    pf = geo["paneles"][0]
+    assert pf["modo"] == "cubrir" and pf["destino"] == {"x": 0, "y": 0, "ancho": 1080, "alto": 576}
+    assert dentro(pf["recorte"], det["facecam"], tol=2)
+    assert pf["recorte"]["escala"] <= 2.2 + 1e-6
+    assert dentro(geo["cara"], pf["destino"])
+
+
+def test_30_70_la_puerta_ve_juego_dentro_del_panel_de_la_camara(marca_real):
+    det = det_1080p(fc=(1280, 0, 640, 360), cara=(1520, 80, 110, 110))
+    det["juego"] = {"x": 300, "y": 0, "ancho": 868, "alto": 1080}
+    geo = dividida.paneles(marca_real, det, 1920, 1080)
+    malo = [dict(p) for p in geo["paneles"]]
+    malo[0]["recorte"] = {**malo[0]["recorte"], "x": 900}                           # se sale hacia el juego
+    plan = {"geometria": {"paneles": malo, "cara": geo["cara"], "capas": [],
+                          "deteccion": {**det, "cara": geo["cara_fuente"]}}}
+    assert dividida.problemas_division({"geometria": {**plan["geometria"], "paneles": geo["paneles"]}}, marca_real) == []
+    assert any("fuera de la facecam" in m for m in dividida.problemas_division(plan, marca_real))
+
+
+def test_30_70_filtros_de_la_camara_contenida(marca_real):
+    det = det_1080p(fc=(1524, 306, 396, 495), cara=(1668, 294, 156, 279))
+    det["juego"] = {"x": 438, "y": 0, "ancho": 868, "alto": 1080}
+    geo = dividida.paneles(marca_real, det, 1920, 1080)
+    f = ";".join(componer._filtros_paneles(geo["paneles"], 1080, 1920, ""))
+    d = geo["paneles"][0]["destino"]
+    assert "boxblur" in f and f"overlay={d['x']}:{d['y']}" in f and "vstack" in f
+
+
+def test_30_70_en_la_alterna_la_mosca_baja_con_la_fila(marca_real):
+    t = lienzo.Toma(numero=41, gancho="Choque por mirar el mapa", palabra_lapiz="MAPA", lapiz="círculo",
+                    escena="EXT. AUTOPISTA — DÍA", credito="Con: twitch.tv/itsmidnaa")
+    ps = placas.construir(marca_real, t, [], 12.0, posicion="alterna")
+    mosca = [p for p in ps if p.tipo == "mosca"]
+    assert mosca and all(p.y == 596 for p in mosca)
+
+
+@td.necesita_ffmpeg
+@pytest.mark.slow
+def test_30_70_toma_entera_con_la_puerta_en_verde(marca_real, tmp_path):
+    stream = td.generar_stream(tmp_path / "stream.mp4", tmp_path / "gen")
+    with pytest.MonkeyPatch.context() as mp:
+        mp4, plan = td.componer_con(marca_real, stream, tmp_path, "t3070", td.cara_en(*td.CARA_STREAM), mp=mp)
+    geo = plan["geometria"]
+    assert geo["disposicion"] == "dividida" and "estilo" not in geo and "tapar" not in geo
+    pf, pj = geo["paneles"]
+    assert pf["destino"]["y"] == 0 and pf["destino"]["alto"] == 576 and pj["destino"]["alto"] == 1344
+    puntos = estilo.revisar(mp4, plan, marca_real)
+    assert td.malos(puntos) == [], [p for p in puntos if not p[1] and "Duración de 7 a 30" not in p[0]]
+    from fabrica.editar import reglas_kevin
+    ok, det = reglas_kevin.camara_arriba(mp4, plan, marca_real, None)
     assert ok, det

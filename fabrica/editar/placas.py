@@ -212,7 +212,7 @@ def placa_aviso(marca: Marca, avisos: list[str], y: int, t1: float) -> Placa:
 
 # ---------------------------------------------------------------- mosca
 
-def placa_mosca(marca: Marca, duracion: float) -> Placa:
+def placa_mosca(marca: Marca, duracion: float, y: int | None = None) -> Placa:
     cfg, rel = marca.pc["mosca"], int(marca.pc["mosca"]["relleno"])
     f = marca.fuente("bold", cfg["tam"])
     txt = marca.mosca["texto"]
@@ -220,7 +220,7 @@ def placa_mosca(marca: Marca, duracion: float) -> Placa:
     w, h = _par(f.getlength(txt) + 2 * rel), _par(a + d + 2 * rel)
     seg = marca.pc["zona_segura"]
     x = int(seg["x1"]) - w if lado_izquierdo(marca) else int(seg["x0"])
-    y = int(seg["y0"])
+    y = int(seg["y0"]) if y is None else int(y)
     img = lienzo.papel_region(marca, x, y, w, h)
     alfa = int(round(255 * float(marca.m("opacidad_mosca"))))
     capa = Image.new("RGBA", img.size, (0, 0, 0, 0))
@@ -379,7 +379,8 @@ def construir(marca: Marca, t: Toma, lineas: list, duracion: float, logo: Path |
         placas.append(cab)
     else:
         placas.append(placa_cabecera(marca, t, fila.y + fila.alto, t1_cab))
-    placas.append(placa_mosca(marca, duracion))
+    # en la alterna la mosca baja con la fila (Kevin, 30 nov: con la cámara hasta arriba, nada de marca sobre la cara)
+    placas.append(placa_mosca(marca, duracion, y_fila))
     if logo is not None:
         placas.append(placa_agua(marca, logo, duracion))
     tope = float(duracion) - float(marca.m("cierre_s"))        # un diálogo no convive con la placa de cierre
