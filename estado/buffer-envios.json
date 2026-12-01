@@ -6395,7 +6395,8 @@
     "largo": 101
    },
    "ficha_id": "t-miquelserrano"
-  }
+  },
+  "ruta_borrada": true
  },
  {
   "id": "tiktok|48|2026-12-01T01:00:00.000Z",
@@ -6448,7 +6449,8 @@
     "largo": 101
    },
    "ficha_id": "t-miquelserrano"
-  }
+  },
+  "ruta_borrada": true
  },
  {
   "id": "reels|48|2026-12-01T01:00:00.000Z",
@@ -6501,6 +6503,166 @@
     "largo": 104
    },
    "ficha_id": "t-miquelserrano"
+  },
+  "ruta_borrada": true
+ },
+ {
+  "id": "shorts|49|2026-12-01T04:00:00.000Z",
+  "plataforma": "shorts",
+  "toma": 49,
+  "dueAt": "2026-12-01T04:00:00.000Z",
+  "canal": "6afd248cece6dfde5f047187",
+  "ruta": "tomas/2026-11-30/toma-049-fd4ba9f4.mp4",
+  "estado": "creado",
+  "post_id": "6b0e39f648bc0a8b6ed502d3",
+  "intento": "7060397a7e8f4e8db4849c725d0af66b",
+  "registrado": true,
+  "texto": "Nunca saltes asi desde un tejado en GTA 6\n\n🎥 twitch.tv/elultimocirculo\n#GTA6 #GTAVI #GrandTheftAutoVI",
+  "datos": {
+   "toma": {
+    "numero": 49,
+    "gancho": "Salto mortal desde el tejado",
+    "pilar": "primeras_veces",
+    "fuente_id": "t-elultimocirculo",
+    "caption": "Nunca saltes asi desde un tejado en GTA 6",
+    "frase": "lo mismo porque yo pensé lo mismo",
+    "hablante": "ELULTIMOCIRCULO",
+    "campana": "",
+    "duracion_s": 12.0,
+    "historia": "",
+    "prueba": "corta-10-14:control",
+    "prueba_nota": "",
+    "nota_edicion": "",
+    "creador": "twitch.tv/elultimocirculo",
+    "id_origen": "BloodyVastRabbitNinjaGrumpy-54fJ5hLBNL2VEJbE",
+    "claves": [
+     "BloodyVastRabbitNinjaGrumpy-54fJ5hLBNL2VEJbE"
+    ]
+   },
+   "textos": {
+    "texto": "Nunca saltes asi desde un tejado en GTA 6\n\n🎥 twitch.tv/elultimocirculo\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "titulo": "Nunca saltes asi desde un tejado en GTA 6",
+    "credito": "🎥 twitch.tv/elultimocirculo",
+    "etiquetas": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "descripcion": "Nunca saltes asi desde un tejado en GTA 6\n\n🎥 twitch.tv/elultimocirculo\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "hashtags": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "largo": 102
+   },
+   "ficha_id": "t-elultimocirculo"
+  }
+ },
+ {
+  "id": "tiktok|49|2026-12-01T04:00:00.000Z",
+  "plataforma": "tiktok",
+  "toma": 49,
+  "dueAt": "2026-12-01T04:00:00.000Z",
+  "canal": "6afd2436ece6dfde5f046c7f",
+  "ruta": "tomas/2026-11-30/toma-049-fd4ba9f4.mp4",
+  "estado": "creado",
+  "post_id": "6b0e39f7d9c179bf3549fb62",
+  "intento": "a4aa9f155b3f4e018ba2936c1f7589b9",
+  "registrado": true,
+  "texto": "Nunca saltes asi desde un tejado en GTA 6\n\n🎥 twitch.tv/elultimocirculo\n#GTA6 #GTAVI #GrandTheftAutoVI",
+  "datos": {
+   "toma": {
+    "numero": 49,
+    "gancho": "Salto mortal desde el tejado",
+    "pilar": "primeras_veces",
+    "fuente_id": "t-elultimocirculo",
+    "caption": "Nunca saltes asi desde un tejado en GTA 6",
+    "frase": "lo mismo porque yo pensé lo mismo",
+    "hablante": "ELULTIMOCIRCULO",
+    "campana": "",
+    "duracion_s": 12.0,
+    "historia": "",
+    "prueba": "corta-10-14:control",
+    "prueba_nota": "",
+    "nota_edicion": "",
+    "creador": "twitch.tv/elultimocirculo",
+    "id_origen": "BloodyVastRabbitNinjaGrumpy-54fJ5hLBNL2VEJbE",
+    "claves": [
+     "BloodyVastRabbitNinjaGrumpy-54fJ5hLBNL2VEJbE"
+    ]
+   },
+   "textos": {
+    "texto": "Nunca saltes asi desde un tejado en GTA 6\n\n🎥 twitch.tv/elultimocirculo\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "titulo": null,
+    "credito": "🎥 twitch.tv/elultimocirculo",
+    "etiquetas": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "descripcion": "Nunca saltes asi desde un tejado en GTA 6\n\n🎥 twitch.tv/elultimocirculo\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "hashtags": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "largo": 102
+   },
+   "ficha_id": "t-elultimocirculo"
+  }
+ },
+ {
+  "id": "reels|49|2026-12-01T04:00:00.000Z",
+  "plataforma": "reels",
+  "toma": 49,
+  "dueAt": "2026-12-01T04:00:00.000Z",
+  "canal": "6afd2350ece6dfde5f045b08",
+  "ruta": "tomas/2026-11-30/toma-049-fd4ba9f4.mp4",
+  "estado": "creado",
+  "post_id": "6b0e39f8d9c179bf3549fba4",
+  "intento": "b85d6c6adc594113b0b201b4476c46da",
+  "registrado": true,
+  "texto": "Nunca saltes asi desde un tejado en GTA 6\n\n🎥 twitch.tv/elultimocirculo\n#GTA6 #GTAVI #GrandTheftAutoVI",
+  "datos": {
+   "toma": {
+    "numero": 49,
+    "gancho": "Salto mortal desde el tejado",
+    "pilar": "primeras_veces",
+    "fuente_id": "t-elultimocirculo",
+    "caption": "Nunca saltes asi desde un tejado en GTA 6",
+    "frase": "lo mismo porque yo pensé lo mismo",
+    "hablante": "ELULTIMOCIRCULO",
+    "campana": "",
+    "duracion_s": 12.0,
+    "historia": "",
+    "prueba": "corta-10-14:control",
+    "prueba_nota": "",
+    "nota_edicion": "",
+    "creador": "twitch.tv/elultimocirculo",
+    "id_origen": "BloodyVastRabbitNinjaGrumpy-54fJ5hLBNL2VEJbE",
+    "claves": [
+     "BloodyVastRabbitNinjaGrumpy-54fJ5hLBNL2VEJbE"
+    ]
+   },
+   "textos": {
+    "texto": "Nunca saltes asi desde un tejado en GTA 6\n\n🎥 twitch.tv/elultimocirculo\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "titulo": null,
+    "credito": "🎥 twitch.tv/elultimocirculo",
+    "etiquetas": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "descripcion": "Nunca saltes asi desde un tejado en GTA 6\n\n🎥 twitch.tv/elultimocirculo\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "hashtags": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "largo": 105
+   },
+   "ficha_id": "t-elultimocirculo"
   }
  }
 ]
