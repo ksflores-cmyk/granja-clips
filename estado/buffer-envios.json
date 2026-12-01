@@ -6557,7 +6557,8 @@
     "largo": 102
    },
    "ficha_id": "t-elultimocirculo"
-  }
+  },
+  "ruta_borrada": true
  },
  {
   "id": "tiktok|49|2026-12-01T04:00:00.000Z",
@@ -6610,7 +6611,8 @@
     "largo": 102
    },
    "ficha_id": "t-elultimocirculo"
-  }
+  },
+  "ruta_borrada": true
  },
  {
   "id": "reels|49|2026-12-01T04:00:00.000Z",
@@ -6663,6 +6665,7 @@
     "largo": 105
    },
    "ficha_id": "t-elultimocirculo"
-  }
+  },
+  "ruta_borrada": true
  }
 ]
