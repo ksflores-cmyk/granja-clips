@@ -6667,5 +6667,111 @@
    "ficha_id": "t-elultimocirculo"
   },
   "ruta_borrada": true
+ },
+ {
+  "id": "tiktok|50|2026-12-01T17:00:00.000Z",
+  "plataforma": "tiktok",
+  "toma": 50,
+  "dueAt": "2026-12-01T17:00:00.000Z",
+  "canal": "6afd2436ece6dfde5f046c7f",
+  "ruta": "tomas/2026-12-01/toma-050-124fff1f.mp4",
+  "estado": "creado",
+  "post_id": "6b0ef1d226548dda8f2ebdc9",
+  "intento": "b8fa49272a034aa49d16c373a36101f4",
+  "registrado": true,
+  "texto": "MIRREYTV descubre al simio gigante con esteroides\n\n🎥 twitch.tv/mirreytv\n#GTA6 #GTAVI #GrandTheftAutoVI",
+  "datos": {
+   "toma": {
+    "numero": 50,
+    "gancho": "Chimpance gigante con esteroides",
+    "pilar": "primeras_veces",
+    "fuente_id": "t-mirreytv",
+    "caption": "MIRREYTV descubre al simio gigante con esteroides",
+    "frase": "",
+    "hablante": "MIRREYTV",
+    "campana": "",
+    "duracion_s": 11.0,
+    "historia": "",
+    "prueba": "corta-10-14:corta",
+    "prueba_nota": "",
+    "nota_edicion": "",
+    "creador": "twitch.tv/mirreytv",
+    "id_origen": "PerfectPerfectSalsifyRalpherZ-KZ7uhMZ2JVG7hyqt",
+    "claves": [
+     "PerfectPerfectSalsifyRalpherZ-KZ7uhMZ2JVG7hyqt"
+    ]
+   },
+   "textos": {
+    "texto": "MIRREYTV descubre al simio gigante con esteroides\n\n🎥 twitch.tv/mirreytv\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "titulo": null,
+    "credito": "🎥 twitch.tv/mirreytv",
+    "etiquetas": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "descripcion": "MIRREYTV descubre al simio gigante con esteroides\n\n🎥 twitch.tv/mirreytv\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "hashtags": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "largo": 103
+   },
+   "ficha_id": "t-mirreytv"
+  }
+ },
+ {
+  "id": "reels|50|2026-12-01T17:00:00.000Z",
+  "plataforma": "reels",
+  "toma": 50,
+  "dueAt": "2026-12-01T17:00:00.000Z",
+  "canal": "6afd2350ece6dfde5f045b08",
+  "ruta": "tomas/2026-12-01/toma-050-124fff1f.mp4",
+  "estado": "creado",
+  "post_id": "6b0ef1d35ee9a26708c8be3b",
+  "intento": "d18d2f7ef8ff4782a6e2940ddee31997",
+  "registrado": true,
+  "texto": "MIRREYTV descubre al simio gigante con esteroides\n\n🎥 twitch.tv/mirreytv\n#GTA6 #GTAVI #GrandTheftAutoVI",
+  "datos": {
+   "toma": {
+    "numero": 50,
+    "gancho": "Chimpance gigante con esteroides",
+    "pilar": "primeras_veces",
+    "fuente_id": "t-mirreytv",
+    "caption": "MIRREYTV descubre al simio gigante con esteroides",
+    "frase": "",
+    "hablante": "MIRREYTV",
+    "campana": "",
+    "duracion_s": 11.0,
+    "historia": "",
+    "prueba": "corta-10-14:corta",
+    "prueba_nota": "",
+    "nota_edicion": "",
+    "creador": "twitch.tv/mirreytv",
+    "id_origen": "PerfectPerfectSalsifyRalpherZ-KZ7uhMZ2JVG7hyqt",
+    "claves": [
+     "PerfectPerfectSalsifyRalpherZ-KZ7uhMZ2JVG7hyqt"
+    ]
+   },
+   "textos": {
+    "texto": "MIRREYTV descubre al simio gigante con esteroides\n\n🎥 twitch.tv/mirreytv\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "titulo": null,
+    "credito": "🎥 twitch.tv/mirreytv",
+    "etiquetas": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "descripcion": "MIRREYTV descubre al simio gigante con esteroides\n\n🎥 twitch.tv/mirreytv\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "hashtags": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "largo": 106
+   },
+   "ficha_id": "t-mirreytv"
+  }
  }
 ]
