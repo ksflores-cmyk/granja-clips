@@ -6827,7 +6827,8 @@
     "largo": 94
    },
    "ficha_id": "t-vicesat"
-  }
+  },
+  "ruta_borrada": true
  },
  {
   "id": "reels|51|2026-12-01T19:30:00.000Z",
@@ -6880,6 +6881,113 @@
     "largo": 97
    },
    "ficha_id": "t-vicesat"
+  },
+  "ruta_borrada": true
+ },
+ {
+  "id": "tiktok|52|2026-12-01T22:00:00.000Z",
+  "plataforma": "tiktok",
+  "toma": 52,
+  "dueAt": "2026-12-01T22:00:00.000Z",
+  "canal": "6afd2436ece6dfde5f046c7f",
+  "ruta": "tomas/2026-12-01/toma-052-4f888185.mp4",
+  "estado": "creado",
+  "post_id": "6b0f3747232cb2ab2d286dad",
+  "intento": "271bdd01899a48f58480912fc594fcaf",
+  "registrado": true,
+  "texto": "Nunca arrojes dinero asi en un club nocturno\n\n🎥 twitch.tv/itsmidnaa\n#GTA6 #GTAVI #GrandTheftAutoVI",
+  "datos": {
+   "toma": {
+    "numero": 52,
+    "gancho": "Lluvia de dinero en el club",
+    "pilar": "primeras_veces",
+    "fuente_id": "t-itsmidnaa",
+    "caption": "Nunca arrojes dinero asi en un club nocturno",
+    "frase": "Asi, pelea de dinero, pelea de dinero.",
+    "hablante": "ITSMIDNAA",
+    "campana": "",
+    "duracion_s": 12.0,
+    "historia": "",
+    "prueba": "corta-10-14:corta",
+    "prueba_nota": "",
+    "nota_edicion": "",
+    "creador": "twitch.tv/itsmidnaa",
+    "id_origen": "EsteemedEmpathicRhinocerosNotATK-_9UzvEtHoDTD_fLl",
+    "claves": [
+     "EsteemedEmpathicRhinocerosNotATK-_9UzvEtHoDTD_fLl"
+    ]
+   },
+   "textos": {
+    "texto": "Nunca arrojes dinero asi en un club nocturno\n\n🎥 twitch.tv/itsmidnaa\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "titulo": null,
+    "credito": "🎥 twitch.tv/itsmidnaa",
+    "etiquetas": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "descripcion": "Nunca arrojes dinero asi en un club nocturno\n\n🎥 twitch.tv/itsmidnaa\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "hashtags": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "largo": 99
+   },
+   "ficha_id": "t-itsmidnaa"
+  }
+ },
+ {
+  "id": "reels|52|2026-12-01T22:00:00.000Z",
+  "plataforma": "reels",
+  "toma": 52,
+  "dueAt": "2026-12-01T22:00:00.000Z",
+  "canal": "6afd2350ece6dfde5f045b08",
+  "ruta": "tomas/2026-12-01/toma-052-4f888185.mp4",
+  "estado": "creado",
+  "post_id": "6b0f3747711a178bde8a9a77",
+  "intento": "c76a1d59e3f8491883fa2797535e5dbd",
+  "registrado": true,
+  "texto": "Nunca arrojes dinero asi en un club nocturno\n\n🎥 twitch.tv/itsmidnaa\n#GTA6 #GTAVI #GrandTheftAutoVI",
+  "datos": {
+   "toma": {
+    "numero": 52,
+    "gancho": "Lluvia de dinero en el club",
+    "pilar": "primeras_veces",
+    "fuente_id": "t-itsmidnaa",
+    "caption": "Nunca arrojes dinero asi en un club nocturno",
+    "frase": "Asi, pelea de dinero, pelea de dinero.",
+    "hablante": "ITSMIDNAA",
+    "campana": "",
+    "duracion_s": 12.0,
+    "historia": "",
+    "prueba": "corta-10-14:corta",
+    "prueba_nota": "",
+    "nota_edicion": "",
+    "creador": "twitch.tv/itsmidnaa",
+    "id_origen": "EsteemedEmpathicRhinocerosNotATK-_9UzvEtHoDTD_fLl",
+    "claves": [
+     "EsteemedEmpathicRhinocerosNotATK-_9UzvEtHoDTD_fLl"
+    ]
+   },
+   "textos": {
+    "texto": "Nunca arrojes dinero asi en un club nocturno\n\n🎥 twitch.tv/itsmidnaa\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "titulo": null,
+    "credito": "🎥 twitch.tv/itsmidnaa",
+    "etiquetas": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "descripcion": "Nunca arrojes dinero asi en un club nocturno\n\n🎥 twitch.tv/itsmidnaa\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "hashtags": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "largo": 102
+   },
+   "ficha_id": "t-itsmidnaa"
   }
  }
 ]
