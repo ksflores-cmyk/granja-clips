@@ -6287,7 +6287,8 @@
     "largo": 103
    },
    "ficha_id": "t-ikiimartin"
-  }
+  },
+  "ruta_borrada": true
  },
  {
   "id": "reels|47|2026-11-30T22:00:00.000Z",
@@ -6340,6 +6341,166 @@
     "largo": 106
    },
    "ficha_id": "t-ikiimartin"
+  },
+  "ruta_borrada": true
+ },
+ {
+  "id": "shorts|48|2026-12-01T01:00:00.000Z",
+  "plataforma": "shorts",
+  "toma": 48,
+  "dueAt": "2026-12-01T01:00:00.000Z",
+  "canal": "6afd248cece6dfde5f047187",
+  "ruta": "tomas/2026-11-30/toma-048-7284dca8.mp4",
+  "estado": "creado",
+  "post_id": "6b0e1005cc1c975dc36e62b3",
+  "intento": "0c78588135644af98af016415571df0f",
+  "registrado": true,
+  "texto": "Nunca pites mientras maniobras en la calle\n\n🎥 twitch.tv/miquelserrano\n#GTA6 #GTAVI #GrandTheftAutoVI",
+  "datos": {
+   "toma": {
+    "numero": 48,
+    "gancho": "Pitar mientras maniobras",
+    "pilar": "primeras_veces",
+    "fuente_id": "t-miquelserrano",
+    "caption": "Nunca pites mientras maniobras en la calle",
+    "frase": "No pitemos porque estoy maniobrando, ¿qué manía me dan?",
+    "hablante": "MIQUELSERRANO",
+    "campana": "",
+    "duracion_s": 12.0,
+    "historia": "",
+    "prueba": "corta-10-14:corta",
+    "prueba_nota": "",
+    "nota_edicion": "",
+    "creador": "twitch.tv/miquelserrano",
+    "id_origen": "TenderChillyOrangePupper-pgBIfMIvhr6QoqhO",
+    "claves": [
+     "TenderChillyOrangePupper-pgBIfMIvhr6QoqhO"
+    ]
+   },
+   "textos": {
+    "texto": "Nunca pites mientras maniobras en la calle\n\n🎥 twitch.tv/miquelserrano\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "titulo": "Nunca pites mientras maniobras en la calle",
+    "credito": "🎥 twitch.tv/miquelserrano",
+    "etiquetas": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "descripcion": "Nunca pites mientras maniobras en la calle\n\n🎥 twitch.tv/miquelserrano\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "hashtags": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "largo": 101
+   },
+   "ficha_id": "t-miquelserrano"
+  }
+ },
+ {
+  "id": "tiktok|48|2026-12-01T01:00:00.000Z",
+  "plataforma": "tiktok",
+  "toma": 48,
+  "dueAt": "2026-12-01T01:00:00.000Z",
+  "canal": "6afd2436ece6dfde5f046c7f",
+  "ruta": "tomas/2026-11-30/toma-048-7284dca8.mp4",
+  "estado": "creado",
+  "post_id": "6b0e1006d7825bcd3c6b3a85",
+  "intento": "1e0efcf670ed4d149d85912ad708d9e9",
+  "registrado": true,
+  "texto": "Nunca pites mientras maniobras en la calle\n\n🎥 twitch.tv/miquelserrano\n#GTA6 #GTAVI #GrandTheftAutoVI",
+  "datos": {
+   "toma": {
+    "numero": 48,
+    "gancho": "Pitar mientras maniobras",
+    "pilar": "primeras_veces",
+    "fuente_id": "t-miquelserrano",
+    "caption": "Nunca pites mientras maniobras en la calle",
+    "frase": "No pitemos porque estoy maniobrando, ¿qué manía me dan?",
+    "hablante": "MIQUELSERRANO",
+    "campana": "",
+    "duracion_s": 12.0,
+    "historia": "",
+    "prueba": "corta-10-14:corta",
+    "prueba_nota": "",
+    "nota_edicion": "",
+    "creador": "twitch.tv/miquelserrano",
+    "id_origen": "TenderChillyOrangePupper-pgBIfMIvhr6QoqhO",
+    "claves": [
+     "TenderChillyOrangePupper-pgBIfMIvhr6QoqhO"
+    ]
+   },
+   "textos": {
+    "texto": "Nunca pites mientras maniobras en la calle\n\n🎥 twitch.tv/miquelserrano\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "titulo": null,
+    "credito": "🎥 twitch.tv/miquelserrano",
+    "etiquetas": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "descripcion": "Nunca pites mientras maniobras en la calle\n\n🎥 twitch.tv/miquelserrano\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "hashtags": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "largo": 101
+   },
+   "ficha_id": "t-miquelserrano"
+  }
+ },
+ {
+  "id": "reels|48|2026-12-01T01:00:00.000Z",
+  "plataforma": "reels",
+  "toma": 48,
+  "dueAt": "2026-12-01T01:00:00.000Z",
+  "canal": "6afd2350ece6dfde5f045b08",
+  "ruta": "tomas/2026-11-30/toma-048-7284dca8.mp4",
+  "estado": "creado",
+  "post_id": "6b0e100672c127ea560211dd",
+  "intento": "ab54f04fcd1643a8a625f14cb554222c",
+  "registrado": true,
+  "texto": "Nunca pites mientras maniobras en la calle\n\n🎥 twitch.tv/miquelserrano\n#GTA6 #GTAVI #GrandTheftAutoVI",
+  "datos": {
+   "toma": {
+    "numero": 48,
+    "gancho": "Pitar mientras maniobras",
+    "pilar": "primeras_veces",
+    "fuente_id": "t-miquelserrano",
+    "caption": "Nunca pites mientras maniobras en la calle",
+    "frase": "No pitemos porque estoy maniobrando, ¿qué manía me dan?",
+    "hablante": "MIQUELSERRANO",
+    "campana": "",
+    "duracion_s": 12.0,
+    "historia": "",
+    "prueba": "corta-10-14:corta",
+    "prueba_nota": "",
+    "nota_edicion": "",
+    "creador": "twitch.tv/miquelserrano",
+    "id_origen": "TenderChillyOrangePupper-pgBIfMIvhr6QoqhO",
+    "claves": [
+     "TenderChillyOrangePupper-pgBIfMIvhr6QoqhO"
+    ]
+   },
+   "textos": {
+    "texto": "Nunca pites mientras maniobras en la calle\n\n🎥 twitch.tv/miquelserrano\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "titulo": null,
+    "credito": "🎥 twitch.tv/miquelserrano",
+    "etiquetas": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "descripcion": "Nunca pites mientras maniobras en la calle\n\n🎥 twitch.tv/miquelserrano\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "hashtags": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "largo": 104
+   },
+   "ficha_id": "t-miquelserrano"
   }
  }
 ]
