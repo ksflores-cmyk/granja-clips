@@ -903,8 +903,8 @@
   origen: twitch
   twitch_login: l0k0hgaming
   broadcaster_id: '52642922'
-  seguidores: 28462
-  seguidores_leidos: '2026-11-29'
+  seguidores: 28465
+  seguidores_leidos: '2026-12-01'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -930,7 +930,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-12-01'
+  vence: '2026-12-03'
   estado: vigente
   uso: produccion
   publicable: true
@@ -1148,7 +1148,7 @@
   origen: twitch
   twitch_login: ishika
   broadcaster_id: '157248383'
-  seguidores: 30307
+  seguidores: 30309
   seguidores_leidos: '2026-12-01'
   juego: GTA 6
   reglas:
@@ -1189,7 +1189,7 @@
   origen: twitch
   twitch_login: agustinitita
   broadcaster_id: '547214346'
-  seguidores: 35899
+  seguidores: 35900
   seguidores_leidos: '2026-12-01'
   juego: GTA 6
   reglas:
@@ -1271,7 +1271,7 @@
   origen: twitch
   twitch_login: vicesat
   broadcaster_id: '110387651'
-  seguidores: 18768
+  seguidores: 18798
   seguidores_leidos: '2026-12-01'
   juego: GTA 6
   reglas:
@@ -1474,8 +1474,8 @@
   origen: twitch
   twitch_login: victoriarodrgzz
   broadcaster_id: '73577459'
-  seguidores: 45765
-  seguidores_leidos: '2026-11-30'
+  seguidores: 45769
+  seguidores_leidos: '2026-12-01'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -1501,7 +1501,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-12-02'
+  vence: '2026-12-03'
   estado: vigente
   uso: produccion
   publicable: true
@@ -2249,8 +2249,8 @@
   origen: twitch
   twitch_login: ismanuplay
   broadcaster_id: '153417489'
-  seguidores: 288903
-  seguidores_leidos: '2026-11-22'
+  seguidores: 291903
+  seguidores_leidos: '2026-12-01'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -2276,12 +2276,13 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-11-24'
+  vence: '2026-12-03'
   estado: vigente
   uso: produccion
   publicable: true
   notas: 'Ficha T generada por el buscador: sin permiso, con crédito. Sólo el clip
     de Twitch.'
+  nombre_visible: IsManuPlay
 - id: t-mitroxfumandoporro
   tipo: T
   creador: twitch.tv/mitroxfumandoporro
@@ -2899,7 +2900,7 @@
   origen: twitch
   twitch_login: mastervland
   broadcaster_id: '120779507'
-  seguidores: 11501
+  seguidores: 11499
   seguidores_leidos: '2026-12-01'
   juego: GTA 6
   reglas:
@@ -3555,8 +3556,8 @@
   origen: twitch
   twitch_login: lechu
   broadcaster_id: '105216837'
-  seguidores: 122460
-  seguidores_leidos: '2026-11-30'
+  seguidores: 122478
+  seguidores_leidos: '2026-12-01'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -3582,7 +3583,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-12-02'
+  vence: '2026-12-03'
   estado: vigente
   uso: produccion
   publicable: true
@@ -3760,7 +3761,7 @@
   origen: twitch
   twitch_login: viperr97
   broadcaster_id: '106675547'
-  seguidores: 29314
+  seguidores: 29315
   seguidores_leidos: '2026-12-01'
   juego: GTA 6
   reglas:
@@ -4990,7 +4991,7 @@
   origen: twitch
   twitch_login: itsmidnaa
   broadcaster_id: '463362244'
-  seguidores: 135595
+  seguidores: 135594
   seguidores_leidos: '2026-12-01'
   juego: GTA 6
   reglas:
@@ -7163,8 +7164,8 @@
   origen: twitch
   twitch_login: densitta
   broadcaster_id: '727834726'
-  seguidores: 23241
-  seguidores_leidos: '2026-11-29'
+  seguidores: 23251
+  seguidores_leidos: '2026-12-01'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -7190,7 +7191,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-12-01'
+  vence: '2026-12-03'
   estado: vigente
   uso: produccion
   publicable: true
@@ -7901,7 +7902,7 @@
   origen: twitch
   twitch_login: r3tro_1
   broadcaster_id: '156884521'
-  seguidores: 18882
+  seguidores: 18883
   seguidores_leidos: '2026-12-01'
   juego: GTA 6
   reglas:
@@ -11222,7 +11223,7 @@
   origen: twitch
   twitch_login: byzapi
   broadcaster_id: '185655293'
-  seguidores: 109946
+  seguidores: 109945
   seguidores_leidos: '2026-12-01'
   juego: GTA 6
   reglas:

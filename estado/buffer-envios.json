@@ -6719,7 +6719,8 @@
     "largo": 103
    },
    "ficha_id": "t-mirreytv"
-  }
+  },
+  "ruta_borrada": true
  },
  {
   "id": "reels|50|2026-12-01T17:00:00.000Z",
@@ -6772,6 +6773,113 @@
     "largo": 106
    },
    "ficha_id": "t-mirreytv"
+  },
+  "ruta_borrada": true
+ },
+ {
+  "id": "tiktok|51|2026-12-01T19:30:00.000Z",
+  "plataforma": "tiktok",
+  "toma": 51,
+  "dueAt": "2026-12-01T19:30:00.000Z",
+  "canal": "6afd2436ece6dfde5f046c7f",
+  "ruta": "tomas/2026-12-01/toma-051-b845996b.mp4",
+  "estado": "creado",
+  "post_id": "6b0f1bc57b49d47061887300",
+  "intento": "8478496d24b342af9d061780d5061c30",
+  "registrado": true,
+  "texto": "VICESAT descubre por qué el buggy aguanta\n\n🎥 twitch.tv/vicesat\n#GTA6 #GTAVI #GrandTheftAutoVI",
+  "datos": {
+   "toma": {
+    "numero": 51,
+    "gancho": "Salto mortal con el buggy",
+    "pilar": "primeras_veces",
+    "fuente_id": "t-vicesat",
+    "caption": "VICESAT descubre por qué el buggy aguanta",
+    "frase": "Vale.",
+    "hablante": "VICESAT",
+    "campana": "",
+    "duracion_s": 14.0,
+    "historia": "",
+    "prueba": "corta-10-14:control",
+    "prueba_nota": "",
+    "nota_edicion": "",
+    "creador": "twitch.tv/vicesat",
+    "id_origen": "ProductiveGenerousFalconM4xHeh-QgHQo6ZsJmtBBfuX",
+    "claves": [
+     "ProductiveGenerousFalconM4xHeh-QgHQo6ZsJmtBBfuX"
+    ]
+   },
+   "textos": {
+    "texto": "VICESAT descubre por qué el buggy aguanta\n\n🎥 twitch.tv/vicesat\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "titulo": null,
+    "credito": "🎥 twitch.tv/vicesat",
+    "etiquetas": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "descripcion": "VICESAT descubre por qué el buggy aguanta\n\n🎥 twitch.tv/vicesat\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "hashtags": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "largo": 94
+   },
+   "ficha_id": "t-vicesat"
+  }
+ },
+ {
+  "id": "reels|51|2026-12-01T19:30:00.000Z",
+  "plataforma": "reels",
+  "toma": 51,
+  "dueAt": "2026-12-01T19:30:00.000Z",
+  "canal": "6afd2350ece6dfde5f045b08",
+  "ruta": "tomas/2026-12-01/toma-051-b845996b.mp4",
+  "estado": "creado",
+  "post_id": "6b0f1bc59167db00b239c449",
+  "intento": "f1dc93c5737e452288e4303542dd7443",
+  "registrado": true,
+  "texto": "VICESAT descubre por qué el buggy aguanta\n\n🎥 twitch.tv/vicesat\n#GTA6 #GTAVI #GrandTheftAutoVI",
+  "datos": {
+   "toma": {
+    "numero": 51,
+    "gancho": "Salto mortal con el buggy",
+    "pilar": "primeras_veces",
+    "fuente_id": "t-vicesat",
+    "caption": "VICESAT descubre por qué el buggy aguanta",
+    "frase": "Vale.",
+    "hablante": "VICESAT",
+    "campana": "",
+    "duracion_s": 14.0,
+    "historia": "",
+    "prueba": "corta-10-14:control",
+    "prueba_nota": "",
+    "nota_edicion": "",
+    "creador": "twitch.tv/vicesat",
+    "id_origen": "ProductiveGenerousFalconM4xHeh-QgHQo6ZsJmtBBfuX",
+    "claves": [
+     "ProductiveGenerousFalconM4xHeh-QgHQo6ZsJmtBBfuX"
+    ]
+   },
+   "textos": {
+    "texto": "VICESAT descubre por qué el buggy aguanta\n\n🎥 twitch.tv/vicesat\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "titulo": null,
+    "credito": "🎥 twitch.tv/vicesat",
+    "etiquetas": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "descripcion": "VICESAT descubre por qué el buggy aguanta\n\n🎥 twitch.tv/vicesat\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "hashtags": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "largo": 97
+   },
+   "ficha_id": "t-vicesat"
   }
  }
 ]
