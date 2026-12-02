@@ -6935,7 +6935,8 @@
     "largo": 99
    },
    "ficha_id": "t-itsmidnaa"
-  }
+  },
+  "ruta_borrada": true
  },
  {
   "id": "reels|52|2026-12-01T22:00:00.000Z",
@@ -6988,6 +6989,166 @@
     "largo": 102
    },
    "ficha_id": "t-itsmidnaa"
+  },
+  "ruta_borrada": true
+ },
+ {
+  "id": "shorts|53|2026-12-02T01:30:00.000Z",
+  "plataforma": "shorts",
+  "toma": 53,
+  "dueAt": "2026-12-02T01:30:00.000Z",
+  "canal": "6afd248cece6dfde5f047187",
+  "ruta": "tomas/2026-12-01/toma-053-fa2410b2.mp4",
+  "estado": "creado",
+  "post_id": "6b0f6f9a5cc14d2c86b227d1",
+  "intento": "a35ac359e7524716b413bf65c6726dca",
+  "registrado": true,
+  "texto": "Qué pasa cuando disparas al espejo\n\n🎥 twitch.tv/cursedfiber78\n#GTA6 #GTAVI #GrandTheftAutoVI",
+  "datos": {
+   "toma": {
+    "numero": 53,
+    "gancho": "Disparar al espejo del pasillo",
+    "pilar": "primeras_veces",
+    "fuente_id": "t-cursedfiber78",
+    "caption": "Qué pasa cuando disparas al espejo",
+    "frase": "Mira, por favor.",
+    "hablante": "CURSEDFIBER78",
+    "campana": "",
+    "duracion_s": 30.0,
+    "historia": "",
+    "prueba": "corta-10-14:control",
+    "prueba_nota": "",
+    "nota_edicion": "",
+    "creador": "twitch.tv/cursedfiber78",
+    "id_origen": "TolerantWonderfulPlumberPraiseIt-6yrtvynKK8p-3CwF",
+    "claves": [
+     "TolerantWonderfulPlumberPraiseIt-6yrtvynKK8p-3CwF"
+    ]
+   },
+   "textos": {
+    "texto": "Qué pasa cuando disparas al espejo\n\n🎥 twitch.tv/cursedfiber78\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "titulo": "Qué pasa cuando disparas al espejo",
+    "credito": "🎥 twitch.tv/cursedfiber78",
+    "etiquetas": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "descripcion": "Qué pasa cuando disparas al espejo\n\n🎥 twitch.tv/cursedfiber78\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "hashtags": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "largo": 93
+   },
+   "ficha_id": "t-cursedfiber78"
+  }
+ },
+ {
+  "id": "tiktok|53|2026-12-02T01:30:00.000Z",
+  "plataforma": "tiktok",
+  "toma": 53,
+  "dueAt": "2026-12-02T01:30:00.000Z",
+  "canal": "6afd2436ece6dfde5f046c7f",
+  "ruta": "tomas/2026-12-01/toma-053-fa2410b2.mp4",
+  "estado": "creado",
+  "post_id": "6b0f6f9b667b9591ecfa5331",
+  "intento": "0b01c42a60074cd4971108b6f7e81fd4",
+  "registrado": true,
+  "texto": "Qué pasa cuando disparas al espejo\n\n🎥 twitch.tv/cursedfiber78\n#GTA6 #GTAVI #GrandTheftAutoVI",
+  "datos": {
+   "toma": {
+    "numero": 53,
+    "gancho": "Disparar al espejo del pasillo",
+    "pilar": "primeras_veces",
+    "fuente_id": "t-cursedfiber78",
+    "caption": "Qué pasa cuando disparas al espejo",
+    "frase": "Mira, por favor.",
+    "hablante": "CURSEDFIBER78",
+    "campana": "",
+    "duracion_s": 30.0,
+    "historia": "",
+    "prueba": "corta-10-14:control",
+    "prueba_nota": "",
+    "nota_edicion": "",
+    "creador": "twitch.tv/cursedfiber78",
+    "id_origen": "TolerantWonderfulPlumberPraiseIt-6yrtvynKK8p-3CwF",
+    "claves": [
+     "TolerantWonderfulPlumberPraiseIt-6yrtvynKK8p-3CwF"
+    ]
+   },
+   "textos": {
+    "texto": "Qué pasa cuando disparas al espejo\n\n🎥 twitch.tv/cursedfiber78\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "titulo": null,
+    "credito": "🎥 twitch.tv/cursedfiber78",
+    "etiquetas": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "descripcion": "Qué pasa cuando disparas al espejo\n\n🎥 twitch.tv/cursedfiber78\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "hashtags": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "largo": 93
+   },
+   "ficha_id": "t-cursedfiber78"
+  }
+ },
+ {
+  "id": "reels|53|2026-12-02T01:30:00.000Z",
+  "plataforma": "reels",
+  "toma": 53,
+  "dueAt": "2026-12-02T01:30:00.000Z",
+  "canal": "6afd2350ece6dfde5f045b08",
+  "ruta": "tomas/2026-12-01/toma-053-fa2410b2.mp4",
+  "estado": "creado",
+  "post_id": "6b0f6f9ba547c92df82c0c78",
+  "intento": "7f57c4e10efa4c42bd57fd1809457450",
+  "registrado": true,
+  "texto": "Qué pasa cuando disparas al espejo\n\n🎥 twitch.tv/cursedfiber78\n#GTA6 #GTAVI #GrandTheftAutoVI",
+  "datos": {
+   "toma": {
+    "numero": 53,
+    "gancho": "Disparar al espejo del pasillo",
+    "pilar": "primeras_veces",
+    "fuente_id": "t-cursedfiber78",
+    "caption": "Qué pasa cuando disparas al espejo",
+    "frase": "Mira, por favor.",
+    "hablante": "CURSEDFIBER78",
+    "campana": "",
+    "duracion_s": 30.0,
+    "historia": "",
+    "prueba": "corta-10-14:control",
+    "prueba_nota": "",
+    "nota_edicion": "",
+    "creador": "twitch.tv/cursedfiber78",
+    "id_origen": "TolerantWonderfulPlumberPraiseIt-6yrtvynKK8p-3CwF",
+    "claves": [
+     "TolerantWonderfulPlumberPraiseIt-6yrtvynKK8p-3CwF"
+    ]
+   },
+   "textos": {
+    "texto": "Qué pasa cuando disparas al espejo\n\n🎥 twitch.tv/cursedfiber78\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "titulo": null,
+    "credito": "🎥 twitch.tv/cursedfiber78",
+    "etiquetas": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "descripcion": "Qué pasa cuando disparas al espejo\n\n🎥 twitch.tv/cursedfiber78\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "hashtags": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "largo": 96
+   },
+   "ficha_id": "t-cursedfiber78"
   }
  }
 ]
