@@ -7261,5 +7261,111 @@
    "ficha_id": "t-manulanda"
   },
   "ruta_borrada": true
+ },
+ {
+  "id": "tiktok|55|2026-12-02T17:00:00.000Z",
+  "plataforma": "tiktok",
+  "toma": 55,
+  "dueAt": "2026-12-02T17:00:00.000Z",
+  "canal": "6afd2436ece6dfde5f046c7f",
+  "ruta": "tomas/2026-12-02/toma-055-83f8d2ee.mp4",
+  "estado": "creado",
+  "post_id": "6b1042505b9407ddf0952181",
+  "intento": "833d0e6d012f466b8678064a15f55d9e",
+  "registrado": true,
+  "texto": "Nunca robes un coche patrulla en Vice City\n\n🎥 twitch.tv/capitanmander\n#GTA6 #GTAVI #GrandTheftAutoVI",
+  "datos": {
+   "toma": {
+    "numero": 55,
+    "gancho": "Choque contra el cajero automático",
+    "pilar": "primeras_veces",
+    "fuente_id": "t-capitanmander",
+    "caption": "Nunca robes un coche patrulla en Vice City",
+    "frase": "A punto de sacar dinero del cajero.",
+    "hablante": "CAPITANMANDER",
+    "campana": "",
+    "duracion_s": 17.0,
+    "historia": "",
+    "prueba": "corta-10-14:control",
+    "prueba_nota": "",
+    "nota_edicion": "",
+    "creador": "twitch.tv/capitanmander",
+    "id_origen": "HeartlessFitPenguinMingLee-qe9aKb3a_rlE_-dl",
+    "claves": [
+     "HeartlessFitPenguinMingLee-qe9aKb3a_rlE_-dl"
+    ]
+   },
+   "textos": {
+    "texto": "Nunca robes un coche patrulla en Vice City\n\n🎥 twitch.tv/capitanmander\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "titulo": null,
+    "credito": "🎥 twitch.tv/capitanmander",
+    "etiquetas": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "descripcion": "Nunca robes un coche patrulla en Vice City\n\n🎥 twitch.tv/capitanmander\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "hashtags": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "largo": 101
+   },
+   "ficha_id": "t-capitanmander"
+  }
+ },
+ {
+  "id": "reels|55|2026-12-02T17:00:00.000Z",
+  "plataforma": "reels",
+  "toma": 55,
+  "dueAt": "2026-12-02T17:00:00.000Z",
+  "canal": "6afd2350ece6dfde5f045b08",
+  "ruta": "tomas/2026-12-02/toma-055-83f8d2ee.mp4",
+  "estado": "creado",
+  "post_id": "6b1042513b4016e2f380d794",
+  "intento": "a54eb99367274b9baeca812cff9af819",
+  "registrado": true,
+  "texto": "Nunca robes un coche patrulla en Vice City\n\n🎥 twitch.tv/capitanmander\n#GTA6 #GTAVI #GrandTheftAutoVI",
+  "datos": {
+   "toma": {
+    "numero": 55,
+    "gancho": "Choque contra el cajero automático",
+    "pilar": "primeras_veces",
+    "fuente_id": "t-capitanmander",
+    "caption": "Nunca robes un coche patrulla en Vice City",
+    "frase": "A punto de sacar dinero del cajero.",
+    "hablante": "CAPITANMANDER",
+    "campana": "",
+    "duracion_s": 17.0,
+    "historia": "",
+    "prueba": "corta-10-14:control",
+    "prueba_nota": "",
+    "nota_edicion": "",
+    "creador": "twitch.tv/capitanmander",
+    "id_origen": "HeartlessFitPenguinMingLee-qe9aKb3a_rlE_-dl",
+    "claves": [
+     "HeartlessFitPenguinMingLee-qe9aKb3a_rlE_-dl"
+    ]
+   },
+   "textos": {
+    "texto": "Nunca robes un coche patrulla en Vice City\n\n🎥 twitch.tv/capitanmander\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "titulo": null,
+    "credito": "🎥 twitch.tv/capitanmander",
+    "etiquetas": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "descripcion": "Nunca robes un coche patrulla en Vice City\n\n🎥 twitch.tv/capitanmander\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "hashtags": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "largo": 104
+   },
+   "ficha_id": "t-capitanmander"
+  }
  }
 ]
