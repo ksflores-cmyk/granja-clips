@@ -7313,7 +7313,8 @@
     "largo": 101
    },
    "ficha_id": "t-capitanmander"
-  }
+  },
+  "ruta_borrada": true
  },
  {
   "id": "reels|55|2026-12-02T17:00:00.000Z",
@@ -7366,6 +7367,166 @@
     "largo": 104
    },
    "ficha_id": "t-capitanmander"
+  },
+  "ruta_borrada": true
+ },
+ {
+  "id": "shorts|56|2026-12-02T19:30:00.000Z",
+  "plataforma": "shorts",
+  "toma": 56,
+  "dueAt": "2026-12-02T19:30:00.000Z",
+  "canal": "6afd248cece6dfde5f047187",
+  "ruta": "tomas/2026-12-02/toma-056-e22c688b.mp4",
+  "estado": "creado",
+  "post_id": "6b106bf17a7414e68f00e87f",
+  "intento": "543d1017cd1a4daa84b7eecf145e2d69",
+  "registrado": true,
+  "texto": "Qué pasa si abres esta puerta con una escopeta\n\n🎥 twitch.tv/morrito_senpai\n#GTA6 #GTAVI #GrandTheftAutoVI",
+  "datos": {
+   "toma": {
+    "numero": 56,
+    "gancho": "Ataque con escopeta y fuego",
+    "pilar": "primeras_veces",
+    "fuente_id": "t-morrito-senpai",
+    "caption": "Qué pasa si abres esta puerta con una escopeta",
+    "frase": "",
+    "hablante": "MORRITO SENPAI",
+    "campana": "",
+    "duracion_s": 11.0,
+    "historia": "",
+    "prueba": "corta-10-14:corta",
+    "prueba_nota": "",
+    "nota_edicion": "",
+    "creador": "twitch.tv/morrito_senpai",
+    "id_origen": "ObeseAbnegateBillLitty-WUnUDCkpiMSuoYrC",
+    "claves": [
+     "ObeseAbnegateBillLitty-WUnUDCkpiMSuoYrC"
+    ]
+   },
+   "textos": {
+    "texto": "Qué pasa si abres esta puerta con una escopeta\n\n🎥 twitch.tv/morrito_senpai\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "titulo": "Qué pasa si abres esta puerta con una escopeta",
+    "credito": "🎥 twitch.tv/morrito_senpai",
+    "etiquetas": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "descripcion": "Qué pasa si abres esta puerta con una escopeta\n\n🎥 twitch.tv/morrito_senpai\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "hashtags": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "largo": 106
+   },
+   "ficha_id": "t-morrito-senpai"
+  }
+ },
+ {
+  "id": "tiktok|56|2026-12-02T19:30:00.000Z",
+  "plataforma": "tiktok",
+  "toma": 56,
+  "dueAt": "2026-12-02T19:30:00.000Z",
+  "canal": "6afd2436ece6dfde5f046c7f",
+  "ruta": "tomas/2026-12-02/toma-056-e22c688b.mp4",
+  "estado": "creado",
+  "post_id": "6b106bf26848f3010c7b7a3b",
+  "intento": "70ae0c2acab44b0597e4f25676c6ecf3",
+  "registrado": true,
+  "texto": "Qué pasa si abres esta puerta con una escopeta\n\n🎥 twitch.tv/morrito_senpai\n#GTA6 #GTAVI #GrandTheftAutoVI",
+  "datos": {
+   "toma": {
+    "numero": 56,
+    "gancho": "Ataque con escopeta y fuego",
+    "pilar": "primeras_veces",
+    "fuente_id": "t-morrito-senpai",
+    "caption": "Qué pasa si abres esta puerta con una escopeta",
+    "frase": "",
+    "hablante": "MORRITO SENPAI",
+    "campana": "",
+    "duracion_s": 11.0,
+    "historia": "",
+    "prueba": "corta-10-14:corta",
+    "prueba_nota": "",
+    "nota_edicion": "",
+    "creador": "twitch.tv/morrito_senpai",
+    "id_origen": "ObeseAbnegateBillLitty-WUnUDCkpiMSuoYrC",
+    "claves": [
+     "ObeseAbnegateBillLitty-WUnUDCkpiMSuoYrC"
+    ]
+   },
+   "textos": {
+    "texto": "Qué pasa si abres esta puerta con una escopeta\n\n🎥 twitch.tv/morrito_senpai\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "titulo": null,
+    "credito": "🎥 twitch.tv/morrito_senpai",
+    "etiquetas": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "descripcion": "Qué pasa si abres esta puerta con una escopeta\n\n🎥 twitch.tv/morrito_senpai\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "hashtags": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "largo": 106
+   },
+   "ficha_id": "t-morrito-senpai"
+  }
+ },
+ {
+  "id": "reels|56|2026-12-02T19:30:00.000Z",
+  "plataforma": "reels",
+  "toma": 56,
+  "dueAt": "2026-12-02T19:30:00.000Z",
+  "canal": "6afd2350ece6dfde5f045b08",
+  "ruta": "tomas/2026-12-02/toma-056-e22c688b.mp4",
+  "estado": "creado",
+  "post_id": "6b106bf209c74135c0546ebb",
+  "intento": "72394543912f4e45baffaa03b83c6226",
+  "registrado": true,
+  "texto": "Qué pasa si abres esta puerta con una escopeta\n\n🎥 twitch.tv/morrito_senpai\n#GTA6 #GTAVI #GrandTheftAutoVI",
+  "datos": {
+   "toma": {
+    "numero": 56,
+    "gancho": "Ataque con escopeta y fuego",
+    "pilar": "primeras_veces",
+    "fuente_id": "t-morrito-senpai",
+    "caption": "Qué pasa si abres esta puerta con una escopeta",
+    "frase": "",
+    "hablante": "MORRITO SENPAI",
+    "campana": "",
+    "duracion_s": 11.0,
+    "historia": "",
+    "prueba": "corta-10-14:corta",
+    "prueba_nota": "",
+    "nota_edicion": "",
+    "creador": "twitch.tv/morrito_senpai",
+    "id_origen": "ObeseAbnegateBillLitty-WUnUDCkpiMSuoYrC",
+    "claves": [
+     "ObeseAbnegateBillLitty-WUnUDCkpiMSuoYrC"
+    ]
+   },
+   "textos": {
+    "texto": "Qué pasa si abres esta puerta con una escopeta\n\n🎥 twitch.tv/morrito_senpai\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "titulo": null,
+    "credito": "🎥 twitch.tv/morrito_senpai",
+    "etiquetas": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "descripcion": "Qué pasa si abres esta puerta con una escopeta\n\n🎥 twitch.tv/morrito_senpai\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "hashtags": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "largo": 109
+   },
+   "ficha_id": "t-morrito-senpai"
   }
  }
 ]
