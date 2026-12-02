@@ -7421,7 +7421,8 @@
     "largo": 106
    },
    "ficha_id": "t-morrito-senpai"
-  }
+  },
+  "ruta_borrada": true
  },
  {
   "id": "tiktok|56|2026-12-02T19:30:00.000Z",
@@ -7474,7 +7475,8 @@
     "largo": 106
    },
    "ficha_id": "t-morrito-senpai"
-  }
+  },
+  "ruta_borrada": true
  },
  {
   "id": "reels|56|2026-12-02T19:30:00.000Z",
@@ -7527,6 +7529,113 @@
     "largo": 109
    },
    "ficha_id": "t-morrito-senpai"
+  },
+  "ruta_borrada": true
+ },
+ {
+  "id": "tiktok|57|2026-12-02T22:00:00.000Z",
+  "plataforma": "tiktok",
+  "toma": 57,
+  "dueAt": "2026-12-02T22:00:00.000Z",
+  "canal": "6afd2436ece6dfde5f046c7f",
+  "ruta": "tomas/2026-12-02/toma-057-d6045da8.mp4",
+  "estado": "creado",
+  "post_id": "6b108957625246225f2fe2b2",
+  "intento": "c10d71ffebae4dad9c96402a608394b5",
+  "registrado": true,
+  "texto": "Qué pasa si fallas la entrega en el avion de GTA 6\n\n🎥 twitch.tv/el_mata69\n#GTA6 #GTAVI #GrandTheftAutoVI",
+  "datos": {
+   "toma": {
+    "numero": 57,
+    "gancho": "Avión en llamas en el mar",
+    "pilar": "primeras_veces",
+    "fuente_id": "t-el-mata69",
+    "caption": "Qué pasa si fallas la entrega en el avion de GTA 6",
+    "frase": "¡Eh, Daniel! Esto...",
+    "hablante": "EL MATA69",
+    "campana": "",
+    "duracion_s": 11.0,
+    "historia": "",
+    "prueba": "corta-10-14:control",
+    "prueba_nota": "",
+    "nota_edicion": "",
+    "creador": "twitch.tv/el_mata69",
+    "id_origen": "PowerfulKawaiiWebRitzMitz-0x22pUPkwMHRtMR5",
+    "claves": [
+     "PowerfulKawaiiWebRitzMitz-0x22pUPkwMHRtMR5"
+    ]
+   },
+   "textos": {
+    "texto": "Qué pasa si fallas la entrega en el avion de GTA 6\n\n🎥 twitch.tv/el_mata69\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "titulo": null,
+    "credito": "🎥 twitch.tv/el_mata69",
+    "etiquetas": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "descripcion": "Qué pasa si fallas la entrega en el avion de GTA 6\n\n🎥 twitch.tv/el_mata69\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "hashtags": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "largo": 105
+   },
+   "ficha_id": "t-el-mata69"
+  }
+ },
+ {
+  "id": "reels|57|2026-12-02T22:00:00.000Z",
+  "plataforma": "reels",
+  "toma": 57,
+  "dueAt": "2026-12-02T22:00:00.000Z",
+  "canal": "6afd2350ece6dfde5f045b08",
+  "ruta": "tomas/2026-12-02/toma-057-d6045da8.mp4",
+  "estado": "creado",
+  "post_id": "6b108958625246225f2fe2eb",
+  "intento": "63656197c08e4d729fa850bdfdb2ab40",
+  "registrado": true,
+  "texto": "Qué pasa si fallas la entrega en el avion de GTA 6\n\n🎥 twitch.tv/el_mata69\n#GTA6 #GTAVI #GrandTheftAutoVI",
+  "datos": {
+   "toma": {
+    "numero": 57,
+    "gancho": "Avión en llamas en el mar",
+    "pilar": "primeras_veces",
+    "fuente_id": "t-el-mata69",
+    "caption": "Qué pasa si fallas la entrega en el avion de GTA 6",
+    "frase": "¡Eh, Daniel! Esto...",
+    "hablante": "EL MATA69",
+    "campana": "",
+    "duracion_s": 11.0,
+    "historia": "",
+    "prueba": "corta-10-14:control",
+    "prueba_nota": "",
+    "nota_edicion": "",
+    "creador": "twitch.tv/el_mata69",
+    "id_origen": "PowerfulKawaiiWebRitzMitz-0x22pUPkwMHRtMR5",
+    "claves": [
+     "PowerfulKawaiiWebRitzMitz-0x22pUPkwMHRtMR5"
+    ]
+   },
+   "textos": {
+    "texto": "Qué pasa si fallas la entrega en el avion de GTA 6\n\n🎥 twitch.tv/el_mata69\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "titulo": null,
+    "credito": "🎥 twitch.tv/el_mata69",
+    "etiquetas": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "descripcion": "Qué pasa si fallas la entrega en el avion de GTA 6\n\n🎥 twitch.tv/el_mata69\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "hashtags": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "largo": 108
+   },
+   "ficha_id": "t-el-mata69"
   }
  }
 ]
