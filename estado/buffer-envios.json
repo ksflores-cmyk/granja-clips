@@ -7043,7 +7043,8 @@
     "largo": 93
    },
    "ficha_id": "t-cursedfiber78"
-  }
+  },
+  "ruta_borrada": true
  },
  {
   "id": "tiktok|53|2026-12-02T01:30:00.000Z",
@@ -7096,7 +7097,8 @@
     "largo": 93
    },
    "ficha_id": "t-cursedfiber78"
-  }
+  },
+  "ruta_borrada": true
  },
  {
   "id": "reels|53|2026-12-02T01:30:00.000Z",
@@ -7149,6 +7151,113 @@
     "largo": 96
    },
    "ficha_id": "t-cursedfiber78"
+  },
+  "ruta_borrada": true
+ },
+ {
+  "id": "tiktok|54|2026-12-02T04:00:00.000Z",
+  "plataforma": "tiktok",
+  "toma": 54,
+  "dueAt": "2026-12-02T04:00:00.000Z",
+  "canal": "6afd2436ece6dfde5f046c7f",
+  "ruta": "tomas/2026-12-01/toma-054-cd572ee2.mp4",
+  "estado": "creado",
+  "post_id": "6b0f8bc8c64318af5261d91a",
+  "intento": "646b43a3930b4fb0974ae79a20052384",
+  "registrado": true,
+  "texto": "Nunca conduzcas asi en la carretera\n\n🎥 twitch.tv/manulanda\n#GTA6 #GTAVI #GrandTheftAutoVI",
+  "datos": {
+   "toma": {
+    "numero": 54,
+    "gancho": "vuelco de coche en carretera",
+    "pilar": "primeras_veces",
+    "fuente_id": "t-manulanda",
+    "caption": "Nunca conduzcas asi en la carretera",
+    "frase": "¡Dios mío! ¡Hermano, no, no!",
+    "hablante": "MANULANDA",
+    "campana": "",
+    "duracion_s": 10.0,
+    "historia": "",
+    "prueba": "corta-10-14:corta",
+    "prueba_nota": "",
+    "nota_edicion": "",
+    "creador": "twitch.tv/manulanda",
+    "id_origen": "MoistBlueLarkPhilosoraptor-5UNy-RtOSIvx-z-y",
+    "claves": [
+     "MoistBlueLarkPhilosoraptor-5UNy-RtOSIvx-z-y"
+    ]
+   },
+   "textos": {
+    "texto": "Nunca conduzcas asi en la carretera\n\n🎥 twitch.tv/manulanda\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "titulo": null,
+    "credito": "🎥 twitch.tv/manulanda",
+    "etiquetas": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "descripcion": "Nunca conduzcas asi en la carretera\n\n🎥 twitch.tv/manulanda\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "hashtags": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "largo": 90
+   },
+   "ficha_id": "t-manulanda"
+  }
+ },
+ {
+  "id": "reels|54|2026-12-02T04:00:00.000Z",
+  "plataforma": "reels",
+  "toma": 54,
+  "dueAt": "2026-12-02T04:00:00.000Z",
+  "canal": "6afd2350ece6dfde5f045b08",
+  "ruta": "tomas/2026-12-01/toma-054-cd572ee2.mp4",
+  "estado": "creado",
+  "post_id": "6b0f8bc9a547c92df8379762",
+  "intento": "4c6d7f5b79fd466e8a28fddaa621f3e1",
+  "registrado": true,
+  "texto": "Nunca conduzcas asi en la carretera\n\n🎥 twitch.tv/manulanda\n#GTA6 #GTAVI #GrandTheftAutoVI",
+  "datos": {
+   "toma": {
+    "numero": 54,
+    "gancho": "vuelco de coche en carretera",
+    "pilar": "primeras_veces",
+    "fuente_id": "t-manulanda",
+    "caption": "Nunca conduzcas asi en la carretera",
+    "frase": "¡Dios mío! ¡Hermano, no, no!",
+    "hablante": "MANULANDA",
+    "campana": "",
+    "duracion_s": 10.0,
+    "historia": "",
+    "prueba": "corta-10-14:corta",
+    "prueba_nota": "",
+    "nota_edicion": "",
+    "creador": "twitch.tv/manulanda",
+    "id_origen": "MoistBlueLarkPhilosoraptor-5UNy-RtOSIvx-z-y",
+    "claves": [
+     "MoistBlueLarkPhilosoraptor-5UNy-RtOSIvx-z-y"
+    ]
+   },
+   "textos": {
+    "texto": "Nunca conduzcas asi en la carretera\n\n🎥 twitch.tv/manulanda\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "titulo": null,
+    "credito": "🎥 twitch.tv/manulanda",
+    "etiquetas": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "descripcion": "Nunca conduzcas asi en la carretera\n\n🎥 twitch.tv/manulanda\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "hashtags": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "largo": 93
+   },
+   "ficha_id": "t-manulanda"
   }
  }
 ]
