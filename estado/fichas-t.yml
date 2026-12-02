@@ -294,7 +294,7 @@
   origen: twitch
   twitch_login: mada
   broadcaster_id: '59667627'
-  seguidores: 72204
+  seguidores: 72206
   seguidores_leidos: '2026-12-02'
   juego: GTA 6
   reglas:
@@ -1189,8 +1189,8 @@
   origen: twitch
   twitch_login: agustinitita
   broadcaster_id: '547214346'
-  seguidores: 35900
-  seguidores_leidos: '2026-12-01'
+  seguidores: 35901
+  seguidores_leidos: '2026-12-02'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -1216,7 +1216,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-12-03'
+  vence: '2026-12-04'
   estado: vigente
   uso: produccion
   publicable: true
@@ -1557,7 +1557,7 @@
   origen: twitch
   twitch_login: tibsonm
   broadcaster_id: '513203568'
-  seguidores: 36908
+  seguidores: 36910
   seguidores_leidos: '2026-12-02'
   juego: GTA 6
   reglas:
@@ -3106,7 +3106,7 @@
   origen: twitch
   twitch_login: sadlyy_
   broadcaster_id: '557928140'
-  seguidores: 9130
+  seguidores: 9135
   seguidores_leidos: '2026-12-02'
   juego: GTA 6
   reglas:
@@ -3188,7 +3188,7 @@
   origen: twitch
   twitch_login: escocessl
   broadcaster_id: '132523000'
-  seguidores: 73515
+  seguidores: 73517
   seguidores_leidos: '2026-12-02'
   juego: GTA 6
   reglas:
@@ -4254,7 +4254,7 @@
   origen: twitch
   twitch_login: sharkborjaesp
   broadcaster_id: '432380296'
-  seguidores: 7572
+  seguidores: 7575
   seguidores_leidos: '2026-12-02'
   juego: GTA 6
   reglas:
@@ -4295,7 +4295,7 @@
   origen: twitch
   twitch_login: missiefu
   broadcaster_id: '534183306'
-  seguidores: 1956
+  seguidores: 1960
   seguidores_leidos: '2026-12-02'
   juego: GTA 6
   reglas:
@@ -7780,8 +7780,8 @@
   origen: twitch
   twitch_login: danieliiiin
   broadcaster_id: '139344482'
-  seguidores: 1215
-  seguidores_leidos: '2026-12-01'
+  seguidores: 1216
+  seguidores_leidos: '2026-12-02'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -7807,7 +7807,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-12-03'
+  vence: '2026-12-04'
   estado: vigente
   uso: produccion
   publicable: true
@@ -7862,8 +7862,8 @@
   origen: twitch
   twitch_login: elpiroboot
   broadcaster_id: '604374224'
-  seguidores: 2561
-  seguidores_leidos: '2026-12-01'
+  seguidores: 2564
+  seguidores_leidos: '2026-12-02'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -7889,7 +7889,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-12-03'
+  vence: '2026-12-04'
   estado: vigente
   uso: produccion
   publicable: true
@@ -11142,8 +11142,8 @@
   origen: twitch
   twitch_login: minimuhyt
   broadcaster_id: '114555326'
-  seguidores: 37182
-  seguidores_leidos: '2026-12-01'
+  seguidores: 37181
+  seguidores_leidos: '2026-12-02'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -11169,7 +11169,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-12-03'
+  vence: '2026-12-04'
   estado: vigente
   uso: produccion
   publicable: true
@@ -11224,8 +11224,8 @@
   origen: twitch
   twitch_login: byzapi
   broadcaster_id: '185655293'
-  seguidores: 109945
-  seguidores_leidos: '2026-12-01'
+  seguidores: 109947
+  seguidores_leidos: '2026-12-02'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -11251,7 +11251,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-12-03'
+  vence: '2026-12-04'
   estado: vigente
   uso: produccion
   publicable: true
@@ -12167,7 +12167,7 @@
   origen: twitch
   twitch_login: misspolaroid
   broadcaster_id: '113058762'
-  seguidores: 100385
+  seguidores: 100386
   seguidores_leidos: '2026-12-02'
   juego: GTA 6
   reglas:
@@ -12242,3 +12242,126 @@
   notas: 'Ficha T generada por el buscador: sin permiso, con crédito. Sólo el clip
     de Twitch.'
   nombre_visible: Orthanroa
+- id: t-salvamdz
+  tipo: T
+  creador: twitch.tv/salvamdz
+  credito: twitch.tv/salvamdz
+  origen: twitch
+  twitch_login: salvamdz
+  broadcaster_id: '100365200'
+  seguidores: 61532
+  seguidores_leidos: '2026-12-02'
+  juego: GTA 6
+  reglas:
+    duracion_s:
+    - 10
+    - 45
+    plataformas:
+    - shorts
+    - tiktok
+    - reels
+    permite_descarga: true
+    solo_clip: true
+    etiquetas_obligatorias:
+    - '#GTA6'
+    - '#GTAVI'
+    - '#GrandTheftAutoVI'
+    divulgacion: ninguna
+    audiencia: sin restricción
+  pilares:
+  - primeras_veces
+  - momentos
+  campana: null
+  tarifa_usd_por_mil: null
+  minimo_por_clip_usd: null
+  tope_por_clip_usd: null
+  presupuesto_restante: null
+  vence: '2026-12-04'
+  estado: vigente
+  uso: produccion
+  publicable: true
+  notas: 'Ficha T generada por el buscador: sin permiso, con crédito. Sólo el clip
+    de Twitch.'
+  nombre_visible: Salvamdz
+- id: t-xipe-
+  tipo: T
+  creador: twitch.tv/xipe_
+  credito: twitch.tv/xipe_
+  origen: twitch
+  twitch_login: xipe_
+  broadcaster_id: '146301443'
+  seguidores: 11267
+  seguidores_leidos: '2026-12-02'
+  juego: GTA 6
+  reglas:
+    duracion_s:
+    - 10
+    - 45
+    plataformas:
+    - shorts
+    - tiktok
+    - reels
+    permite_descarga: true
+    solo_clip: true
+    etiquetas_obligatorias:
+    - '#GTA6'
+    - '#GTAVI'
+    - '#GrandTheftAutoVI'
+    divulgacion: ninguna
+    audiencia: sin restricción
+  pilares:
+  - primeras_veces
+  - momentos
+  campana: null
+  tarifa_usd_por_mil: null
+  minimo_por_clip_usd: null
+  tope_por_clip_usd: null
+  presupuesto_restante: null
+  vence: '2026-12-04'
+  estado: vigente
+  uso: produccion
+  publicable: true
+  notas: 'Ficha T generada por el buscador: sin permiso, con crédito. Sólo el clip
+    de Twitch.'
+  nombre_visible: xipE_
+- id: t-hornetsparta
+  tipo: T
+  creador: twitch.tv/hornetsparta
+  credito: twitch.tv/hornetsparta
+  origen: twitch
+  twitch_login: hornetsparta
+  broadcaster_id: '800922801'
+  seguidores: 10822
+  seguidores_leidos: '2026-12-02'
+  juego: GTA 6
+  reglas:
+    duracion_s:
+    - 10
+    - 45
+    plataformas:
+    - shorts
+    - tiktok
+    - reels
+    permite_descarga: true
+    solo_clip: true
+    etiquetas_obligatorias:
+    - '#GTA6'
+    - '#GTAVI'
+    - '#GrandTheftAutoVI'
+    divulgacion: ninguna
+    audiencia: sin restricción
+  pilares:
+  - primeras_veces
+  - momentos
+  campana: null
+  tarifa_usd_por_mil: null
+  minimo_por_clip_usd: null
+  tope_por_clip_usd: null
+  presupuesto_restante: null
+  vence: '2026-12-04'
+  estado: vigente
+  uso: produccion
+  publicable: true
+  notas: 'Ficha T generada por el buscador: sin permiso, con crédito. Sólo el clip
+    de Twitch.'
+  nombre_visible: HornetSparta
