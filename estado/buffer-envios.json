@@ -7205,7 +7205,8 @@
     "largo": 90
    },
    "ficha_id": "t-manulanda"
-  }
+  },
+  "ruta_borrada": true
  },
  {
   "id": "reels|54|2026-12-02T04:00:00.000Z",
@@ -7258,6 +7259,7 @@
     "largo": 93
    },
    "ficha_id": "t-manulanda"
-  }
+  },
+  "ruta_borrada": true
  }
 ]
