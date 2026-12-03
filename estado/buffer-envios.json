@@ -7583,7 +7583,8 @@
     "largo": 105
    },
    "ficha_id": "t-el-mata69"
-  }
+  },
+  "ruta_borrada": true
  },
  {
   "id": "reels|57|2026-12-02T22:00:00.000Z",
@@ -7636,6 +7637,113 @@
     "largo": 108
    },
    "ficha_id": "t-el-mata69"
+  },
+  "ruta_borrada": true
+ },
+ {
+  "id": "tiktok|58|2026-12-03T01:00:00.000Z",
+  "plataforma": "tiktok",
+  "toma": 58,
+  "dueAt": "2026-12-03T01:00:00.000Z",
+  "canal": "6afd2436ece6dfde5f046c7f",
+  "ruta": "tomas/2026-12-02/toma-058-b10a963a.mp4",
+  "estado": "creado",
+  "post_id": "6b10b2f59016108ad1086b22",
+  "intento": "162d6dc17d6541d88af2ec298bedf704",
+  "registrado": true,
+  "texto": "Por qué no debes usar BUGS en el modo historia\n\n🎥 twitch.tv/ikiimartin\n#GTA6 #GTAVI #GrandTheftAutoVI",
+  "datos": {
+   "toma": {
+    "numero": 58,
+    "gancho": "El bug de dinero arruina todo",
+    "pilar": "primeras_veces",
+    "fuente_id": "t-ikiimartin",
+    "caption": "Por qué no debes usar BUGS en el modo historia",
+    "frase": "Qué feo, chavales.",
+    "hablante": "IKIIMARTIN",
+    "campana": "",
+    "duracion_s": 11.03,
+    "historia": "",
+    "prueba": "corta-10-14:corta",
+    "prueba_nota": "",
+    "nota_edicion": "",
+    "creador": "twitch.tv/ikiimartin",
+    "id_origen": "AlertSneakyKeyboardKappa-FpS5S7Qjayrr81m-",
+    "claves": [
+     "AlertSneakyKeyboardKappa-FpS5S7Qjayrr81m-"
+    ]
+   },
+   "textos": {
+    "texto": "Por qué no debes usar BUGS en el modo historia\n\n🎥 twitch.tv/ikiimartin\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "titulo": null,
+    "credito": "🎥 twitch.tv/ikiimartin",
+    "etiquetas": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "descripcion": "Por qué no debes usar BUGS en el modo historia\n\n🎥 twitch.tv/ikiimartin\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "hashtags": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "largo": 102
+   },
+   "ficha_id": "t-ikiimartin"
+  }
+ },
+ {
+  "id": "reels|58|2026-12-03T01:00:00.000Z",
+  "plataforma": "reels",
+  "toma": 58,
+  "dueAt": "2026-12-03T01:00:00.000Z",
+  "canal": "6afd2350ece6dfde5f045b08",
+  "ruta": "tomas/2026-12-02/toma-058-b10a963a.mp4",
+  "estado": "creado",
+  "post_id": "6b10b2f537ad1221ca148357",
+  "intento": "6664aabffc0e418c8754dd453b0ec775",
+  "registrado": true,
+  "texto": "Por qué no debes usar BUGS en el modo historia\n\n🎥 twitch.tv/ikiimartin\n#GTA6 #GTAVI #GrandTheftAutoVI",
+  "datos": {
+   "toma": {
+    "numero": 58,
+    "gancho": "El bug de dinero arruina todo",
+    "pilar": "primeras_veces",
+    "fuente_id": "t-ikiimartin",
+    "caption": "Por qué no debes usar BUGS en el modo historia",
+    "frase": "Qué feo, chavales.",
+    "hablante": "IKIIMARTIN",
+    "campana": "",
+    "duracion_s": 11.03,
+    "historia": "",
+    "prueba": "corta-10-14:corta",
+    "prueba_nota": "",
+    "nota_edicion": "",
+    "creador": "twitch.tv/ikiimartin",
+    "id_origen": "AlertSneakyKeyboardKappa-FpS5S7Qjayrr81m-",
+    "claves": [
+     "AlertSneakyKeyboardKappa-FpS5S7Qjayrr81m-"
+    ]
+   },
+   "textos": {
+    "texto": "Por qué no debes usar BUGS en el modo historia\n\n🎥 twitch.tv/ikiimartin\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "titulo": null,
+    "credito": "🎥 twitch.tv/ikiimartin",
+    "etiquetas": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "descripcion": "Por qué no debes usar BUGS en el modo historia\n\n🎥 twitch.tv/ikiimartin\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "hashtags": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "largo": 105
+   },
+   "ficha_id": "t-ikiimartin"
   }
  }
 ]
