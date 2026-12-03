@@ -7799,7 +7799,8 @@
     "largo": 96
    },
    "ficha_id": "t-tibsonm"
-  }
+  },
+  "ruta_borrada": true
  },
  {
   "id": "tiktok|59|2026-12-03T04:00:00.000Z",
@@ -7852,7 +7853,8 @@
     "largo": 96
    },
    "ficha_id": "t-tibsonm"
-  }
+  },
+  "ruta_borrada": true
  },
  {
   "id": "reels|59|2026-12-03T04:00:00.000Z",
@@ -7905,6 +7907,7 @@
     "largo": 99
    },
    "ficha_id": "t-tibsonm"
-  }
+  },
+  "ruta_borrada": true
  }
 ]
