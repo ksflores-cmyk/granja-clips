@@ -1,0 +1,41 @@
+name: youtube-prueba
+
+# Prueba de la API de YouTube (Kevin, 3 dic 2026): con los secretos YT_CLIENT_ID, YT_CLIENT_SECRET y
+# YT_REFRESH_TOKEN pide un token y lee el canal autorizado. No sube nada ni imprime claves: el resultado queda en
+# una anotación («YouTube OK: canal …») que se lee desde la página de la corrida o con la API pública.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  prueba:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Token y canal de YouTube (sin imprimir claves)
+        shell: bash
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: |
+          python - <<'EOF'
+          import sys
+          from fabrica.largo.youtube import Cliente, ErrorYouTube, faltan
+          f = faltan()
+          if f:
+              print("::error::faltan los secretos " + ", ".join(f))
+              sys.exit(1)
+          try:
+              c = Cliente().canal()
+          except ErrorYouTube as e:
+              print(f"::error::YouTube: {e}")
+              sys.exit(1)
+          print(f"::notice::YouTube OK: canal {c['titulo']}")
+          EOF
