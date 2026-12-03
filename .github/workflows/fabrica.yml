@@ -32,7 +32,7 @@ permissions:
 jobs:
   fabrica:
     runs-on: ubuntu-latest
-    timeout-minutes: 23          # 3 de decidir + 20 de producir; cada paso largo conserva su tope propio
+    timeout-minutes: 40          # 3 de decidir + 20 de producir; cada paso largo conserva su tope propio
     env:
       REPO_PRIVADO: ${{ github.event.repository.private }}
       PYTHONUNBUFFERED: "1"      # sin búfer: si GitHub cancela la corrida, el log ya escrito se conserva
@@ -48,6 +48,7 @@ jobs:
       YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
       YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
       GH_TOKEN: ${{ github.token }}
+      GRANJA_LIMITE_S: "1740"      # SOLO rama de muestra: 29 min para que quepan más intentos
     outputs:
       cr: ${{ steps.compuerta.outputs.cr }}
     steps:
@@ -125,6 +126,7 @@ jobs:
         continue-on-error: true  # si se cancela por tiempo o falla, el job sigue y corre el Ciclo igual
         env:
           GH_TOKEN: ${{ github.token }}
+      GRANJA_LIMITE_S: "1740"      # SOLO rama de muestra: 29 min para que quepan más intentos
         run: gh release download musica -D "$RUNNER_TEMP/musica" --clobber || echo "::warning::sin música del release"
       - name: Bajar efectos de sonido del release
         if: ${{ steps.decidir.outputs.trabajo == 'si' || (inputs.ensayo_forzado || github.event_name == 'push') }}
@@ -132,10 +134,11 @@ jobs:
         continue-on-error: true
         env:
           GH_TOKEN: ${{ github.token }}
+      GRANJA_LIMITE_S: "1740"      # SOLO rama de muestra: 29 min para que quepan más intentos
         run: gh release download sfx -D "$RUNNER_TEMP/sfx" --clobber || echo "::warning::sin efectos del release"
       - name: Ciclo
         if: ${{ steps.decidir.outputs.trabajo == 'si' || (inputs.ensayo_forzado || github.event_name == 'push') }}
-        timeout-minutes: 15      # el ciclo se corta solo a los 13 (plazo) y 14 min (alarma); el job tiene 20 para cerrar
+        timeout-minutes: 32      # el ciclo se corta solo a los 13 (plazo) y 14 min (alarma); el job tiene 20 para cerrar
         env:
           GRANJA_MUSICA_DIR: ${{ runner.temp }}/musica
           GRANJA_SFX_DIR: ${{ runner.temp }}/sfx
@@ -145,7 +148,7 @@ jobs:
           if [ "$GITHUB_REF" != "refs/heads/main" ]; then extra="--modo-ensayo"; fi
           # Tercera capa: `timeout -k` mata el proceso (y a sus hijos al soltar la sesión) 870 s después del
           # INICIO_S del job, aunque Python siga bloqueado. Mínimo 30 s.
-          resto=$(( 870 - ( $(date +%s) - INICIO_S ) ))
+          resto=$(( 1830 - ( $(date +%s) - INICIO_S ) ))
           if [ "$resto" -lt 30 ]; then resto=30; fi
           if [ "$ENSAYO_FORZADO" = "true" ]; then
             set -o pipefail; timeout -k 10 "${resto}s" python -m fabrica.ciclo $extra --ensayo-forzado --salida "$RUNNER_TEMP/ensayo" 2>&1 | tee "$RUNNER_TEMP/ciclo.log"
@@ -238,6 +241,7 @@ jobs:
       BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
       CR_SESION: ${{ secrets.CR_SESION }}
       GH_TOKEN: ${{ github.token }}
+      GRANJA_LIMITE_S: "1740"      # SOLO rama de muestra: 29 min para que quepan más intentos
     steps:
       - uses: actions/checkout@v4
       - name: Partir de main al día

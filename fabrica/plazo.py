@@ -17,8 +17,8 @@ import threading
 import time
 from contextlib import contextmanager
 
-LIMITE_CICLO_S = 13 * 60     # plazo cooperativo
-ALARMA_S = 14 * 60           # plazo duro (SIGALRM)
+LIMITE_CICLO_S = int(__import__('os').environ.get('GRANJA_LIMITE_S', 13 * 60))     # plazo cooperativo (rama de muestra: ampliable)
+ALARMA_S = LIMITE_CICLO_S + 60                       # plazo duro (SIGALRM)
 MARGEN_S = 5                 # lo que se deja libre al final para cerrar
 
 
