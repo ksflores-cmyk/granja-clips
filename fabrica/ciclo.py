@@ -33,6 +33,8 @@ from pathlib import Path
 from . import detectar as mod_detectar
 from . import juegos as mod_juegos
 from . import divulgacion, informativa, plazo, publicar, puertas, recetas, red, registro, retiros, shorts
+from . import shorts_yt
+from .largo import youtube as mod_youtube
 from . import validar as mod_validar
 from .almacen import Almacen, ErrorAlmacen
 from .config import cargar_yaml, raiz_repo
@@ -43,7 +45,8 @@ from .registro import ZONA
 
 PLATAFORMAS = publicar.PLATAFORMAS
 SECRETOS = ("BUFFER_API_KEY", "SUPABASE_URL", "SUPABASE_SERVICE_KEY", "TWITCH_CLIENT_ID",
-            "TWITCH_CLIENT_SECRET", "GEMINI_API_KEY", "GH_TOKEN", "GITHUB_TOKEN")
+            "TWITCH_CLIENT_SECRET", "GEMINI_API_KEY", "GH_TOKEN", "GITHUB_TOKEN",
+            "YT_CLIENT_ID", "YT_CLIENT_SECRET", "YT_REFRESH_TOKEN")
 DIA_CADENCIA_LENTA = date(2026, 11, 21)      # desde este día (GT) sólo corre en horas múltiplo de 3
 TOPE_MINUTOS_DIA = 60                            # valor por defecto: el de verdad es actions.tope_minutos_dia
 MARGEN_MIN_S, MARGEN_MAX_S = 15 * 60, 75 * 60    # por defecto: el hueco cae de ahora+15 a ahora+75 min
@@ -451,7 +454,7 @@ def hay_mantenimiento(raiz) -> bool:
     """Hay envíos sin cerrar o videos por limpiar: conviene un ciclo aunque no haya hueco."""
     return any(e.get("estado") in ("enviando", "incierto")
                or (e.get("estado") == "creado" and e.get("ruta") and not e.get("ruta_borrada"))
-               for e in _libro(raiz))
+               for e in _libro(raiz)) or shorts_yt.hay_pendiente(raiz)
 
 
 def _avisados(raiz) -> list[str]:
@@ -641,7 +644,7 @@ def claves_recientes(raiz, plataforma: str, cuando: datetime, horas: int) -> set
     """Claves de los clips ya programados en esa red a menos de `horas` de `cuando` (lee el libro de envíos)."""
     cuando = cuando.astimezone(timezone.utc)
     vistas: set[str] = set()
-    for e in _libro(raiz):
+    for e in _libro(raiz) + shorts_yt.libro(raiz):      # Buffer y los Shorts directos a YouTube
         if e.get("plataforma") != plataforma or e.get("estado") in ("rechazado", "no_creado"):
             continue
         try:
@@ -742,6 +745,10 @@ def publicar_en_vivo(raiz, env, toma: Toma, hueco: Hueco, out, transporte_buffer
         else:
             out(f"{plat}: descartada, la ficha no es publicable ({motivo})")
             fallo(plat)
+    if "shorts" in destinos and shorts_yt.activo(raiz, env, toma.ficha):
+        destinos.remove("shorts")
+        if not _shorts_directo(raiz, env, toma, hueco, out, reloj, resolver, fallo, hoy):
+            destinos.insert(0, "shorts")      # YouTube no respondió (token): este Short va por Buffer, como antes
     if not destinos:
         return programadas, falladas, inciertas
     mp4 = toma.resultado.mp4
@@ -836,8 +843,57 @@ def publicar_en_vivo(raiz, env, toma: Toma, hueco: Hueco, out, transporte_buffer
     return programadas, falladas, inciertas
 
 
+def _shorts_directo(raiz, env, toma: Toma, hueco: Hueco, out, reloj, resolver, fallo, hoy) -> bool:
+    """El Short sube directo a YouTube (fabrica/shorts_yt.py). Devuelve False sólo si YouTube no dio token:
+    entonces el Short vuelve a Buffer. Cualquier otro resultado (programado, descartado, incierto) queda resuelto."""
+    cuando = hueco.programar_en.astimezone(timezone.utc)
+    hz = _cfg_horarios(raiz)
+    try:
+        publicar.validar_futuro(cuando, reloj())
+        ok_d, motivo_d = divulgacion.permite(raiz, "shorts", toma.ficha)
+        if not ok_d:
+            out(f"shorts: toma de campaña sin divulgación nativa ({motivo_d}): no se publica en esta red")
+            fallo("shorts")
+            return True
+        ok, motivo = shorts_yt.admite(raiz, cuando)
+        out(f"shorts: {motivo}")
+        if not ok:
+            fallo("shorts")
+            return True
+        claves = set(toma.toma.get("claves") or []) | ({toma.toma["id_origen"]} if toma.toma.get("id_origen") else set())
+        choque = claves & claves_recientes(raiz, "shorts", cuando, hz["no_repetir_horas"])
+        if choque:
+            out(f"shorts: descartada, repetido en {hz['no_repetir_horas']} h ({', '.join(sorted(choque))})")
+            fallo("shorts")
+            return True
+        tx = publicar.textos(toma.toma, toma.ficha, "shorts", raiz, hoy)
+        cliente = mod_youtube.Cliente(env)
+        try:
+            cliente.token()
+        except mod_youtube.ErrorYouTube as e:
+            out(f"AVISO: YouTube no dio token ({e}); este Short va por Buffer")
+            return False
+        plazo.tiempo_para(120, minimo=90)     # sin 90 s para subir, se sale ANTES de anotar nada en el libro
+        with plazo.etapa("youtube shorts"):
+            r = shorts_yt.programar(raiz, cliente, toma.toma, toma.ficha, tx, toma.resultado.mp4, cuando, reloj)
+        out(f"shorts: subido directo a YouTube {r['id']} para {r['dueAt']} ({r['url']})")
+        resolver("shorts", "programada")
+    except shorts_yt.Incierto as e:
+        out(f"shorts: resultado INCIERTO en YouTube, no se repite ({e})")
+        resolver("shorts", "incierta")
+    except (publicar.Descartada, mod_youtube.ErrorYouTube) as e:
+        out(f"shorts: descartada ({e})")
+        fallo("shorts")
+    return True
+
+
 def mantenimiento(raiz, env, out, transporte_buffer, transporte_almacen, reloj) -> None:
-    """`reconciliar` y `limpiar_enviados` (que ya reconcilia), con los ids de config/canales.yml."""
+    """`reconciliar` y `limpiar_enviados` (que ya reconcilia), con los ids de config/canales.yml.
+
+    Antes, los Shorts directos a YouTube: subidas inciertas y estado real (un rechazo por derechos es alerta roja)."""
+    alertas = shorts_yt.mantenimiento(raiz, env, reloj, out)
+    if alertas:
+        raise AlertaRojaCiclo("; ".join(alertas))
     faltan = [s for s in publicar.SECRETOS_BUFFER + publicar.SECRETOS_ALMACEN if not env.get(s)]
     if faltan:
         out("mantenimiento: sin " + ", ".join(faltan) + ", se salta")
