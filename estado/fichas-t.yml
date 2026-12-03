@@ -537,7 +537,7 @@
   origen: twitch
   twitch_login: itsmoura
   broadcaster_id: '110286144'
-  seguidores: 59398
+  seguidores: 59404
   seguidores_leidos: '2026-12-03'
   juego: GTA 6
   reglas:
@@ -578,7 +578,7 @@
   origen: twitch
   twitch_login: aaronjaureguii
   broadcaster_id: '1382351624'
-  seguidores: 38717
+  seguidores: 38722
   seguidores_leidos: '2026-12-03'
   juego: GTA 6
   reglas:
@@ -741,7 +741,7 @@
   origen: twitch
   twitch_login: miriam_petricor
   broadcaster_id: '577594813'
-  seguidores: 88213
+  seguidores: 88231
   seguidores_leidos: '2026-12-03'
   juego: GTA 6
   reglas:
@@ -1271,7 +1271,7 @@
   origen: twitch
   twitch_login: vicesat
   broadcaster_id: '110387651'
-  seguidores: 19468
+  seguidores: 19484
   seguidores_leidos: '2026-12-03'
   juego: GTA 6
   reglas:
@@ -1475,7 +1475,7 @@
   origen: twitch
   twitch_login: victoriarodrgzz
   broadcaster_id: '73577459'
-  seguidores: 45819
+  seguidores: 45824
   seguidores_leidos: '2026-12-03'
   juego: GTA 6
   reglas:
@@ -1516,8 +1516,8 @@
   origen: twitch
   twitch_login: superblazing_
   broadcaster_id: '573251394'
-  seguidores: 29106
-  seguidores_leidos: '2026-12-02'
+  seguidores: 29116
+  seguidores_leidos: '2026-12-03'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -1543,7 +1543,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-12-04'
+  vence: '2026-12-05'
   estado: vigente
   uso: produccion
   publicable: true
@@ -1557,7 +1557,7 @@
   origen: twitch
   twitch_login: tibsonm
   broadcaster_id: '513203568'
-  seguidores: 37051
+  seguidores: 37063
   seguidores_leidos: '2026-12-03'
   juego: GTA 6
   reglas:
@@ -5443,7 +5443,7 @@
   origen: twitch
   twitch_login: elvirayuki
   broadcaster_id: '209514370'
-  seguidores: 97480
+  seguidores: 97497
   seguidores_leidos: '2026-12-03'
   juego: GTA 6
   reglas:
@@ -5894,8 +5894,8 @@
   origen: twitch
   twitch_login: penny_fer
   broadcaster_id: '216887520'
-  seguidores: 17397
-  seguidores_leidos: '2026-11-29'
+  seguidores: 17411
+  seguidores_leidos: '2026-12-03'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -5921,7 +5921,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-12-01'
+  vence: '2026-12-05'
   estado: vigente
   uso: produccion
   publicable: true
@@ -10609,8 +10609,8 @@
   origen: twitch
   twitch_login: circuitotv
   broadcaster_id: '69925226'
-  seguidores: 21998
-  seguidores_leidos: '2026-11-30'
+  seguidores: 21997
+  seguidores_leidos: '2026-12-03'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -10636,7 +10636,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-12-02'
+  vence: '2026-12-05'
   estado: vigente
   uso: produccion
   publicable: true
@@ -11880,7 +11880,7 @@
   origen: twitch
   twitch_login: grocugame
   broadcaster_id: '1021646367'
-  seguidores: 3207
+  seguidores: 3208
   seguidores_leidos: '2026-12-03'
   juego: GTA 6
   reglas:
@@ -12126,7 +12126,7 @@
   origen: twitch
   twitch_login: dsln
   broadcaster_id: '47002370'
-  seguidores: 12798
+  seguidores: 12797
   seguidores_leidos: '2026-12-03'
   juego: GTA 6
   reglas:
@@ -12536,8 +12536,8 @@
   origen: twitch
   twitch_login: amigobo
   broadcaster_id: '225962842'
-  seguidores: 3890
-  seguidores_leidos: '2026-12-02'
+  seguidores: 3891
+  seguidores_leidos: '2026-12-03'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -12563,7 +12563,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-12-04'
+  vence: '2026-12-05'
   estado: vigente
   uso: produccion
   publicable: true
@@ -13144,3 +13144,126 @@
   notas: 'Ficha T generada por el buscador: sin permiso, con crédito. Sólo el clip
     de Twitch.'
   nombre_visible: RenRizeVODs
+- id: t-karencitavt
+  tipo: T
+  creador: twitch.tv/karencitavt
+  credito: twitch.tv/karencitavt
+  origen: twitch
+  twitch_login: karencitavt
+  broadcaster_id: '69678534'
+  seguidores: 3064
+  seguidores_leidos: '2026-12-03'
+  juego: GTA 6
+  reglas:
+    duracion_s:
+    - 10
+    - 45
+    plataformas:
+    - shorts
+    - tiktok
+    - reels
+    permite_descarga: true
+    solo_clip: true
+    etiquetas_obligatorias:
+    - '#GTA6'
+    - '#GTAVI'
+    - '#GrandTheftAutoVI'
+    divulgacion: ninguna
+    audiencia: sin restricción
+  pilares:
+  - primeras_veces
+  - momentos
+  campana: null
+  tarifa_usd_por_mil: null
+  minimo_por_clip_usd: null
+  tope_por_clip_usd: null
+  presupuesto_restante: null
+  vence: '2026-12-05'
+  estado: vigente
+  uso: produccion
+  publicable: true
+  notas: 'Ficha T generada por el buscador: sin permiso, con crédito. Sólo el clip
+    de Twitch.'
+  nombre_visible: KarencitaVT
+- id: t-yolamartinez
+  tipo: T
+  creador: twitch.tv/yolamartinez
+  credito: twitch.tv/yolamartinez
+  origen: twitch
+  twitch_login: yolamartinez
+  broadcaster_id: '216375248'
+  seguidores: 235271
+  seguidores_leidos: '2026-12-03'
+  juego: GTA 6
+  reglas:
+    duracion_s:
+    - 10
+    - 45
+    plataformas:
+    - shorts
+    - tiktok
+    - reels
+    permite_descarga: true
+    solo_clip: true
+    etiquetas_obligatorias:
+    - '#GTA6'
+    - '#GTAVI'
+    - '#GrandTheftAutoVI'
+    divulgacion: ninguna
+    audiencia: sin restricción
+  pilares:
+  - primeras_veces
+  - momentos
+  campana: null
+  tarifa_usd_por_mil: null
+  minimo_por_clip_usd: null
+  tope_por_clip_usd: null
+  presupuesto_restante: null
+  vence: '2026-12-05'
+  estado: vigente
+  uso: produccion
+  publicable: true
+  notas: 'Ficha T generada por el buscador: sin permiso, con crédito. Sólo el clip
+    de Twitch.'
+  nombre_visible: YolaMartinez
+- id: t-cafeconalan
+  tipo: T
+  creador: twitch.tv/cafeconalan
+  credito: twitch.tv/cafeconalan
+  origen: twitch
+  twitch_login: cafeconalan
+  broadcaster_id: '1186176244'
+  seguidores: 1732
+  seguidores_leidos: '2026-12-03'
+  juego: GTA 6
+  reglas:
+    duracion_s:
+    - 10
+    - 45
+    plataformas:
+    - shorts
+    - tiktok
+    - reels
+    permite_descarga: true
+    solo_clip: true
+    etiquetas_obligatorias:
+    - '#GTA6'
+    - '#GTAVI'
+    - '#GrandTheftAutoVI'
+    divulgacion: ninguna
+    audiencia: sin restricción
+  pilares:
+  - primeras_veces
+  - momentos
+  campana: null
+  tarifa_usd_por_mil: null
+  minimo_por_clip_usd: null
+  tope_por_clip_usd: null
+  presupuesto_restante: null
+  vence: '2026-12-05'
+  estado: vigente
+  uso: produccion
+  publicable: true
+  notas: 'Ficha T generada por el buscador: sin permiso, con crédito. Sólo el clip
+    de Twitch.'
+  nombre_visible: cafeconalan
