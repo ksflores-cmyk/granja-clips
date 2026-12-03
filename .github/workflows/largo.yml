@@ -112,7 +112,10 @@ jobs:
           git commit -q -m "[skip ci] largo $(TZ=America/Guatemala date '+%Y-%m-%d %H:%M')"
           for intento in 1 2 3; do
             if git push origin "HEAD:${GITHUB_REF_NAME}"; then exit 0; fi
-            git pull --rebase origin "${GITHUB_REF_NAME}" || git rebase --abort
+            # --autostash: el runner deja archivos tocados fuera de la lista (p. ej. estado/modelos-cuota.json) y sin él el
+            # pull falla; «|| true»: con bash -e, un «rebase --abort» sin rebase en curso (código 128) mataba el paso
+            # (corrida del 30 nov) y el episodio subido quedaba sin registrar, con riesgo de subirlo otra vez ese día.
+            git pull --rebase --autostash origin "${GITHUB_REF_NAME}" || git rebase --abort || true
           done
           echo "El push fue rechazado 3 veces."
           exit 1
