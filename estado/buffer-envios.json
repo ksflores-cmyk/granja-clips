@@ -7909,5 +7909,111 @@
    "ficha_id": "t-tibsonm"
   },
   "ruta_borrada": true
+ },
+ {
+  "id": "tiktok|60|2026-12-03T19:00:00.000Z",
+  "plataforma": "tiktok",
+  "toma": 60,
+  "dueAt": "2026-12-03T19:00:00.000Z",
+  "canal": "6afd2436ece6dfde5f046c7f",
+  "ruta": "tomas/2026-12-03/toma-060-ff1bc064.mp4",
+  "estado": "creado",
+  "post_id": "6b11af96ea6f57c61f2ef355",
+  "intento": "5ca3af2c94fa4690bdd77692f191af1d",
+  "registrado": true,
+  "texto": "Qué pasa al topar con un caimán de sorpresa\n\n🎥 twitch.tv/christolp\n#GTA6 #GTAVI #GrandTheftAutoVI",
+  "datos": {
+   "toma": {
+    "numero": 60,
+    "gancho": "Susto con un caimán",
+    "pilar": "primeras_veces",
+    "fuente_id": "t-christolp",
+    "caption": "Qué pasa al topar con un caimán de sorpresa",
+    "frase": "¡Coño! ¡Ah! ¡Dios! ¡Qué puto susto!",
+    "hablante": "CHRISTOLP",
+    "campana": "",
+    "duracion_s": 12.0,
+    "historia": "",
+    "prueba": "corta-10-14:corta",
+    "prueba_nota": "",
+    "nota_edicion": "",
+    "creador": "twitch.tv/christolp",
+    "id_origen": "VenomousWanderingSkunkRalpherZ-ccH5i-MBAvDKrwXy",
+    "claves": [
+     "VenomousWanderingSkunkRalpherZ-ccH5i-MBAvDKrwXy"
+    ]
+   },
+   "textos": {
+    "texto": "Qué pasa al topar con un caimán de sorpresa\n\n🎥 twitch.tv/christolp\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "titulo": null,
+    "credito": "🎥 twitch.tv/christolp",
+    "etiquetas": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "descripcion": "Qué pasa al topar con un caimán de sorpresa\n\n🎥 twitch.tv/christolp\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "hashtags": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "largo": 98
+   },
+   "ficha_id": "t-christolp"
+  }
+ },
+ {
+  "id": "reels|60|2026-12-03T19:00:00.000Z",
+  "plataforma": "reels",
+  "toma": 60,
+  "dueAt": "2026-12-03T19:00:00.000Z",
+  "canal": "6afd2350ece6dfde5f045b08",
+  "ruta": "tomas/2026-12-03/toma-060-ff1bc064.mp4",
+  "estado": "creado",
+  "post_id": "6b11af97ce729d29d117bf3b",
+  "intento": "ff114fd620af42ed96406b3d5d14c8f4",
+  "registrado": true,
+  "texto": "Qué pasa al topar con un caimán de sorpresa\n\n🎥 twitch.tv/christolp\n#GTA6 #GTAVI #GrandTheftAutoVI",
+  "datos": {
+   "toma": {
+    "numero": 60,
+    "gancho": "Susto con un caimán",
+    "pilar": "primeras_veces",
+    "fuente_id": "t-christolp",
+    "caption": "Qué pasa al topar con un caimán de sorpresa",
+    "frase": "¡Coño! ¡Ah! ¡Dios! ¡Qué puto susto!",
+    "hablante": "CHRISTOLP",
+    "campana": "",
+    "duracion_s": 12.0,
+    "historia": "",
+    "prueba": "corta-10-14:corta",
+    "prueba_nota": "",
+    "nota_edicion": "",
+    "creador": "twitch.tv/christolp",
+    "id_origen": "VenomousWanderingSkunkRalpherZ-ccH5i-MBAvDKrwXy",
+    "claves": [
+     "VenomousWanderingSkunkRalpherZ-ccH5i-MBAvDKrwXy"
+    ]
+   },
+   "textos": {
+    "texto": "Qué pasa al topar con un caimán de sorpresa\n\n🎥 twitch.tv/christolp\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "titulo": null,
+    "credito": "🎥 twitch.tv/christolp",
+    "etiquetas": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "descripcion": "Qué pasa al topar con un caimán de sorpresa\n\n🎥 twitch.tv/christolp\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "hashtags": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "largo": 101
+   },
+   "ficha_id": "t-christolp"
+  }
  }
 ]
