@@ -24,7 +24,10 @@ from .registro import ZONA
 POR_DEFECTO = {
     "activo": False, "max_extra": 2, "preferidos": [], "bono_preferidos": 1.5, "paginas_streams": 3,
     "min_espectadores": 3000, "excluidos": [], "hashtags_extra": ["#Gaming", "#Clips"], "cache_horas": 20,
-    "turnos": ["base", 1, "base", 2], "paginas_clips_extra": 2, "max_streams_extra": 15,
+    "turnos": ["base", 1, "base", 2], "paginas_clips_extra": 1, "max_streams_extra": 6,
+    # 3 dic: buscar los 2 juegos extra en cada corrida tardó 663 s y no dejó tiempo para la toma. Ahora sólo se busca
+    # el juego extra del turno, con tope de streamers y de segundos.
+    "max_streamers_extra": 8, "presupuesto_extra_s": 120,
 }
 
 
@@ -165,3 +168,12 @@ def ids_de_moda(raiz, ahora: datetime) -> set[str]:
         return set()
     d = guardada(raiz, ahora, cfg) or {}
     return {str(j["id"]) for j in (d.get("juegos") or [])[:int(cfg["max_extra"])] if j.get("id")}
+
+
+def del_turno(lista: list[dict], raiz, ahora: datetime) -> list[dict]:
+    """De los juegos de hoy, los que se buscan en esta corrida: el base siempre y, si le toca, el extra del turno."""
+    if len(lista) <= 1:
+        return lista
+    base = [j for j in lista if j.get("base")]
+    pref = preferido_del_turno(lista, tomas_de_hoy(raiz, ahora), config(raiz))
+    return base + [j for j in lista if not j.get("base") and j["id"] == pref]

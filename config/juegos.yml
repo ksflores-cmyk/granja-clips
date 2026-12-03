@@ -9,8 +9,12 @@ min_espectadores: 3000         # suma de espectadores en directos en español pa
 paginas_streams: 3             # páginas de 100 streams en vivo en español que se miran
 cache_horas: 20                # la moda se mide una vez al día (estado/juegos-moda.json)
 turnos: ["base", 1, "base", 2] # la toma n.º k del día prefiere el juego de este turno (base = GTA 6)
-paginas_clips_extra: 2         # menos búsqueda para los de moda que para el de la temporada
-max_streams_extra: 15
+paginas_clips_extra: 1         # menos búsqueda para los de moda que para el de la temporada
+max_streams_extra: 6
+# 3 dic: buscar los 2 extra en cada corrida tardó 663 s y no quedó tiempo para la toma. Sólo se busca el extra del
+# turno, con estos topes.
+max_streamers_extra: 8
+presupuesto_extra_s: 120
 hashtags_extra: ["#Gaming", "#Clips"]
 excluidos:                     # categorías que no son juegos, de apuestas o fuera de la marca
   - Just Chatting

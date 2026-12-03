@@ -88,13 +88,19 @@ def test_el_buscador_trae_gta_y_el_juego_de_moda_con_su_ficha(repo):
                   followers={"1": 5000, "2": 50000, "3": 2000},
                   streams=[st(MC, "Minecraft", 8000, "2"), st(LOL, "League of Legends", 1000, "9")])
     cands, saltos, fichas = tb.correr_t(repo, t)
+    # 1.ª toma del día: turno de GTA; el juego de moda no se busca (3 dic: buscar todos tardó 663 s)
+    assert {c.id_origen for c in cands} == {"c1"}
+    assert any("juegos de hoy: GTA 6, Minecraft" in s for s in saltos)
+    assert any("se buscan en esta corrida: GTA 6" == s.split("ficha T: ")[-1] for s in saltos)
+    guardado = json.loads((repo / "estado" / "juegos-moda.json").read_text(encoding="utf-8"))
+    assert [j["nombre"] for j in guardado["juegos"]] == ["Minecraft"]           # LoL no llega al mínimo
+    hoy = tb.AHORA.astimezone(juegos.ZONA).date().isoformat()
+    (repo / "estado" / "recetas.jsonl").write_text(json.dumps({"fecha": hoy, "numero": 1}) + "\n", encoding="utf-8")
+    cands, saltos, fichas = tb.correr_t(repo, t)                                # 2.ª: turno del de moda
     por_ficha = {f["id"]: f for f in fichas}
     juego_de = {c.id_origen: por_ficha[c.fuente_id]["juego"] for c in cands}
     assert juego_de == {"c1": "GTA 6", "m1": "Minecraft", "m2": "Minecraft"}
     assert por_ficha["t-beto"]["reglas"]["etiquetas_obligatorias"] == ["#Minecraft", "#Gaming", "#Clips"]
-    assert any("juegos de hoy: GTA 6, Minecraft" in s for s in saltos)
-    guardado = json.loads((repo / "estado" / "juegos-moda.json").read_text(encoding="utf-8"))
-    assert [j["nombre"] for j in guardado["juegos"]] == ["Minecraft"]           # LoL no llega al mínimo
 
 
 def test_el_turno_pone_primero_el_juego_que_toca(repo):
@@ -117,3 +123,17 @@ def test_config_de_juegos_de_kevin():
     cfg = yaml.safe_load((Path(__file__).resolve().parent.parent / "config" / "juegos.yml").read_text(encoding="utf-8"))
     assert cfg["activo"] is True and cfg["preferidos"] == ["Fortnite", "Minecraft"]
     assert "Just Chatting" in cfg["excluidos"] and "Slots" in cfg["excluidos"]
+
+
+def test_el_juego_extra_tiene_tope_de_segundos(repo):
+    (repo / "config" / "juegos.yml").write_text((repo / "config" / "juegos.yml").read_text(encoding="utf-8")
+                                                .replace("presupuesto_extra_s: 120", "presupuesto_extra_s: 0"),
+                                                encoding="utf-8")
+    hoy = tb.AHORA.astimezone(juegos.ZONA).date().isoformat()
+    (repo / "estado").mkdir(exist_ok=True)
+    (repo / "estado" / "recetas.jsonl").write_text(json.dumps({"fecha": hoy, "numero": 1}) + "\n", encoding="utf-8")
+    clips = [tb.clip("c1", "1", "Ana", 300), tb.clip("m1", "2", "Beto", 900, game=MC)]
+    t = tb.Twitch(clips=clips, users={"1": "ana", "2": "beto"}, followers={"1": 5000, "2": 50000},
+                  streams=[st(MC, "Minecraft", 8000, "2")])
+    cands, saltos, fichas = tb.correr_t(repo, t)
+    assert {c.id_origen for c in cands} == {"c1"}                  # sin segundos, el extra no consulta streamers

@@ -344,6 +344,8 @@ def _buscar_t(raiz, ahora: datetime, cliente: ClienteTwitch | None = None, escri
                                      escribir=escribir)
     if len(lista) > 1:
         saltos.append("ficha T: juegos de hoy: " + ", ".join(j["nombre"] for j in lista))
+        lista = mod_juegos.del_turno(lista, raiz, ahora)
+        saltos.append("ficha T: se buscan en esta corrida: " + ", ".join(j["nombre"] for j in lista))
     candidatos: list[Candidato] = []
     fichas: list[dict] = []
     vistos_n = 0
@@ -354,6 +356,12 @@ def _buscar_t(raiz, ahora: datetime, cliente: ClienteTwitch | None = None, escri
         if not j.get("base"):
             cfg_juego["paginas_clips_juego"] = int(cfg_j["paginas_clips_extra"])
             cfg_juego["max_streams"] = int(cfg_j["max_streams_extra"])
+            cfg_juego["max_streamers"] = int(cfg["max_streamers"]) if consultados[0] == 0 else \
+                min(int(cfg["max_streamers"]), consultados[0] + int(cfg_j["max_streamers_extra"]))
+            cfg_juego["_limite"] = time.monotonic() + float(cfg_j["presupuesto_extra_s"])
+            if plazo.activo() and not plazo.queda(float(cfg_j["presupuesto_extra_s"]) + 300):
+                saltos.append(f"ficha T: {j['nombre']}: sin tiempo para buscar el juego extra")
+                continue
         c_j, f_j, v_j = _candidatos_de_juego(cliente, cfg_juego, j, desde, ahora, idioma, hoy, vetados,
                                              vetados_nombre, tomados, consultados, saltos, desc)
         vistos_n += v_j
@@ -435,6 +443,9 @@ def _candidatos_de_juego(cliente, cfg: dict, j: dict, desde: datetime, ahora: da
             continue
         if consultados[0] >= int(cfg["max_streamers"]):
             desc("tope de streamers por corrida", len(lista))
+            continue
+        if cfg.get("_limite") and time.monotonic() > cfg["_limite"]:
+            desc("sin tiempo para más streamers del juego extra", len(lista))
             continue
         consultados[0] += 1
         try:
