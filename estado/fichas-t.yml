@@ -1189,7 +1189,7 @@
   origen: twitch
   twitch_login: agustinitita
   broadcaster_id: '547214346'
-  seguidores: 35908
+  seguidores: 35911
   seguidores_leidos: '2026-12-03'
   juego: GTA 6
   reglas:
@@ -1557,7 +1557,7 @@
   origen: twitch
   twitch_login: tibsonm
   broadcaster_id: '513203568'
-  seguidores: 37042
+  seguidores: 37044
   seguidores_leidos: '2026-12-03'
   juego: GTA 6
   reglas:
@@ -3065,7 +3065,7 @@
   origen: twitch
   twitch_login: angeloso93
   broadcaster_id: '498408159'
-  seguidores: 10757
+  seguidores: 10759
   seguidores_leidos: '2026-12-03'
   juego: GTA 6
   reglas:
@@ -4213,7 +4213,7 @@
   origen: twitch
   twitch_login: elpintacaras
   broadcaster_id: '875011821'
-  seguidores: 1582
+  seguidores: 1583
   seguidores_leidos: '2026-12-03'
   juego: GTA 6
   reglas:
@@ -6755,8 +6755,8 @@
   origen: twitch
   twitch_login: eljosecilloo
   broadcaster_id: '925133545'
-  seguidores: 3338
-  seguidores_leidos: '2026-11-30'
+  seguidores: 3353
+  seguidores_leidos: '2026-12-03'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -6782,7 +6782,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-12-02'
+  vence: '2026-12-05'
   estado: vigente
   uso: produccion
   publicable: true
@@ -11143,7 +11143,7 @@
   twitch_login: minimuhyt
   broadcaster_id: '114555326'
   seguidores: 37181
-  seguidores_leidos: '2026-12-02'
+  seguidores_leidos: '2026-12-03'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -11169,7 +11169,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-12-04'
+  vence: '2026-12-05'
   estado: vigente
   uso: produccion
   publicable: true
@@ -12700,7 +12700,7 @@
   origen: twitch
   twitch_login: wings667
   broadcaster_id: '525528215'
-  seguidores: 12394
+  seguidores: 12395
   seguidores_leidos: '2026-12-03'
   juego: GTA 6
   reglas:
@@ -12741,7 +12741,7 @@
   origen: twitch
   twitch_login: maarccaastro
   broadcaster_id: '40707358'
-  seguidores: 4249
+  seguidores: 4251
   seguidores_leidos: '2026-12-03'
   juego: GTA 6
   reglas:
@@ -12857,3 +12857,44 @@
   notas: 'Ficha T generada por el buscador: sin permiso, con crédito. Sólo el clip
     de Twitch.'
   nombre_visible: soresann
+- id: t-thefarreltv
+  tipo: T
+  creador: twitch.tv/thefarreltv
+  credito: twitch.tv/thefarreltv
+  origen: twitch
+  twitch_login: thefarreltv
+  broadcaster_id: '415872781'
+  seguidores: 7728
+  seguidores_leidos: '2026-12-03'
+  juego: GTA 6
+  reglas:
+    duracion_s:
+    - 10
+    - 45
+    plataformas:
+    - shorts
+    - tiktok
+    - reels
+    permite_descarga: true
+    solo_clip: true
+    etiquetas_obligatorias:
+    - '#GTA6'
+    - '#GTAVI'
+    - '#GrandTheftAutoVI'
+    divulgacion: ninguna
+    audiencia: sin restricción
+  pilares:
+  - primeras_veces
+  - momentos
+  campana: null
+  tarifa_usd_por_mil: null
+  minimo_por_clip_usd: null
+  tope_por_clip_usd: null
+  presupuesto_restante: null
+  vence: '2026-12-05'
+  estado: vigente
+  uso: produccion
+  publicable: true
+  notas: 'Ficha T generada por el buscador: sin permiso, con crédito. Sólo el clip
+    de Twitch.'
+  nombre_visible: TheFarrelTV
