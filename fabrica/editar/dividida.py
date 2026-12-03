@@ -716,60 +716,111 @@ def problemas_apilada(geo: dict, marca, ancho_v: int, alto_v: int) -> list[str]:
     return malas
 
 
+def _vertical_en_caja(ry: float, rh: float, cara: dict, fc: dict, alto_v: int) -> float:
+    """Si la caja de la facecam deja meter el recorte sin cortar la cara, el recorte no sale por arriba ni por abajo de
+    ella (no se cuela el juego bajo la barbilla); si no cabe, se queda como estaba."""
+    lo, hi = max(0.0, float(fc["y"])), min(float(alto_v), float(fc["y"] + fc["alto"]))
+    if hi - lo < rh:
+        return ry
+    y = min(max(ry, lo), hi - rh)
+    if cara["y"] >= y - 1 and cara["y"] + cara["alto"] <= y + rh + 1:
+        return y
+    return ry
+
+
 def _paneles_contener(marca, cfg: dict, pc: dict, cara: dict, fc: dict, juego: dict, dest_f: dict, dest_j: dict,
                       ancho_v: int, alto_v: int) -> dict:
-    """Panel de la cámara (Kevin, 30 nov 5:20: «hasta arriba, que no sea tan grande», sin juego dentro): el recorte con
-    la proporción del panel DENTRO de la facecam si la cara entra con su holgura y no se amplía más que
-    `panel_camara.max_escala_cubrir`; si no, la facecam ENTERA, contenida y centrada, con los lados rellenos de ella
-    misma desenfocada (`panel_camara.relleno`). Nunca sale de la caja de la facecam."""
+    """Panel de la cámara recortado a la cara (Kevin, 3 dic: «lo más cerca posible, y cortar la parte de arriba y abajo
+    de la cámara; que aproveche el espacio hasta el tope»).
+
+    La caja de la facecam que da la detección no es fiable (a veces se come el minimapa, el chat o la barra de abajo),
+    así que el recorte se mide con la cara: la cara ocupa `panel_camara.cara_alto_panel` del alto del panel y el ancho
+    no pasa de `panel_camara.ancho_caras` anchos de cara (así no mete juego por los lados). Si con eso el recorte llena
+    el panel a lo ancho, va a todo el ancho; si la cámara es angosta y llenar cortaría la cara, va lo más grande
+    posible con la cara entera y los lados con ella misma desenfocada (`panel_camara.relleno`).
+    El juego nunca toca ni la caja de la facecam ni el recorte de la cámara."""
     W, alto_f = dest_f["ancho"], dest_f["alto"]
     asp = W / alto_f
-    x0, y0 = _par(fc["x"]), _par(fc["y"])
-    fw = max(2, min(_par(fc["ancho"]), ancho_v - x0) // 2 * 2)
-    fh = max(2, min(_par(fc["alto"]), alto_v - y0) // 2 * 2)
-    rec_fc = {"x": x0, "y": y0, "ancho": fw, "alto": fh}
-    hol = float(cfg["holgura_cara"])
-    cx0, cy0 = max(cara["x"], x0), max(cara["y"], y0)
-    cx1, cy1 = min(cara["x"] + cara["ancho"], x0 + fw), min(cara["y"] + cara["alto"], y0 + fh)
-    if (cx1 - cx0) * (cy1 - cy0) < float(pc["min_cara_dentro"]) * float(cara["ancho"]) * float(cara["alto"]):
-        raise ValueError("la cara no queda dentro de la caja de la facecam")
+    cx0, cy0 = max(float(cara["x"]), 0.0), max(float(cara["y"]), 0.0)
+    cx1, cy1 = min(float(cara["x"] + cara["ancho"]), ancho_v), min(float(cara["y"] + cara["alto"]), alto_v)
+    if cx1 - cx0 < 8 or cy1 - cy0 < 8:
+        raise ValueError("la cara no queda dentro del cuadro")
     cara = caja(cx0, cy0, cx1 - cx0, cy1 - cy0)
-    # 1) cubrir dentro de la facecam
-    if fw / fh >= asp:
-        h, w = fh, fh * asp
+    cw, ch = cara["ancho"], cara["alto"]
+    hol = float(pc["min_holgura"])
+    h_min = ch * (1 + 2 * hol)                                   # la cara entera con su aire mínimo
+    # de lado se confía en la caja de la facecam (sus bordes izquierdo y derecho suelen ser buenos; el de abajo no)
+    ccx, ccy = cara["x"] + cw / 2, cara["y"] + ch / 2
+    if fc["x"] <= ccx <= fc["x"] + fc["ancho"]:
+        lx0, lx1 = max(0.0, float(fc["x"])), min(float(ancho_v), float(fc["x"] + fc["ancho"]))
     else:
-        w, h = fw, fw / asp
-    esc = W / w
-    ok_cubrir = esc <= float(pc["max_escala_cubrir"]) + 1e-9 and cara["alto"] * (1 + 2 * hol) <= h
-    if ok_cubrir:
-        ccx, ccy = cara["x"] + cara["ancho"] / 2, cara["y"] + cara["alto"] / 2
-        rx = min(max(ccx - w / 2, x0), x0 + fw - w)
-        ry = min(max(ccy - float(cfg["cara_centro_y"]) * h, y0), y0 + fh - h)
-        rf = _recorte(int(round(rx)) // 2 * 2, int(round(ry)) // 2 * 2, w, h, dest_f)
-        rf["x"] = min(rf["x"], x0 + fw - rf["ancho"])
-        rf["y"] = min(rf["y"], y0 + fh - rf["alto"])
-        dentro = (cara["x"] - cara["ancho"] * hol >= rf["x"] - 1 and cara["y"] - cara["alto"] * hol >= rf["y"] - 1
-                  and cara["x"] + cara["ancho"] * (1 + hol) <= rf["x"] + rf["ancho"] + 1
-                  and cara["y"] + cara["alto"] * (1 + hol) <= rf["y"] + rf["alto"] + 1)
-        ok_cubrir = dentro
-    if ok_cubrir:
-        e = rf["escala"]
-        panel_f = {"nombre": "facecam", "recorte": rf, "destino": dest_f, "modo": "cubrir"}
-        cara_cuadro = caja((cara["x"] - rf["x"]) * e, (cara["y"] - rf["y"]) * e, cara["ancho"] * e, cara["alto"] * e)
-    else:
-        # 2) la facecam entera, contenida y centrada; los lados, ella misma desenfocada
-        e = min(W / fw, alto_f / fh, float(cfg["max_escala_facecam"]))
-        dw, dh = _par(fw * e), _par(fh * e)
-        dest = {"x": _par_abajo((W - dw) / 2), "y": _par_abajo((alto_f - dh) / 2), "ancho": dw, "alto": dh}
-        panel_f = {"nombre": "facecam", "recorte": {**rec_fc, "escala": e}, "destino": dest, "modo": "contener",
+        lx0, lx1 = 0.0, float(ancho_v)
+    w_max = min(lx1 - lx0, float(pc["ancho_caras"]) * cw)
+    h_obj = cw / float(pc["cara_alto_panel"])                    # lo más cerca posible: la cara ocupa esto del alto
+    if w_max >= h_min * asp - 1:                                 # llena el panel recortando arriba y abajo
+        h = max(h_min, min(h_obj, w_max / asp))
+    else:                                                        # cámara angosta: la cara entera, lo más grande posible
+        h = h_min
+    h = max(h, alto_f / float(pc["max_escala"]))
+    h = min(h, float(alto_v))
+    w = min(h * asp, w_max)
+    e = alto_f / h
+    if e > float(cfg["max_escala_facecam"]) + 1e-9:
+        raise ValueError(f"facecam muy chica: escala {e:.2f} > {float(cfg['max_escala_facecam']):g}")
+    if w * e >= float(pc["llenar_desde"]) * W and w < h * asp:
+        # casi llena: se estira hasta llenar saliendo un poco de los bordes de la caja (sin franjas finas a los lados)
+        extra = min(h * asp - w, float(pc["sobra_lados"]) * (lx1 - lx0))
+        ancho0 = lx1 - lx0
+        lx0, lx1 = max(0.0, lx0 - extra), min(float(ancho_v), lx1 + extra)
+        w = min(h * asp, lx1 - lx0, ancho0 + extra)
+    rw, rh = max(2, int(w) // 2 * 2), max(2, int(h) // 2 * 2)
+    rx = min(max(ccx - rw / 2, lx0), lx1 - rw)
+    rx = min(max(rx, 0.0), ancho_v - rw)
+    ry = min(max(ccy - float(cfg["cara_centro_y"]) * rh, 0.0), alto_v - rh)
+    ry = _vertical_en_caja(ry, rh, cara, fc, alto_v)
+    rx, ry = _par_abajo(rx), _par_abajo(ry)
+    e = alto_f / rh
+    if W * 0.97 <= rw * e < W and (W / rw) * ch * (1 + hol) <= alto_f + 1e-6:
+        e = W / rw                                               # le falta un pelo: se amplía hasta llenar
+        rh = max(2, int(alto_f / e) // 2 * 2)
+        ry = min(max(ccy - float(cfg["cara_centro_y"]) * rh, 0.0), alto_v - rh)
+        ry = _par_abajo(_vertical_en_caja(ry, rh, cara, fc, alto_v))
+        e = alto_f / rh
+    dw = min(W, _par(rw * e))
+    if dw >= W - 4:                                              # llena el panel
+        rw = min(rw, max(2, int(math.ceil(W / e / 2)) * 2))      # el ancho justo, en par y sin quedarse corto
+        e = max(alto_f / rh, W / rw)
+        rh = min(int(math.ceil(alto_f / e / 2)) * 2, alto_v - ry)
+        rf = {"x": rx, "y": ry, "ancho": rw, "alto": rh, "escala": e}
+        panel_f = {"nombre": "facecam", "recorte": rf, "destino": dict(dest_f), "modo": "cubrir"}
+        cara_cuadro = caja((cara["x"] - rf["x"]) * e, (cara["y"] - rf["y"]) * e, cw * e, ch * e)
+    else:                                                        # angosta: centrada, los lados con ella desenfocada
+        dest = {"x": _par_abajo((W - dw) / 2), "y": 0, "ancho": dw, "alto": alto_f}
+        rf = {"x": rx, "y": ry, "ancho": rw, "alto": rh, "escala": e}
+        panel_f = {"nombre": "facecam", "recorte": rf, "destino": dest, "modo": "contener",
                    "marco": dict(dest_f), "relleno": dict(pc["relleno"])}
-        cara_cuadro = caja(dest["x"] + (cara["x"] - x0) * e, dest["y"] + (cara["y"] - y0) * e,
-                           cara["ancho"] * e, cara["alto"] * e)
+        cara_cuadro = caja(dest["x"] + (cara["x"] - rx) * e, (cara["y"] - ry) * e, cw * e, ch * e)
     rj = _recorte(juego["x"], juego["y"], juego["ancho"], juego["alto"], dest_j)
     if rj["x"] + rj["ancho"] > ancho_v or rj["y"] + rj["alto"] > alto_v:
         raise ValueError("el recorte del juego se sale de la fuente")
-    if _interseca(rj, fc):
-        raise ValueError("el recorte del juego toca la facecam")
+    rec_cam = {k: rf[k] for k in ("x", "y", "ancho", "alto")}
+    if _interseca(rj, fc) or _interseca(rj, rec_cam):
+        # correr el juego de lado (alto completo) para que no toque la cámara; si no se puede, no hay división
+        libres = []
+        for a, b in ((0, min(fc["x"], rec_cam["x"])),
+                     (max(fc["x"] + fc["ancho"], rec_cam["x"] + rec_cam["ancho"]), ancho_v)):
+            if b - a >= rj["ancho"]:
+                libres.append((a, b))
+        if not libres:
+            raise ValueError("el juego no cabe a alto completo sin tocar la cámara")
+        centro = rj["x"] + rj["ancho"] / 2
+        mejor = None
+        for a, b in libres:
+            x = min(max(centro - rj["ancho"] / 2, a), b - rj["ancho"])
+            x = _par_abajo(x)
+            if mejor is None or abs(x - rj["x"]) < abs(mejor - rj["x"]):
+                mejor = x
+        rj = {**rj, "x": mejor}
     return {"paneles": [panel_f, {"nombre": "juego", "recorte": rj, "destino": dest_j}], "cara": cara_cuadro,
             "cara_fuente": cara}
 
@@ -862,8 +913,15 @@ def problemas_division(plan: dict, marca) -> list[str]:
             malas.append("el recorte del juego toca la facecam de la fuente")
         if not _dentro(cara, rfc, tol=2):
             malas.append("el panel de arriba no es la facecam: la cara detectada no está dentro de su recorte")
-        if cfg.get("panel_camara") and not _dentro(rfc, fc, tol=2):
-            malas.append("el panel de arriba saca imagen de fuera de la facecam (juego dentro de la cámara)")
+        pc = cfg.get("panel_camara")
+        if pc:
+            if float(rfc["ancho"]) > float(pc["ancho_caras"]) * float(cara["ancho"]) + 4:
+                malas.append("el panel de arriba es más ancho que la cámara (mete juego por los lados)")
+            if float(rfc["alto"]) > float(cara["alto"]) / float(pc["cara_alto_panel"]) + 4 and \
+                    float(rf["escala"]) < float(pc["max_escala"]) - 1e-6 and float(rfc["alto"]) > float(cara["alto"]) * 1.2:
+                malas.append("la cámara no va lo más cerca posible: el recorte deja de más arriba y abajo de la cara")
+            if _interseca(rjc, rfc):
+                malas.append("el recorte del juego toca el de la cámara")
         cx, cy = rfc["x"] + rfc["ancho"] / 2, rfc["y"] + rfc["alto"] / 2
         if not (fc["x"] <= cx <= fc["x"] + fc["ancho"] and fc["y"] <= cy <= fc["y"] + fc["alto"]):
             malas.append("el panel de arriba no es la facecam: su recorte no está centrado en ella")

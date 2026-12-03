@@ -319,32 +319,54 @@ def test_regla_camara_arriba_en_verde_en_la_apilada(apilada, marca):  # noqa: D1
 def test_30_70_la_camara_hasta_arriba_y_el_juego_con_zoom_sin_la_facecam(marca_real):
     aj = dividida.ajustes_de(marca_real)
     assert aj["proporcion_juego"] == [1080, 1344]
+    assert aj["min_alto_juego"] == 1.0                                       # Kevin, 3 dic: sólo recortado de lados
     det = det_1080p()
     # la zona del juego que da la detección: proporción 1080x1344, sin tocar la facecam
     det["juego"] = {"x": 600, "y": 0, "ancho": 868, "alto": 1080}
     geo = dividida.paneles(marca_real, det, 1920, 1080)
     pf, pj = geo["paneles"]
-    assert pf["marco"] == {"x": 0, "y": 0, "ancho": 1080, "alto": 576}            # hasta arriba, 30 %
+    assert (pf.get("marco") or pf["destino"]) == {"x": 0, "y": 0, "ancho": 1080, "alto": 576}   # hasta arriba, 30 %
     assert pj["destino"] == {"x": 0, "y": 576, "ancho": 1080, "alto": 1344}       # 70 %, juego con zoom
+    assert pj["recorte"]["alto"] == 1080                                           # alto completo: sin zoom de más
     assert not dividida._interseca(pj["recorte"], det["facecam"])                 # sin la facecam dentro
+    assert not dividida._interseca(pj["recorte"], pf["recorte"])
     assert pj["recorte"]["ancho"] < 1920                                           # los lados recortados
     assert dentro(geo["cara"], pf["destino"])
     assert dividida.problemas_paneles(geo, marca_real, 1920, 1080) == []
 
 
-def test_30_70_camara_vertical_va_entera_y_centrada_sin_juego_dentro(marca_real):
-    # la facecam de itsmidnaa (toma 041): vertical; recortarla a 1080x576 cortaría la cara → entera, contenida
+def test_camara_cerca_corta_arriba_y_abajo_y_la_cara_llena_el_panel(marca_real):
+    # Kevin, 3 dic (toma 059): «lo más cerca posible, cortar la parte de arriba y abajo de la cámara». La caja de la
+    # facecam se comió los objetos de abajo (alto 696): el recorte sale de la cara, no de esa caja.
+    det = det_1080p(fc=(0, 111, 440, 696), cara=(165, 480, 138, 160))
+    det["juego"] = {"x": 600, "y": 0, "ancho": 868, "alto": 1080}
+    geo = dividida.paneles(marca_real, det, 1920, 1080)
+    pf = geo["paneles"][0]
+    r = pf["recorte"]
+    assert pf["modo"] == "cubrir" and pf["destino"] == {"x": 0, "y": 0, "ancho": 1080, "alto": 576}
+    assert r["alto"] < 0.5 * 696                                                    # corta arriba y abajo
+    assert r["x"] >= 0 and r["x"] + r["ancho"] <= 440 + 2                           # de lado, dentro de la caja
+    assert geo["cara"]["alto"] / 576 >= 0.45                                        # la cara grande
+    assert dentro(geo["cara"], pf["destino"])
+    assert dividida.problemas_paneles(geo, marca_real, 1920, 1080) == []
+
+
+def test_30_70_camara_vertical_va_lo_mas_grande_posible_sin_juego_dentro(marca_real):
+    # la facecam de itsmidnaa (tomas 041 y 052): vertical; llenar a lo ancho cortaría la cara: va lo más grande
+    # posible con la cara entera, centrada, y los lados con ella misma desenfocada
     det = det_1080p(fc=(1524, 306, 396, 495), cara=(1668, 294, 156, 279))
     det["juego"] = {"x": 438, "y": 0, "ancho": 868, "alto": 1080}
     geo = dividida.paneles(marca_real, det, 1920, 1080)
     pf = geo["paneles"][0]
     assert pf["modo"] == "contener"
     r, d, m = pf["recorte"], pf["destino"], pf["marco"]
-    assert dentro(r, det["facecam"], tol=2)                                         # sólo la cámara, nada de juego
+    assert r["x"] >= 1524 and r["x"] + r["ancho"] <= 1920                          # de lado, sólo la cámara
+    assert r["alto"] < 495                                                          # corta arriba y abajo
     assert dentro(d, m) and d["y"] == 0 and d["alto"] == 576                        # llena el alto del panel
+    assert d["ancho"] > 0.55 * 1080                                                 # más grande que la caja entera
     assert abs((d["x"] + d["ancho"] / 2) - 540) <= 2                                # centrada
     assert abs(r["ancho"] / r["alto"] - d["ancho"] / d["alto"]) < 0.02              # sin deformar
-    assert dentro(geo["cara"], d) and geo["cara_fuente"]["y"] >= 306                # la cara entera, recortada a la caja
+    assert dentro(geo["cara"], d, tol=1)
     assert dividida.problemas_paneles(geo, marca_real, 1920, 1080) == []
 
 
@@ -354,8 +376,8 @@ def test_30_70_camara_ancha_llena_el_panel_sin_ampliar_de_mas(marca_real):
     geo = dividida.paneles(marca_real, det, 1920, 1080)
     pf = geo["paneles"][0]
     assert pf["modo"] == "cubrir" and pf["destino"] == {"x": 0, "y": 0, "ancho": 1080, "alto": 576}
-    assert dentro(pf["recorte"], det["facecam"], tol=2)
-    assert pf["recorte"]["escala"] <= 2.2 + 1e-6
+    assert pf["recorte"]["x"] >= 1280 - 2
+    assert pf["recorte"]["escala"] <= marca_real.datos["dividida"]["panel_camara"]["max_escala"] + 1e-6
     assert dentro(geo["cara"], pf["destino"])
 
 
@@ -363,12 +385,16 @@ def test_30_70_la_puerta_ve_juego_dentro_del_panel_de_la_camara(marca_real):
     det = det_1080p(fc=(1280, 0, 640, 360), cara=(1520, 80, 110, 110))
     det["juego"] = {"x": 300, "y": 0, "ancho": 868, "alto": 1080}
     geo = dividida.paneles(marca_real, det, 1920, 1080)
-    malo = [dict(p) for p in geo["paneles"]]
-    malo[0]["recorte"] = {**malo[0]["recorte"], "x": 900}                           # se sale hacia el juego
-    plan = {"geometria": {"paneles": malo, "cara": geo["cara"], "capas": [],
-                          "deteccion": {**det, "cara": geo["cara_fuente"]}}}
-    assert dividida.problemas_division({"geometria": {**plan["geometria"], "paneles": geo["paneles"]}}, marca_real) == []
-    assert any("fuera de la facecam" in m for m in dividida.problemas_division(plan, marca_real))
+    base = {"paneles": geo["paneles"], "cara": geo["cara"], "capas": [],
+            "deteccion": {**det, "cara": geo["cara_fuente"]}}
+    assert dividida.problemas_division({"geometria": base}, marca_real) == []
+    ancho = [dict(p) for p in geo["paneles"]]
+    ancho[0] = {**ancho[0], "recorte": {**ancho[0]["recorte"], "x": 1200, "ancho": 720}}   # se come el juego de al lado
+    assert any("más ancho que la cámara" in m
+               for m in dividida.problemas_division({"geometria": {**base, "paneles": ancho}}, marca_real))
+    toca = [dict(p) for p in geo["paneles"]]
+    toca[1] = {**toca[1], "recorte": {**toca[1]["recorte"], "x": 1052}}
+    assert any("toca" in m for m in dividida.problemas_division({"geometria": {**base, "paneles": toca}}, marca_real))
 
 
 def test_30_70_filtros_de_la_camara_contenida(marca_real):
