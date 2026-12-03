@@ -131,6 +131,10 @@ pantalla_completa:              # plantilla v2 de las tomas con video: todas las
                 inclinacion_max: 0.012, amplitud: [1.0, 2.0]}
 dividida:                       # tarea #16: pantalla dividida (facecam arriba, juego abajo); sin facecam manda pantalla_completa
   activa: true                  # interruptor global (por ficha: reglas.dividida: false)
+  sin_camara: titulada          # Kevin, 3 dic: sin facecam, el título en papel arriba (30 %) y el juego abajo a alto completo (70 %); completa = el 9:16 de antes
+  titulada:                     # el título de la titulada: más grande que la cabecera de siempre (hay una franja entera de papel)
+    cabecera: {tam_gancho: 62, alto_linea_gancho: 76, tam_escena: 30, alto_escena: 40, espacio_escena: 12}
+    ancho_max_encabezado: 960
   estilo: panel                 # Kevin, 30 nov 5:20: la cámara hasta arriba, 30/70 con el juego; el juego con zoom y los lados recortados, sin la facecam dentro (nada desenfocado); los textos pueden ir encima (apilada: la de fondo desenfocado, descartada)
   apilada:                      # medidas de la apilada, en píxeles sobre 1080x1920
     borde_inferior_juego: 1590  # el juego (todo el cuadro de la fuente, a todo el ancho) termina aquí, sobre la franja de las apps

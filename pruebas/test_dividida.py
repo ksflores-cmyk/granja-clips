@@ -43,6 +43,7 @@ def marca():
     # estas pruebas miden también la zona del juego que esquiva estorbos achicando el recorte; desde el 3 dic marca.yml
     # sólo deja recortar de los lados (alto completo), eso se prueba en test_apilada.py
     m.datos["dividida"]["deteccion"]["min_alto_juego"] = 0.55
+    m.datos["dividida"]["sin_camara"] = "completa"      # sin facecam, el 9:16 de antes (la titulada, en test_apilada)
     return m
 
 

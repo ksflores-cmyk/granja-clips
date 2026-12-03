@@ -298,7 +298,8 @@ def test_id_con_guion_bajo_pasa_a_guion(r):
 def test_el_juego_sale_de_temporada_yml(r):
     t = mundo()
     correr_t(r, t)
-    assert all(q["game_id"] == [GAME] for p, q in t.llamadas if p == "/helix/streams")
+    # los streams sin juego son la medida de los juegos de moda (config/juegos.yml, 3 dic)
+    assert all(q["game_id"] == [GAME] for p, q in t.llamadas if p == "/helix/streams" and "game_id" in q)
     cfg = yaml.safe_load((r / "temporada.yml").read_text(encoding="utf-8"))
     (r / "temporada.yml").write_text(
         (r / "temporada.yml").read_text(encoding="utf-8").replace(GAME, "424242"), encoding="utf-8")

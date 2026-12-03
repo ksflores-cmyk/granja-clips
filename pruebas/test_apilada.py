@@ -23,6 +23,7 @@ def marca():
     # (pruebas de abajo, «30/70»). Estas fijan el estilo apilada.
     m = Marca.cargar(RAIZ_REAL)
     m.datos["dividida"]["estilo"] = "apilada"
+    m.datos["dividida"]["sin_camara"] = "completa"      # la titulada (3 dic) se prueba abajo con marca_real
     return m
 
 
@@ -426,6 +427,63 @@ def test_30_70_toma_entera_con_la_puerta_en_verde(marca_real, tmp_path):
     assert pf["destino"]["y"] == 0 and pf["destino"]["alto"] == 576 and pj["destino"]["alto"] == 1344
     puntos = estilo.revisar(mp4, plan, marca_real)
     assert td.malos(puntos) == [], [p for p in puntos if not p[1] and "Duración de 7 a 30" not in p[0]]
+    from fabrica.editar import reglas_kevin
+    ok, det = reglas_kevin.camara_arriba(mp4, plan, marca_real, None)
+    assert ok, det
+
+
+# ---------------------------------------------------------------- titulada (Kevin, 3 dic: sin cámara)
+
+@td.necesita_ffmpeg
+def test_titulada_el_juego_a_alto_completo_bajo_el_titulo(marca_real, tmp_path):
+    assert dividida.sin_camara(marca_real) == "titulada"
+    fuente = td.generar_stream(tmp_path / "f.mp4", tmp_path / "g", facecam=False, estorbos=False)
+    geo = dividida.paneles_titulada(marca_real, fuente, 0.0, 3.0, 1280, 720)
+    (pj,) = geo["paneles"]
+    assert geo["titulo"]["alto"] == 576 and pj["destino"] == {"x": 0, "y": 576, "ancho": 1080, "alto": 1344}
+    assert pj["recorte"]["alto"] == 720                                       # sólo recortado de los lados
+    assert dividida.problemas_titulada({**geo, "estilo": "titulada"}, marca_real, 1280, 720) == []
+
+
+def test_la_puerta_ve_una_titulada_con_zoom_de_mas(marca_real):
+    geo = {"estilo": "titulada", "titulo": {"alto": 576, "color": "#F2EDE3"},
+           "paneles": [{"nombre": "juego", "recorte": {"x": 400, "y": 100, "ancho": 694, "alto": 864, "escala": 1.5556},
+                        "destino": {"x": 0, "y": 576, "ancho": 1080, "alto": 1344}}]}
+    assert any("alto completo" in m for m in dividida.problemas_titulada(geo, marca_real, 1920, 1080))
+    assert dividida.problemas_paneles(geo, marca_real, 1920, 1080)
+
+
+def test_titulada_la_cabecera_es_el_titulo_todo_el_clip(marca_real):
+    t = lienzo.Toma(numero=56, gancho="Ataque con escopeta y fuego", palabra_lapiz="ESCOPETA", lapiz="círculo",
+                    escena="INT. CASA — DÍA", credito="Con: twitch.tv/morrito_senpai")
+    ps = placas.construir(marca_real, t, [], 11.0, posicion="titulada")
+    cab = next(p for p in ps if p.tipo == "cabecera")
+    assert cab.t1 >= 11.0 - float(marca_real.m("cierre_s")) - 1e-6
+    estandar = next(p for p in placas.construir(marca_real, t, [], 11.0) if p.tipo == "cabecera")
+    assert cab.alto > estandar.alto                                            # el título, más grande
+    capas = [p.capa() for p in ps]
+    assert placas.problemas_capas(capas, marca_real, marca_real.datos["dividida"]["zona_accion"]) == []
+    assert all(c["y"] + c["alto"] <= 576 for c in capas if c["tipo"] in ("fila", "cabecera", "mosca"))
+
+
+def test_filtros_de_la_titulada_sobre_papel():
+    ps = [{"nombre": "juego", "recorte": {"x": 206, "y": 0, "ancho": 868, "alto": 1080, "escala": 1.2444},
+           "destino": {"x": 0, "y": 576, "ancho": 1080, "alto": 1344}}]
+    f = ";".join(componer._filtros_paneles(ps, 1080, 1920, "", "#F2EDE3"))
+    assert "color=c=0xF2EDE3" in f and "overlay=0:576" in f and "split" not in f
+    with pytest.raises(ValueError):
+        componer._filtros_paneles(ps, 1080, 1920, "")                         # un panel sin fondo: no
+
+
+@td.necesita_ffmpeg
+@pytest.mark.slow
+def test_sin_camara_sale_titulada_con_la_puerta_en_verde(marca_real, tmp_path):
+    fondo = td.generar_stream(tmp_path / "fondo.mp4", tmp_path / "g", facecam=False, estorbos=False)
+    with pytest.MonkeyPatch.context() as mp:
+        mp4, plan = td.componer_con(marca_real, fondo, tmp_path, "titulada", td.sin_cara, mp=mp)
+    geo = plan["geometria"]
+    assert geo["disposicion"] == "dividida" and geo["estilo"] == "titulada" and geo["posicion_placas"] == "titulada"
+    assert td.malos(estilo.revisar(mp4, plan, marca_real)) == []
     from fabrica.editar import reglas_kevin
     ok, det = reglas_kevin.camara_arriba(mp4, plan, marca_real, None)
     assert ok, det

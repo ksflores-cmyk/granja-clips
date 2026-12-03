@@ -347,16 +347,33 @@ def gancho_s(marca: Marca, duracion: float) -> float:
     return float(pc["gancho_s"])
 
 
+def marca_titulada(marca: Marca) -> Marca:
+    """La marca con la cabecera del título de la titulada (`dividida.titulada` de marca.yml): letra más grande y más
+    ancha, porque arriba hay una franja de papel entera para el título."""
+    import copy
+    tit = (marca.datos.get("dividida") or {}).get("titulada") or {}
+    if not tit:
+        return marca
+    datos = copy.deepcopy(marca.datos)
+    datos["pantalla_completa"]["cabecera"].update(tit.get("cabecera") or {})
+    if tit.get("ancho_max_encabezado"):
+        datos["pantalla_completa"]["ancho_max_encabezado"] = tit["ancho_max_encabezado"]
+    return Marca(datos, marca.raiz)
+
+
 def construir(marca: Marca, t: Toma, lineas: list, duracion: float, logo: Path | None = None,
               posicion: str = "estandar", borde_dialogo: int | None = None) -> list[Placa]:
     """Todas las placas de una toma, en el orden en que se pintan. ValueError con el motivo si algo no cabe.
 
     `posicion`: "estandar" (la de siempre), "alterna" (pantalla dividida en panel: la fila, y con ella la cabecera,
     bajan a `dividida.placas_alterna.y_fila` de marca.yml, sobre la costura entre los paneles) o "apilada" (la fila y
-    la cabecera en su sitio; el diálogo apoya su borde de abajo en `borde_dialogo`, sobre el juego).
+    la cabecera en su sitio; el diálogo apoya su borde de abajo en `borde_dialogo`, sobre el juego) o "titulada" (sin
+    cámara: las de siempre sobre el papel de arriba y la cabecera, con el gancho, todo el clip).
     """
-    if posicion not in ("estandar", "alterna", "apilada"):
+    if posicion not in ("estandar", "alterna", "apilada", "titulada"):
         raise ValueError(f"posición de placas desconocida: {posicion!r}")
+    if posicion == "titulada":
+        marca = marca_titulada(marca)
     if posicion == "apilada" and borde_dialogo is None:
         raise ValueError("la posición apilada necesita el borde del diálogo")
     if posicion != "apilada":
@@ -365,6 +382,8 @@ def construir(marca: Marca, t: Toma, lineas: list, duracion: float, logo: Path |
     fila = placa_fila(marca, t, duracion, y_fila)
     tope_cab = float(duracion) - float(marca.m("cierre_s"))
     g_s = gancho_s(marca, duracion)
+    if posicion == "titulada":          # Kevin, 3 dic: sin cámara el gancho es el título y se queda todo el clip
+        g_s = tope_cab
     t1_cab = max(0.0, min(g_s, tope_cab))
     placas = [fila]
     if t.avisos:

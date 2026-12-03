@@ -21,7 +21,7 @@ from pathlib import Path
 
 import yaml
 
-from . import plazo
+from . import juegos as mod_juegos, plazo
 from .config import cargar_yaml, raiz_repo
 from .fuentes import RUTA_FICHAS_T, cargar_fuentes, es_publicable, id_ficha_t
 from .pausa import pausa_t_activa
@@ -122,6 +122,21 @@ class ClienteTwitch:
     def streams(self, game_id: str, idioma: str, primeros: int = 20) -> list[dict]:
         d = self._get(URL_STREAMS, [("game_id", game_id), ("language", idioma), ("first", str(primeros))])
         return d.get("data", [])
+
+    def streams_idioma(self, idioma: str, paginas: int = 3) -> list[dict]:
+        """Streams en vivo en un idioma, de cualquier juego (los de más espectadores primero), paginando."""
+        out: list[dict] = []
+        cursor = None
+        for _ in range(max(1, paginas)):
+            params = [("language", idioma), ("first", "100")]
+            if cursor:
+                params.append(("after", cursor))
+            d = self._get(URL_STREAMS, params)
+            out.extend(d.get("data", []))
+            cursor = (d.get("pagination") or {}).get("cursor")
+            if not cursor:
+                break
+        return out
 
     def clips_juego(self, game_id: str, desde: datetime, hasta: datetime, primeros: int = 100,
                     paginas: int = 3) -> list[dict]:
@@ -270,17 +285,17 @@ def detectar_t(raiz, ahora: datetime, cliente: ClienteTwitch | None = None):
     return detectar_t_con_descartes(raiz, ahora, cliente)[:3]
 
 
-def detectar_t_con_descartes(raiz, ahora: datetime, cliente: ClienteTwitch | None = None):
+def detectar_t_con_descartes(raiz, ahora: datetime, cliente: ClienteTwitch | None = None, escribir: bool = True):
     """Como `_buscar_t` y deja UNA línea de registro con el resumen (sin claves). Si el buscador está apagado
     o no corre (sin clips mirados ni descartes), no dice nada."""
-    cands, saltos, fichas, descartes = _buscar_t(raiz, ahora, cliente)
+    cands, saltos, fichas, descartes = _buscar_t(raiz, ahora, cliente, escribir)
     if descartes:
         motivos = ", ".join(f"{m}={n}" for m, n in descartes.items() if not m.startswith("_")) or "ninguno"
         print(f"buscador T: {descartes.get('_clips_vistos', 0)} mirados, {len(cands)} candidatos; descartes: {motivos}")
     return cands, saltos, fichas, descartes
 
 
-def _buscar_t(raiz, ahora: datetime, cliente: ClienteTwitch | None = None):
+def _buscar_t(raiz, ahora: datetime, cliente: ClienteTwitch | None = None, escribir: bool = True):
     """Busca clips del juego de la temporada de streamers medianos y pequeños en español.
 
     Devuelve (candidatos, saltos, fichas, descartes) donde descartes es {motivo: cantidad}
@@ -322,10 +337,41 @@ def _buscar_t(raiz, ahora: datetime, cliente: ClienteTwitch | None = None):
 
     desde = ahora - timedelta(hours=int(cfg["horas"]))
     idioma = cfg["idioma"]
+    base = {"id": str(juego), "nombre": nombre_juego, "hashtags": list(temporada.get("hashtags") or [])}
+    cfg_j = mod_juegos.config(raiz)
+    lista = mod_juegos.juegos_de_hoy(raiz, ahora, base,
+                                     lambda: cliente.streams_idioma(idioma, int(cfg_j["paginas_streams"])),
+                                     escribir=escribir)
+    if len(lista) > 1:
+        saltos.append("ficha T: juegos de hoy: " + ", ".join(j["nombre"] for j in lista))
+    candidatos: list[Candidato] = []
+    fichas: list[dict] = []
+    vistos_n = 0
+    tomados: set[str] = set()                # un streamer, un juego por corrida (su ficha lleva un solo juego)
+    consultados = [0]
+    for j in lista:
+        cfg_juego = dict(cfg)
+        if not j.get("base"):
+            cfg_juego["paginas_clips_juego"] = int(cfg_j["paginas_clips_extra"])
+            cfg_juego["max_streams"] = int(cfg_j["max_streams_extra"])
+        c_j, f_j, v_j = _candidatos_de_juego(cliente, cfg_juego, j, desde, ahora, idioma, hoy, vetados,
+                                             vetados_nombre, tomados, consultados, saltos, desc)
+        vistos_n += v_j
+        candidatos.extend(c_j)
+        fichas.extend(f_j)
+    candidatos.sort(key=lambda x: -x.vistas)
+    return candidatos, saltos, fichas, _con_vistos(descartes, vistos_n)
+
+
+def _candidatos_de_juego(cliente, cfg: dict, j: dict, desde: datetime, ahora: datetime, idioma: str, hoy,
+                         vetados: set, vetados_nombre: set, tomados: set, consultados: list, saltos: list, desc):
+    """(candidatos, fichas, clips mirados) de un juego `j` ({"id", "nombre", "hashtags"})."""
+    juego, nombre_juego = j["id"], j["nombre"]
     try:
         crudos = cliente.clips_juego(juego, desde, ahora, 100, int(cfg["paginas_clips_juego"]))
     except ErrorTwitch as e:
-        return [], [f"ficha T: clips del juego: {e}"], [], descartes
+        saltos.append(f"ficha T: clips de {nombre_juego}: {e}")
+        return [], [], 0
     vistos_n = len(crudos)
     clips: dict[str, dict] = {}
     for c in crudos:
@@ -338,7 +384,7 @@ def _buscar_t(raiz, ahora: datetime, cliente: ClienteTwitch | None = None):
         en_vivo = cliente.streams(juego, idioma, int(cfg["max_streams"]))
     except ErrorTwitch as e:
         en_vivo = []
-        saltos.append(f"ficha T: streams en vivo: {e}")
+        saltos.append(f"ficha T: streams en vivo de {nombre_juego}: {e}")
     con_clips = {c.get("broadcaster_id") for c in clips.values()}
     for st in en_vivo:
         bid = st.get("user_id")
@@ -364,16 +410,16 @@ def _buscar_t(raiz, ahora: datetime, cliente: ClienteTwitch | None = None):
         if c.get("broadcaster_id"):
             por_bid.setdefault(c["broadcaster_id"], []).append(c)
     if not por_bid:
-        return [], saltos, [], _con_vistos(descartes, vistos_n)
+        return [], [], vistos_n
     try:
         logins = cliente.usuarios_por_id(list(por_bid))
     except ErrorTwitch as e:
-        return [], saltos + [f"ficha T: logins por id: {e}"], [], _con_vistos(descartes, vistos_n)
+        saltos.append(f"ficha T: logins por id: {e}")
+        return [], [], vistos_n
 
     orden = sorted(por_bid, key=lambda b: -max(int(c.get("view_count", 0)) for c in por_bid[b]))
     candidatos: list[Candidato] = []
     fichas: list[dict] = []
-    consultados = 0
     for bid in orden:
         lista = por_bid[bid]
         login = logins.get(bid)
@@ -384,10 +430,13 @@ def _buscar_t(raiz, ahora: datetime, cliente: ClienteTwitch | None = None):
         if login in vetados or _clave_nombre(nombre) in vetados_nombre:
             desc("streamer vetado", len(lista))
             continue
-        if consultados >= int(cfg["max_streamers"]):
+        if login in tomados:
+            desc("streamer ya tomado en otro juego", len(lista))
+            continue
+        if consultados[0] >= int(cfg["max_streamers"]):
             desc("tope de streamers por corrida", len(lista))
             continue
-        consultados += 1
+        consultados[0] += 1
         try:
             n_seg = cliente.seguidores(bid)
         except ErrorTwitch as e:
@@ -400,7 +449,7 @@ def _buscar_t(raiz, ahora: datetime, cliente: ClienteTwitch | None = None):
         if n_seg > int(cfg["seguidores_max"]):
             desc("seguidores por encima del máximo", len(lista))
             continue
-        ficha = _ficha_t(login, bid, n_seg, nombre_juego, cfg, hoy, temporada.get("hashtags"), nombre)
+        ficha = _ficha_t(login, bid, n_seg, nombre_juego, cfg, hoy, j.get("hashtags"), nombre)
         mejores = sorted(lista, key=lambda c: -int(c.get("view_count", 0)))[:int(cfg["max_clips_por_streamer_dia"])]
         desc("más de los permitidos por streamer", len(lista) - len(mejores))
         for c in mejores:
@@ -408,8 +457,8 @@ def _buscar_t(raiz, ahora: datetime, cliente: ClienteTwitch | None = None):
             cand.creador = ficha["creador"]
             candidatos.append(cand)
         fichas.append(ficha)
-    candidatos.sort(key=lambda x: -x.vistas)
-    return candidatos, saltos, fichas, _con_vistos(descartes, vistos_n)
+        tomados.add(login)
+    return candidatos, fichas, vistos_n
 
 
 def _con_vistos(descartes: dict, vistos: int) -> dict:
@@ -527,7 +576,7 @@ def diagnostico_t(raiz=None, n: int = 10, cliente: ClienteTwitch | None = None, 
         temporada = cargar_yaml("temporada.yml", raiz) or {}
         if not cfg["activo"]:
             salida("diagnóstico T: config/buscador-t.yml tiene activo: false; no se consulta nada")
-        cands, saltos, fichas, descartes = detectar_t_con_descartes(raiz, ahora, cliente)
+        cands, saltos, fichas, descartes = detectar_t_con_descartes(raiz, ahora, cliente, escribir=False)
     except Exception as e:  # noqa: BLE001
         # ErrorTwitch ya viene sin claves ni query; de cualquier otro error sólo el tipo.
         salida(f"diagnóstico T: error {type(e).__name__}" + (f": {e}" if isinstance(e, ErrorTwitch) else ""))

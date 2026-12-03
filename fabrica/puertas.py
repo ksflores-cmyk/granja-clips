@@ -7,6 +7,7 @@ from datetime import datetime, timedelta
 from urllib.parse import urlparse
 
 from .config import cargar_yaml, raiz_repo
+from . import juegos as mod_juegos
 from .detectar import Candidato, ClienteTwitch, ErrorTwitch, config_t
 from .fuentes import cargar_fuentes, entrada_material, es_publicable
 from .vetados import logins_vetados
@@ -64,15 +65,19 @@ def id_juego_temporada(raiz, cliente: ClienteTwitch | None = None) -> str | None
     return None
 
 
-def puerta_juego(cand: Candidato, juego_esperado: str | None, error: str | None = None):
+def puerta_juego(cand: Candidato, juego_esperado: str | None, error: str | None = None,
+                 de_moda: frozenset | set = frozenset()):
+    """El clip es del juego de la temporada o de uno de los juegos de moda de hoy (config/juegos.yml)."""
     if cand.origen == "brief":
         return True, "material del brief: se acepta"
+    if cand.juego_id and str(cand.juego_id) in {str(x) for x in de_moda}:
+        return True, "ok"
     if error:
         return False, f"no se pudo resolver el id del juego: {error}"
     if juego_esperado is None:
         return False, "no se pudo resolver el id del juego de la temporada"
     if cand.juego_id != juego_esperado:
-        return False, f"juego {cand.juego_id} distinto del de la temporada ({juego_esperado})"
+        return False, f"juego {cand.juego_id} distinto del de la temporada ({juego_esperado}) y de los de moda"
     return True, "ok"
 
 
@@ -217,6 +222,7 @@ def filtrar(raiz, candidatos: list[Candidato], ahora: datetime, plataforma: str,
                 estado["error"] = str(e)
         return estado["juego"], estado["error"]
 
+    de_moda = mod_juegos.ids_de_moda(raiz, ahora)      # Kevin, 3 dic: también los juegos de moda de hoy
     cupo = cupo_del_dia(raiz, ahora, plataforma)
     hoy = ahora.astimezone(ZONA).date().isoformat()
     base = sum(1 for f in _filas_marcador(raiz)
@@ -228,7 +234,7 @@ def filtrar(raiz, candidatos: list[Candidato], ahora: datetime, plataforma: str,
             lambda: puerta_cupo_streamer(
                 raiz, c, ahora, plataforma, sum(1 for a in aprobados if a.fuente_id == c.fuente_id)),
             # el id del juego se resuelve aquí, sólo si la ficha ya pasó la primera puerta
-            lambda: puerta_juego(c, *(juego() if c.origen != "brief" else (None, None))),
+            lambda: puerta_juego(c, *(juego() if c.origen != "brief" else (None, None)), de_moda),
             lambda: puerta_duracion(raiz, c),
             lambda: puerta_no_repetido(raiz, c),
             lambda: (False, "repetido en esta corrida") if c.id_origen in aprobados_ids else (True, "ok"),

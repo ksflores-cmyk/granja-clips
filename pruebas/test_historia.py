@@ -708,7 +708,10 @@ def test_sin_historia_la_orden_vieja_queda_igual():
 
 @pytest.fixture(scope="module")
 def marca():
-    return Marca.cargar(RAIZ_REAL)
+    # la historia usa el 9:16 de siempre; sin historia y sin cámara, desde el 3 dic sale la titulada (test_apilada)
+    m = Marca.cargar(RAIZ_REAL)
+    m.datos["dividida"]["sin_camara"] = "completa"
+    return m
 
 
 @pytest.fixture(scope="module")

@@ -25,7 +25,10 @@ LINEAS = [componer.Linea(0.5, 2.5, "CHAMÁN", "¿Qué te trae por aquí?"),
 
 @pytest.fixture(scope="module")
 def marca():
-    return Marca.cargar(RAIZ_REAL)
+    # Estas pruebas son del 9:16 de siempre (sin cámara desde el 3 dic sale la titulada: test_apilada.py)
+    m = Marca.cargar(RAIZ_REAL)
+    m.datos["dividida"]["sin_camara"] = "completa"
+    return m
 
 
 def malos(puntos):

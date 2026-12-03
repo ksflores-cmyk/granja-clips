@@ -592,8 +592,10 @@ def validar_dividida(m, inf: Informe) -> None:
             inf.error(f"{rel}.deteccion.haar.clasificadores debe ser una lista de nombres")
     _positivos({k: (v if k != "deteccion" else {**v, "haar": {kk: vv for kk, vv in (v.get("haar") or {}).items()
                                                                if kk != "clasificadores"}})
-                for k, v in d.items() if k not in ("activa", "estilo")} if isinstance(d.get("deteccion"), dict)
-               else {k: v for k, v in d.items() if k not in ("activa", "estilo")}, "dividida", inf)
+                for k, v in d.items() if k not in ("activa", "estilo", "sin_camara", "titulada")} if isinstance(d.get("deteccion"), dict)
+               else {k: v for k, v in d.items() if k not in ("activa", "estilo", "sin_camara", "titulada")}, "dividida", inf)
+    if d.get("sin_camara", "completa") not in ("completa", "titulada"):
+        inf.error(f"{rel}.sin_camara debe ser completa o titulada")
     res = m.get("resolucion")
     alto_f = d.get("alto_facecam")
     if isinstance(res, list) and len(res) == 2 and isinstance(alto_f, (int, float)) and not isinstance(alto_f, bool):
