@@ -48,7 +48,7 @@ jobs:
       YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
       YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
       GH_TOKEN: ${{ github.token }}
-      GRANJA_LIMITE_S: "1740"      # SOLO rama de muestra: 29 min para que quepan más intentos
+      GRANJA_LIMITE_S: "1740"      # SOLO rama de muestra: 29 min para que quepan mas intentos
     outputs:
       cr: ${{ steps.compuerta.outputs.cr }}
     steps:
@@ -126,7 +126,6 @@ jobs:
         continue-on-error: true  # si se cancela por tiempo o falla, el job sigue y corre el Ciclo igual
         env:
           GH_TOKEN: ${{ github.token }}
-      GRANJA_LIMITE_S: "1740"      # SOLO rama de muestra: 29 min para que quepan más intentos
         run: gh release download musica -D "$RUNNER_TEMP/musica" --clobber || echo "::warning::sin música del release"
       - name: Bajar efectos de sonido del release
         if: ${{ steps.decidir.outputs.trabajo == 'si' || (inputs.ensayo_forzado || github.event_name == 'push') }}
@@ -134,7 +133,6 @@ jobs:
         continue-on-error: true
         env:
           GH_TOKEN: ${{ github.token }}
-      GRANJA_LIMITE_S: "1740"      # SOLO rama de muestra: 29 min para que quepan más intentos
         run: gh release download sfx -D "$RUNNER_TEMP/sfx" --clobber || echo "::warning::sin efectos del release"
       - name: Ciclo
         if: ${{ steps.decidir.outputs.trabajo == 'si' || (inputs.ensayo_forzado || github.event_name == 'push') }}
@@ -241,7 +239,6 @@ jobs:
       BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
       CR_SESION: ${{ secrets.CR_SESION }}
       GH_TOKEN: ${{ github.token }}
-      GRANJA_LIMITE_S: "1740"      # SOLO rama de muestra: 29 min para que quepan más intentos
     steps:
       - uses: actions/checkout@v4
       - name: Partir de main al día
