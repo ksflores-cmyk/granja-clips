@@ -437,12 +437,20 @@ def _hacer_toma(raiz, candidato, ficha, ahora, salida: Path, abrir, ejecutor, tr
                     mirada = replace(mirada, datos={**mirada.datos, "recorte": {"inicio": aj[0], "fin": aj[1]}})
             numero = contador_toma(raiz)
             toma, lineas, inicio, dur = armar(mirada.datos, marca, ficha, numero, creador, temporada, raiz)
+            # Subtítulos quemados del streamer (Kevin, 3 dic): manda el detector de píxeles (cajas de color con letras
+            # que cambian). Gemini confunde el texto de misión del juego (GTA: «Corre hasta la línea de meta», con una
+            # palabra en color) con subtítulos: su marca sola ya no descarta; sin el detector configurado, sí.
             motivo_q = motivo_quemados(mirada.datos)
             cfg_q = marca.datos.get("quemados")
-            if not motivo_q and cfg_q:          # segunda red: Gemini no siempre ve los subtítulos palabra por palabra
+            if cfg_q:
                 hay_q, det_q = quemados.revisar_video(d.ruta, inicio, dur, cfg_q)
                 if hay_q:
                     motivo_q = f"el clip trae subtítulos quemados del streamer ({det_q})"
+                elif motivo_q:
+                    motivo_q = None
+                    datos_q = {k: v for k, v in mirada.datos.items() if k not in ("subtitulos_quemados", "subtitulos_franja")}
+                    mirada = replace(mirada, datos=datos_q)
+                    toma, lineas, inicio, dur = armar(mirada.datos, marca, ficha, numero, creador, temporada, raiz)
             if motivo_q:
                 return Resultado(False, [motivo_q], gemini=mirada.datos, modelo=mirada.modelo, gastar=True)
             franja = ojos.franja_quemados(mirada.datos)       # subtítulos del clip que se tapan (estilo v3, punto 4)

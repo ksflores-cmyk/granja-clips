@@ -126,19 +126,24 @@ def test_el_plan_declara_subtitulos_del_clip_y_la_puerta_de_estilo_lo_acepta(mar
 
 
 @pytest.mark.slow
-def test_hacer_toma_con_subtitulos_quemados_sin_franja_se_descarta(repo, tmp_path, video20, carpetas):
-    # Kevin, 3 dic: un clip con subtítulos quemados del streamer no sale (antes, 25 nov: sin franja se descartaba)
-    r = correr(repo, "subtitulos_quemados", tmp_path, video20)
+def test_hacer_toma_con_subtitulos_quemados_vistos_por_los_pixeles_se_descarta(repo, tmp_path, video20, carpetas,
+                                                                               monkeypatch):
+    # Kevin, 3 dic: un clip con subtítulos quemados del streamer no sale, ni tapado; manda el detector de píxeles
+    from fabrica.editar import toma as mod_toma
+    monkeypatch.setattr(mod_toma.quemados, "revisar_video", lambda *a, **k: (True, "caja morada con letras"))
+    r = correr(repo, "subtitulos_tapados", tmp_path, video20)
     assert not r.ok and r.gastar
-    assert any("subtítulos quemados" in m for m in r.motivos)
+    assert any("subtítulos quemados" in m and "caja morada" in m for m in r.motivos)
 
 
 @pytest.mark.slow
-def test_hacer_toma_con_subtitulos_quemados_y_franja_ya_no_se_tapa_se_descarta(repo, tmp_path, video20, carpetas):
-    # Kevin, 3 dic: «no pueden salir clips así», ni tapados (antes la franja se difuminaba y iban los nuestros encima)
-    r = correr(repo, "subtitulos_tapados", tmp_path, video20)
-    assert not r.ok and r.gastar
-    assert any("ni tapado" in m for m in r.motivos)
+def test_si_solo_gemini_ve_subtitulos_y_los_pixeles_no_la_toma_sigue_sin_tapar(repo, tmp_path, video20, carpetas):
+    # 3 dic, 10:00: Gemini marcó como subtítulos el texto de misión de GTA («Corre hasta la línea de meta»): el
+    # detector de píxeles no lo ve, así que la toma sale normal (con nuestro diálogo y sin franja tapada).
+    for caso in ("subtitulos_quemados", "subtitulos_tapados"):
+        r = correr(repo, caso, tmp_path / caso, video20)
+        assert r.ok, r.motivos
+        assert r.plan.get("subtitulos") != "del clip" and not r.plan.get("franja_quemados")
 
 
 @pytest.mark.slow
