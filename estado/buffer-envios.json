@@ -7691,7 +7691,8 @@
     "largo": 102
    },
    "ficha_id": "t-ikiimartin"
-  }
+  },
+  "ruta_borrada": true
  },
  {
   "id": "reels|58|2026-12-03T01:00:00.000Z",
@@ -7744,6 +7745,166 @@
     "largo": 105
    },
    "ficha_id": "t-ikiimartin"
+  },
+  "ruta_borrada": true
+ },
+ {
+  "id": "shorts|59|2026-12-03T04:00:00.000Z",
+  "plataforma": "shorts",
+  "toma": 59,
+  "dueAt": "2026-12-03T04:00:00.000Z",
+  "canal": "6afd248cece6dfde5f047187",
+  "ruta": "tomas/2026-12-02/toma-059-9fa3e120.mp4",
+  "estado": "creado",
+  "post_id": "6b10dddf5b599d9ceaa1e708",
+  "intento": "96c37add57b240c285b8404fc5ec0ea1",
+  "registrado": true,
+  "texto": "Nunca atropelles a nadie asi en plena calle\n\n🎥 twitch.tv/tibsonm\n#GTA6 #GTAVI #GrandTheftAutoVI",
+  "datos": {
+   "toma": {
+    "numero": 59,
+    "gancho": "Atropello en medio de la calle",
+    "pilar": "primeras_veces",
+    "fuente_id": "t-tibsonm",
+    "caption": "Nunca atropelles a nadie asi en plena calle",
+    "frase": "",
+    "hablante": "TIBSONM",
+    "campana": "",
+    "duracion_s": 30.0,
+    "historia": "",
+    "prueba": "corta-10-14:control",
+    "prueba_nota": "",
+    "nota_edicion": "",
+    "creador": "twitch.tv/tibsonm",
+    "id_origen": "RudePlausibleJaguarKevinTurtle-2RPoyJ3NOTiGsrdv",
+    "claves": [
+     "RudePlausibleJaguarKevinTurtle-2RPoyJ3NOTiGsrdv"
+    ]
+   },
+   "textos": {
+    "texto": "Nunca atropelles a nadie asi en plena calle\n\n🎥 twitch.tv/tibsonm\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "titulo": "Nunca atropelles a nadie asi en plena calle",
+    "credito": "🎥 twitch.tv/tibsonm",
+    "etiquetas": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "descripcion": "Nunca atropelles a nadie asi en plena calle\n\n🎥 twitch.tv/tibsonm\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "hashtags": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "largo": 96
+   },
+   "ficha_id": "t-tibsonm"
+  }
+ },
+ {
+  "id": "tiktok|59|2026-12-03T04:00:00.000Z",
+  "plataforma": "tiktok",
+  "toma": 59,
+  "dueAt": "2026-12-03T04:00:00.000Z",
+  "canal": "6afd2436ece6dfde5f046c7f",
+  "ruta": "tomas/2026-12-02/toma-059-9fa3e120.mp4",
+  "estado": "creado",
+  "post_id": "6b10dddfd3dcc50e950d3c95",
+  "intento": "e7448b62611d4e5b9b392b5e0191d5ba",
+  "registrado": true,
+  "texto": "Nunca atropelles a nadie asi en plena calle\n\n🎥 twitch.tv/tibsonm\n#GTA6 #GTAVI #GrandTheftAutoVI",
+  "datos": {
+   "toma": {
+    "numero": 59,
+    "gancho": "Atropello en medio de la calle",
+    "pilar": "primeras_veces",
+    "fuente_id": "t-tibsonm",
+    "caption": "Nunca atropelles a nadie asi en plena calle",
+    "frase": "",
+    "hablante": "TIBSONM",
+    "campana": "",
+    "duracion_s": 30.0,
+    "historia": "",
+    "prueba": "corta-10-14:control",
+    "prueba_nota": "",
+    "nota_edicion": "",
+    "creador": "twitch.tv/tibsonm",
+    "id_origen": "RudePlausibleJaguarKevinTurtle-2RPoyJ3NOTiGsrdv",
+    "claves": [
+     "RudePlausibleJaguarKevinTurtle-2RPoyJ3NOTiGsrdv"
+    ]
+   },
+   "textos": {
+    "texto": "Nunca atropelles a nadie asi en plena calle\n\n🎥 twitch.tv/tibsonm\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "titulo": null,
+    "credito": "🎥 twitch.tv/tibsonm",
+    "etiquetas": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "descripcion": "Nunca atropelles a nadie asi en plena calle\n\n🎥 twitch.tv/tibsonm\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "hashtags": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "largo": 96
+   },
+   "ficha_id": "t-tibsonm"
+  }
+ },
+ {
+  "id": "reels|59|2026-12-03T04:00:00.000Z",
+  "plataforma": "reels",
+  "toma": 59,
+  "dueAt": "2026-12-03T04:00:00.000Z",
+  "canal": "6afd2350ece6dfde5f045b08",
+  "ruta": "tomas/2026-12-02/toma-059-9fa3e120.mp4",
+  "estado": "creado",
+  "post_id": "6b10dde0f2ff418fa8a4e091",
+  "intento": "9e43dfbf9be14b1ab8bd44fe4d4cf1a9",
+  "registrado": true,
+  "texto": "Nunca atropelles a nadie asi en plena calle\n\n🎥 twitch.tv/tibsonm\n#GTA6 #GTAVI #GrandTheftAutoVI",
+  "datos": {
+   "toma": {
+    "numero": 59,
+    "gancho": "Atropello en medio de la calle",
+    "pilar": "primeras_veces",
+    "fuente_id": "t-tibsonm",
+    "caption": "Nunca atropelles a nadie asi en plena calle",
+    "frase": "",
+    "hablante": "TIBSONM",
+    "campana": "",
+    "duracion_s": 30.0,
+    "historia": "",
+    "prueba": "corta-10-14:control",
+    "prueba_nota": "",
+    "nota_edicion": "",
+    "creador": "twitch.tv/tibsonm",
+    "id_origen": "RudePlausibleJaguarKevinTurtle-2RPoyJ3NOTiGsrdv",
+    "claves": [
+     "RudePlausibleJaguarKevinTurtle-2RPoyJ3NOTiGsrdv"
+    ]
+   },
+   "textos": {
+    "texto": "Nunca atropelles a nadie asi en plena calle\n\n🎥 twitch.tv/tibsonm\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "titulo": null,
+    "credito": "🎥 twitch.tv/tibsonm",
+    "etiquetas": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "descripcion": "Nunca atropelles a nadie asi en plena calle\n\n🎥 twitch.tv/tibsonm\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "hashtags": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "largo": 99
+   },
+   "ficha_id": "t-tibsonm"
   }
  }
 ]
