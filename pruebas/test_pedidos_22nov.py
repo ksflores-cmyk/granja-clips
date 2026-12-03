@@ -127,20 +127,18 @@ def test_el_plan_declara_subtitulos_del_clip_y_la_puerta_de_estilo_lo_acepta(mar
 
 @pytest.mark.slow
 def test_hacer_toma_con_subtitulos_quemados_sin_franja_se_descarta(repo, tmp_path, video20, carpetas):
-    # Estilo v3, punto 4 (Kevin, 25 nov): sin franja fiable no se pueden tapar, y ya no salen tal cual.
+    # Kevin, 3 dic: un clip con subtítulos quemados del streamer no sale (antes, 25 nov: sin franja se descartaba)
     r = correr(repo, "subtitulos_quemados", tmp_path, video20)
     assert not r.ok and r.gastar
-    assert any("franja fiable" in m for m in r.motivos)
+    assert any("subtítulos quemados" in m for m in r.motivos)
 
 
 @pytest.mark.slow
-def test_hacer_toma_con_subtitulos_quemados_y_franja_los_tapa_y_pone_los_nuestros(repo, tmp_path, video20, carpetas):
+def test_hacer_toma_con_subtitulos_quemados_y_franja_ya_no_se_tapa_se_descarta(repo, tmp_path, video20, carpetas):
+    # Kevin, 3 dic: «no pueden salir clips así», ni tapados (antes la franja se difuminaba y iban los nuestros encima)
     r = correr(repo, "subtitulos_tapados", tmp_path, video20)
-    assert r.ok, r.motivos
-    assert all(ok for _, ok, _ in r.puntos), [(n, d) for n, ok, d in r.puntos if not ok]
-    assert r.plan["subtitulos"] == "tapados" and r.plan["franja_tapada"] == [0.78, 0.9] and r.plan["lineas"]
-    assert [c for c in r.plan["geometria"]["capas"] if c["tipo"].startswith("dialogo")]
-    assert json.loads(r.mp4.with_suffix(".plan.json").read_text(encoding="utf-8"))["subtitulos"] == "tapados"
+    assert not r.ok and r.gastar
+    assert any("ni tapado" in m for m in r.motivos)
 
 
 @pytest.mark.slow

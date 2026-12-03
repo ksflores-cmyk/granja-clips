@@ -23,7 +23,7 @@ from .. import fuentes, ojos, plazo, puertas, retencion
 from .. import voces as mod_voces
 from ..config import cargar_yaml, raiz_repo
 from ..registro import ZONA, contador_toma
-from . import criticos as mod_criticos, estilo, historia as mod_historia, musica as mod_musica, nombres, sfx as mod_sfx, sin_ia, tecnica
+from . import criticos as mod_criticos, estilo, historia as mod_historia, musica as mod_musica, nombres, quemados, sfx as mod_sfx, sin_ia, tecnica
 from .componer import Linea, componer, sondear_video
 from .lienzo import Toma
 from .marca import Marca
@@ -48,10 +48,10 @@ class Resultado:
 
 
 def motivo_quemados(datos) -> str | None:
-    """Estilo v3, punto 4: un clip con subtítulos quemados sólo se usa si se pueden tapar (franja fiable de Gemini)."""
-    if isinstance(datos, dict) and datos.get("subtitulos_quemados") is True and ojos.franja_quemados(datos) is None:
-        return ("el clip trae subtítulos quemados y Gemini no dio una franja fiable para taparlos "
-                f"(falta, o mide más del {ojos.FRANJA_MAX:.0%} del alto)")
+    """Kevin, 3 dic: un clip con subtítulos quemados del streamer no sale, ni tapado ni recortado (antes, estilo v3
+    punto 4, se tapaba la franja si Gemini la daba)."""
+    if isinstance(datos, dict) and datos.get("subtitulos_quemados") is True:
+        return "el clip trae subtítulos quemados del streamer (Kevin, 3 dic: no sale ningún clip así, ni tapado)"
     return None
 
 
@@ -438,6 +438,11 @@ def _hacer_toma(raiz, candidato, ficha, ahora, salida: Path, abrir, ejecutor, tr
             numero = contador_toma(raiz)
             toma, lineas, inicio, dur = armar(mirada.datos, marca, ficha, numero, creador, temporada, raiz)
             motivo_q = motivo_quemados(mirada.datos)
+            cfg_q = marca.datos.get("quemados")
+            if not motivo_q and cfg_q:          # segunda red: Gemini no siempre ve los subtítulos palabra por palabra
+                hay_q, det_q = quemados.revisar_video(d.ruta, inicio, dur, cfg_q)
+                if hay_q:
+                    motivo_q = f"el clip trae subtítulos quemados del streamer ({det_q})"
             if motivo_q:
                 return Resultado(False, [motivo_q], gemini=mirada.datos, modelo=mirada.modelo, gastar=True)
             franja = ojos.franja_quemados(mirada.datos)       # subtítulos del clip que se tapan (estilo v3, punto 4)

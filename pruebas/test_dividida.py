@@ -40,6 +40,9 @@ def marca():
     m.datos["dividida"]["alto_facecam"] = 672
     m.datos["dividida"]["placas_alterna"]["y_fila"] = 690
     m.datos["dividida"].pop("panel_camara", None)       # el recorte que llena el panel (la cámara contenida, en test_apilada)
+    # estas pruebas miden también la zona del juego que esquiva estorbos achicando el recorte; desde el 3 dic marca.yml
+    # sólo deja recortar de los lados (alto completo), eso se prueba en test_apilada.py
+    m.datos["dividida"]["deteccion"]["min_alto_juego"] = 0.55
     return m
 
 
