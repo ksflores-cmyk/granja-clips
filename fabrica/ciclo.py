@@ -33,7 +33,7 @@ from pathlib import Path
 from . import detectar as mod_detectar
 from . import juegos as mod_juegos
 from . import divulgacion, informativa, plazo, publicar, puertas, recetas, red, registro, retiros, shorts
-from . import shorts_yt
+from . import muestra_toque, shorts_yt
 from .largo import youtube as mod_youtube
 from . import validar as mod_validar
 from .almacen import Almacen, ErrorAlmacen
@@ -1167,6 +1167,9 @@ def _producir(raiz, env, out, modo, hueco, ahora, reloj, sim, salida_dir, detect
                 return COD_ERROR
             out(f"toma {toma.toma['numero']} lista en {mp4}; informe de la puerta en "
                 f"{carpeta / 'informe-puerta.txt'}")
+            if muestra_toque.activa(raiz):      # Kevin, 3 dic: muestra del toque, antes y después en YouTube (no listado)
+                with plazo.etapa("muestra del toque"):
+                    muestra_toque.hacer(raiz, env, mp4, toma.toma["numero"], carpeta, out)
         if modo == "ensayo":
             ok = ensayo_de_carga(raiz, env, toma, hueco, out, tb, reloj)
             if not sim:      # el ensayo forzado es una prueba fuera del repo: no deja huella en registro.md
