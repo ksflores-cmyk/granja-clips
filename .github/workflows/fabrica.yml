@@ -148,10 +148,16 @@ jobs:
           resto=$(( 870 - ( $(date +%s) - INICIO_S ) ))
           if [ "$resto" -lt 30 ]; then resto=30; fi
           if [ "$ENSAYO_FORZADO" = "true" ]; then
-            timeout -k 10 "${resto}s" python -m fabrica.ciclo $extra --ensayo-forzado --salida "$RUNNER_TEMP/ensayo"
+            set -o pipefail; timeout -k 10 "${resto}s" python -m fabrica.ciclo $extra --ensayo-forzado --salida "$RUNNER_TEMP/ensayo" 2>&1 | tee "$RUNNER_TEMP/ciclo.log"
           else
             timeout -k 10 "${resto}s" python -m fabrica.ciclo $extra
           fi
+      - name: Log del ensayo en un aviso (sólo rama de muestra)
+        if: ${{ always() && github.event_name == 'push' }}
+        run: |
+          [ -f "$RUNNER_TEMP/ciclo.log" ] || exit 0
+          msg=$(grep -v '^\[etapa\]' "$RUNNER_TEMP/ciclo.log" | tail -n 45 | sed -e 's/%/%25/g' -e 's/\r//g' | sed ':a;N;$!ba;s/\n/%0A/g')
+          echo "::warning title=log del ensayo::$msg"
       - name: Subir el ensayo (MP4, plan e informe de la puerta)
         if: ${{ always() && (inputs.ensayo_forzado || github.event_name == 'push') }}
         uses: actions/upload-artifact@v4
