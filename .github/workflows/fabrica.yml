@@ -49,6 +49,7 @@ jobs:
       YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
       GH_TOKEN: ${{ github.token }}
       GRANJA_LIMITE_S: "1740"      # SOLO rama de muestra: 29 min para que quepan mas intentos
+      GRANJA_MUESTRA_DIR: /tmp/muestra-toque    # SOLO rama de muestra
     outputs:
       cr: ${{ steps.compuerta.outputs.cr }}
     steps:

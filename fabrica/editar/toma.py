@@ -573,6 +573,9 @@ def _hacer_toma(raiz, candidato, ficha, ahora, salida: Path, abrir, ejecutor, tr
                                  gastar=isinstance(e, (subprocess.CalledProcessError, ValueError)))
             rojos = tecnica.rojos(puntos)
             if rojos:
+                if __import__('os').environ.get('GRANJA_MUESTRA_DIR'):   # rama de muestra: la toma descartada sirve para la muestra
+                    _d = Path(__import__('os').environ['GRANJA_MUESTRA_DIR']); _d.mkdir(parents=True, exist_ok=True)
+                    shutil.copy2(mp4, _d / mp4.name)
                 mp4.unlink(missing_ok=True)
                 if aviso_musica:
                     rojos.append(f"música: {aviso_musica}")

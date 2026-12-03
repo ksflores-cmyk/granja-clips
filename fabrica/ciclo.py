@@ -1154,6 +1154,11 @@ def _producir(raiz, env, out, modo, hueco, ahora, reloj, sim, salida_dir, detect
             if not sim:
                 registro.anotar_registro(raiz, "ciclo: sin toma")
             out("sin toma")
+            _dm = os.environ.get('GRANJA_MUESTRA_DIR')
+            _g = sorted(Path(_dm).glob('*.mp4')) if sim and _dm and Path(_dm).is_dir() else []
+            if _g and muestra_toque.activa(raiz):     # rama de muestra: con una toma que no pasó la puerta (no se publica)
+                out(f"muestra del toque con {_g[0].name}, que no pasó la puerta (sólo para la muestra)")
+                muestra_toque.hacer(raiz, env, _g[0], 0, carpeta, out)
             return COD_ERROR if sim else COD_OK         # el ensayo forzado existe para entregar una toma
         if sim:
             mp4 = toma.resultado.mp4
