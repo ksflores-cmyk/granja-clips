@@ -148,7 +148,9 @@ DATOS = RAIZ_REAL / "pruebas" / "datos" / "gemini"
 
 @pytest.fixture(scope="session")
 def marca():
-    return Marca.cargar(RAIZ_REAL)
+    m = Marca.cargar(RAIZ_REAL)
+    m.datos["dividida"]["sin_camara"] = "completa"      # estas pruebas miden el 9:16 completo (la titulada, en test_apilada)
+    return m
 
 
 @pytest.fixture(scope="session")
