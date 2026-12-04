@@ -8069,7 +8069,8 @@
     "largo": 97
    },
    "ficha_id": "t-aaronjaureguii"
-  }
+  },
+  "ruta_borrada": true
  },
  {
   "id": "tiktok|61|2026-12-04T01:00:00.000Z",
@@ -8122,7 +8123,8 @@
     "largo": 97
    },
    "ficha_id": "t-aaronjaureguii"
-  }
+  },
+  "ruta_borrada": true
  },
  {
   "id": "reels|61|2026-12-04T01:00:00.000Z",
@@ -8175,6 +8177,7 @@
     "largo": 100
    },
    "ficha_id": "t-aaronjaureguii"
-  }
+  },
+  "ruta_borrada": true
  }
 ]
