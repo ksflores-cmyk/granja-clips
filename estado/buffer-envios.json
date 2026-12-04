@@ -8231,7 +8231,8 @@
     "largo": 95
    },
    "ficha_id": "t-mirreytv"
-  }
+  },
+  "ruta_borrada": true
  },
  {
   "id": "reels|62|2026-12-04T17:30:00.000Z",
@@ -8284,6 +8285,166 @@
     "largo": 98
    },
    "ficha_id": "t-mirreytv"
+  },
+  "ruta_borrada": true
+ },
+ {
+  "id": "shorts|63|2026-12-04T22:30:00.000Z",
+  "plataforma": "shorts",
+  "toma": 63,
+  "dueAt": "2026-12-04T22:30:00.000Z",
+  "canal": "6afd248cece6dfde5f047187",
+  "ruta": "tomas/2026-12-04/toma-063-1f7f5db7.mp4",
+  "estado": "creado",
+  "post_id": "6b133a8ea9e9f3efc0d83eb6",
+  "intento": "95cb343f03c2441c9cd99fc002a4d205",
+  "registrado": true,
+  "texto": "Nunca bajes de un tren en marcha de esta manera\n\n🎥 twitch.tv/victoriarodrgzz\n#GTA6 #GTAVI #GrandTheftAutoVI",
+  "datos": {
+   "toma": {
+    "numero": 63,
+    "gancho": "Caída absurda bajando del tren",
+    "pilar": "primeras_veces",
+    "fuente_id": "t-victoriarodrgzz",
+    "caption": "Nunca bajes de un tren en marcha de esta manera",
+    "frase": "Ay, ay, ay, ay.",
+    "hablante": "VICTORIARODRGZZ",
+    "campana": "",
+    "duracion_s": 19.0,
+    "historia": "",
+    "prueba": "corta-10-14:control",
+    "prueba_nota": "",
+    "nota_edicion": "",
+    "creador": "twitch.tv/victoriarodrgzz",
+    "id_origen": "RamshackleAmazonianPandaAMPTropPunch-mu30YDcCj4CrYCZo",
+    "claves": [
+     "RamshackleAmazonianPandaAMPTropPunch-mu30YDcCj4CrYCZo"
+    ]
+   },
+   "textos": {
+    "texto": "Nunca bajes de un tren en marcha de esta manera\n\n🎥 twitch.tv/victoriarodrgzz\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "titulo": "Nunca bajes de un tren en marcha de esta manera",
+    "credito": "🎥 twitch.tv/victoriarodrgzz",
+    "etiquetas": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "descripcion": "Nunca bajes de un tren en marcha de esta manera\n\n🎥 twitch.tv/victoriarodrgzz\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "hashtags": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "largo": 108
+   },
+   "ficha_id": "t-victoriarodrgzz"
+  }
+ },
+ {
+  "id": "tiktok|63|2026-12-04T22:30:00.000Z",
+  "plataforma": "tiktok",
+  "toma": 63,
+  "dueAt": "2026-12-04T22:30:00.000Z",
+  "canal": "6afd2436ece6dfde5f046c7f",
+  "ruta": "tomas/2026-12-04/toma-063-1f7f5db7.mp4",
+  "estado": "creado",
+  "post_id": "6b133a8e553e4aa09cc29551",
+  "intento": "0b060024eff8479e8212b8b3c5a7405c",
+  "registrado": true,
+  "texto": "Nunca bajes de un tren en marcha de esta manera\n\n🎥 twitch.tv/victoriarodrgzz\n#GTA6 #GTAVI #GrandTheftAutoVI",
+  "datos": {
+   "toma": {
+    "numero": 63,
+    "gancho": "Caída absurda bajando del tren",
+    "pilar": "primeras_veces",
+    "fuente_id": "t-victoriarodrgzz",
+    "caption": "Nunca bajes de un tren en marcha de esta manera",
+    "frase": "Ay, ay, ay, ay.",
+    "hablante": "VICTORIARODRGZZ",
+    "campana": "",
+    "duracion_s": 19.0,
+    "historia": "",
+    "prueba": "corta-10-14:control",
+    "prueba_nota": "",
+    "nota_edicion": "",
+    "creador": "twitch.tv/victoriarodrgzz",
+    "id_origen": "RamshackleAmazonianPandaAMPTropPunch-mu30YDcCj4CrYCZo",
+    "claves": [
+     "RamshackleAmazonianPandaAMPTropPunch-mu30YDcCj4CrYCZo"
+    ]
+   },
+   "textos": {
+    "texto": "Nunca bajes de un tren en marcha de esta manera\n\n🎥 twitch.tv/victoriarodrgzz\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "titulo": null,
+    "credito": "🎥 twitch.tv/victoriarodrgzz",
+    "etiquetas": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "descripcion": "Nunca bajes de un tren en marcha de esta manera\n\n🎥 twitch.tv/victoriarodrgzz\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "hashtags": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "largo": 108
+   },
+   "ficha_id": "t-victoriarodrgzz"
+  }
+ },
+ {
+  "id": "reels|63|2026-12-04T22:30:00.000Z",
+  "plataforma": "reels",
+  "toma": 63,
+  "dueAt": "2026-12-04T22:30:00.000Z",
+  "canal": "6afd2350ece6dfde5f045b08",
+  "ruta": "tomas/2026-12-04/toma-063-1f7f5db7.mp4",
+  "estado": "creado",
+  "post_id": "6b133a8feaa13026b6149a16",
+  "intento": "d82b20cf96ca441a9e3c6606ed8c7a9d",
+  "registrado": true,
+  "texto": "Nunca bajes de un tren en marcha de esta manera\n\n🎥 twitch.tv/victoriarodrgzz\n#GTA6 #GTAVI #GrandTheftAutoVI",
+  "datos": {
+   "toma": {
+    "numero": 63,
+    "gancho": "Caída absurda bajando del tren",
+    "pilar": "primeras_veces",
+    "fuente_id": "t-victoriarodrgzz",
+    "caption": "Nunca bajes de un tren en marcha de esta manera",
+    "frase": "Ay, ay, ay, ay.",
+    "hablante": "VICTORIARODRGZZ",
+    "campana": "",
+    "duracion_s": 19.0,
+    "historia": "",
+    "prueba": "corta-10-14:control",
+    "prueba_nota": "",
+    "nota_edicion": "",
+    "creador": "twitch.tv/victoriarodrgzz",
+    "id_origen": "RamshackleAmazonianPandaAMPTropPunch-mu30YDcCj4CrYCZo",
+    "claves": [
+     "RamshackleAmazonianPandaAMPTropPunch-mu30YDcCj4CrYCZo"
+    ]
+   },
+   "textos": {
+    "texto": "Nunca bajes de un tren en marcha de esta manera\n\n🎥 twitch.tv/victoriarodrgzz\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "titulo": null,
+    "credito": "🎥 twitch.tv/victoriarodrgzz",
+    "etiquetas": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "descripcion": "Nunca bajes de un tren en marcha de esta manera\n\n🎥 twitch.tv/victoriarodrgzz\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "hashtags": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "largo": 111
+   },
+   "ficha_id": "t-victoriarodrgzz"
   }
  }
 ]
