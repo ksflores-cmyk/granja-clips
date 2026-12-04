@@ -86,7 +86,7 @@ def filtros(tp: float, cfg: dict, sfx_db: float | None, dur_sfx: float) -> tuple
     y = f"(in_h-{h})/2+{s:g}*cos(2*PI*t*11)*{env}"
     partes = ["[0:v]split[va][vb]",
               f"[vb]crop={w}:{h}:'{x}':'{y}',scale={ANCHO}:{ALTO}:flags=lanczos,setsar=1[vz]",
-              f"[va][vz]overlay=enable='between(t\\,{tp:.3f}\\,{tp + d:.3f})'[v]"]
+              f"[va][vz]overlay=enable='between(t\\,{tp:.3f}\\,{tp + d:.3f})',scale=out_range=tv,format=yuv420p[v]"]
     if sfx_db is None:
         partes.append("[0:a]aresample=48000[a]")
         return ";".join(partes), "[a]"

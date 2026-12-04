@@ -30,6 +30,11 @@ import numpy as np
 from .. import plazo
 from ..config import cargar_yaml, raiz_repo
 
+# Salida de video en rango limitado (tv). Desde ffmpeg 7.1 el rango se negocia aparte del formato: una fuente de
+# rango completo (OBS en "Completo") pasaba por `format=yuv420p` y salía yuvj420p, y la puerta de estilo la
+# rechazaba gastando la fuente (4 dic 2026, LachrymoseEasyTapir). `scale=out_range=tv` convierte y etiqueta.
+SALIDA_TV = "scale=out_range=tv,format=yuv420p"
+
 SENTIMIENTOS = ("tension", "sorpresa", "risa", "triunfo", "frustracion", "alivio", "asombro")
 TRATAMIENTOS = ("ninguno", "zoom_suave", "camara_lenta", "sfx", "pausa")
 CLAVES_PLAN = ("apertura", "momentos")
@@ -1030,7 +1035,7 @@ def orden_ffmpeg(*, salida: str, ancho: int, alto: int, video: dict, tramos: lis
         sig = f"c{i + 1}"
         filtros.append(f"[{actual}][{len(tramos) + i}:v]overlay={x}:{y}:enable='gte(t,{_g(t0)})*lt(t,{_g(t1)})'[{sig}]")
         actual = sig
-    filtros.append(f"[{actual}]format=yuv420p[out]")
+    filtros.append(f"[{actual}]{SALIDA_TV}[out]")
     mapa_audio = "[ac]"
     usados = [(tr, (sfx or {}).get(tr.sfx)) for tr in tramos if tr.sfx]
     if usados:
