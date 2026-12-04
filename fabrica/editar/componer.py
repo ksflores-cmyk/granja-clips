@@ -30,6 +30,8 @@ from . import sfx as mod_sfx
 from .lienzo import Toma
 from .marca import Marca
 
+SALIDA_TV = mod_historia.SALIDA_TV          # rango limitado aunque la fuente venga en rango completo
+
 
 PLANTILLA_V2 = "v2-pantalla-completa"
 
@@ -193,7 +195,7 @@ def orden_ffmpeg(*, salida: str, duracion: float, ancho: int, cierre_s: float,
         actual = sig
     entradas += ["-loop", "1", "-framerate", "30", "-t", d, "-i", cierre]
     idx_cierre = 1 + len(capas)
-    filtros.append(f"[{actual}][{idx_cierre}:v]overlay=0:0:enable='gte(t,{duracion - cierre_s:.2f})',format=yuv420p[out]")
+    filtros.append(f"[{actual}][{idx_cierre}:v]overlay=0:0:enable='gte(t,{duracion - cierre_s:.2f})',{SALIDA_TV}[out]")
     if musica is not None:
         entradas += _entrada_musica(musica, d)
         filtros.append(f"[{idx_cierre + 1}:a]{_filtro_musica(musica, duracion)}[aud]")
@@ -275,7 +277,7 @@ def orden_ffmpeg_pantalla_completa(*, salida: str, duracion: float, ancho: int, 
                        f"fade=t=in:st={st:g}:d={float(cierre['destello_s']):g}:alpha=1[fl]")
         filtros.append(f"[{actual}][fl]overlay=shortest=1:enable='gte(t,{st:g})'[cf]")   # antes, cuadros intactos
         actual = "cf"
-    filtros.append(f"[{actual}]format=yuv420p[out]")
+    filtros.append(f"[{actual}]{SALIDA_TV}[out]")
     n_ent = 1 + len(placas)
     if video.get("audio", True):
         if tramos:
@@ -315,7 +317,7 @@ def orden_cierre(*, entrada: str, salida: str, duracion: float, ancho: int, alto
     entradas = ["-i", entrada]
     filtros = [f"color=c={color}:s={ancho}x{alto}:r=30:d={d},format=rgba,colorchannelmixer=aa={opacidad:g},"
                f"fade=t=in:st={st:g}:d={destello_s:g}:alpha=1[f]",
-               f"[0:v][f]overlay=shortest=1:enable='gte(t,{st:g})',format=yuv420p[out]"]
+               f"[0:v][f]overlay=shortest=1:enable='gte(t,{st:g})',{SALIDA_TV}[out]"]
     mapa_audio = "0:a:0"
     if sfx:
         entradas += ["-i", sfx]

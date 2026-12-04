@@ -69,7 +69,7 @@ def orden_tapar(fuente, inicio: float, duracion: float, franja: tuple[float, flo
             "-i", str(fuente), "-filter_complex",
             f"[0:v]split[a][b];[b]crop=iw:trunc(ih*{y1 - y0:g}/2)*2:0:trunc(ih*{y0:g}/2)*2,"
             f"boxblur=luma_radius=min(h\\,w)/4:luma_power=3:chroma_radius=min(cw\\,ch)/4:chroma_power=3[t];"
-            f"[a][t]overlay=0:trunc(H*{y0:g}/2)*2,format=yuv420p[v]",
+            f"[a][t]overlay=0:trunc(H*{y0:g}/2)*2,scale=out_range=tv,format=yuv420p[v]",
             "-map", "[v]", "-map", "0:a?", "-c:v", "libx264", "-preset", "veryfast", "-crf", "16",
             "-c:a", "copy", "-movflags", "+faststart", str(destino)]
 
@@ -419,6 +419,9 @@ def _hacer_toma(raiz, candidato, ficha, ahora, salida: Path, abrir, ejecutor, tr
                                      modelo=mirada.modelo)
                 return Resultado(False, [f"ojos: {mirada.motivo}"], modelo=mirada.modelo,
                                  gastar=bool(mirada.del_material))
+            nota_recorte = ojos.alargar_recorte(mirada.datos, d.duracion, recorte_ficha)
+            if nota_recorte:
+                plazo.log(f"ojos: {nota_recorte}")
             ok, motivos = ojos.validar_respuesta(mirada.datos, marca, temporada, duracion=d.duracion,
                                               juego=juego, recorte=recorte_ficha)
             if not ok:

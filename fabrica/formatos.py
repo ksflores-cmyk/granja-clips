@@ -21,7 +21,7 @@ from datetime import date, datetime
 from pathlib import Path
 
 from . import descargar as mod_descargar
-from . import fuentes, ojos, puertas
+from . import fuentes, ojos, plazo, puertas
 from .config import cargar_yaml, raiz_repo
 from .detectar import Candidato
 from .editar.lienzo import Toma, _limpia
@@ -449,6 +449,9 @@ def preparar_segmento(candidato: Candidato, ficha: dict, ctx: Contexto) -> Segme
             puertas.quitar_visto(ctx.raiz, candidato.id_origen)
             raise ErrorSegmento(f"ojos: {mirada.motivo} (pasajero: se reintenta)")
         raise ErrorSegmento(f"ojos: {mirada.motivo}")
+    nota_recorte = ojos.alargar_recorte(mirada.datos, d.duracion, recorte)
+    if nota_recorte:
+        plazo.log(f"ojos: {nota_recorte}")
     ok, motivos = ojos.validar_respuesta(mirada.datos, ctx.marca, temporada, duracion=d.duracion, juego=juego,
                                          recorte=recorte)
     if not ok:

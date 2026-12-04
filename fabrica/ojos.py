@@ -614,6 +614,28 @@ def ajustar_acotacion(datos: dict, marca: Marca, salida=print) -> None:
     datos["acotacion"] = ""
 
 
+def alargar_recorte(datos, duracion: float | None, rango: tuple[float, float] | None = None) -> str | None:
+    """Si Gemini devuelve un recorte más corto que el mínimo y la fuente da para más, se toma más fuente: primero hacia
+    delante (el inicio, donde va el gancho, no se mueve) y, si la fuente se acaba, hacia atrás. Sin estirar el tiempo.
+    Cambia `datos["recorte"]` y devuelve la nota para el registro; None si no hizo nada (lo demás lo juzga
+    `validar_respuesta`). 4 dic 2026: 4 de 9 descartes en dos corridas eran recortes de 4 a 9 s en clips de 30 s."""
+    if not isinstance(datos, dict) or not _numero(duracion):
+        return None
+    rec = datos.get("recorte")
+    if not (isinstance(rec, dict) and _numero(rec.get("inicio")) and _numero(rec.get("fin"))):
+        return None
+    ini, fin = float(rec["inicio"]), float(rec["fin"])
+    lo = float((rango or (RECORTE_MIN_S, RECORTE_MAX_S))[0])
+    dur = float(duracion)
+    if not 0 <= ini < fin <= dur + TOL_S or fin - ini >= lo - TOL_S or dur < lo - TOL_S:
+        return None
+    nuevo_fin = min(ini + lo, dur)
+    nuevo_ini = max(0.0, nuevo_fin - lo)
+    datos["recorte"] = {**rec, "inicio": round(nuevo_ini, 3), "fin": round(nuevo_fin, 3)}
+    return (f"recorte de {fin - ini:.1f} s alargado a {nuevo_fin - nuevo_ini:.1f} s con más fuente "
+            f"({nuevo_ini:g}-{nuevo_fin:g} s)")
+
+
 def validar_respuesta(datos, marca: Marca, temporada: dict, *, duracion: float | None = None,
                       juego: str | None = None,
                       recorte: tuple[float, float] | None = None) -> tuple[bool, list[str]]:

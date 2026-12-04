@@ -120,7 +120,7 @@ def orden_concat(entradas: list[Path], salida: Path, marca: Marca) -> list[str]:
     filtros = []
     for i, e in enumerate(entradas):
         fin = _cuadros(Path(e)) / FPS
-        filtros.append(f"[{i}:v]scale={marca.ancho}:{marca.alto},fps={FPS},setsar=1,format=yuv420p[v{i}]")
+        filtros.append(f"[{i}:v]scale={marca.ancho}:{marca.alto},fps={FPS},setsar=1,scale=out_range=tv,format=yuv420p[v{i}]")
         filtros.append(f"[{i}:a]aformat=sample_rates=48000:channel_layouts=stereo,apad,"
                        f"atrim=end={fin:.6f},asetpts=PTS-STARTPTS[a{i}]")
     pares = "".join(f"[v{i}][a{i}]" for i in range(n))
