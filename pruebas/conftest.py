@@ -31,6 +31,9 @@ def _estado_de_arranque(destino):
     marca = destino / "marca.yml"
     marca.write_text(re.sub(r"(?m)^(  contador: )\d+", r"\g<1>1", marca.read_text(encoding="utf-8")),
                      encoding="utf-8")
+    # El toque (memes de Myinstants y Gemini, red) se apaga en las pruebas; test_toque lo prueba aparte.
+    marca.write_text(re.sub(r"(?m)^(toque:.*\n  activo: )true", r"\g<1>false", marca.read_text(encoding="utf-8")),
+                     encoding="utf-8")
     info = destino / "informativas.yml"
     if info.exists():
         info.write_text(re.sub(r"(?m)^(\s+usada: )true", r"\g<1>false", info.read_text(encoding="utf-8")),

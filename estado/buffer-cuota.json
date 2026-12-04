@@ -1,13 +1,13 @@
 {
  "ventana": [
-  1796310063.911157
+  1796313655.125619
  ],
  "dia": "2026-12-03",
- "llamadas_dia": 22,
+ "llamadas_dia": 23,
  "mes": "2026-12",
- "llamadas_mes": 243,
+ "llamadas_mes": 244,
  "canales_mes": {
-  "6afd248cece6dfde5f047187": 34,
+  "6afd248cece6dfde5f047187": 35,
   "6afd2436ece6dfde5f046c7f": 20,
   "6afd2350ece6dfde5f045b08": 20
  },

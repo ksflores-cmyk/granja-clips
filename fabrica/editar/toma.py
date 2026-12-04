@@ -24,6 +24,7 @@ from .. import voces as mod_voces
 from ..config import cargar_yaml, raiz_repo
 from ..registro import ZONA, contador_toma
 from . import criticos as mod_criticos, estilo, historia as mod_historia, musica as mod_musica, nombres, quemados, sfx as mod_sfx, sin_ia, tecnica
+from . import toque as mod_toque
 from .componer import Linea, componer, sondear_video
 from .lienzo import Toma
 from .marca import Marca
@@ -617,6 +618,15 @@ def _hacer_toma(raiz, candidato, ficha, ahora, salida: Path, abrir, ejecutor, tr
                                   **({"nota": nota_prueba} if nota_prueba else {})}
                 if nota_prueba:
                     plazo.log(f"prueba {cfg_ret['nombre']}: {nota_prueba}")
+            # Toque (Kevin, 3 dic: «toque sin música», memes tipo «fahh»): sobre la toma ya aprobada; si falla o no pasa
+            # la puerta técnica, la toma sale sin toque.
+            if mod_toque.config(marca.datos)["activo"]:
+                with plazo.etapa("toque"):
+                    plan["toque"] = mod_toque.a_la_toma(
+                        raiz, mp4, f"{toma.gancho}. {toma.escena}".strip(" ."), marca.datos, entorno, mp4.parent,
+                        lambda r: tecnica.rojos(tecnica.revisar(r, tecnica.con_originales(plan, lineas),
+                                                                tecnica.cargar(raiz))),
+                        salida=plazo.log)
             # Después de anotar la prueba (revisión de Codex, 22 nov): el plan guardado lleva el brazo.
             plan_ruta.write_text(json.dumps(plan, ensure_ascii=False, indent=2), encoding="utf-8")
             fila = fila_marcador(candidato, ficha, toma, dur, ahora, etiqueta_prueba)
