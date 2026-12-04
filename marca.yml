@@ -37,6 +37,19 @@ musica:                         # pistas CC0 del release privado `musica`; nunca
   pico_db: -1.5                 # pico verdadero máximo
   entrada_s: 0.4                # fundido de entrada
   salida_s: 0.8                 # fundido de salida
+toque:                          # Kevin, 3 dic: «toque sin música… efectos de sonido como el "fahh" o efectos así de memes»
+  activo: true                  # sobre la toma ya aprobada; si falla o no pasa la puerta técnica, sale sin toque
+  zoom: 1.10                    # zoom de golpe en el pico de audio (sin rampa, como un corte de editor)
+  duracion_s: 0.45
+  temblor_px: 9                 # temblor que se apaga durante el zoom
+  memes: true                   # un meme de la semana que remate el momento (Myinstants + Gemini, como el largo)
+  meme_db: -3
+  agachar_db: -6                # el audio del clip baja mientras suena el efecto
+  memes_no_repetir: 3           # no repite los memes de las últimas 3 tomas
+  memes_fijos:                  # siempre en la biblioteca (el primer resultado de buscarlos en Myinstants)
+    - {buscar: fahh, categoria: fail}
+  sfx_tipo: boom                # si ningún meme encaja: el golpe CC0 de marca/sfx
+  sfx_db: -6
 encabezado_max_palabras: 6
 subtitulo_max_lineas: 2
 mosca: {esquina: superior_derecha, texto: "GUION VIVO"}   # abajo la tapan los botones y el texto de las apps
