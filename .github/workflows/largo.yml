@@ -107,7 +107,9 @@ jobs:
             git reset -q --hard "origin/${GITHUB_REF_NAME}"
             if [ -f "$RUNNER_TEMP/largos.json" ]; then cp "$RUNNER_TEMP/largos.json" estado/largos.json; fi
             if [ -f "$RUNNER_TEMP/recetas.jsonl" ]; then python -m fabrica.recetas unir "$RUNNER_TEMP/recetas.jsonl"; fi
-            git add -- estado/largos.json estado/recetas.jsonl 2>/dev/null || true
+            for ruta in estado/largos.json estado/recetas.jsonl; do
+              if [ -e "$ruta" ]; then git add -- "$ruta"; fi
+            done
             if git diff --cached --quiet; then
               echo "Nada que guardar."
               exit 0

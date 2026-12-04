@@ -20,7 +20,7 @@ def necesita_ffmpeg(f):
     """Renderiza con ffmpeg: va marcada como lenta."""
     return pytest.mark.slow(_sin_ffmpeg(f))
 
-NOMBRES = {i: f"[regla-kevin] {i}: " for i in ("muy-simple", "sin-musica", "ocupa-todo")}
+NOMBRES = {i: f"[regla-kevin] {i}: " for i in ("muy-simple", "sin-musica", "ocupa-todo", "camara-arriba")}
 
 
 def estado(puntos):
@@ -57,8 +57,9 @@ def test_el_archivo_del_repo_trae_las_3_reglas_y_el_procedimiento():
     cabecera = texto.split("version:")[0]
     assert "añadir una queja nueva" in cabecera and "  1." in cabecera and "  6." in cabecera
     reglas = reglas_kevin.cargar(RAIZ_REAL)
-    assert [r["id"] for r in reglas] == ["muy-simple", "sin-musica", "ocupa-todo"]
-    assert [r["revision"] for r in reglas] == ["con_movimiento_y_audio", "musica_cc0_sin_audio_propio", "sin_franjas"]
+    assert [r["id"] for r in reglas] == ["muy-simple", "sin-musica", "ocupa-todo", "camara-arriba"]
+    assert [r["revision"] for r in reglas] == ["con_movimiento_y_audio", "musica_cc0_sin_audio_propio", "sin_franjas",
+                                               "camara_arriba"]
     assert set(reglas_kevin.REVISIONES) == {r["revision"] for r in reglas}
     assert all(r["estado"] == "vigente" and r["queja"] for r in reglas)
     assert reglas_kevin.notas_para_criticos(RAIZ_REAL) == ""
@@ -207,7 +208,8 @@ def test_una_toma_buena_sale_en_verde_en_las_3(buena, marca):
     assert all(ok for ok, _ in est.values()), est
     assert "mayor cambio" in est["muy-simple"][1] and "cropdetect: caja 1080x1920" in est["ocupa-todo"][1]
     # las reglas van al final de la puerta
-    assert [n for n, _, _ in puntos][-3:] == [n for n, _, _ in puntos if n.startswith("[regla-kevin]")]
+    propias = [n for n, _, _ in puntos if n.startswith("[regla-kevin]")]
+    assert [n for n, _, _ in puntos][-len(propias):] == propias
 
 
 @necesita_ffmpeg

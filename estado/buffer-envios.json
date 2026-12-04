@@ -6019,5 +6019,2162 @@
    "ficha_id": "t-ag-deivi"
   },
   "ruta_borrada": true
+ },
+ {
+  "id": "tiktok|45|2026-11-30T17:00:00.000Z",
+  "plataforma": "tiktok",
+  "toma": 45,
+  "dueAt": "2026-11-30T17:00:00.000Z",
+  "canal": "6afd2436ece6dfde5f046c7f",
+  "ruta": "tomas/2026-11-30/toma-045-bf8423d1.mp4",
+  "estado": "creado",
+  "post_id": "6b0d9eeec60fbc46ed506bac",
+  "intento": "fdc26735278a469e908d5668de57cbbb",
+  "registrado": true,
+  "texto": "Así se escapa (o no) de la policía\n\n🎥 twitch.tv/lacaluni\n#GTA6 #GTAVI #GrandTheftAutoVI",
+  "datos": {
+   "toma": {
+    "numero": 45,
+    "gancho": "Escapa de la policía con altura",
+    "pilar": "primeras_veces",
+    "fuente_id": "t-lacaluni",
+    "caption": "Así se escapa (o no) de la policía",
+    "frase": "¡De los cuatro!",
+    "hablante": "LACALUNI",
+    "campana": "",
+    "duracion_s": 27.0,
+    "historia": "",
+    "prueba": "corta-10-14:control",
+    "prueba_nota": "",
+    "nota_edicion": "",
+    "creador": "twitch.tv/lacaluni",
+    "id_origen": "SourEncouragingSharkDAESuppy-1po_IIqIHUQByXoX",
+    "claves": [
+     "SourEncouragingSharkDAESuppy-1po_IIqIHUQByXoX"
+    ]
+   },
+   "textos": {
+    "texto": "Así se escapa (o no) de la policía\n\n🎥 twitch.tv/lacaluni\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "titulo": null,
+    "credito": "🎥 twitch.tv/lacaluni",
+    "etiquetas": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "descripcion": "Así se escapa (o no) de la policía\n\n🎥 twitch.tv/lacaluni\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "hashtags": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "largo": 88
+   },
+   "ficha_id": "t-lacaluni"
+  },
+  "ruta_borrada": true
+ },
+ {
+  "id": "reels|45|2026-11-30T17:00:00.000Z",
+  "plataforma": "reels",
+  "toma": 45,
+  "dueAt": "2026-11-30T17:00:00.000Z",
+  "canal": "6afd2350ece6dfde5f045b08",
+  "ruta": "tomas/2026-11-30/toma-045-bf8423d1.mp4",
+  "estado": "creado",
+  "post_id": "6b0d9eefacb67564556a23d5",
+  "intento": "729d2f427d004d7c9064b0d5b2c9521f",
+  "registrado": true,
+  "texto": "Así se escapa (o no) de la policía\n\n🎥 twitch.tv/lacaluni\n#GTA6 #GTAVI #GrandTheftAutoVI",
+  "datos": {
+   "toma": {
+    "numero": 45,
+    "gancho": "Escapa de la policía con altura",
+    "pilar": "primeras_veces",
+    "fuente_id": "t-lacaluni",
+    "caption": "Así se escapa (o no) de la policía",
+    "frase": "¡De los cuatro!",
+    "hablante": "LACALUNI",
+    "campana": "",
+    "duracion_s": 27.0,
+    "historia": "",
+    "prueba": "corta-10-14:control",
+    "prueba_nota": "",
+    "nota_edicion": "",
+    "creador": "twitch.tv/lacaluni",
+    "id_origen": "SourEncouragingSharkDAESuppy-1po_IIqIHUQByXoX",
+    "claves": [
+     "SourEncouragingSharkDAESuppy-1po_IIqIHUQByXoX"
+    ]
+   },
+   "textos": {
+    "texto": "Así se escapa (o no) de la policía\n\n🎥 twitch.tv/lacaluni\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "titulo": null,
+    "credito": "🎥 twitch.tv/lacaluni",
+    "etiquetas": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "descripcion": "Así se escapa (o no) de la policía\n\n🎥 twitch.tv/lacaluni\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "hashtags": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "largo": 91
+   },
+   "ficha_id": "t-lacaluni"
+  },
+  "ruta_borrada": true
+ },
+ {
+  "id": "tiktok|46|2026-11-30T19:30:00.000Z",
+  "plataforma": "tiktok",
+  "toma": 46,
+  "dueAt": "2026-11-30T19:30:00.000Z",
+  "canal": "6afd2436ece6dfde5f046c7f",
+  "ruta": "tomas/2026-11-30/toma-046-542b2813.mp4",
+  "estado": "creado",
+  "post_id": "6b0dc930359e7c090361338d",
+  "intento": "75c206802ea64f99bde157730c21a927",
+  "registrado": true,
+  "texto": "MIRREYTV descubre por qué chocó solo\n\n🎥 twitch.tv/mirreytv\n#GTA6 #GTAVI #GrandTheftAutoVI",
+  "datos": {
+   "toma": {
+    "numero": 46,
+    "gancho": "Choque contra un objeto invisible",
+    "pilar": "primeras_veces",
+    "fuente_id": "t-mirreytv",
+    "caption": "MIRREYTV descubre por qué chocó solo",
+    "frase": "A ver, explícame eso. Explíquenme eso, señores.",
+    "hablante": "MIRREYTV",
+    "campana": "",
+    "duracion_s": 13.0,
+    "historia": "",
+    "prueba": "corta-10-14:corta",
+    "prueba_nota": "",
+    "nota_edicion": "",
+    "creador": "twitch.tv/mirreytv",
+    "id_origen": "FuriousBlithePieRitzMitz-5VmQkBMcLkQD-ZYn",
+    "claves": [
+     "FuriousBlithePieRitzMitz-5VmQkBMcLkQD-ZYn"
+    ]
+   },
+   "textos": {
+    "texto": "MIRREYTV descubre por qué chocó solo\n\n🎥 twitch.tv/mirreytv\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "titulo": null,
+    "credito": "🎥 twitch.tv/mirreytv",
+    "etiquetas": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "descripcion": "MIRREYTV descubre por qué chocó solo\n\n🎥 twitch.tv/mirreytv\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "hashtags": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "largo": 90
+   },
+   "ficha_id": "t-mirreytv"
+  },
+  "ruta_borrada": true
+ },
+ {
+  "id": "reels|46|2026-11-30T19:30:00.000Z",
+  "plataforma": "reels",
+  "toma": 46,
+  "dueAt": "2026-11-30T19:30:00.000Z",
+  "canal": "6afd2350ece6dfde5f045b08",
+  "ruta": "tomas/2026-11-30/toma-046-542b2813.mp4",
+  "estado": "creado",
+  "post_id": "6b0dc9311a7dc710c3ec9297",
+  "intento": "ed33e231a49b47d78e98b9d356b78b85",
+  "registrado": true,
+  "texto": "MIRREYTV descubre por qué chocó solo\n\n🎥 twitch.tv/mirreytv\n#GTA6 #GTAVI #GrandTheftAutoVI",
+  "datos": {
+   "toma": {
+    "numero": 46,
+    "gancho": "Choque contra un objeto invisible",
+    "pilar": "primeras_veces",
+    "fuente_id": "t-mirreytv",
+    "caption": "MIRREYTV descubre por qué chocó solo",
+    "frase": "A ver, explícame eso. Explíquenme eso, señores.",
+    "hablante": "MIRREYTV",
+    "campana": "",
+    "duracion_s": 13.0,
+    "historia": "",
+    "prueba": "corta-10-14:corta",
+    "prueba_nota": "",
+    "nota_edicion": "",
+    "creador": "twitch.tv/mirreytv",
+    "id_origen": "FuriousBlithePieRitzMitz-5VmQkBMcLkQD-ZYn",
+    "claves": [
+     "FuriousBlithePieRitzMitz-5VmQkBMcLkQD-ZYn"
+    ]
+   },
+   "textos": {
+    "texto": "MIRREYTV descubre por qué chocó solo\n\n🎥 twitch.tv/mirreytv\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "titulo": null,
+    "credito": "🎥 twitch.tv/mirreytv",
+    "etiquetas": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "descripcion": "MIRREYTV descubre por qué chocó solo\n\n🎥 twitch.tv/mirreytv\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "hashtags": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "largo": 93
+   },
+   "ficha_id": "t-mirreytv"
+  },
+  "ruta_borrada": true
+ },
+ {
+  "id": "tiktok|47|2026-11-30T22:00:00.000Z",
+  "plataforma": "tiktok",
+  "toma": 47,
+  "dueAt": "2026-11-30T22:00:00.000Z",
+  "canal": "6afd2436ece6dfde5f046c7f",
+  "ruta": "tomas/2026-11-30/toma-047-30f28d09.mp4",
+  "estado": "creado",
+  "post_id": "6b0de5fc2b6c81256868a012",
+  "intento": "78d7bc707e4f42e3a8423966e3f6b888",
+  "registrado": true,
+  "texto": "Qué pasa si presumes tu coche nuevo en la calle\n\n🎥 twitch.tv/ikiimartin\n#GTA6 #GTAVI #GrandTheftAutoVI",
+  "datos": {
+   "toma": {
+    "numero": 47,
+    "gancho": "Presumiendo auto nuevo por la calle",
+    "pilar": "primeras_veces",
+    "fuente_id": "t-ikiimartin",
+    "caption": "Qué pasa si presumes tu coche nuevo en la calle",
+    "frase": "",
+    "hablante": "IKIIMARTIN",
+    "campana": "",
+    "duracion_s": 20.1,
+    "historia": "",
+    "prueba": "corta-10-14:control",
+    "prueba_nota": "",
+    "nota_edicion": "",
+    "creador": "twitch.tv/ikiimartin",
+    "id_origen": "MoistCleverShieldCharlieBitMe-xCUgYg-mDyR_u5wb",
+    "claves": [
+     "MoistCleverShieldCharlieBitMe-xCUgYg-mDyR_u5wb"
+    ]
+   },
+   "textos": {
+    "texto": "Qué pasa si presumes tu coche nuevo en la calle\n\n🎥 twitch.tv/ikiimartin\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "titulo": null,
+    "credito": "🎥 twitch.tv/ikiimartin",
+    "etiquetas": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "descripcion": "Qué pasa si presumes tu coche nuevo en la calle\n\n🎥 twitch.tv/ikiimartin\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "hashtags": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "largo": 103
+   },
+   "ficha_id": "t-ikiimartin"
+  },
+  "ruta_borrada": true
+ },
+ {
+  "id": "reels|47|2026-11-30T22:00:00.000Z",
+  "plataforma": "reels",
+  "toma": 47,
+  "dueAt": "2026-11-30T22:00:00.000Z",
+  "canal": "6afd2350ece6dfde5f045b08",
+  "ruta": "tomas/2026-11-30/toma-047-30f28d09.mp4",
+  "estado": "creado",
+  "post_id": "6b0de5fc26969558971f6a63",
+  "intento": "74f1588632c049248f7dc328008b206f",
+  "registrado": true,
+  "texto": "Qué pasa si presumes tu coche nuevo en la calle\n\n🎥 twitch.tv/ikiimartin\n#GTA6 #GTAVI #GrandTheftAutoVI",
+  "datos": {
+   "toma": {
+    "numero": 47,
+    "gancho": "Presumiendo auto nuevo por la calle",
+    "pilar": "primeras_veces",
+    "fuente_id": "t-ikiimartin",
+    "caption": "Qué pasa si presumes tu coche nuevo en la calle",
+    "frase": "",
+    "hablante": "IKIIMARTIN",
+    "campana": "",
+    "duracion_s": 20.1,
+    "historia": "",
+    "prueba": "corta-10-14:control",
+    "prueba_nota": "",
+    "nota_edicion": "",
+    "creador": "twitch.tv/ikiimartin",
+    "id_origen": "MoistCleverShieldCharlieBitMe-xCUgYg-mDyR_u5wb",
+    "claves": [
+     "MoistCleverShieldCharlieBitMe-xCUgYg-mDyR_u5wb"
+    ]
+   },
+   "textos": {
+    "texto": "Qué pasa si presumes tu coche nuevo en la calle\n\n🎥 twitch.tv/ikiimartin\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "titulo": null,
+    "credito": "🎥 twitch.tv/ikiimartin",
+    "etiquetas": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "descripcion": "Qué pasa si presumes tu coche nuevo en la calle\n\n🎥 twitch.tv/ikiimartin\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "hashtags": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "largo": 106
+   },
+   "ficha_id": "t-ikiimartin"
+  },
+  "ruta_borrada": true
+ },
+ {
+  "id": "shorts|48|2026-12-01T01:00:00.000Z",
+  "plataforma": "shorts",
+  "toma": 48,
+  "dueAt": "2026-12-01T01:00:00.000Z",
+  "canal": "6afd248cece6dfde5f047187",
+  "ruta": "tomas/2026-11-30/toma-048-7284dca8.mp4",
+  "estado": "creado",
+  "post_id": "6b0e1005cc1c975dc36e62b3",
+  "intento": "0c78588135644af98af016415571df0f",
+  "registrado": true,
+  "texto": "Nunca pites mientras maniobras en la calle\n\n🎥 twitch.tv/miquelserrano\n#GTA6 #GTAVI #GrandTheftAutoVI",
+  "datos": {
+   "toma": {
+    "numero": 48,
+    "gancho": "Pitar mientras maniobras",
+    "pilar": "primeras_veces",
+    "fuente_id": "t-miquelserrano",
+    "caption": "Nunca pites mientras maniobras en la calle",
+    "frase": "No pitemos porque estoy maniobrando, ¿qué manía me dan?",
+    "hablante": "MIQUELSERRANO",
+    "campana": "",
+    "duracion_s": 12.0,
+    "historia": "",
+    "prueba": "corta-10-14:corta",
+    "prueba_nota": "",
+    "nota_edicion": "",
+    "creador": "twitch.tv/miquelserrano",
+    "id_origen": "TenderChillyOrangePupper-pgBIfMIvhr6QoqhO",
+    "claves": [
+     "TenderChillyOrangePupper-pgBIfMIvhr6QoqhO"
+    ]
+   },
+   "textos": {
+    "texto": "Nunca pites mientras maniobras en la calle\n\n🎥 twitch.tv/miquelserrano\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "titulo": "Nunca pites mientras maniobras en la calle",
+    "credito": "🎥 twitch.tv/miquelserrano",
+    "etiquetas": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "descripcion": "Nunca pites mientras maniobras en la calle\n\n🎥 twitch.tv/miquelserrano\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "hashtags": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "largo": 101
+   },
+   "ficha_id": "t-miquelserrano"
+  },
+  "ruta_borrada": true
+ },
+ {
+  "id": "tiktok|48|2026-12-01T01:00:00.000Z",
+  "plataforma": "tiktok",
+  "toma": 48,
+  "dueAt": "2026-12-01T01:00:00.000Z",
+  "canal": "6afd2436ece6dfde5f046c7f",
+  "ruta": "tomas/2026-11-30/toma-048-7284dca8.mp4",
+  "estado": "creado",
+  "post_id": "6b0e1006d7825bcd3c6b3a85",
+  "intento": "1e0efcf670ed4d149d85912ad708d9e9",
+  "registrado": true,
+  "texto": "Nunca pites mientras maniobras en la calle\n\n🎥 twitch.tv/miquelserrano\n#GTA6 #GTAVI #GrandTheftAutoVI",
+  "datos": {
+   "toma": {
+    "numero": 48,
+    "gancho": "Pitar mientras maniobras",
+    "pilar": "primeras_veces",
+    "fuente_id": "t-miquelserrano",
+    "caption": "Nunca pites mientras maniobras en la calle",
+    "frase": "No pitemos porque estoy maniobrando, ¿qué manía me dan?",
+    "hablante": "MIQUELSERRANO",
+    "campana": "",
+    "duracion_s": 12.0,
+    "historia": "",
+    "prueba": "corta-10-14:corta",
+    "prueba_nota": "",
+    "nota_edicion": "",
+    "creador": "twitch.tv/miquelserrano",
+    "id_origen": "TenderChillyOrangePupper-pgBIfMIvhr6QoqhO",
+    "claves": [
+     "TenderChillyOrangePupper-pgBIfMIvhr6QoqhO"
+    ]
+   },
+   "textos": {
+    "texto": "Nunca pites mientras maniobras en la calle\n\n🎥 twitch.tv/miquelserrano\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "titulo": null,
+    "credito": "🎥 twitch.tv/miquelserrano",
+    "etiquetas": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "descripcion": "Nunca pites mientras maniobras en la calle\n\n🎥 twitch.tv/miquelserrano\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "hashtags": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "largo": 101
+   },
+   "ficha_id": "t-miquelserrano"
+  },
+  "ruta_borrada": true
+ },
+ {
+  "id": "reels|48|2026-12-01T01:00:00.000Z",
+  "plataforma": "reels",
+  "toma": 48,
+  "dueAt": "2026-12-01T01:00:00.000Z",
+  "canal": "6afd2350ece6dfde5f045b08",
+  "ruta": "tomas/2026-11-30/toma-048-7284dca8.mp4",
+  "estado": "creado",
+  "post_id": "6b0e100672c127ea560211dd",
+  "intento": "ab54f04fcd1643a8a625f14cb554222c",
+  "registrado": true,
+  "texto": "Nunca pites mientras maniobras en la calle\n\n🎥 twitch.tv/miquelserrano\n#GTA6 #GTAVI #GrandTheftAutoVI",
+  "datos": {
+   "toma": {
+    "numero": 48,
+    "gancho": "Pitar mientras maniobras",
+    "pilar": "primeras_veces",
+    "fuente_id": "t-miquelserrano",
+    "caption": "Nunca pites mientras maniobras en la calle",
+    "frase": "No pitemos porque estoy maniobrando, ¿qué manía me dan?",
+    "hablante": "MIQUELSERRANO",
+    "campana": "",
+    "duracion_s": 12.0,
+    "historia": "",
+    "prueba": "corta-10-14:corta",
+    "prueba_nota": "",
+    "nota_edicion": "",
+    "creador": "twitch.tv/miquelserrano",
+    "id_origen": "TenderChillyOrangePupper-pgBIfMIvhr6QoqhO",
+    "claves": [
+     "TenderChillyOrangePupper-pgBIfMIvhr6QoqhO"
+    ]
+   },
+   "textos": {
+    "texto": "Nunca pites mientras maniobras en la calle\n\n🎥 twitch.tv/miquelserrano\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "titulo": null,
+    "credito": "🎥 twitch.tv/miquelserrano",
+    "etiquetas": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "descripcion": "Nunca pites mientras maniobras en la calle\n\n🎥 twitch.tv/miquelserrano\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "hashtags": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "largo": 104
+   },
+   "ficha_id": "t-miquelserrano"
+  },
+  "ruta_borrada": true
+ },
+ {
+  "id": "shorts|49|2026-12-01T04:00:00.000Z",
+  "plataforma": "shorts",
+  "toma": 49,
+  "dueAt": "2026-12-01T04:00:00.000Z",
+  "canal": "6afd248cece6dfde5f047187",
+  "ruta": "tomas/2026-11-30/toma-049-fd4ba9f4.mp4",
+  "estado": "creado",
+  "post_id": "6b0e39f648bc0a8b6ed502d3",
+  "intento": "7060397a7e8f4e8db4849c725d0af66b",
+  "registrado": true,
+  "texto": "Nunca saltes asi desde un tejado en GTA 6\n\n🎥 twitch.tv/elultimocirculo\n#GTA6 #GTAVI #GrandTheftAutoVI",
+  "datos": {
+   "toma": {
+    "numero": 49,
+    "gancho": "Salto mortal desde el tejado",
+    "pilar": "primeras_veces",
+    "fuente_id": "t-elultimocirculo",
+    "caption": "Nunca saltes asi desde un tejado en GTA 6",
+    "frase": "lo mismo porque yo pensé lo mismo",
+    "hablante": "ELULTIMOCIRCULO",
+    "campana": "",
+    "duracion_s": 12.0,
+    "historia": "",
+    "prueba": "corta-10-14:control",
+    "prueba_nota": "",
+    "nota_edicion": "",
+    "creador": "twitch.tv/elultimocirculo",
+    "id_origen": "BloodyVastRabbitNinjaGrumpy-54fJ5hLBNL2VEJbE",
+    "claves": [
+     "BloodyVastRabbitNinjaGrumpy-54fJ5hLBNL2VEJbE"
+    ]
+   },
+   "textos": {
+    "texto": "Nunca saltes asi desde un tejado en GTA 6\n\n🎥 twitch.tv/elultimocirculo\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "titulo": "Nunca saltes asi desde un tejado en GTA 6",
+    "credito": "🎥 twitch.tv/elultimocirculo",
+    "etiquetas": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "descripcion": "Nunca saltes asi desde un tejado en GTA 6\n\n🎥 twitch.tv/elultimocirculo\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "hashtags": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "largo": 102
+   },
+   "ficha_id": "t-elultimocirculo"
+  },
+  "ruta_borrada": true
+ },
+ {
+  "id": "tiktok|49|2026-12-01T04:00:00.000Z",
+  "plataforma": "tiktok",
+  "toma": 49,
+  "dueAt": "2026-12-01T04:00:00.000Z",
+  "canal": "6afd2436ece6dfde5f046c7f",
+  "ruta": "tomas/2026-11-30/toma-049-fd4ba9f4.mp4",
+  "estado": "creado",
+  "post_id": "6b0e39f7d9c179bf3549fb62",
+  "intento": "a4aa9f155b3f4e018ba2936c1f7589b9",
+  "registrado": true,
+  "texto": "Nunca saltes asi desde un tejado en GTA 6\n\n🎥 twitch.tv/elultimocirculo\n#GTA6 #GTAVI #GrandTheftAutoVI",
+  "datos": {
+   "toma": {
+    "numero": 49,
+    "gancho": "Salto mortal desde el tejado",
+    "pilar": "primeras_veces",
+    "fuente_id": "t-elultimocirculo",
+    "caption": "Nunca saltes asi desde un tejado en GTA 6",
+    "frase": "lo mismo porque yo pensé lo mismo",
+    "hablante": "ELULTIMOCIRCULO",
+    "campana": "",
+    "duracion_s": 12.0,
+    "historia": "",
+    "prueba": "corta-10-14:control",
+    "prueba_nota": "",
+    "nota_edicion": "",
+    "creador": "twitch.tv/elultimocirculo",
+    "id_origen": "BloodyVastRabbitNinjaGrumpy-54fJ5hLBNL2VEJbE",
+    "claves": [
+     "BloodyVastRabbitNinjaGrumpy-54fJ5hLBNL2VEJbE"
+    ]
+   },
+   "textos": {
+    "texto": "Nunca saltes asi desde un tejado en GTA 6\n\n🎥 twitch.tv/elultimocirculo\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "titulo": null,
+    "credito": "🎥 twitch.tv/elultimocirculo",
+    "etiquetas": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "descripcion": "Nunca saltes asi desde un tejado en GTA 6\n\n🎥 twitch.tv/elultimocirculo\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "hashtags": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "largo": 102
+   },
+   "ficha_id": "t-elultimocirculo"
+  },
+  "ruta_borrada": true
+ },
+ {
+  "id": "reels|49|2026-12-01T04:00:00.000Z",
+  "plataforma": "reels",
+  "toma": 49,
+  "dueAt": "2026-12-01T04:00:00.000Z",
+  "canal": "6afd2350ece6dfde5f045b08",
+  "ruta": "tomas/2026-11-30/toma-049-fd4ba9f4.mp4",
+  "estado": "creado",
+  "post_id": "6b0e39f8d9c179bf3549fba4",
+  "intento": "b85d6c6adc594113b0b201b4476c46da",
+  "registrado": true,
+  "texto": "Nunca saltes asi desde un tejado en GTA 6\n\n🎥 twitch.tv/elultimocirculo\n#GTA6 #GTAVI #GrandTheftAutoVI",
+  "datos": {
+   "toma": {
+    "numero": 49,
+    "gancho": "Salto mortal desde el tejado",
+    "pilar": "primeras_veces",
+    "fuente_id": "t-elultimocirculo",
+    "caption": "Nunca saltes asi desde un tejado en GTA 6",
+    "frase": "lo mismo porque yo pensé lo mismo",
+    "hablante": "ELULTIMOCIRCULO",
+    "campana": "",
+    "duracion_s": 12.0,
+    "historia": "",
+    "prueba": "corta-10-14:control",
+    "prueba_nota": "",
+    "nota_edicion": "",
+    "creador": "twitch.tv/elultimocirculo",
+    "id_origen": "BloodyVastRabbitNinjaGrumpy-54fJ5hLBNL2VEJbE",
+    "claves": [
+     "BloodyVastRabbitNinjaGrumpy-54fJ5hLBNL2VEJbE"
+    ]
+   },
+   "textos": {
+    "texto": "Nunca saltes asi desde un tejado en GTA 6\n\n🎥 twitch.tv/elultimocirculo\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "titulo": null,
+    "credito": "🎥 twitch.tv/elultimocirculo",
+    "etiquetas": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "descripcion": "Nunca saltes asi desde un tejado en GTA 6\n\n🎥 twitch.tv/elultimocirculo\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "hashtags": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "largo": 105
+   },
+   "ficha_id": "t-elultimocirculo"
+  },
+  "ruta_borrada": true
+ },
+ {
+  "id": "tiktok|50|2026-12-01T17:00:00.000Z",
+  "plataforma": "tiktok",
+  "toma": 50,
+  "dueAt": "2026-12-01T17:00:00.000Z",
+  "canal": "6afd2436ece6dfde5f046c7f",
+  "ruta": "tomas/2026-12-01/toma-050-124fff1f.mp4",
+  "estado": "creado",
+  "post_id": "6b0ef1d226548dda8f2ebdc9",
+  "intento": "b8fa49272a034aa49d16c373a36101f4",
+  "registrado": true,
+  "texto": "MIRREYTV descubre al simio gigante con esteroides\n\n🎥 twitch.tv/mirreytv\n#GTA6 #GTAVI #GrandTheftAutoVI",
+  "datos": {
+   "toma": {
+    "numero": 50,
+    "gancho": "Chimpance gigante con esteroides",
+    "pilar": "primeras_veces",
+    "fuente_id": "t-mirreytv",
+    "caption": "MIRREYTV descubre al simio gigante con esteroides",
+    "frase": "",
+    "hablante": "MIRREYTV",
+    "campana": "",
+    "duracion_s": 11.0,
+    "historia": "",
+    "prueba": "corta-10-14:corta",
+    "prueba_nota": "",
+    "nota_edicion": "",
+    "creador": "twitch.tv/mirreytv",
+    "id_origen": "PerfectPerfectSalsifyRalpherZ-KZ7uhMZ2JVG7hyqt",
+    "claves": [
+     "PerfectPerfectSalsifyRalpherZ-KZ7uhMZ2JVG7hyqt"
+    ]
+   },
+   "textos": {
+    "texto": "MIRREYTV descubre al simio gigante con esteroides\n\n🎥 twitch.tv/mirreytv\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "titulo": null,
+    "credito": "🎥 twitch.tv/mirreytv",
+    "etiquetas": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "descripcion": "MIRREYTV descubre al simio gigante con esteroides\n\n🎥 twitch.tv/mirreytv\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "hashtags": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "largo": 103
+   },
+   "ficha_id": "t-mirreytv"
+  },
+  "ruta_borrada": true
+ },
+ {
+  "id": "reels|50|2026-12-01T17:00:00.000Z",
+  "plataforma": "reels",
+  "toma": 50,
+  "dueAt": "2026-12-01T17:00:00.000Z",
+  "canal": "6afd2350ece6dfde5f045b08",
+  "ruta": "tomas/2026-12-01/toma-050-124fff1f.mp4",
+  "estado": "creado",
+  "post_id": "6b0ef1d35ee9a26708c8be3b",
+  "intento": "d18d2f7ef8ff4782a6e2940ddee31997",
+  "registrado": true,
+  "texto": "MIRREYTV descubre al simio gigante con esteroides\n\n🎥 twitch.tv/mirreytv\n#GTA6 #GTAVI #GrandTheftAutoVI",
+  "datos": {
+   "toma": {
+    "numero": 50,
+    "gancho": "Chimpance gigante con esteroides",
+    "pilar": "primeras_veces",
+    "fuente_id": "t-mirreytv",
+    "caption": "MIRREYTV descubre al simio gigante con esteroides",
+    "frase": "",
+    "hablante": "MIRREYTV",
+    "campana": "",
+    "duracion_s": 11.0,
+    "historia": "",
+    "prueba": "corta-10-14:corta",
+    "prueba_nota": "",
+    "nota_edicion": "",
+    "creador": "twitch.tv/mirreytv",
+    "id_origen": "PerfectPerfectSalsifyRalpherZ-KZ7uhMZ2JVG7hyqt",
+    "claves": [
+     "PerfectPerfectSalsifyRalpherZ-KZ7uhMZ2JVG7hyqt"
+    ]
+   },
+   "textos": {
+    "texto": "MIRREYTV descubre al simio gigante con esteroides\n\n🎥 twitch.tv/mirreytv\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "titulo": null,
+    "credito": "🎥 twitch.tv/mirreytv",
+    "etiquetas": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "descripcion": "MIRREYTV descubre al simio gigante con esteroides\n\n🎥 twitch.tv/mirreytv\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "hashtags": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "largo": 106
+   },
+   "ficha_id": "t-mirreytv"
+  },
+  "ruta_borrada": true
+ },
+ {
+  "id": "tiktok|51|2026-12-01T19:30:00.000Z",
+  "plataforma": "tiktok",
+  "toma": 51,
+  "dueAt": "2026-12-01T19:30:00.000Z",
+  "canal": "6afd2436ece6dfde5f046c7f",
+  "ruta": "tomas/2026-12-01/toma-051-b845996b.mp4",
+  "estado": "creado",
+  "post_id": "6b0f1bc57b49d47061887300",
+  "intento": "8478496d24b342af9d061780d5061c30",
+  "registrado": true,
+  "texto": "VICESAT descubre por qué el buggy aguanta\n\n🎥 twitch.tv/vicesat\n#GTA6 #GTAVI #GrandTheftAutoVI",
+  "datos": {
+   "toma": {
+    "numero": 51,
+    "gancho": "Salto mortal con el buggy",
+    "pilar": "primeras_veces",
+    "fuente_id": "t-vicesat",
+    "caption": "VICESAT descubre por qué el buggy aguanta",
+    "frase": "Vale.",
+    "hablante": "VICESAT",
+    "campana": "",
+    "duracion_s": 14.0,
+    "historia": "",
+    "prueba": "corta-10-14:control",
+    "prueba_nota": "",
+    "nota_edicion": "",
+    "creador": "twitch.tv/vicesat",
+    "id_origen": "ProductiveGenerousFalconM4xHeh-QgHQo6ZsJmtBBfuX",
+    "claves": [
+     "ProductiveGenerousFalconM4xHeh-QgHQo6ZsJmtBBfuX"
+    ]
+   },
+   "textos": {
+    "texto": "VICESAT descubre por qué el buggy aguanta\n\n🎥 twitch.tv/vicesat\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "titulo": null,
+    "credito": "🎥 twitch.tv/vicesat",
+    "etiquetas": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "descripcion": "VICESAT descubre por qué el buggy aguanta\n\n🎥 twitch.tv/vicesat\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "hashtags": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "largo": 94
+   },
+   "ficha_id": "t-vicesat"
+  },
+  "ruta_borrada": true
+ },
+ {
+  "id": "reels|51|2026-12-01T19:30:00.000Z",
+  "plataforma": "reels",
+  "toma": 51,
+  "dueAt": "2026-12-01T19:30:00.000Z",
+  "canal": "6afd2350ece6dfde5f045b08",
+  "ruta": "tomas/2026-12-01/toma-051-b845996b.mp4",
+  "estado": "creado",
+  "post_id": "6b0f1bc59167db00b239c449",
+  "intento": "f1dc93c5737e452288e4303542dd7443",
+  "registrado": true,
+  "texto": "VICESAT descubre por qué el buggy aguanta\n\n🎥 twitch.tv/vicesat\n#GTA6 #GTAVI #GrandTheftAutoVI",
+  "datos": {
+   "toma": {
+    "numero": 51,
+    "gancho": "Salto mortal con el buggy",
+    "pilar": "primeras_veces",
+    "fuente_id": "t-vicesat",
+    "caption": "VICESAT descubre por qué el buggy aguanta",
+    "frase": "Vale.",
+    "hablante": "VICESAT",
+    "campana": "",
+    "duracion_s": 14.0,
+    "historia": "",
+    "prueba": "corta-10-14:control",
+    "prueba_nota": "",
+    "nota_edicion": "",
+    "creador": "twitch.tv/vicesat",
+    "id_origen": "ProductiveGenerousFalconM4xHeh-QgHQo6ZsJmtBBfuX",
+    "claves": [
+     "ProductiveGenerousFalconM4xHeh-QgHQo6ZsJmtBBfuX"
+    ]
+   },
+   "textos": {
+    "texto": "VICESAT descubre por qué el buggy aguanta\n\n🎥 twitch.tv/vicesat\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "titulo": null,
+    "credito": "🎥 twitch.tv/vicesat",
+    "etiquetas": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "descripcion": "VICESAT descubre por qué el buggy aguanta\n\n🎥 twitch.tv/vicesat\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "hashtags": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "largo": 97
+   },
+   "ficha_id": "t-vicesat"
+  },
+  "ruta_borrada": true
+ },
+ {
+  "id": "tiktok|52|2026-12-01T22:00:00.000Z",
+  "plataforma": "tiktok",
+  "toma": 52,
+  "dueAt": "2026-12-01T22:00:00.000Z",
+  "canal": "6afd2436ece6dfde5f046c7f",
+  "ruta": "tomas/2026-12-01/toma-052-4f888185.mp4",
+  "estado": "creado",
+  "post_id": "6b0f3747232cb2ab2d286dad",
+  "intento": "271bdd01899a48f58480912fc594fcaf",
+  "registrado": true,
+  "texto": "Nunca arrojes dinero asi en un club nocturno\n\n🎥 twitch.tv/itsmidnaa\n#GTA6 #GTAVI #GrandTheftAutoVI",
+  "datos": {
+   "toma": {
+    "numero": 52,
+    "gancho": "Lluvia de dinero en el club",
+    "pilar": "primeras_veces",
+    "fuente_id": "t-itsmidnaa",
+    "caption": "Nunca arrojes dinero asi en un club nocturno",
+    "frase": "Asi, pelea de dinero, pelea de dinero.",
+    "hablante": "ITSMIDNAA",
+    "campana": "",
+    "duracion_s": 12.0,
+    "historia": "",
+    "prueba": "corta-10-14:corta",
+    "prueba_nota": "",
+    "nota_edicion": "",
+    "creador": "twitch.tv/itsmidnaa",
+    "id_origen": "EsteemedEmpathicRhinocerosNotATK-_9UzvEtHoDTD_fLl",
+    "claves": [
+     "EsteemedEmpathicRhinocerosNotATK-_9UzvEtHoDTD_fLl"
+    ]
+   },
+   "textos": {
+    "texto": "Nunca arrojes dinero asi en un club nocturno\n\n🎥 twitch.tv/itsmidnaa\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "titulo": null,
+    "credito": "🎥 twitch.tv/itsmidnaa",
+    "etiquetas": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "descripcion": "Nunca arrojes dinero asi en un club nocturno\n\n🎥 twitch.tv/itsmidnaa\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "hashtags": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "largo": 99
+   },
+   "ficha_id": "t-itsmidnaa"
+  },
+  "ruta_borrada": true
+ },
+ {
+  "id": "reels|52|2026-12-01T22:00:00.000Z",
+  "plataforma": "reels",
+  "toma": 52,
+  "dueAt": "2026-12-01T22:00:00.000Z",
+  "canal": "6afd2350ece6dfde5f045b08",
+  "ruta": "tomas/2026-12-01/toma-052-4f888185.mp4",
+  "estado": "creado",
+  "post_id": "6b0f3747711a178bde8a9a77",
+  "intento": "c76a1d59e3f8491883fa2797535e5dbd",
+  "registrado": true,
+  "texto": "Nunca arrojes dinero asi en un club nocturno\n\n🎥 twitch.tv/itsmidnaa\n#GTA6 #GTAVI #GrandTheftAutoVI",
+  "datos": {
+   "toma": {
+    "numero": 52,
+    "gancho": "Lluvia de dinero en el club",
+    "pilar": "primeras_veces",
+    "fuente_id": "t-itsmidnaa",
+    "caption": "Nunca arrojes dinero asi en un club nocturno",
+    "frase": "Asi, pelea de dinero, pelea de dinero.",
+    "hablante": "ITSMIDNAA",
+    "campana": "",
+    "duracion_s": 12.0,
+    "historia": "",
+    "prueba": "corta-10-14:corta",
+    "prueba_nota": "",
+    "nota_edicion": "",
+    "creador": "twitch.tv/itsmidnaa",
+    "id_origen": "EsteemedEmpathicRhinocerosNotATK-_9UzvEtHoDTD_fLl",
+    "claves": [
+     "EsteemedEmpathicRhinocerosNotATK-_9UzvEtHoDTD_fLl"
+    ]
+   },
+   "textos": {
+    "texto": "Nunca arrojes dinero asi en un club nocturno\n\n🎥 twitch.tv/itsmidnaa\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "titulo": null,
+    "credito": "🎥 twitch.tv/itsmidnaa",
+    "etiquetas": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "descripcion": "Nunca arrojes dinero asi en un club nocturno\n\n🎥 twitch.tv/itsmidnaa\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "hashtags": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "largo": 102
+   },
+   "ficha_id": "t-itsmidnaa"
+  },
+  "ruta_borrada": true
+ },
+ {
+  "id": "shorts|53|2026-12-02T01:30:00.000Z",
+  "plataforma": "shorts",
+  "toma": 53,
+  "dueAt": "2026-12-02T01:30:00.000Z",
+  "canal": "6afd248cece6dfde5f047187",
+  "ruta": "tomas/2026-12-01/toma-053-fa2410b2.mp4",
+  "estado": "creado",
+  "post_id": "6b0f6f9a5cc14d2c86b227d1",
+  "intento": "a35ac359e7524716b413bf65c6726dca",
+  "registrado": true,
+  "texto": "Qué pasa cuando disparas al espejo\n\n🎥 twitch.tv/cursedfiber78\n#GTA6 #GTAVI #GrandTheftAutoVI",
+  "datos": {
+   "toma": {
+    "numero": 53,
+    "gancho": "Disparar al espejo del pasillo",
+    "pilar": "primeras_veces",
+    "fuente_id": "t-cursedfiber78",
+    "caption": "Qué pasa cuando disparas al espejo",
+    "frase": "Mira, por favor.",
+    "hablante": "CURSEDFIBER78",
+    "campana": "",
+    "duracion_s": 30.0,
+    "historia": "",
+    "prueba": "corta-10-14:control",
+    "prueba_nota": "",
+    "nota_edicion": "",
+    "creador": "twitch.tv/cursedfiber78",
+    "id_origen": "TolerantWonderfulPlumberPraiseIt-6yrtvynKK8p-3CwF",
+    "claves": [
+     "TolerantWonderfulPlumberPraiseIt-6yrtvynKK8p-3CwF"
+    ]
+   },
+   "textos": {
+    "texto": "Qué pasa cuando disparas al espejo\n\n🎥 twitch.tv/cursedfiber78\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "titulo": "Qué pasa cuando disparas al espejo",
+    "credito": "🎥 twitch.tv/cursedfiber78",
+    "etiquetas": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "descripcion": "Qué pasa cuando disparas al espejo\n\n🎥 twitch.tv/cursedfiber78\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "hashtags": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "largo": 93
+   },
+   "ficha_id": "t-cursedfiber78"
+  },
+  "ruta_borrada": true
+ },
+ {
+  "id": "tiktok|53|2026-12-02T01:30:00.000Z",
+  "plataforma": "tiktok",
+  "toma": 53,
+  "dueAt": "2026-12-02T01:30:00.000Z",
+  "canal": "6afd2436ece6dfde5f046c7f",
+  "ruta": "tomas/2026-12-01/toma-053-fa2410b2.mp4",
+  "estado": "creado",
+  "post_id": "6b0f6f9b667b9591ecfa5331",
+  "intento": "0b01c42a60074cd4971108b6f7e81fd4",
+  "registrado": true,
+  "texto": "Qué pasa cuando disparas al espejo\n\n🎥 twitch.tv/cursedfiber78\n#GTA6 #GTAVI #GrandTheftAutoVI",
+  "datos": {
+   "toma": {
+    "numero": 53,
+    "gancho": "Disparar al espejo del pasillo",
+    "pilar": "primeras_veces",
+    "fuente_id": "t-cursedfiber78",
+    "caption": "Qué pasa cuando disparas al espejo",
+    "frase": "Mira, por favor.",
+    "hablante": "CURSEDFIBER78",
+    "campana": "",
+    "duracion_s": 30.0,
+    "historia": "",
+    "prueba": "corta-10-14:control",
+    "prueba_nota": "",
+    "nota_edicion": "",
+    "creador": "twitch.tv/cursedfiber78",
+    "id_origen": "TolerantWonderfulPlumberPraiseIt-6yrtvynKK8p-3CwF",
+    "claves": [
+     "TolerantWonderfulPlumberPraiseIt-6yrtvynKK8p-3CwF"
+    ]
+   },
+   "textos": {
+    "texto": "Qué pasa cuando disparas al espejo\n\n🎥 twitch.tv/cursedfiber78\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "titulo": null,
+    "credito": "🎥 twitch.tv/cursedfiber78",
+    "etiquetas": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "descripcion": "Qué pasa cuando disparas al espejo\n\n🎥 twitch.tv/cursedfiber78\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "hashtags": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "largo": 93
+   },
+   "ficha_id": "t-cursedfiber78"
+  },
+  "ruta_borrada": true
+ },
+ {
+  "id": "reels|53|2026-12-02T01:30:00.000Z",
+  "plataforma": "reels",
+  "toma": 53,
+  "dueAt": "2026-12-02T01:30:00.000Z",
+  "canal": "6afd2350ece6dfde5f045b08",
+  "ruta": "tomas/2026-12-01/toma-053-fa2410b2.mp4",
+  "estado": "creado",
+  "post_id": "6b0f6f9ba547c92df82c0c78",
+  "intento": "7f57c4e10efa4c42bd57fd1809457450",
+  "registrado": true,
+  "texto": "Qué pasa cuando disparas al espejo\n\n🎥 twitch.tv/cursedfiber78\n#GTA6 #GTAVI #GrandTheftAutoVI",
+  "datos": {
+   "toma": {
+    "numero": 53,
+    "gancho": "Disparar al espejo del pasillo",
+    "pilar": "primeras_veces",
+    "fuente_id": "t-cursedfiber78",
+    "caption": "Qué pasa cuando disparas al espejo",
+    "frase": "Mira, por favor.",
+    "hablante": "CURSEDFIBER78",
+    "campana": "",
+    "duracion_s": 30.0,
+    "historia": "",
+    "prueba": "corta-10-14:control",
+    "prueba_nota": "",
+    "nota_edicion": "",
+    "creador": "twitch.tv/cursedfiber78",
+    "id_origen": "TolerantWonderfulPlumberPraiseIt-6yrtvynKK8p-3CwF",
+    "claves": [
+     "TolerantWonderfulPlumberPraiseIt-6yrtvynKK8p-3CwF"
+    ]
+   },
+   "textos": {
+    "texto": "Qué pasa cuando disparas al espejo\n\n🎥 twitch.tv/cursedfiber78\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "titulo": null,
+    "credito": "🎥 twitch.tv/cursedfiber78",
+    "etiquetas": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "descripcion": "Qué pasa cuando disparas al espejo\n\n🎥 twitch.tv/cursedfiber78\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "hashtags": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "largo": 96
+   },
+   "ficha_id": "t-cursedfiber78"
+  },
+  "ruta_borrada": true
+ },
+ {
+  "id": "tiktok|54|2026-12-02T04:00:00.000Z",
+  "plataforma": "tiktok",
+  "toma": 54,
+  "dueAt": "2026-12-02T04:00:00.000Z",
+  "canal": "6afd2436ece6dfde5f046c7f",
+  "ruta": "tomas/2026-12-01/toma-054-cd572ee2.mp4",
+  "estado": "creado",
+  "post_id": "6b0f8bc8c64318af5261d91a",
+  "intento": "646b43a3930b4fb0974ae79a20052384",
+  "registrado": true,
+  "texto": "Nunca conduzcas asi en la carretera\n\n🎥 twitch.tv/manulanda\n#GTA6 #GTAVI #GrandTheftAutoVI",
+  "datos": {
+   "toma": {
+    "numero": 54,
+    "gancho": "vuelco de coche en carretera",
+    "pilar": "primeras_veces",
+    "fuente_id": "t-manulanda",
+    "caption": "Nunca conduzcas asi en la carretera",
+    "frase": "¡Dios mío! ¡Hermano, no, no!",
+    "hablante": "MANULANDA",
+    "campana": "",
+    "duracion_s": 10.0,
+    "historia": "",
+    "prueba": "corta-10-14:corta",
+    "prueba_nota": "",
+    "nota_edicion": "",
+    "creador": "twitch.tv/manulanda",
+    "id_origen": "MoistBlueLarkPhilosoraptor-5UNy-RtOSIvx-z-y",
+    "claves": [
+     "MoistBlueLarkPhilosoraptor-5UNy-RtOSIvx-z-y"
+    ]
+   },
+   "textos": {
+    "texto": "Nunca conduzcas asi en la carretera\n\n🎥 twitch.tv/manulanda\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "titulo": null,
+    "credito": "🎥 twitch.tv/manulanda",
+    "etiquetas": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "descripcion": "Nunca conduzcas asi en la carretera\n\n🎥 twitch.tv/manulanda\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "hashtags": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "largo": 90
+   },
+   "ficha_id": "t-manulanda"
+  },
+  "ruta_borrada": true
+ },
+ {
+  "id": "reels|54|2026-12-02T04:00:00.000Z",
+  "plataforma": "reels",
+  "toma": 54,
+  "dueAt": "2026-12-02T04:00:00.000Z",
+  "canal": "6afd2350ece6dfde5f045b08",
+  "ruta": "tomas/2026-12-01/toma-054-cd572ee2.mp4",
+  "estado": "creado",
+  "post_id": "6b0f8bc9a547c92df8379762",
+  "intento": "4c6d7f5b79fd466e8a28fddaa621f3e1",
+  "registrado": true,
+  "texto": "Nunca conduzcas asi en la carretera\n\n🎥 twitch.tv/manulanda\n#GTA6 #GTAVI #GrandTheftAutoVI",
+  "datos": {
+   "toma": {
+    "numero": 54,
+    "gancho": "vuelco de coche en carretera",
+    "pilar": "primeras_veces",
+    "fuente_id": "t-manulanda",
+    "caption": "Nunca conduzcas asi en la carretera",
+    "frase": "¡Dios mío! ¡Hermano, no, no!",
+    "hablante": "MANULANDA",
+    "campana": "",
+    "duracion_s": 10.0,
+    "historia": "",
+    "prueba": "corta-10-14:corta",
+    "prueba_nota": "",
+    "nota_edicion": "",
+    "creador": "twitch.tv/manulanda",
+    "id_origen": "MoistBlueLarkPhilosoraptor-5UNy-RtOSIvx-z-y",
+    "claves": [
+     "MoistBlueLarkPhilosoraptor-5UNy-RtOSIvx-z-y"
+    ]
+   },
+   "textos": {
+    "texto": "Nunca conduzcas asi en la carretera\n\n🎥 twitch.tv/manulanda\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "titulo": null,
+    "credito": "🎥 twitch.tv/manulanda",
+    "etiquetas": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "descripcion": "Nunca conduzcas asi en la carretera\n\n🎥 twitch.tv/manulanda\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "hashtags": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "largo": 93
+   },
+   "ficha_id": "t-manulanda"
+  },
+  "ruta_borrada": true
+ },
+ {
+  "id": "tiktok|55|2026-12-02T17:00:00.000Z",
+  "plataforma": "tiktok",
+  "toma": 55,
+  "dueAt": "2026-12-02T17:00:00.000Z",
+  "canal": "6afd2436ece6dfde5f046c7f",
+  "ruta": "tomas/2026-12-02/toma-055-83f8d2ee.mp4",
+  "estado": "creado",
+  "post_id": "6b1042505b9407ddf0952181",
+  "intento": "833d0e6d012f466b8678064a15f55d9e",
+  "registrado": true,
+  "texto": "Nunca robes un coche patrulla en Vice City\n\n🎥 twitch.tv/capitanmander\n#GTA6 #GTAVI #GrandTheftAutoVI",
+  "datos": {
+   "toma": {
+    "numero": 55,
+    "gancho": "Choque contra el cajero automático",
+    "pilar": "primeras_veces",
+    "fuente_id": "t-capitanmander",
+    "caption": "Nunca robes un coche patrulla en Vice City",
+    "frase": "A punto de sacar dinero del cajero.",
+    "hablante": "CAPITANMANDER",
+    "campana": "",
+    "duracion_s": 17.0,
+    "historia": "",
+    "prueba": "corta-10-14:control",
+    "prueba_nota": "",
+    "nota_edicion": "",
+    "creador": "twitch.tv/capitanmander",
+    "id_origen": "HeartlessFitPenguinMingLee-qe9aKb3a_rlE_-dl",
+    "claves": [
+     "HeartlessFitPenguinMingLee-qe9aKb3a_rlE_-dl"
+    ]
+   },
+   "textos": {
+    "texto": "Nunca robes un coche patrulla en Vice City\n\n🎥 twitch.tv/capitanmander\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "titulo": null,
+    "credito": "🎥 twitch.tv/capitanmander",
+    "etiquetas": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "descripcion": "Nunca robes un coche patrulla en Vice City\n\n🎥 twitch.tv/capitanmander\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "hashtags": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "largo": 101
+   },
+   "ficha_id": "t-capitanmander"
+  },
+  "ruta_borrada": true
+ },
+ {
+  "id": "reels|55|2026-12-02T17:00:00.000Z",
+  "plataforma": "reels",
+  "toma": 55,
+  "dueAt": "2026-12-02T17:00:00.000Z",
+  "canal": "6afd2350ece6dfde5f045b08",
+  "ruta": "tomas/2026-12-02/toma-055-83f8d2ee.mp4",
+  "estado": "creado",
+  "post_id": "6b1042513b4016e2f380d794",
+  "intento": "a54eb99367274b9baeca812cff9af819",
+  "registrado": true,
+  "texto": "Nunca robes un coche patrulla en Vice City\n\n🎥 twitch.tv/capitanmander\n#GTA6 #GTAVI #GrandTheftAutoVI",
+  "datos": {
+   "toma": {
+    "numero": 55,
+    "gancho": "Choque contra el cajero automático",
+    "pilar": "primeras_veces",
+    "fuente_id": "t-capitanmander",
+    "caption": "Nunca robes un coche patrulla en Vice City",
+    "frase": "A punto de sacar dinero del cajero.",
+    "hablante": "CAPITANMANDER",
+    "campana": "",
+    "duracion_s": 17.0,
+    "historia": "",
+    "prueba": "corta-10-14:control",
+    "prueba_nota": "",
+    "nota_edicion": "",
+    "creador": "twitch.tv/capitanmander",
+    "id_origen": "HeartlessFitPenguinMingLee-qe9aKb3a_rlE_-dl",
+    "claves": [
+     "HeartlessFitPenguinMingLee-qe9aKb3a_rlE_-dl"
+    ]
+   },
+   "textos": {
+    "texto": "Nunca robes un coche patrulla en Vice City\n\n🎥 twitch.tv/capitanmander\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "titulo": null,
+    "credito": "🎥 twitch.tv/capitanmander",
+    "etiquetas": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "descripcion": "Nunca robes un coche patrulla en Vice City\n\n🎥 twitch.tv/capitanmander\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "hashtags": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "largo": 104
+   },
+   "ficha_id": "t-capitanmander"
+  },
+  "ruta_borrada": true
+ },
+ {
+  "id": "shorts|56|2026-12-02T19:30:00.000Z",
+  "plataforma": "shorts",
+  "toma": 56,
+  "dueAt": "2026-12-02T19:30:00.000Z",
+  "canal": "6afd248cece6dfde5f047187",
+  "ruta": "tomas/2026-12-02/toma-056-e22c688b.mp4",
+  "estado": "creado",
+  "post_id": "6b106bf17a7414e68f00e87f",
+  "intento": "543d1017cd1a4daa84b7eecf145e2d69",
+  "registrado": true,
+  "texto": "Qué pasa si abres esta puerta con una escopeta\n\n🎥 twitch.tv/morrito_senpai\n#GTA6 #GTAVI #GrandTheftAutoVI",
+  "datos": {
+   "toma": {
+    "numero": 56,
+    "gancho": "Ataque con escopeta y fuego",
+    "pilar": "primeras_veces",
+    "fuente_id": "t-morrito-senpai",
+    "caption": "Qué pasa si abres esta puerta con una escopeta",
+    "frase": "",
+    "hablante": "MORRITO SENPAI",
+    "campana": "",
+    "duracion_s": 11.0,
+    "historia": "",
+    "prueba": "corta-10-14:corta",
+    "prueba_nota": "",
+    "nota_edicion": "",
+    "creador": "twitch.tv/morrito_senpai",
+    "id_origen": "ObeseAbnegateBillLitty-WUnUDCkpiMSuoYrC",
+    "claves": [
+     "ObeseAbnegateBillLitty-WUnUDCkpiMSuoYrC"
+    ]
+   },
+   "textos": {
+    "texto": "Qué pasa si abres esta puerta con una escopeta\n\n🎥 twitch.tv/morrito_senpai\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "titulo": "Qué pasa si abres esta puerta con una escopeta",
+    "credito": "🎥 twitch.tv/morrito_senpai",
+    "etiquetas": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "descripcion": "Qué pasa si abres esta puerta con una escopeta\n\n🎥 twitch.tv/morrito_senpai\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "hashtags": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "largo": 106
+   },
+   "ficha_id": "t-morrito-senpai"
+  },
+  "ruta_borrada": true
+ },
+ {
+  "id": "tiktok|56|2026-12-02T19:30:00.000Z",
+  "plataforma": "tiktok",
+  "toma": 56,
+  "dueAt": "2026-12-02T19:30:00.000Z",
+  "canal": "6afd2436ece6dfde5f046c7f",
+  "ruta": "tomas/2026-12-02/toma-056-e22c688b.mp4",
+  "estado": "creado",
+  "post_id": "6b106bf26848f3010c7b7a3b",
+  "intento": "70ae0c2acab44b0597e4f25676c6ecf3",
+  "registrado": true,
+  "texto": "Qué pasa si abres esta puerta con una escopeta\n\n🎥 twitch.tv/morrito_senpai\n#GTA6 #GTAVI #GrandTheftAutoVI",
+  "datos": {
+   "toma": {
+    "numero": 56,
+    "gancho": "Ataque con escopeta y fuego",
+    "pilar": "primeras_veces",
+    "fuente_id": "t-morrito-senpai",
+    "caption": "Qué pasa si abres esta puerta con una escopeta",
+    "frase": "",
+    "hablante": "MORRITO SENPAI",
+    "campana": "",
+    "duracion_s": 11.0,
+    "historia": "",
+    "prueba": "corta-10-14:corta",
+    "prueba_nota": "",
+    "nota_edicion": "",
+    "creador": "twitch.tv/morrito_senpai",
+    "id_origen": "ObeseAbnegateBillLitty-WUnUDCkpiMSuoYrC",
+    "claves": [
+     "ObeseAbnegateBillLitty-WUnUDCkpiMSuoYrC"
+    ]
+   },
+   "textos": {
+    "texto": "Qué pasa si abres esta puerta con una escopeta\n\n🎥 twitch.tv/morrito_senpai\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "titulo": null,
+    "credito": "🎥 twitch.tv/morrito_senpai",
+    "etiquetas": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "descripcion": "Qué pasa si abres esta puerta con una escopeta\n\n🎥 twitch.tv/morrito_senpai\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "hashtags": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "largo": 106
+   },
+   "ficha_id": "t-morrito-senpai"
+  },
+  "ruta_borrada": true
+ },
+ {
+  "id": "reels|56|2026-12-02T19:30:00.000Z",
+  "plataforma": "reels",
+  "toma": 56,
+  "dueAt": "2026-12-02T19:30:00.000Z",
+  "canal": "6afd2350ece6dfde5f045b08",
+  "ruta": "tomas/2026-12-02/toma-056-e22c688b.mp4",
+  "estado": "creado",
+  "post_id": "6b106bf209c74135c0546ebb",
+  "intento": "72394543912f4e45baffaa03b83c6226",
+  "registrado": true,
+  "texto": "Qué pasa si abres esta puerta con una escopeta\n\n🎥 twitch.tv/morrito_senpai\n#GTA6 #GTAVI #GrandTheftAutoVI",
+  "datos": {
+   "toma": {
+    "numero": 56,
+    "gancho": "Ataque con escopeta y fuego",
+    "pilar": "primeras_veces",
+    "fuente_id": "t-morrito-senpai",
+    "caption": "Qué pasa si abres esta puerta con una escopeta",
+    "frase": "",
+    "hablante": "MORRITO SENPAI",
+    "campana": "",
+    "duracion_s": 11.0,
+    "historia": "",
+    "prueba": "corta-10-14:corta",
+    "prueba_nota": "",
+    "nota_edicion": "",
+    "creador": "twitch.tv/morrito_senpai",
+    "id_origen": "ObeseAbnegateBillLitty-WUnUDCkpiMSuoYrC",
+    "claves": [
+     "ObeseAbnegateBillLitty-WUnUDCkpiMSuoYrC"
+    ]
+   },
+   "textos": {
+    "texto": "Qué pasa si abres esta puerta con una escopeta\n\n🎥 twitch.tv/morrito_senpai\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "titulo": null,
+    "credito": "🎥 twitch.tv/morrito_senpai",
+    "etiquetas": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "descripcion": "Qué pasa si abres esta puerta con una escopeta\n\n🎥 twitch.tv/morrito_senpai\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "hashtags": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "largo": 109
+   },
+   "ficha_id": "t-morrito-senpai"
+  },
+  "ruta_borrada": true
+ },
+ {
+  "id": "tiktok|57|2026-12-02T22:00:00.000Z",
+  "plataforma": "tiktok",
+  "toma": 57,
+  "dueAt": "2026-12-02T22:00:00.000Z",
+  "canal": "6afd2436ece6dfde5f046c7f",
+  "ruta": "tomas/2026-12-02/toma-057-d6045da8.mp4",
+  "estado": "creado",
+  "post_id": "6b108957625246225f2fe2b2",
+  "intento": "c10d71ffebae4dad9c96402a608394b5",
+  "registrado": true,
+  "texto": "Qué pasa si fallas la entrega en el avion de GTA 6\n\n🎥 twitch.tv/el_mata69\n#GTA6 #GTAVI #GrandTheftAutoVI",
+  "datos": {
+   "toma": {
+    "numero": 57,
+    "gancho": "Avión en llamas en el mar",
+    "pilar": "primeras_veces",
+    "fuente_id": "t-el-mata69",
+    "caption": "Qué pasa si fallas la entrega en el avion de GTA 6",
+    "frase": "¡Eh, Daniel! Esto...",
+    "hablante": "EL MATA69",
+    "campana": "",
+    "duracion_s": 11.0,
+    "historia": "",
+    "prueba": "corta-10-14:control",
+    "prueba_nota": "",
+    "nota_edicion": "",
+    "creador": "twitch.tv/el_mata69",
+    "id_origen": "PowerfulKawaiiWebRitzMitz-0x22pUPkwMHRtMR5",
+    "claves": [
+     "PowerfulKawaiiWebRitzMitz-0x22pUPkwMHRtMR5"
+    ]
+   },
+   "textos": {
+    "texto": "Qué pasa si fallas la entrega en el avion de GTA 6\n\n🎥 twitch.tv/el_mata69\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "titulo": null,
+    "credito": "🎥 twitch.tv/el_mata69",
+    "etiquetas": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "descripcion": "Qué pasa si fallas la entrega en el avion de GTA 6\n\n🎥 twitch.tv/el_mata69\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "hashtags": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "largo": 105
+   },
+   "ficha_id": "t-el-mata69"
+  },
+  "ruta_borrada": true
+ },
+ {
+  "id": "reels|57|2026-12-02T22:00:00.000Z",
+  "plataforma": "reels",
+  "toma": 57,
+  "dueAt": "2026-12-02T22:00:00.000Z",
+  "canal": "6afd2350ece6dfde5f045b08",
+  "ruta": "tomas/2026-12-02/toma-057-d6045da8.mp4",
+  "estado": "creado",
+  "post_id": "6b108958625246225f2fe2eb",
+  "intento": "63656197c08e4d729fa850bdfdb2ab40",
+  "registrado": true,
+  "texto": "Qué pasa si fallas la entrega en el avion de GTA 6\n\n🎥 twitch.tv/el_mata69\n#GTA6 #GTAVI #GrandTheftAutoVI",
+  "datos": {
+   "toma": {
+    "numero": 57,
+    "gancho": "Avión en llamas en el mar",
+    "pilar": "primeras_veces",
+    "fuente_id": "t-el-mata69",
+    "caption": "Qué pasa si fallas la entrega en el avion de GTA 6",
+    "frase": "¡Eh, Daniel! Esto...",
+    "hablante": "EL MATA69",
+    "campana": "",
+    "duracion_s": 11.0,
+    "historia": "",
+    "prueba": "corta-10-14:control",
+    "prueba_nota": "",
+    "nota_edicion": "",
+    "creador": "twitch.tv/el_mata69",
+    "id_origen": "PowerfulKawaiiWebRitzMitz-0x22pUPkwMHRtMR5",
+    "claves": [
+     "PowerfulKawaiiWebRitzMitz-0x22pUPkwMHRtMR5"
+    ]
+   },
+   "textos": {
+    "texto": "Qué pasa si fallas la entrega en el avion de GTA 6\n\n🎥 twitch.tv/el_mata69\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "titulo": null,
+    "credito": "🎥 twitch.tv/el_mata69",
+    "etiquetas": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "descripcion": "Qué pasa si fallas la entrega en el avion de GTA 6\n\n🎥 twitch.tv/el_mata69\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "hashtags": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "largo": 108
+   },
+   "ficha_id": "t-el-mata69"
+  },
+  "ruta_borrada": true
+ },
+ {
+  "id": "tiktok|58|2026-12-03T01:00:00.000Z",
+  "plataforma": "tiktok",
+  "toma": 58,
+  "dueAt": "2026-12-03T01:00:00.000Z",
+  "canal": "6afd2436ece6dfde5f046c7f",
+  "ruta": "tomas/2026-12-02/toma-058-b10a963a.mp4",
+  "estado": "creado",
+  "post_id": "6b10b2f59016108ad1086b22",
+  "intento": "162d6dc17d6541d88af2ec298bedf704",
+  "registrado": true,
+  "texto": "Por qué no debes usar BUGS en el modo historia\n\n🎥 twitch.tv/ikiimartin\n#GTA6 #GTAVI #GrandTheftAutoVI",
+  "datos": {
+   "toma": {
+    "numero": 58,
+    "gancho": "El bug de dinero arruina todo",
+    "pilar": "primeras_veces",
+    "fuente_id": "t-ikiimartin",
+    "caption": "Por qué no debes usar BUGS en el modo historia",
+    "frase": "Qué feo, chavales.",
+    "hablante": "IKIIMARTIN",
+    "campana": "",
+    "duracion_s": 11.03,
+    "historia": "",
+    "prueba": "corta-10-14:corta",
+    "prueba_nota": "",
+    "nota_edicion": "",
+    "creador": "twitch.tv/ikiimartin",
+    "id_origen": "AlertSneakyKeyboardKappa-FpS5S7Qjayrr81m-",
+    "claves": [
+     "AlertSneakyKeyboardKappa-FpS5S7Qjayrr81m-"
+    ]
+   },
+   "textos": {
+    "texto": "Por qué no debes usar BUGS en el modo historia\n\n🎥 twitch.tv/ikiimartin\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "titulo": null,
+    "credito": "🎥 twitch.tv/ikiimartin",
+    "etiquetas": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "descripcion": "Por qué no debes usar BUGS en el modo historia\n\n🎥 twitch.tv/ikiimartin\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "hashtags": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "largo": 102
+   },
+   "ficha_id": "t-ikiimartin"
+  },
+  "ruta_borrada": true
+ },
+ {
+  "id": "reels|58|2026-12-03T01:00:00.000Z",
+  "plataforma": "reels",
+  "toma": 58,
+  "dueAt": "2026-12-03T01:00:00.000Z",
+  "canal": "6afd2350ece6dfde5f045b08",
+  "ruta": "tomas/2026-12-02/toma-058-b10a963a.mp4",
+  "estado": "creado",
+  "post_id": "6b10b2f537ad1221ca148357",
+  "intento": "6664aabffc0e418c8754dd453b0ec775",
+  "registrado": true,
+  "texto": "Por qué no debes usar BUGS en el modo historia\n\n🎥 twitch.tv/ikiimartin\n#GTA6 #GTAVI #GrandTheftAutoVI",
+  "datos": {
+   "toma": {
+    "numero": 58,
+    "gancho": "El bug de dinero arruina todo",
+    "pilar": "primeras_veces",
+    "fuente_id": "t-ikiimartin",
+    "caption": "Por qué no debes usar BUGS en el modo historia",
+    "frase": "Qué feo, chavales.",
+    "hablante": "IKIIMARTIN",
+    "campana": "",
+    "duracion_s": 11.03,
+    "historia": "",
+    "prueba": "corta-10-14:corta",
+    "prueba_nota": "",
+    "nota_edicion": "",
+    "creador": "twitch.tv/ikiimartin",
+    "id_origen": "AlertSneakyKeyboardKappa-FpS5S7Qjayrr81m-",
+    "claves": [
+     "AlertSneakyKeyboardKappa-FpS5S7Qjayrr81m-"
+    ]
+   },
+   "textos": {
+    "texto": "Por qué no debes usar BUGS en el modo historia\n\n🎥 twitch.tv/ikiimartin\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "titulo": null,
+    "credito": "🎥 twitch.tv/ikiimartin",
+    "etiquetas": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "descripcion": "Por qué no debes usar BUGS en el modo historia\n\n🎥 twitch.tv/ikiimartin\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "hashtags": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "largo": 105
+   },
+   "ficha_id": "t-ikiimartin"
+  },
+  "ruta_borrada": true
+ },
+ {
+  "id": "shorts|59|2026-12-03T04:00:00.000Z",
+  "plataforma": "shorts",
+  "toma": 59,
+  "dueAt": "2026-12-03T04:00:00.000Z",
+  "canal": "6afd248cece6dfde5f047187",
+  "ruta": "tomas/2026-12-02/toma-059-9fa3e120.mp4",
+  "estado": "creado",
+  "post_id": "6b10dddf5b599d9ceaa1e708",
+  "intento": "96c37add57b240c285b8404fc5ec0ea1",
+  "registrado": true,
+  "texto": "Nunca atropelles a nadie asi en plena calle\n\n🎥 twitch.tv/tibsonm\n#GTA6 #GTAVI #GrandTheftAutoVI",
+  "datos": {
+   "toma": {
+    "numero": 59,
+    "gancho": "Atropello en medio de la calle",
+    "pilar": "primeras_veces",
+    "fuente_id": "t-tibsonm",
+    "caption": "Nunca atropelles a nadie asi en plena calle",
+    "frase": "",
+    "hablante": "TIBSONM",
+    "campana": "",
+    "duracion_s": 30.0,
+    "historia": "",
+    "prueba": "corta-10-14:control",
+    "prueba_nota": "",
+    "nota_edicion": "",
+    "creador": "twitch.tv/tibsonm",
+    "id_origen": "RudePlausibleJaguarKevinTurtle-2RPoyJ3NOTiGsrdv",
+    "claves": [
+     "RudePlausibleJaguarKevinTurtle-2RPoyJ3NOTiGsrdv"
+    ]
+   },
+   "textos": {
+    "texto": "Nunca atropelles a nadie asi en plena calle\n\n🎥 twitch.tv/tibsonm\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "titulo": "Nunca atropelles a nadie asi en plena calle",
+    "credito": "🎥 twitch.tv/tibsonm",
+    "etiquetas": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "descripcion": "Nunca atropelles a nadie asi en plena calle\n\n🎥 twitch.tv/tibsonm\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "hashtags": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "largo": 96
+   },
+   "ficha_id": "t-tibsonm"
+  },
+  "ruta_borrada": true
+ },
+ {
+  "id": "tiktok|59|2026-12-03T04:00:00.000Z",
+  "plataforma": "tiktok",
+  "toma": 59,
+  "dueAt": "2026-12-03T04:00:00.000Z",
+  "canal": "6afd2436ece6dfde5f046c7f",
+  "ruta": "tomas/2026-12-02/toma-059-9fa3e120.mp4",
+  "estado": "creado",
+  "post_id": "6b10dddfd3dcc50e950d3c95",
+  "intento": "e7448b62611d4e5b9b392b5e0191d5ba",
+  "registrado": true,
+  "texto": "Nunca atropelles a nadie asi en plena calle\n\n🎥 twitch.tv/tibsonm\n#GTA6 #GTAVI #GrandTheftAutoVI",
+  "datos": {
+   "toma": {
+    "numero": 59,
+    "gancho": "Atropello en medio de la calle",
+    "pilar": "primeras_veces",
+    "fuente_id": "t-tibsonm",
+    "caption": "Nunca atropelles a nadie asi en plena calle",
+    "frase": "",
+    "hablante": "TIBSONM",
+    "campana": "",
+    "duracion_s": 30.0,
+    "historia": "",
+    "prueba": "corta-10-14:control",
+    "prueba_nota": "",
+    "nota_edicion": "",
+    "creador": "twitch.tv/tibsonm",
+    "id_origen": "RudePlausibleJaguarKevinTurtle-2RPoyJ3NOTiGsrdv",
+    "claves": [
+     "RudePlausibleJaguarKevinTurtle-2RPoyJ3NOTiGsrdv"
+    ]
+   },
+   "textos": {
+    "texto": "Nunca atropelles a nadie asi en plena calle\n\n🎥 twitch.tv/tibsonm\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "titulo": null,
+    "credito": "🎥 twitch.tv/tibsonm",
+    "etiquetas": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "descripcion": "Nunca atropelles a nadie asi en plena calle\n\n🎥 twitch.tv/tibsonm\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "hashtags": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "largo": 96
+   },
+   "ficha_id": "t-tibsonm"
+  },
+  "ruta_borrada": true
+ },
+ {
+  "id": "reels|59|2026-12-03T04:00:00.000Z",
+  "plataforma": "reels",
+  "toma": 59,
+  "dueAt": "2026-12-03T04:00:00.000Z",
+  "canal": "6afd2350ece6dfde5f045b08",
+  "ruta": "tomas/2026-12-02/toma-059-9fa3e120.mp4",
+  "estado": "creado",
+  "post_id": "6b10dde0f2ff418fa8a4e091",
+  "intento": "9e43dfbf9be14b1ab8bd44fe4d4cf1a9",
+  "registrado": true,
+  "texto": "Nunca atropelles a nadie asi en plena calle\n\n🎥 twitch.tv/tibsonm\n#GTA6 #GTAVI #GrandTheftAutoVI",
+  "datos": {
+   "toma": {
+    "numero": 59,
+    "gancho": "Atropello en medio de la calle",
+    "pilar": "primeras_veces",
+    "fuente_id": "t-tibsonm",
+    "caption": "Nunca atropelles a nadie asi en plena calle",
+    "frase": "",
+    "hablante": "TIBSONM",
+    "campana": "",
+    "duracion_s": 30.0,
+    "historia": "",
+    "prueba": "corta-10-14:control",
+    "prueba_nota": "",
+    "nota_edicion": "",
+    "creador": "twitch.tv/tibsonm",
+    "id_origen": "RudePlausibleJaguarKevinTurtle-2RPoyJ3NOTiGsrdv",
+    "claves": [
+     "RudePlausibleJaguarKevinTurtle-2RPoyJ3NOTiGsrdv"
+    ]
+   },
+   "textos": {
+    "texto": "Nunca atropelles a nadie asi en plena calle\n\n🎥 twitch.tv/tibsonm\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "titulo": null,
+    "credito": "🎥 twitch.tv/tibsonm",
+    "etiquetas": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "descripcion": "Nunca atropelles a nadie asi en plena calle\n\n🎥 twitch.tv/tibsonm\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "hashtags": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "largo": 99
+   },
+   "ficha_id": "t-tibsonm"
+  },
+  "ruta_borrada": true
+ },
+ {
+  "id": "tiktok|60|2026-12-03T19:00:00.000Z",
+  "plataforma": "tiktok",
+  "toma": 60,
+  "dueAt": "2026-12-03T19:00:00.000Z",
+  "canal": "6afd2436ece6dfde5f046c7f",
+  "ruta": "tomas/2026-12-03/toma-060-ff1bc064.mp4",
+  "estado": "creado",
+  "post_id": "6b11af96ea6f57c61f2ef355",
+  "intento": "5ca3af2c94fa4690bdd77692f191af1d",
+  "registrado": true,
+  "texto": "Qué pasa al topar con un caimán de sorpresa\n\n🎥 twitch.tv/christolp\n#GTA6 #GTAVI #GrandTheftAutoVI",
+  "datos": {
+   "toma": {
+    "numero": 60,
+    "gancho": "Susto con un caimán",
+    "pilar": "primeras_veces",
+    "fuente_id": "t-christolp",
+    "caption": "Qué pasa al topar con un caimán de sorpresa",
+    "frase": "¡Coño! ¡Ah! ¡Dios! ¡Qué puto susto!",
+    "hablante": "CHRISTOLP",
+    "campana": "",
+    "duracion_s": 12.0,
+    "historia": "",
+    "prueba": "corta-10-14:corta",
+    "prueba_nota": "",
+    "nota_edicion": "",
+    "creador": "twitch.tv/christolp",
+    "id_origen": "VenomousWanderingSkunkRalpherZ-ccH5i-MBAvDKrwXy",
+    "claves": [
+     "VenomousWanderingSkunkRalpherZ-ccH5i-MBAvDKrwXy"
+    ]
+   },
+   "textos": {
+    "texto": "Qué pasa al topar con un caimán de sorpresa\n\n🎥 twitch.tv/christolp\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "titulo": null,
+    "credito": "🎥 twitch.tv/christolp",
+    "etiquetas": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "descripcion": "Qué pasa al topar con un caimán de sorpresa\n\n🎥 twitch.tv/christolp\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "hashtags": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "largo": 98
+   },
+   "ficha_id": "t-christolp"
+  },
+  "ruta_borrada": true
+ },
+ {
+  "id": "reels|60|2026-12-03T19:00:00.000Z",
+  "plataforma": "reels",
+  "toma": 60,
+  "dueAt": "2026-12-03T19:00:00.000Z",
+  "canal": "6afd2350ece6dfde5f045b08",
+  "ruta": "tomas/2026-12-03/toma-060-ff1bc064.mp4",
+  "estado": "creado",
+  "post_id": "6b11af97ce729d29d117bf3b",
+  "intento": "ff114fd620af42ed96406b3d5d14c8f4",
+  "registrado": true,
+  "texto": "Qué pasa al topar con un caimán de sorpresa\n\n🎥 twitch.tv/christolp\n#GTA6 #GTAVI #GrandTheftAutoVI",
+  "datos": {
+   "toma": {
+    "numero": 60,
+    "gancho": "Susto con un caimán",
+    "pilar": "primeras_veces",
+    "fuente_id": "t-christolp",
+    "caption": "Qué pasa al topar con un caimán de sorpresa",
+    "frase": "¡Coño! ¡Ah! ¡Dios! ¡Qué puto susto!",
+    "hablante": "CHRISTOLP",
+    "campana": "",
+    "duracion_s": 12.0,
+    "historia": "",
+    "prueba": "corta-10-14:corta",
+    "prueba_nota": "",
+    "nota_edicion": "",
+    "creador": "twitch.tv/christolp",
+    "id_origen": "VenomousWanderingSkunkRalpherZ-ccH5i-MBAvDKrwXy",
+    "claves": [
+     "VenomousWanderingSkunkRalpherZ-ccH5i-MBAvDKrwXy"
+    ]
+   },
+   "textos": {
+    "texto": "Qué pasa al topar con un caimán de sorpresa\n\n🎥 twitch.tv/christolp\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "titulo": null,
+    "credito": "🎥 twitch.tv/christolp",
+    "etiquetas": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "descripcion": "Qué pasa al topar con un caimán de sorpresa\n\n🎥 twitch.tv/christolp\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "hashtags": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "largo": 101
+   },
+   "ficha_id": "t-christolp"
+  },
+  "ruta_borrada": true
+ },
+ {
+  "id": "shorts|61|2026-12-04T01:00:00.000Z",
+  "plataforma": "shorts",
+  "toma": 61,
+  "dueAt": "2026-12-04T01:00:00.000Z",
+  "canal": "6afd248cece6dfde5f047187",
+  "ruta": "tomas/2026-12-03/toma-061-c01dc6e3.mp4",
+  "estado": "creado",
+  "post_id": "6b1203af5d26d3b54ce86267",
+  "intento": "9e1ebb862ba648f597f4f14e6287f1c2",
+  "registrado": true,
+  "texto": "Nunca conduzcas tan mal en la autovía\n\n🎥 twitch.tv/aaronjaureguii\n#GTA6 #GTAVI #GrandTheftAutoVI",
+  "datos": {
+   "toma": {
+    "numero": 61,
+    "gancho": "Choque en la autovía",
+    "pilar": "primeras_veces",
+    "fuente_id": "t-aaronjaureguii",
+    "caption": "Nunca conduzcas tan mal en la autovía",
+    "frase": "Si es que esto es por mi culpa por por por por por por por...",
+    "hablante": "AARONJAUREGUII",
+    "campana": "",
+    "duracion_s": 10.83,
+    "historia": "",
+    "prueba": "corta-10-14:control",
+    "prueba_nota": "",
+    "nota_edicion": "",
+    "creador": "twitch.tv/aaronjaureguii",
+    "id_origen": "ZealousAmusedMetalHotPokket-io4zl5kzcI7JwZXM",
+    "claves": [
+     "ZealousAmusedMetalHotPokket-io4zl5kzcI7JwZXM"
+    ]
+   },
+   "textos": {
+    "texto": "Nunca conduzcas tan mal en la autovía\n\n🎥 twitch.tv/aaronjaureguii\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "titulo": "Nunca conduzcas tan mal en la autovía",
+    "credito": "🎥 twitch.tv/aaronjaureguii",
+    "etiquetas": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "descripcion": "Nunca conduzcas tan mal en la autovía\n\n🎥 twitch.tv/aaronjaureguii\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "hashtags": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "largo": 97
+   },
+   "ficha_id": "t-aaronjaureguii"
+  }
+ },
+ {
+  "id": "tiktok|61|2026-12-04T01:00:00.000Z",
+  "plataforma": "tiktok",
+  "toma": 61,
+  "dueAt": "2026-12-04T01:00:00.000Z",
+  "canal": "6afd2436ece6dfde5f046c7f",
+  "ruta": "tomas/2026-12-03/toma-061-c01dc6e3.mp4",
+  "estado": "creado",
+  "post_id": "6b1203b187adb08dd0a849cf",
+  "intento": "992375b27f28498ba79add37a80d81aa",
+  "registrado": true,
+  "texto": "Nunca conduzcas tan mal en la autovía\n\n🎥 twitch.tv/aaronjaureguii\n#GTA6 #GTAVI #GrandTheftAutoVI",
+  "datos": {
+   "toma": {
+    "numero": 61,
+    "gancho": "Choque en la autovía",
+    "pilar": "primeras_veces",
+    "fuente_id": "t-aaronjaureguii",
+    "caption": "Nunca conduzcas tan mal en la autovía",
+    "frase": "Si es que esto es por mi culpa por por por por por por por...",
+    "hablante": "AARONJAUREGUII",
+    "campana": "",
+    "duracion_s": 10.83,
+    "historia": "",
+    "prueba": "corta-10-14:control",
+    "prueba_nota": "",
+    "nota_edicion": "",
+    "creador": "twitch.tv/aaronjaureguii",
+    "id_origen": "ZealousAmusedMetalHotPokket-io4zl5kzcI7JwZXM",
+    "claves": [
+     "ZealousAmusedMetalHotPokket-io4zl5kzcI7JwZXM"
+    ]
+   },
+   "textos": {
+    "texto": "Nunca conduzcas tan mal en la autovía\n\n🎥 twitch.tv/aaronjaureguii\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "titulo": null,
+    "credito": "🎥 twitch.tv/aaronjaureguii",
+    "etiquetas": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "descripcion": "Nunca conduzcas tan mal en la autovía\n\n🎥 twitch.tv/aaronjaureguii\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "hashtags": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "largo": 97
+   },
+   "ficha_id": "t-aaronjaureguii"
+  }
+ },
+ {
+  "id": "reels|61|2026-12-04T01:00:00.000Z",
+  "plataforma": "reels",
+  "toma": 61,
+  "dueAt": "2026-12-04T01:00:00.000Z",
+  "canal": "6afd2350ece6dfde5f045b08",
+  "ruta": "tomas/2026-12-03/toma-061-c01dc6e3.mp4",
+  "estado": "creado",
+  "post_id": "6b1203b2bc85def9b18dc8d7",
+  "intento": "fe020521131b46649cca23ca53e6c057",
+  "registrado": true,
+  "texto": "Nunca conduzcas tan mal en la autovía\n\n🎥 twitch.tv/aaronjaureguii\n#GTA6 #GTAVI #GrandTheftAutoVI",
+  "datos": {
+   "toma": {
+    "numero": 61,
+    "gancho": "Choque en la autovía",
+    "pilar": "primeras_veces",
+    "fuente_id": "t-aaronjaureguii",
+    "caption": "Nunca conduzcas tan mal en la autovía",
+    "frase": "Si es que esto es por mi culpa por por por por por por por...",
+    "hablante": "AARONJAUREGUII",
+    "campana": "",
+    "duracion_s": 10.83,
+    "historia": "",
+    "prueba": "corta-10-14:control",
+    "prueba_nota": "",
+    "nota_edicion": "",
+    "creador": "twitch.tv/aaronjaureguii",
+    "id_origen": "ZealousAmusedMetalHotPokket-io4zl5kzcI7JwZXM",
+    "claves": [
+     "ZealousAmusedMetalHotPokket-io4zl5kzcI7JwZXM"
+    ]
+   },
+   "textos": {
+    "texto": "Nunca conduzcas tan mal en la autovía\n\n🎥 twitch.tv/aaronjaureguii\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "titulo": null,
+    "credito": "🎥 twitch.tv/aaronjaureguii",
+    "etiquetas": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "descripcion": "Nunca conduzcas tan mal en la autovía\n\n🎥 twitch.tv/aaronjaureguii\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "hashtags": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "largo": 100
+   },
+   "ficha_id": "t-aaronjaureguii"
+  }
  }
 ]

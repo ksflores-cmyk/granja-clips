@@ -22,7 +22,7 @@ fuente:
     italic: marca/fuentes/CourierPrime-Italic.ttf
     bolditalic: marca/fuentes/CourierPrime-BoldItalic.ttf
 toma:
-  contador: 45                   # sube en 1 con cada clip publicado
+  contador: 62                   # sube en 1 con cada clip publicado
 movimiento:
   transiciones: ninguna         # sólo corte seco
   zoom_automatico: false
@@ -85,6 +85,8 @@ pantalla_completa:              # plantilla v2 de las tomas con video: todas las
   zona_accion: {x0: 60, y0: 460, x1: 1020, y1: 1280}    # el centro del cuadro: ninguna placa lo toca
   tope_capas: 0.22              # área sumada máxima de las placas activas, como fracción del cuadro
   gancho_s: 3.0                 # segundos que se ven el gancho y la escena; luego sólo la fila mínima
+  gancho_s_corta: 2.0           # Kevin, 30 nov («Gancho 2 s en cortas»): en tomas de hasta corta_max_s, el gancho dura esto
+  corta_max_s: 14.5             # tope de duración de una toma corta (la prueba corta-10-14)
   relleno_placa: 14             # aire entre el texto y el borde de la placa de papel
   ancho_max_encabezado: 700     # ancho máximo de las placas del encabezado (la mosca y el logo quedan al otro lado)
   recorte:                      # encuadre por toma: sin zoom; desde el estilo v3 con paneo horizontal suave
@@ -129,7 +131,18 @@ pantalla_completa:              # plantilla v2 de las tomas con video: todas las
                 inclinacion_max: 0.012, amplitud: [1.0, 2.0]}
 dividida:                       # tarea #16: pantalla dividida (facecam arriba, juego abajo); sin facecam manda pantalla_completa
   activa: true                  # interruptor global (por ficha: reglas.dividida: false)
-  alto_facecam: 672             # alto del panel de arriba (35 %); el del juego es el resto del cuadro (1248)
+  estilo: panel                 # Kevin, 30 nov 5:20: la cámara hasta arriba, 30/70 con el juego; el juego con zoom y los lados recortados, sin la facecam dentro (nada desenfocado); los textos pueden ir encima (apilada: la de fondo desenfocado, descartada)
+  apilada:                      # medidas de la apilada, en píxeles sobre 1080x1920
+    borde_inferior_juego: 1590  # el juego (todo el cuadro de la fuente, a todo el ancho) termina aquí, sobre la franja de las apps
+    max_alto_juego: 900         # una fuente más alta que esto a todo el ancho se recorta al centro en alto (nunca en ancho)
+    separacion: 12              # aire entre la cámara y el juego
+    hueco_dialogo: 10           # el diálogo apoya su borde de abajo a esta distancia del juego (en la costura)
+    min_alto_facecam: 300       # con menos alto para la cámara, no se apila (pantalla completa)
+    min_cara_dentro: 0.8        # si Haar se pasa de la facecam (pelo, capucha), basta con que esta fracción de la cara caiga dentro
+    ancho_max_facecam: 1080     # la cámara, centrada, no pasa de este ancho
+    fondo: {reduccion: 4, desenfoque: 10, pasadas: 2, brillo: 0.5}      # copia del juego desenfocada y oscurecida detrás de todo
+    tapar_facecam_en_juego: {desenfoque: 12, pasadas: 3}                # la facecam que trae el juego se desenfoca (la cara no se ve dos veces)
+  alto_facecam: 576             # alto del panel de arriba (30 %, Kevin 30 nov); el del juego es el resto del cuadro (1344, 70 %)
   tolerancia_alto: 0.02         # la puerta acepta el alto del panel de la facecam con este margen relativo
   cara_centro_y: 0.48           # fracción del alto del panel donde va el centro de la cara
   holgura_cara: 0.10            # aire alrededor de la caja de Haar (frente y barbilla) para decir que la cara va entera
@@ -137,18 +150,28 @@ dividida:                       # tarea #16: pantalla dividida (facecam arriba, 
   max_escala_facecam: 4.0       # el recorte de la facecam no se amplía más que esto (más: facecam muy chica, pantalla completa)
   margen_cara: 24               # separación mínima entre la cara y cualquier placa, en píxeles del cuadro
   zona_accion: {x0: 60, y0: 960, x1: 1020, y1: 1300}   # dentro del panel del juego: ninguna placa lo toca
-  placas_alterna: {y_fila: 690}  # posición de la fila (y de la cabecera tras ella) si la de siempre toca la cara
+  panel_camara:                 # Kevin, 30 nov 5:20 y 3 dic: la cámara hasta arriba, recortada lo más cerca posible de la cara
+    cara_alto_panel: 0.5        # la cara (caja de Haar) ocupa esta fracción del alto del panel: corta arriba y abajo de la cámara
+    min_holgura: 0.12           # aire mínimo arriba y abajo de la cara (la cara entera, sin cortar frente ni barbilla)
+    ancho_caras: 3.2            # el recorte no pasa de este número de anchos de cara (así no mete juego por los lados)
+    max_escala: 3.2             # no se amplía más que esto (calidad); si hace falta más, el recorte crece
+    llenar_desde: 0.80          # si la cámara angosta ya cubre esta fracción del ancho, se estira para llenarlo
+    sobra_lados: 0.20           # cuánto puede salir de la caja de la facecam para eso (fracción de su ancho)
+    relleno: {reduccion: 4, desenfoque: 8, pasadas: 2, brillo: 0.55}   # los lados de la cámara contenida: ella misma desenfocada
+  placas_alterna: {y_fila: 596}  # posición de la fila (y de la cabecera tras ella) si la de siempre toca la cara: justo bajo la cámara
   deteccion:                    # sin red ni modelos descargados: Haar del paquete opencv-python-headless
     fotogramas: 24              # fotogramas en gris que se leen del recorte de tiempo
     fotogramas_cara: 24         # de esos, en cuántos se busca la cara (todos: con 12, ffmpeg 8 de CI dejaba la muestra a 1 fotograma del umbral)
     ancho_analisis: 640         # ancho en píxeles de esos fotogramas
-    haar: {escala: 1.1, vecinos: 5, min_lado: 0.035}   # min_lado: fracción del ancho de análisis
+    haar: {escala: 1.05, vecinos: 3, min_lado: 0.035, fusion_iou: 0.3,   # min_lado: fracción del ancho de análisis
+           clasificadores: [frontalface_default, frontalface_alt2, profileface, "profileface:espejo"]}   # 30 nov: el frontal solo no veía caras de lado ni con capucha (toma 041)
     min_fraccion_cara: 0.5      # la cara debe verse en al menos esta fracción de los fotogramas mirados
     max_dispersion: 0.04        # distancia máxima de los centros de la cara a su mediana, como fracción del ancho
+    union_caras: 1.5            # cajas de cara estables a menos de esto (en lados de cara) se juntan en una (capucha + cara, toma 041)
     max_area_cara: 0.06         # área máxima de la cara como fracción del cuadro
     centro_excluido: {x: [0.3, 0.7], y: [0.3, 0.7]}   # una cara con el centro aquí no es facecam
-    expansion: {min: 0.05, max: 4.0, fija: 1.4, recorte_borde: 0.003}   # caja de la facecam, en anchos y altos de cara; el borde se deja fuera (fracción del ancho)
-    borde_persistente: {umbral: 30, fraccion: 0.6}    # gradiente (0-255) que se mantiene y parte de la línea que debe cubrir
+    expansion: {min: 0.05, max: 4.0, fija: 1.4, recorte_borde: 0.003, dentro_arriba: 0.15}   # caja de la facecam, en anchos y altos de cara; el borde se deja fuera (fracción del ancho)
+    borde_persistente: {umbral: 30, fraccion: 0.6, fraccion_segunda: 0.4}    # gradiente (0-255) que se mantiene y parte de la línea que debe cubrir
     umbral_borde: 40            # un píxel es borde si su gradiente pasa de esto
     rejilla: [24, 14]           # celdas (columnas, filas) para buscar estorbos
     banda: 0.25                 # los estorbos se buscan en esta fracción exterior del cuadro
@@ -163,7 +186,7 @@ dividida:                       # tarea #16: pantalla dividida (facecam arriba, 
     max_fraccion_alerta: 0.3    # fracción máxima de los fotogramas con la alerta a la vista
     min_movimiento: 2.0         # movimiento medio del resto del cuadro; menos y no se marcan estorbos fijos
     peso_bordes: 0.2            # peso de los bordes frente al movimiento en la energía del juego
-    min_alto_juego: 0.55        # alto mínimo del recorte del juego, como fracción de la fuente
+    min_alto_juego: 1.0         # Kevin, 3 dic: el juego sólo se recorta de los lados (alto completo, sin zoom de más)
     margen_facecam: 0.01        # separación entre el recorte del juego y la facecam, como fracción del ancho
     peso_estorbo: 3.0           # castigo por área tapada cuando no hay recorte que evite todos los estorbos
     plazo_min_s: 5              # segundos de plazo que deben quedar para empezar a detectar
@@ -190,3 +213,23 @@ prohibido:
   - marcas de agua de herramientas
   - ganchos genéricos (NO VAS A CREER, ESTO CAMBIA TODO, EL FINAL TE SORPRENDERÁ)
   - tipografías de plantilla (sans gruesa con borde negro)
+
+quemados:                       # Kevin, 3 dic: ningún clip con subtítulos quemados del streamer (fabrica/editar/quemados.py)
+  fotogramas: 10                # fotogramas repartidos en el tramo que se miran
+  min_fotogramas: 2             # en cuántos tiene que verse una caja que cambia para descartar el clip
+  ancho_analisis: 640
+  desde_y: 0.45                 # sólo la parte de abajo del cuadro (fracción del alto)
+  color_s_min: 110              # saturación y brillo mínimos (0-255) del fondo de color de la caja
+  color_v_min: 70
+  blanco_s_max: 60              # las letras: casi blancas
+  blanco_v_min: 200
+  paso_tono: 10                 # bandas de tono (0-180) que se prueban, solapadas
+  min_ancho: 0.03               # tamaño de la caja, como fracción del cuadro
+  max_ancho: 0.6
+  min_alto: 0.035
+  max_alto: 0.14
+  min_relleno: 0.55             # la caja es casi lisa (área del componente frente a su rectángulo)
+  min_letras: 0.08              # fracción de letras blancas dentro de la caja
+  max_letras: 0.65
+  min_color: 0.25               # fracción del color de la caja dentro de ella
+  fija_fraccion: 0.75           # una caja en el mismo sitio en este tanto de los fotogramas es un logo fijo: no cuenta

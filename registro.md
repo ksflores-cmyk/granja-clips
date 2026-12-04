@@ -96,3 +96,38 @@
 - 2026-11-29 18:09 GT · ciclo: sin toma
 - 2026-11-29 19:09 GT · ciclo: toma 43 (primeras_veces) programada en shorts, tiktok, reels
 - 2026-11-29 21:10 GT · ciclo: toma 44 (primeras_veces) programada en tiktok, reels; falló shorts
+- 2026-11-30 08:10 GT · ciclo: sin toma
+- 2026-11-30 09:12 GT · ciclo: sin tiempo, no se publicó
+- 2026-11-30 10:06 GT · ciclo: toma 45 (primeras_veces) programada en tiktok, reels; falló shorts
+- 2026-11-30 12:08 GT · ciclo: sin toma
+- 2026-11-30 13:06 GT · ciclo: toma 46 (primeras_veces) programada en tiktok, reels; falló shorts
+- 2026-11-30 15:09 GT · ciclo: toma 47 (primeras_veces) programada en tiktok, reels; falló shorts
+- 2026-11-30 18:08 GT · ciclo: toma 48 (primeras_veces) programada en shorts, tiktok, reels
+- 2026-11-30 21:07 GT · ciclo: toma 49 (primeras_veces) programada en shorts, tiktok, reels
+- 2026-12-01 08:10 GT · ciclo: sin toma
+- 2026-12-01 09:10 GT · ciclo: sin toma
+- 2026-12-01 10:12 GT · ciclo: toma 50 (primeras_veces) programada en tiktok, reels; falló shorts
+- 2026-12-01 12:11 GT · ciclo: sin toma
+- 2026-12-01 13:11 GT · ciclo: toma 51 (primeras_veces) programada en tiktok, reels; falló shorts
+- 2026-12-01 15:08 GT · ciclo: toma 52 (primeras_veces) programada en tiktok, reels; falló shorts
+- 2026-12-01 18:09 GT · ciclo: sin toma
+- 2026-12-01 19:08 GT · ciclo: toma 53 (primeras_veces) programada en shorts, tiktok, reels
+- 2026-12-01 21:08 GT · ciclo: toma 54 (primeras_veces) programada en tiktok, reels; falló shorts
+- 2026-12-02 08:10 GT · ciclo: sin toma
+- 2026-12-02 09:10 GT · ciclo: sin toma
+- 2026-12-02 10:07 GT · ciclo: toma 55 (primeras_veces) programada en tiktok, reels; falló shorts
+- 2026-12-02 12:09 GT · ciclo: sin toma
+- 2026-12-02 13:05 GT · ciclo: toma 56 (primeras_veces) programada en shorts, tiktok, reels
+- 2026-12-02 15:10 GT · ciclo: toma 57 (primeras_veces) programada en tiktok, reels; falló shorts
+- 2026-12-02 18:08 GT · ciclo: toma 58 (primeras_veces) programada en tiktok, reels; falló shorts
+- 2026-12-02 21:11 GT · ciclo: toma 59 (primeras_veces) programada en shorts, tiktok, reels
+- 2026-12-03 09:05 GT · ciclo: sin toma
+- 2026-12-03 10:08 GT · ciclo: sin toma
+- 2026-12-03 11:00 GT · ciclo: sin toma
+- 2026-12-03 12:06 GT · ciclo: toma 60 (primeras_veces) programada en tiktok, reels; falló shorts
+- 2026-12-03 14:07 GT · ciclo: sin toma
+- 2026-12-03 15:06 GT · ciclo: sin toma
+- 2026-12-03 16:09 GT · ciclo: sin toma
+- 2026-12-03 18:05 GT · ciclo: toma 61 (primeras_veces) programada en shorts, tiktok, reels
+- 2026-12-03 21:09 GT · ciclo: sin toma
+- 2026-12-03 22:10 GT · ciclo: sin toma

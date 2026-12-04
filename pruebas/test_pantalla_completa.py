@@ -246,7 +246,9 @@ def test_ninguna_placa_toca_la_zona_de_accion_ni_pasa_el_tope(marca):
 def test_tiempos_de_las_placas(marca):
     t, lineas = toma_cargada(marca)
     c = {p.tipo: p.capa() for p in placas.construir(marca, t, lineas, 8.0)}
-    assert (c["cabecera"]["t0"], c["cabecera"]["t1"]) == (0.0, marca.pc["gancho_s"])        # el gancho se ve ~3 s
+    # el gancho se ve ~3 s; en las cortas (como esta de 8 s), gancho_s_corta (Kevin, 30 nov: «Gancho 2 s en cortas»)
+    assert (c["cabecera"]["t0"], c["cabecera"]["t1"]) == (0.0, placas.gancho_s(marca, 8.0))
+    assert placas.gancho_s(marca, 8.0) == marca.pc["gancho_s_corta"] and placas.gancho_s(marca, 20.0) == marca.pc["gancho_s"]
     assert (c["fila"]["t0"], c["fila"]["t1"]) == (0.0, 8.0)                                  # fila y crédito, siempre
     assert (c["mosca"]["t0"], c["mosca"]["t1"]) == (0.0, 8.0)                                # mosca fija toda la toma
     assert c["mosca"]["x"] + c["mosca"]["ancho"] == marca.pc["zona_segura"]["x1"]            # arriba a la derecha
@@ -501,6 +503,7 @@ def test_la_fila_debe_seguir_en_pantalla_a_30_y_70_por_ciento(ancha, marca, tmp_
 def test_el_gancho_ya_no_esta_pasado_gancho_s(marca, tmp_path):
     datos = copy.deepcopy(marca.datos)
     datos["pantalla_completa"]["gancho_s"] = 6.0
+    datos["pantalla_completa"]["gancho_s_corta"] = 6.0          # la toma de 8 s es corta: también aquí
     largo = Marca(datos, marca.raiz)
     src = fuente(tmp_path / "a.mp4", 640, 360, 8)
     mp4 = tmp_path / "t.mp4"

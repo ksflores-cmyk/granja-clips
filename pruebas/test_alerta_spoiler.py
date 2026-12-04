@@ -104,7 +104,7 @@ def test_la_placa_de_aviso_abre_la_toma_y_el_gancho_entra_despues(marca, posicio
     todas = placas.construir(marca, toma_con("spoiler", "cinematica"), [], 10.0, None, posicion)
     (a,), (c,) = _por_tipo(todas, "alerta"), _por_tipo(todas, "cabecera")
     assert a.t0 == 0.0 and a.t1 == d and 0.8 <= d <= 1.5
-    assert c.t0 == d and c.t1 == d + float(marca.pc["gancho_s"])      # el gancho se ve lo mismo que siempre
+    assert c.t0 == d and c.t1 == d + placas.gancho_s(marca, 10.0)     # el gancho se ve lo mismo que sin aviso
     capas = [p.capa() for p in todas]
     accion = marca.datos["dividida"]["zona_accion"] if posicion == "alterna" else None
     assert placas.problemas_capas(capas, marca, accion) == []          # sin solapes, zona segura ni zona de acción

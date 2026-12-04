@@ -33,3 +33,10 @@ reglas:
     revision: sin_franjas
     estado: vigente
     contexto: "Decisión 5 del 19 nov."
+  - id: camara-arriba
+    fecha: 2026-11-30
+    queja: "la camara del streamer siempre tiene que cortarse y ponerse arriba, y el gameplay lo pones abajo. asi en el clip se ve siempre toda la cara del streamer y todo el gameplay"
+    regla: "Con facecam, la cámara va hasta arriba (30 %) con la cara entera y el juego abajo (70 %) con zoom y sin la facecam dentro; la cara nunca queda bajo una placa. Sin facecam, el clip normal"
+    revision: camara_arriba
+    estado: vigente
+    contexto: "Tomas 039 y 041 (29 nov): la facecam salía cortada en el borde y el juego descentrado. A las 5:20 Kevin precisó: cámara hasta arriba, 30/70, juego con zoom y lados recortados, sin desenfocar nada, textos encima permitidos. Lo hace marca.yml dividida (estilo panel, alto_facecam 576) y lo mide la puerta de la división."

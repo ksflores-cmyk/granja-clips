@@ -32,7 +32,18 @@ DUR = 4.0
 
 @pytest.fixture(scope="module")
 def marca():
-    return Marca.cargar(RAIZ_REAL)
+    # Estas pruebas son las de la disposición en panel de la #16; desde el 30 nov marca.yml usa la apilada
+    # (pruebas/test_apilada.py), así que aquí se fija el estilo panel.
+    m = Marca.cargar(RAIZ_REAL)
+    m.datos["dividida"]["estilo"] = "panel"
+    # medidas de la #16 (35 %): estas pruebas las dan por hechas; las del 30/70 del 30 nov van en test_apilada.py
+    m.datos["dividida"]["alto_facecam"] = 672
+    m.datos["dividida"]["placas_alterna"]["y_fila"] = 690
+    m.datos["dividida"].pop("panel_camara", None)       # el recorte que llena el panel (la cámara contenida, en test_apilada)
+    # estas pruebas miden también la zona del juego que esquiva estorbos achicando el recorte; desde el 3 dic marca.yml
+    # sólo deja recortar de los lados (alto completo), eso se prueba en test_apilada.py
+    m.datos["dividida"]["deteccion"]["min_alto_juego"] = 0.55
+    return m
 
 
 @pytest.fixture(scope="module")
@@ -601,7 +612,8 @@ def test_rojo_casos_de_la_5_una_letra_y_audio_en_silencio(div, marca, tmp_path):
 
 def test_marca_yml_declara_el_bloque_dividida_y_validar_lo_exige(marca, repo, editar_yaml):
     d = marca.datos["dividida"]
-    assert d["activa"] is True and d["alto_facecam"] == 672 and d["zona_accion"]["y0"] >= d["alto_facecam"]
+    real = Marca.cargar(RAIZ_REAL).datos["dividida"]                      # marca.yml: 30/70 desde el 30 nov
+    assert d["activa"] is True and real["alto_facecam"] == 576 and real["zona_accion"]["y0"] >= real["alto_facecam"]
     assert validar.validar(RAIZ_REAL).errores == []
     editar_yaml(repo, "marca.yml", lambda x: {k: v for k, v in x.items() if k != "dividida"})
     assert any("falta la sección dividida" in e for e in validar.validar(repo).errores)
@@ -703,14 +715,18 @@ def test_sin_tiempo_cooperativo_es_completa_y_la_alarma_dura_sube(aj, tmp_path, 
 
 
 @necesita_ffmpeg
-def test_cara_pegada_al_borde_cae_a_completa_con_motivo(fondo, aj):
+def test_cara_pegada_al_borde_cae_a_completa_con_motivo(fondo, aj, marca):
     det = detectar(fondo, aj, cara_en(0.97, 0.05, 0.06))              # la caja de la cara toca el borde del cuadro
     if det["modo"] == "completa":
         assert det["motivo"]
     else:                                                               # la holgura de la cara no cabe: no hay división
         pegada = {**det, "cara": dividida.caja(1200, 0, 80, 80), "facecam": dividida.caja(1100, 0, 180, 100)}
         with pytest.raises(ValueError, match="no queda entera"):
-            dividida.paneles(Marca.cargar(RAIZ_REAL), pegada, 1280, 720)
+            dividida.paneles(marca, pegada, 1280, 720)
+        # con la cámara contenida (marca.yml, 30 nov) la facecam va entera: la cara pegada al borde se ve completa
+        geo = dividida.paneles(Marca.cargar(RAIZ_REAL), pegada, 1280, 720)
+        pf = geo["paneles"][0]
+        assert pf["modo"] == "contener" and dividida._dentro(geo["cara"], pf["destino"], tol=1)
 
 
 def test_humo_detector_haar_real_lee_sus_ajustes(aj):
