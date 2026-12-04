@@ -15,6 +15,7 @@ import html
 import json
 import re
 import subprocess
+import time
 import urllib.request
 from dataclasses import dataclass, field
 from pathlib import Path
@@ -26,6 +27,7 @@ BASE = "https://www.myinstants.com"
 CATEGORIAS = ("risa", "fail", "sorpresa", "victoria", "incomodo", "susto")
 URL_GEMINI = "https://generativelanguage.googleapis.com/v1beta/models/{modelo}:generateContent"
 UA = "Mozilla/5.0 (X11; Linux x86_64) GranjaClips/1.0"
+ESPERA_429 = 12.0                 # segundos antes de reintentar un modelo que respondió 429 (cupo por minuto)
 
 
 @dataclass
@@ -150,14 +152,21 @@ def gemini_json(texto: str, clave: str, modelos: list[str], abrir=urllib.request
     cuerpo = {"contents": [{"parts": [{"text": texto}]}],
               "generationConfig": {"responseMimeType": "application/json", "temperature": 0.2}}
     for modelo in modelos:
-        req = urllib.request.Request(URL_GEMINI.format(modelo=modelo), data=json.dumps(cuerpo).encode("utf-8"),
-                                     headers={"Content-Type": "application/json", "x-goog-api-key": clave})
-        try:
-            with abrir(req, timeout=90) as r:
-                datos = json.loads(r.read().decode("utf-8"))
-            return json.loads(datos["candidates"][0]["content"]["parts"][0]["text"])
-        except Exception as e:  # noqa: BLE001 — se prueba el siguiente modelo
-            salida(f"memes: {modelo} no respondió ({type(e).__name__})")
+        for intento in (1, 2):
+            req = urllib.request.Request(URL_GEMINI.format(modelo=modelo), data=json.dumps(cuerpo).encode("utf-8"),
+                                         headers={"Content-Type": "application/json", "x-goog-api-key": clave})
+            try:
+                with abrir(req, timeout=90) as r:
+                    datos = json.loads(r.read().decode("utf-8"))
+                return json.loads(datos["candidates"][0]["content"]["parts"][0]["text"])
+            except Exception as e:  # noqa: BLE001 — se prueba el siguiente modelo
+                salida(f"memes: {modelo} no respondió ({type(e).__name__} {getattr(e, 'code', '')})".replace(" )", ")"))
+                # 4 dic: tras los ojos y los críticos, el cupo por minuto de Gemini gratis da 429: se espera y se
+                # reintenta una vez el mismo modelo.
+                if getattr(e, "code", None) == 429 and intento == 1 and ESPERA_429 > 0:
+                    time.sleep(ESPERA_429)
+                    continue
+                break
     return None
 
 
