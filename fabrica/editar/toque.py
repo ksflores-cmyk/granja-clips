@@ -138,10 +138,12 @@ def a_la_toma(raiz, mp4: Path, texto: str, marca: dict, entorno: dict, carpeta: 
             clave = (os.environ if entorno is None else entorno).get("GEMINI_API_KEY", "")
             lib = memes_toque.biblioteca(raiz, clave, datetime.now(timezone.utc), cfg, salida, **kw)
             meme = memes_toque.elegir(raiz, texto, lib, clave, cfg, salida, **kw)
+            salida(f"toque: biblioteca de {len(lib)} memes; elegido: {meme.nombre if meme else 'ninguno'}")
             if meme:
                 efecto = memes_toque.preparar(meme, Path(carpeta) / "meme", raiz, salida, **kw)
                 db = float(cfg["meme_db"])
                 if not efecto:
+                    salida(f"toque: el meme {meme.nombre!r} no se pudo bajar: va el golpe CC0")
                     meme = None
         if not efecto:
             golpe = mod_sfx.de_tipo(raiz, cfg["sfx_tipo"])
