@@ -7961,7 +7961,8 @@
     "largo": 98
    },
    "ficha_id": "t-christolp"
-  }
+  },
+  "ruta_borrada": true
  },
  {
   "id": "reels|60|2026-12-03T19:00:00.000Z",
@@ -8014,6 +8015,166 @@
     "largo": 101
    },
    "ficha_id": "t-christolp"
+  },
+  "ruta_borrada": true
+ },
+ {
+  "id": "shorts|61|2026-12-04T01:00:00.000Z",
+  "plataforma": "shorts",
+  "toma": 61,
+  "dueAt": "2026-12-04T01:00:00.000Z",
+  "canal": "6afd248cece6dfde5f047187",
+  "ruta": "tomas/2026-12-03/toma-061-c01dc6e3.mp4",
+  "estado": "creado",
+  "post_id": "6b1203af5d26d3b54ce86267",
+  "intento": "9e1ebb862ba648f597f4f14e6287f1c2",
+  "registrado": true,
+  "texto": "Nunca conduzcas tan mal en la autovía\n\n🎥 twitch.tv/aaronjaureguii\n#GTA6 #GTAVI #GrandTheftAutoVI",
+  "datos": {
+   "toma": {
+    "numero": 61,
+    "gancho": "Choque en la autovía",
+    "pilar": "primeras_veces",
+    "fuente_id": "t-aaronjaureguii",
+    "caption": "Nunca conduzcas tan mal en la autovía",
+    "frase": "Si es que esto es por mi culpa por por por por por por por...",
+    "hablante": "AARONJAUREGUII",
+    "campana": "",
+    "duracion_s": 10.83,
+    "historia": "",
+    "prueba": "corta-10-14:control",
+    "prueba_nota": "",
+    "nota_edicion": "",
+    "creador": "twitch.tv/aaronjaureguii",
+    "id_origen": "ZealousAmusedMetalHotPokket-io4zl5kzcI7JwZXM",
+    "claves": [
+     "ZealousAmusedMetalHotPokket-io4zl5kzcI7JwZXM"
+    ]
+   },
+   "textos": {
+    "texto": "Nunca conduzcas tan mal en la autovía\n\n🎥 twitch.tv/aaronjaureguii\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "titulo": "Nunca conduzcas tan mal en la autovía",
+    "credito": "🎥 twitch.tv/aaronjaureguii",
+    "etiquetas": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "descripcion": "Nunca conduzcas tan mal en la autovía\n\n🎥 twitch.tv/aaronjaureguii\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "hashtags": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "largo": 97
+   },
+   "ficha_id": "t-aaronjaureguii"
+  }
+ },
+ {
+  "id": "tiktok|61|2026-12-04T01:00:00.000Z",
+  "plataforma": "tiktok",
+  "toma": 61,
+  "dueAt": "2026-12-04T01:00:00.000Z",
+  "canal": "6afd2436ece6dfde5f046c7f",
+  "ruta": "tomas/2026-12-03/toma-061-c01dc6e3.mp4",
+  "estado": "creado",
+  "post_id": "6b1203b187adb08dd0a849cf",
+  "intento": "992375b27f28498ba79add37a80d81aa",
+  "registrado": true,
+  "texto": "Nunca conduzcas tan mal en la autovía\n\n🎥 twitch.tv/aaronjaureguii\n#GTA6 #GTAVI #GrandTheftAutoVI",
+  "datos": {
+   "toma": {
+    "numero": 61,
+    "gancho": "Choque en la autovía",
+    "pilar": "primeras_veces",
+    "fuente_id": "t-aaronjaureguii",
+    "caption": "Nunca conduzcas tan mal en la autovía",
+    "frase": "Si es que esto es por mi culpa por por por por por por por...",
+    "hablante": "AARONJAUREGUII",
+    "campana": "",
+    "duracion_s": 10.83,
+    "historia": "",
+    "prueba": "corta-10-14:control",
+    "prueba_nota": "",
+    "nota_edicion": "",
+    "creador": "twitch.tv/aaronjaureguii",
+    "id_origen": "ZealousAmusedMetalHotPokket-io4zl5kzcI7JwZXM",
+    "claves": [
+     "ZealousAmusedMetalHotPokket-io4zl5kzcI7JwZXM"
+    ]
+   },
+   "textos": {
+    "texto": "Nunca conduzcas tan mal en la autovía\n\n🎥 twitch.tv/aaronjaureguii\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "titulo": null,
+    "credito": "🎥 twitch.tv/aaronjaureguii",
+    "etiquetas": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "descripcion": "Nunca conduzcas tan mal en la autovía\n\n🎥 twitch.tv/aaronjaureguii\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "hashtags": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "largo": 97
+   },
+   "ficha_id": "t-aaronjaureguii"
+  }
+ },
+ {
+  "id": "reels|61|2026-12-04T01:00:00.000Z",
+  "plataforma": "reels",
+  "toma": 61,
+  "dueAt": "2026-12-04T01:00:00.000Z",
+  "canal": "6afd2350ece6dfde5f045b08",
+  "ruta": "tomas/2026-12-03/toma-061-c01dc6e3.mp4",
+  "estado": "creado",
+  "post_id": "6b1203b2bc85def9b18dc8d7",
+  "intento": "fe020521131b46649cca23ca53e6c057",
+  "registrado": true,
+  "texto": "Nunca conduzcas tan mal en la autovía\n\n🎥 twitch.tv/aaronjaureguii\n#GTA6 #GTAVI #GrandTheftAutoVI",
+  "datos": {
+   "toma": {
+    "numero": 61,
+    "gancho": "Choque en la autovía",
+    "pilar": "primeras_veces",
+    "fuente_id": "t-aaronjaureguii",
+    "caption": "Nunca conduzcas tan mal en la autovía",
+    "frase": "Si es que esto es por mi culpa por por por por por por por...",
+    "hablante": "AARONJAUREGUII",
+    "campana": "",
+    "duracion_s": 10.83,
+    "historia": "",
+    "prueba": "corta-10-14:control",
+    "prueba_nota": "",
+    "nota_edicion": "",
+    "creador": "twitch.tv/aaronjaureguii",
+    "id_origen": "ZealousAmusedMetalHotPokket-io4zl5kzcI7JwZXM",
+    "claves": [
+     "ZealousAmusedMetalHotPokket-io4zl5kzcI7JwZXM"
+    ]
+   },
+   "textos": {
+    "texto": "Nunca conduzcas tan mal en la autovía\n\n🎥 twitch.tv/aaronjaureguii\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "titulo": null,
+    "credito": "🎥 twitch.tv/aaronjaureguii",
+    "etiquetas": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "descripcion": "Nunca conduzcas tan mal en la autovía\n\n🎥 twitch.tv/aaronjaureguii\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "hashtags": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "largo": 100
+   },
+   "ficha_id": "t-aaronjaureguii"
   }
  }
 ]
