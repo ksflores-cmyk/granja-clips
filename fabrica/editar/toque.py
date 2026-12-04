@@ -131,7 +131,8 @@ def a_la_toma(raiz, mp4: Path, texto: str, marca: dict, entorno: dict, carpeta: 
     info: dict = {"aplicado": False}
     try:
         efecto, db, meme = None, None, None
-        if cfg["memes"]:
+        from .. import plazo
+        if cfg["memes"] and (not plazo.activo() or plazo.queda(150)):     # sin tiempo del ciclo, el golpe CC0
             kw = {"abrir": abrir} if abrir else {}
             from datetime import datetime, timezone
             import os

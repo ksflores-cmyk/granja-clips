@@ -171,3 +171,28 @@ def test_hacer_toma_con_el_toque_encendido(repo, tmp_path, video20, carpetas, mo
     t = r.plan["toque"]
     assert t["aplicado"], t
     assert json.loads(r.mp4.with_suffix(".plan.json").read_text(encoding="utf-8"))["toque"] == t
+
+
+def test_sin_el_filtro_de_gemini_la_semana_no_se_guarda(repo, monkeypatch):
+    # 4 dic: con 429 la biblioteca quedó sólo con el fijo; guardarla así dejaba la semana entera con un meme
+    web = Web({"search/?name=fahh": PAGINA.format(a="original-fah", n="Original fah"),
+               "/index/": PAGINA.format(a="nuevo", n="Meme nuevo")})
+    monkeypatch.setattr(memes, "filtrar", lambda cand, *a, **k: [])
+    cfg = toque.config(_marca(memes_fijos=[{"buscar": "fahh", "categoria": "fail"}]))
+    lib = memes_toque.biblioteca(repo, "k", AHORA, cfg, salida=lambda *_: None, abrir=web)
+    assert [m.nombre for m in lib] == ["Original fah"] and not (repo / memes_toque.RUTA).exists()
+
+
+def test_gemini_429_se_reintenta_una_vez(monkeypatch):
+    import urllib.error
+    monkeypatch.setattr(memes, "ESPERA_429", 0.01)
+    llamadas = []
+
+    def abrir(req, timeout=90):
+        llamadas.append(req.full_url)
+        if len(llamadas) == 1:
+            raise urllib.error.HTTPError(req.full_url, 429, "cupo", {}, None)
+        cuerpo = {"candidates": [{"content": {"parts": [{"text": json.dumps({"ok": 1})}]}}]}
+        return io.BytesIO(json.dumps(cuerpo).encode())
+    assert memes.gemini_json("x", "k", ["m1", "m2"], abrir, salida=lambda *_: None) == {"ok": 1}
+    assert len(llamadas) == 2 and all("m1" in u for u in llamadas)

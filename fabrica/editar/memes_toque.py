@@ -75,6 +75,7 @@ def biblioteca(raiz, clave: str, ahora: datetime, cfg: dict, salida=print,
                                  abrir=abrir, salida=salida) if cand else []
     except Exception as e:  # noqa: BLE001 — sin la semana nueva, siguen los fijos y la anterior
         salida(f"toque: no se pudo leer los memes de la semana ({type(e).__name__}: {e})")
+    semana_nueva = bool(elegidos)        # sin el filtro de Gemini (429, red) no se guarda: se reintenta en la próxima
     for fijo in cfg.get("memes_fijos") or []:
         try:
             m = buscar(str(fijo["buscar"]), abrir)
@@ -84,9 +85,9 @@ def biblioteca(raiz, clave: str, ahora: datetime, cfg: dict, salida=print,
         if m and m.mp3 not in {x.mp3 for x in elegidos}:
             m.categoria = str(fijo.get("categoria") or "fail")
             elegidos.insert(0, m)
-    if not elegidos and d.get("memes"):          # mejor la de la semana pasada que nada
+    if not semana_nueva and d.get("memes"):      # mejor la de la semana pasada (que ya trae los fijos) que nada
         return biblioteca(raiz, clave, ahora, {**cfg, "memes_dias": 3650}, salida, abrir)
-    if elegidos:
+    if semana_nueva:
         _escribir(raiz, {**d, "medida": ahora.astimezone(timezone.utc).isoformat(),
                          "memes": [{k: v for k, v in asdict(m).items() if k not in ("ruta", "duracion")}
                                    for m in elegidos]})
