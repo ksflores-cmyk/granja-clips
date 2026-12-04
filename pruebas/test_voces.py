@@ -452,7 +452,7 @@ def test_la_orden_sin_tramos_es_la_de_siempre():
     assert sin == con_none
     assert sin[sin.index("-filter_complex") + 1] == (
         "[0:v]fps=30,crop=202:360:10:0,scale=1080:1920:flags=lanczos,setsar=1[c0];"
-        "[c0][1:v]overlay=60:150:enable='gte(t,0)*lt(t,3.5)'[c1];[c1]format=yuv420p[out]")
+        "[c0][1:v]overlay=60:150:enable='gte(t,0)*lt(t,3.5)'[c1];[c1]scale=out_range=tv,format=yuv420p[out]")
     assert sin[sin.index("-map", sin.index("[out]")) + 1] == "0:a:0"
     assert sin[:8] == ["ffmpeg", "-y", "-hide_banner", "-loglevel", "error", "-ss", "2", "-t"] and sin[8] == "4"
 

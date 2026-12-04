@@ -335,7 +335,7 @@ def test_orden_de_ffmpeg_con_paneles_vstack_y_overlay(marca):
         f"[s0]crop={rf['ancho']}:{rf['alto']}:{rf['x']}:{rf['y']},scale=1080:672:flags=lanczos,setsar=1[p0];"
         f"[s1]crop={rj['ancho']}:{rj['alto']}:{rj['x']}:{rj['y']},scale=1080:1248:flags=lanczos,setsar=1[p1];"
         f"[p0][p1]vstack=inputs=2[c0];"
-        f"[c0][1:v]overlay=60:150:enable='gte(t,0)*lt(t,8)'[c1];[c1]format=yuv420p[out]")
+        f"[c0][1:v]overlay=60:150:enable='gte(t,0)*lt(t,8)'[c1];[c1]scale=out_range=tv,format=yuv420p[out]")
     assert cmd[cmd.index("-map") + 3] == "0:a:0"                         # el audio es el original, tal cual
     # paneles con hueco: no se apilan; van con overlay sobre un fondo
     sueltos = copy.deepcopy(video["paneles"])
@@ -357,7 +357,7 @@ def test_sin_paneles_la_orden_es_identica_a_la_de_main():
         "-filter_complex",
         "[0:v]fps=30,crop=202:360:218:0,scale=1080:1920:flags=lanczos,setsar=1[c0];"
         "[c0][1:v]overlay=60:150:enable='gte(t,0)*lt(t,8)'[c1];"
-        "[c1][2:v]overlay=238:1420:enable='gte(t,7.5)*lt(t,8)'[c2];[c2]format=yuv420p[out]",
+        "[c1][2:v]overlay=238:1420:enable='gte(t,7.5)*lt(t,8)'[c2];[c2]scale=out_range=tv,format=yuv420p[out]",
         "-map", "[out]", "-map", "0:a:0", "-t", "8", "-r", "30", "-c:v", "libx264", "-preset", "veryfast", "-crf", "20",
         "-profile:v", "high", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "128k", "-ar", "48000",
         "-movflags", "+faststart", "s.mp4"]
