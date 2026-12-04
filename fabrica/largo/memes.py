@@ -157,7 +157,7 @@ def gemini_json(texto: str, clave: str, modelos: list[str], abrir=urllib.request
                 datos = json.loads(r.read().decode("utf-8"))
             return json.loads(datos["candidates"][0]["content"]["parts"][0]["text"])
         except Exception as e:  # noqa: BLE001 — se prueba el siguiente modelo
-            salida(f"memes: {modelo} no respondió ({type(e).__name__})")
+            salida(f"memes: {modelo} no respondió ({type(e).__name__} {getattr(e, 'code', '')})".replace(" )", ")"))
     return None
 
 
