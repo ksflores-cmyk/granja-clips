@@ -46,8 +46,16 @@ def hacer(raiz, env, mp4, numero, carpeta, out, cliente=None) -> dict | None:
             shutil.copy2(mp4, despues)
             marca = cargar_yaml("marca.yml", raiz) or {}
             marca = {**marca, "toque": {**(marca.get("toque") or {}), "activo": True}}
-            bloque = toque.a_la_toma(raiz, despues, f"toma {numero}", marca, env, carpeta, revisar=lambda r: [],
-                                     salida=out)
+            # Para la muestra, el meme fijo que pidió Kevin (fahh): sin descripción del clip Gemini no elige ninguno.
+            from datetime import datetime, timezone
+            from .editar import memes_toque
+            cfg = toque.config(marca)
+            lib = memes_toque.biblioteca(raiz, env.get("GEMINI_API_KEY", ""), datetime.now(timezone.utc), cfg, out)
+            meme = lib[0] if lib else None
+            efecto = memes_toque.preparar(meme, carpeta / "meme", raiz, out) if meme else None
+            d = toque.aplicar(antes, despues, cfg, efecto, float(cfg["meme_db"]) if efecto else None)
+            bloque = {"aplicado": True, "pico_s": d["pico_s"],
+                      "efecto": f"meme: {meme.nombre}" if efecto else "sin efecto"}
         out(f"muestra del toque: {json.dumps(bloque, ensure_ascii=False)}")
         if not bloque.get("aplicado"):
             return None
