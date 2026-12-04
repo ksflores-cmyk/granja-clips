@@ -256,11 +256,14 @@ def nitidez(gris: np.ndarray) -> float:
     return float(lap.var())
 
 
-def en_accion(img: Image.Image, marca: Marca) -> Image.Image:
+def en_accion(img: Image.Image, marca: Marca, plan: dict | None = None) -> Image.Image:
     """Recorte de la zona de acción (`pantalla_completa.zona_accion`): ninguna placa de marca va ahí, así que lo que
-    se mide es el video y no la marca."""
-    z = _zonas(marca)["accion"]
+    se mide es el video y no la marca. En la titulada (sin cámara, 3 dic) va la zona de acción de la dividida, dentro
+    del panel del juego: el título en papel es fijo y medirlo haría pasar por «imagen casi fija» un clip que se mueve."""
     s = img.width / float(marca.ancho)
+    z = _zonas(marca)["accion"]
+    if ((plan or {}).get("geometria") or {}).get("estilo") == "titulada":
+        z = (marca.datos.get("dividida") or {}).get("zona_accion") or z     # la de las placas de la titulada
     return img.crop((int(z["x0"] * s), int(z["y0"] * s), int(z["x1"] * s), int(z["y1"] * s)))
 
 
@@ -326,7 +329,7 @@ def sin_ia_historia(mp4, plan: dict, marca: Marca, cuadros: list[Cuadro], cfg: d
         medida = _medir_volumen(mp4, float(u.get("audio_inicio_s", 2)))
         if medida is not None and medida[1] < float(u.get("silencio_db", -50)):
             fallas.append(f"sin gancho inmediato: los primeros {u.get('audio_inicio_s', 2):g} s son silencio")
-    imgs = [en_accion(_imagen(c), marca) for c in cuadros]
+    imgs = [en_accion(_imagen(c), marca, plan) for c in cuadros]
     pares = [cambio_medio(a, b) for a, b in zip(imgs, imgs[1:])]
     con_cambio = sum(1 for x in pares if x >= float(u.get("cambio_min", 2.0)))
     if pares and con_cambio < float(u.get("min_pares_con_cambio", 0.5)) * len(pares):
@@ -389,7 +392,7 @@ def sin_ia_subtitulos(mp4, plan: dict, marca: Marca, cuadros: list[Cuadro], cfg:
 def sin_ia_tecnica(mp4, plan: dict, marca: Marca, cuadros: list[Cuadro], cfg: dict) -> Critica:
     u = (cfg.get("sin_ia") or {}).get("tecnica") or {}
     fallas = []
-    grises = [_gris(en_accion(_imagen(c), marca)) for c in cuadros]
+    grises = [_gris(en_accion(_imagen(c), marca, plan)) for c in cuadros]
     medias = [float(g.mean()) for g in grises]
     negros = [c.t for c, m in zip(cuadros, medias) if m < float(u.get("negro_max", 12))]
     blancos = [c.t for c, m in zip(cuadros, medias) if m > float(u.get("blanco_min", 248))]
