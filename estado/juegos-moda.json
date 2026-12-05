@@ -1,35 +1,29 @@
 {
- "medida": "2026-12-04T19:00:47-06:00",
+ "medida": "2026-12-05T15:00:51-06:00",
  "juegos": [
   {
    "id": "33214",
    "nombre": "Fortnite",
-   "espectadores": 7161,
-   "puntaje": 10741.5
+   "espectadores": 83623,
+   "puntaje": 125434.5
   },
   {
    "id": "21779",
    "nombre": "League of Legends",
-   "espectadores": 8453,
-   "puntaje": 8453.0
+   "espectadores": 5566,
+   "puntaje": 5566.0
   },
   {
-   "id": "27471",
-   "nombre": "Minecraft",
-   "espectadores": 3783,
-   "puntaje": 5674.5
+   "id": "516575",
+   "nombre": "VALORANT",
+   "espectadores": 4085,
+   "puntaje": 4085.0
   },
   {
-   "id": "461221",
-   "nombre": "MARVEL Contest of Champions",
-   "espectadores": 4593,
-   "puntaje": 4593.0
-  },
-  {
-   "id": "1264310518",
-   "nombre": "Marvel Rivals",
-   "espectadores": 3789,
-   "puntaje": 3789.0
+   "id": "1478650472",
+   "nombre": "Call of Duty: Modern Warfare 4",
+   "espectadores": 3470,
+   "puntaje": 3470.0
   }
  ]
 }
