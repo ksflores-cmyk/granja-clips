@@ -7,7 +7,7 @@
   origen: twitch
   twitch_login: dicrim_rd69
   broadcaster_id: '834416124'
-  seguidores: 19291
+  seguidores: 19290
   seguidores_leidos: '2026-12-05'
   juego: GTA 6
   reglas:
@@ -579,7 +579,7 @@
   origen: twitch
   twitch_login: aaronjaureguii
   broadcaster_id: '1382351624'
-  seguidores: 38775
+  seguidores: 38781
   seguidores_leidos: '2026-12-05'
   juego: GTA 6
   reglas:
@@ -986,7 +986,7 @@
   origen: twitch
   twitch_login: caith_sith
   broadcaster_id: '60515258'
-  seguidores: 49303
+  seguidores: 49304
   seguidores_leidos: '2026-12-05'
   juego: GTA 6
   reglas:
@@ -1560,7 +1560,7 @@
   origen: twitch
   twitch_login: tibsonm
   broadcaster_id: '513203568'
-  seguidores: 37202
+  seguidores: 37205
   seguidores_leidos: '2026-12-05'
   juego: GTA 6
   reglas:
@@ -3396,7 +3396,7 @@
   origen: twitch
   twitch_login: donangelillo
   broadcaster_id: '513440587'
-  seguidores: 34108
+  seguidores: 34110
   seguidores_leidos: '2026-12-05'
   juego: GTA 6
   reglas:
@@ -4093,7 +4093,7 @@
   origen: twitch
   twitch_login: elultimocirculo
   broadcaster_id: '558806680'
-  seguidores: 230164
+  seguidores: 230165
   seguidores_leidos: '2026-12-05'
   juego: GTA 6
   reglas:
@@ -4790,7 +4790,7 @@
   origen: twitch
   twitch_login: karina_on
   broadcaster_id: '1541628882'
-  seguidores: 5159
+  seguidores: 5162
   seguidores_leidos: '2026-12-05'
   juego: GTA 6
   reglas:
@@ -4913,7 +4913,7 @@
   origen: twitch
   twitch_login: pacodelmazo
   broadcaster_id: '471077270'
-  seguidores: 3768
+  seguidores: 3772
   seguidores_leidos: '2026-12-05'
   juego: GTA 6
   reglas:
@@ -7414,8 +7414,8 @@
   origen: twitch
   twitch_login: fervonlaiho
   broadcaster_id: '191504975'
-  seguidores: 71734
-  seguidores_leidos: '2026-12-04'
+  seguidores: 71732
+  seguidores_leidos: '2026-12-05'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -7441,7 +7441,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-12-06'
+  vence: '2026-12-07'
   estado: vigente
   uso: produccion
   publicable: true
@@ -7783,7 +7783,7 @@
   origen: twitch
   twitch_login: danieliiiin
   broadcaster_id: '139344482'
-  seguidores: 1230
+  seguidores: 1232
   seguidores_leidos: '2026-12-05'
   juego: GTA 6
   reglas:
@@ -10817,7 +10817,7 @@
   origen: twitch
   twitch_login: lacaluni
   broadcaster_id: '671922574'
-  seguidores: 44145
+  seguidores: 44146
   seguidores_leidos: '2026-12-05'
   juego: GTA 6
   reglas:
@@ -11801,7 +11801,7 @@
   origen: twitch
   twitch_login: ireneshz
   broadcaster_id: '809793538'
-  seguidores: 7360
+  seguidores: 7361
   seguidores_leidos: '2026-12-05'
   juego: GTA 6
   reglas:
@@ -12744,7 +12744,7 @@
   origen: twitch
   twitch_login: maarccaastro
   broadcaster_id: '40707358'
-  seguidores: 4349
+  seguidores: 4350
   seguidores_leidos: '2026-12-05'
   juego: GTA 6
   reglas:
@@ -13113,7 +13113,7 @@
   origen: twitch
   twitch_login: renrizevods
   broadcaster_id: '1217151441'
-  seguidores: 15708
+  seguidores: 15709
   seguidores_leidos: '2026-12-05'
   juego: GTA 6
   reglas:
@@ -14220,7 +14220,7 @@
   origen: twitch
   twitch_login: dannyled
   broadcaster_id: '97224375'
-  seguidores: 122574
+  seguidores: 122575
   seguidores_leidos: '2026-12-05'
   juego: GTA 6
   reglas:
@@ -14459,3 +14459,126 @@
   notas: 'Ficha T generada por el buscador: sin permiso, con crédito. Sólo el clip
     de Twitch.'
   nombre_visible: Sutton08
+- id: t-qtevo
+  tipo: T
+  creador: twitch.tv/qtevo
+  credito: twitch.tv/qtevo
+  origen: twitch
+  twitch_login: qtevo
+  broadcaster_id: '185051805'
+  seguidores: 38288
+  seguidores_leidos: '2026-12-05'
+  juego: GTA 6
+  reglas:
+    duracion_s:
+    - 10
+    - 45
+    plataformas:
+    - shorts
+    - tiktok
+    - reels
+    permite_descarga: true
+    solo_clip: true
+    etiquetas_obligatorias:
+    - '#GTA6'
+    - '#GTAVI'
+    - '#GrandTheftAutoVI'
+    divulgacion: ninguna
+    audiencia: sin restricción
+  pilares:
+  - primeras_veces
+  - momentos
+  campana: null
+  tarifa_usd_por_mil: null
+  minimo_por_clip_usd: null
+  tope_por_clip_usd: null
+  presupuesto_restante: null
+  vence: '2026-12-07'
+  estado: vigente
+  uso: produccion
+  publicable: true
+  notas: 'Ficha T generada por el buscador: sin permiso, con crédito. Sólo el clip
+    de Twitch.'
+  nombre_visible: qtEvo
+- id: t-keffplay
+  tipo: T
+  creador: twitch.tv/keffplay
+  credito: twitch.tv/keffplay
+  origen: twitch
+  twitch_login: keffplay
+  broadcaster_id: '222958554'
+  seguidores: 31282
+  seguidores_leidos: '2026-12-05'
+  juego: GTA 6
+  reglas:
+    duracion_s:
+    - 10
+    - 45
+    plataformas:
+    - shorts
+    - tiktok
+    - reels
+    permite_descarga: true
+    solo_clip: true
+    etiquetas_obligatorias:
+    - '#GTA6'
+    - '#GTAVI'
+    - '#GrandTheftAutoVI'
+    divulgacion: ninguna
+    audiencia: sin restricción
+  pilares:
+  - primeras_veces
+  - momentos
+  campana: null
+  tarifa_usd_por_mil: null
+  minimo_por_clip_usd: null
+  tope_por_clip_usd: null
+  presupuesto_restante: null
+  vence: '2026-12-07'
+  estado: vigente
+  uso: produccion
+  publicable: true
+  notas: 'Ficha T generada por el buscador: sin permiso, con crédito. Sólo el clip
+    de Twitch.'
+  nombre_visible: KeffPlay
+- id: t-criiistian14yt
+  tipo: T
+  creador: twitch.tv/criiistian14yt
+  credito: twitch.tv/criiistian14yt
+  origen: twitch
+  twitch_login: criiistian14yt
+  broadcaster_id: '412713689'
+  seguidores: 2147
+  seguidores_leidos: '2026-12-05'
+  juego: GTA 6
+  reglas:
+    duracion_s:
+    - 10
+    - 45
+    plataformas:
+    - shorts
+    - tiktok
+    - reels
+    permite_descarga: true
+    solo_clip: true
+    etiquetas_obligatorias:
+    - '#GTA6'
+    - '#GTAVI'
+    - '#GrandTheftAutoVI'
+    divulgacion: ninguna
+    audiencia: sin restricción
+  pilares:
+  - primeras_veces
+  - momentos
+  campana: null
+  tarifa_usd_por_mil: null
+  minimo_por_clip_usd: null
+  tope_por_clip_usd: null
+  presupuesto_restante: null
+  vence: '2026-12-07'
+  estado: vigente
+  uso: produccion
+  publicable: true
+  notas: 'Ficha T generada por el buscador: sin permiso, con crédito. Sólo el clip
+    de Twitch.'
+  nombre_visible: criiistian14yt
