@@ -35,6 +35,11 @@ memes:
   dur_max_s: 2.5
   ganancia_db: -6
   lufs: -18
+  # Kevin: «nada viejo ni de tío». El 30 nov Gemini dejó pasar clásicos (vine boom, metal pipe, among us): se quitan
+  # antes de preguntarle. También canciones y remixes (más riesgo de Content ID).
+  excluir: [vine boom, metal pipe, among us, bruh, oh no no, emotional damage, windows xp, windows error, mlg,
+            airhorn, nani, to be continued, coffin, curb your, sad violin, fbi open up, directed by, anime wow,
+            song, canción, cancion, remix, music, música, musica, full version, ringtone]
 # Medidas de la plantilla horizontal (se aplican sobre `pantalla_completa` de marca.yml).
 marca:
   pantalla_completa:

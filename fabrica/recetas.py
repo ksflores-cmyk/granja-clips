@@ -76,3 +76,27 @@ def leer(raiz=None) -> list[dict]:
 
 def por_numero(raiz=None) -> dict[int, dict]:
     return {int(r["numero"]): r for r in leer(raiz) if isinstance(r.get("numero"), int)}
+
+
+def unir(raiz, archivo: Path) -> int:
+    """Añade las recetas de `archivo` cuyo número de toma aún no está. Devuelve cuántas añadió."""
+    ya = set(por_numero(raiz))
+    n = 0
+    for linea in Path(archivo).read_text(encoding="utf-8").splitlines():
+        try:
+            d = json.loads(linea)
+        except ValueError:
+            continue
+        if isinstance(d, dict) and isinstance(d.get("numero"), int) and d["numero"] not in ya:
+            guardar(raiz, d)
+            ya.add(d["numero"])
+            n += 1
+    return n
+
+
+if __name__ == "__main__":  # python -m fabrica.recetas unir ARCHIVO
+    import sys
+    if len(sys.argv) == 3 and sys.argv[1] == "unir":
+        print(f"recetas: {unir(None, Path(sys.argv[2]))} nuevas")
+    else:
+        sys.exit("uso: python -m fabrica.recetas unir ARCHIVO")

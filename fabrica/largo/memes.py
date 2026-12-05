@@ -131,9 +131,11 @@ def populares(paises: list[str], abrir=urllib.request.urlopen, salida=print, max
 INSTRUCCION = """Eres editor de un canal de YouTube en español de clips de streamers jugando GTA 6 (público de 16 a 30
 años, Latinoamérica y España). Te paso los sonidos más populares de Myinstants esta semana. Elige los que sirven como
 efecto en el remate de un clip y clasifícalos. Reglas:
-- SÍ: memes actuales y de tendencia en TikTok/YouTube (2025-2026) que la comunidad gamer en español o en inglés reconoce.
-- NO: memes viejos o «de tío» (los que se compartían en WhatsApp hace años), cringe, groserías fuertes, sexuales,
-  insultos, temas sensibles, pedos, gritos largos, canciones completas o fragmentos largos de música.
+- SÍ: memes que están sonando AHORA en TikTok/YouTube (2025-2026) y que la comunidad gamer en español o en inglés
+  reconoce.
+- NO: clásicos gastados de antes de 2024 aunque sigan populares (vine boom, metal pipe, among us, bruh, oh no…),
+  memes «de tío» (los de WhatsApp de hace años), cringe, groserías fuertes, sexuales, insultos, temas sensibles,
+  pedos, gritos largos, canciones o fragmentos de música.
 - Máximo {maximo}. Prefiere variedad de categorías.
 Categorías: risa, fail, sorpresa, victoria, incomodo, susto.
 Responde sólo JSON: {{"elegidos": [{{"i": <número de la lista>, "categoria": "<categoría>"}}]}}
@@ -170,9 +172,16 @@ def gemini_json(texto: str, clave: str, modelos: list[str], abrir=urllib.request
     return None
 
 
+def sin_excluidos(candidatos: list[Meme], excluir: list[str]) -> list[Meme]:
+    """Quita los que llevan en el nombre algo de la lista `excluir` de config/largo.yml (sin mayúsculas)."""
+    malos = [str(x).lower() for x in excluir or [] if str(x).strip()]
+    return [m for m in candidatos if not any(x in m.nombre.lower() for x in malos)]
+
+
 def filtrar(candidatos: list[Meme], clave: str, modelos: list[str], maximo: int, abrir=urllib.request.urlopen,
-            salida=print) -> list[Meme]:
+            salida=print, excluir: list[str] | None = None) -> list[Meme]:
     """Los que Gemini deja, con su categoría. Sin Gemini, ninguno (mejor sin memes que con uno que dé cringe)."""
+    candidatos = sin_excluidos(candidatos, excluir or [])
     if not candidatos or not clave:
         return []
     lista = "\n".join(f"{i}. {m.nombre} (popular en {', '.join(m.paises)})" for i, m in enumerate(candidatos))
