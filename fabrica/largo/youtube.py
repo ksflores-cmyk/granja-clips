@@ -61,6 +61,7 @@ class Cliente:
         self._cid, self._sec, self._ref = env["YT_CLIENT_ID"], env["YT_CLIENT_SECRET"], env["YT_REFRESH_TOKEN"]
         self.abrir, self.dormir = abrir, dormir
         self._token = None
+        self.ultima_sesion = None    # la URL de la subida reanudable abierta (None: YouTube no abrió ninguna)
 
     def token(self) -> str:
         if self._token:
@@ -103,6 +104,7 @@ class Cliente:
     def subir(self, mp4: Path, snippet: dict, status: dict, intentos: int = 5) -> str:
         """Subida reanudable en trozos de 8 MB. Devuelve el id del video."""
         mp4 = Path(mp4)
+        self.ultima_sesion = None
         total = mp4.stat().st_size
         meta = json.dumps({"snippet": snippet, "status": status}).encode("utf-8")
         with self._pedir("POST", URL_SUBIDA, meta, {"Content-Type": "application/json; charset=UTF-8",
@@ -111,6 +113,7 @@ class Cliente:
             sesion = r.headers.get("Location")
         if not sesion:
             raise ErrorYouTube("YouTube no abrió la sesión de subida")
+        self.ultima_sesion = sesion
         enviado, fallos = 0, 0
         with open(mp4, "rb") as f:
             while enviado < total:

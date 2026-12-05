@@ -13,6 +13,7 @@ from ..config import cargar_yaml, raiz_repo
 from ..pausa import ZONA
 
 LIBRO = "estado/buffer-envios.json"
+LIBRO_YT = "estado/youtube-envios.json"     # Shorts subidos directo a YouTube (fabrica/shorts_yt.py)
 LARGOS = "estado/largos.json"
 
 
@@ -107,6 +108,14 @@ def candidatas(raiz=None, desde: date | None = None, hasta: date | None = None) 
         if datos.get("toma"):
             t["datos"] = datos["toma"]
             t["ficha_id"] = datos.get("ficha_id") or datos["toma"].get("fuente_id")
+    directos = _leer_json(raiz / LIBRO_YT, [])
+    for e in directos if isinstance(directos, list) else []:
+        try:
+            n = int(e.get("toma"))
+        except (TypeError, ValueError):
+            continue
+        if n in por_toma and e.get("estado") in ("creado", "enviando", "incierto"):
+            por_toma[n]["plats"]["shorts"] = "creado"     # salió (o puede haber salido) como Short directo
     recs = mod_recetas.por_numero(raiz)
     usadas = tomas_usadas(raiz)
     vetadas, retiradas = vetados.logins_vetados(raiz), vetados.fuentes_retiradas(raiz)

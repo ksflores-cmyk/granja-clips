@@ -1210,3 +1210,52 @@ def test_los_clips_quemados_van_al_final(r, monkeypatch):
     orden = ciclo.elegir_candidatos(r, AHORA, ["shorts"], vistos.append,
                                     detectar_fn=lambda raiz, a, c: ([cand("c0"), cand("c1")], []))
     assert [c.id_origen for c in orden] == ["c1", "c0"]
+
+
+# ---------------------------------------------------------------- Shorts directo a YouTube (Kevin, 3 dic)
+ENV_YT = {**ENV, "YT_CLIENT_ID": "cliente-yt-0001", "YT_CLIENT_SECRET": "secreto-yt-0001",
+          "YT_REFRESH_TOKEN": "token-yt-000001"}
+
+
+def _youtube_falso(monkeypatch, token_falla=False):
+    subidas = []
+
+    class Falso:
+        def __init__(self, env):
+            self.ultima_sesion = None
+
+        def token(self):
+            if token_falla:
+                raise ciclo.mod_youtube.ErrorYouTube("no se pudo renovar el token (400 invalid_grant)")
+            return "tok"
+
+        def subir(self, mp4, snippet, status):
+            self.ultima_sesion = "https://sesion"
+            subidas.append((snippet, status))
+            return "vidX"
+    monkeypatch.setattr(ciclo.mod_youtube, "Cliente", Falso)
+    return subidas
+
+
+def test_con_youtube_el_short_sube_directo_sin_buffer_ni_almacen(r, monkeypatch):
+    cambiar_modo(r, "vivo", ["shorts", "tiktok"])
+    cambiar_shorts(r, max_24h=0)              # el cupo de Buffer ya no frena: la subida es directa
+    subidas = _youtube_falso(monkeypatch)
+    sim, supa = BufferSimulado(), SupabaseSimulado()
+    cod, sal = correr(r, env=ENV_YT, cands=[cand("c1")], buffer=sim, almacen=supa)
+    assert cod == 0 and "shorts: subido directo a YouTube vidX" in sal and "tiktok: programada" in sal
+    assert len(subidas) == 1 and subidas[0][1]["privacyStatus"] == "private" and subidas[0][1]["publishAt"]
+    por_red = {f["plataforma"]: f for f in filas(r)}
+    assert por_red["shorts"]["url"] == "https://youtube.com/shorts/vidX" and "buffer:" in por_red["tiktok"]["notas"]
+    libro = json.loads((r / "estado" / "youtube-envios.json").read_text(encoding="utf-8"))
+    assert [e["estado"] for e in libro] == ["creado"]
+    buf = json.loads((r / "estado" / "buffer-envios.json").read_text(encoding="utf-8"))
+    assert {e["plataforma"] for e in buf} == {"tiktok"}
+
+
+def test_si_youtube_no_da_token_el_short_vuelve_a_buffer(r, monkeypatch):
+    subidas = _youtube_falso(monkeypatch, token_falla=True)
+    sim = BufferSimulado()
+    cod, sal = correr(r, env=ENV_YT, cands=[cand("c1")], buffer=sim)
+    assert cod == 0 and "este Short va por Buffer" in sal and "shorts: programada" in sal
+    assert subidas == [] and sim.hubo("createPost")
