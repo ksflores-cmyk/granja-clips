@@ -1,0 +1,40 @@
+# Juegos de moda (Kevin, 3 dic 2026: «que elija por datos; Fortnite y Minecraft me parecen, pero que vayan a la
+# moda»). El juego de la temporada (temporada.yml) entra siempre; una vez al día se miden los directos en español de
+# Twitch y entran los `max_extra` juegos con más espectadores. Ver fabrica/juegos.py.
+activo: true
+max_extra: 2
+preferidos: ["Fortnite", "Minecraft"]   # cuentan `bono_preferidos` veces sus espectadores; sin moda no entran
+bono_preferidos: 1.5
+min_espectadores: 3000         # suma de espectadores en directos en español para contar como «de moda»
+paginas_streams: 3             # páginas de 100 streams en vivo en español que se miran
+cache_horas: 20                # la moda se mide una vez al día (estado/juegos-moda.json)
+turnos: ["base", 1, "base", 2] # la toma n.º k del día prefiere el juego de este turno (base = GTA 6)
+paginas_clips_extra: 1         # menos búsqueda para los de moda que para el de la temporada
+max_streams_extra: 6
+# 3 dic: buscar los 2 extra en cada corrida tardó 663 s y no quedó tiempo para la toma. Sólo se busca el extra del
+# turno, con estos topes.
+max_streamers_extra: 8
+presupuesto_extra_s: 120
+hashtags_extra: ["#Gaming", "#Clips"]
+excluidos:                     # categorías que no son juegos, de apuestas o fuera de la marca
+  - Just Chatting
+  - IRL
+  - Music
+  - Art
+  - Sports
+  - Slots
+  - Virtual Casino
+  - Poker
+  - Talk Shows & Podcasts
+  - Special Events
+  - ASMR
+  - Pools, Hot Tubs, and Beaches
+  - Chess
+  - Travel & Outdoors
+  - Food & Drink
+  - Software and Game Development
+  - Science & Technology
+  - Makers & Crafting
+  - Fitness & Health
+  - Politics
+  - Crypto

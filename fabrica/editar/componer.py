@@ -258,7 +258,7 @@ def orden_ffmpeg_pantalla_completa(*, salida: str, duracion: float, ancho: int, 
         filtros = _filtros_apilada(video["paneles"], ancho, alto, quitar, video["apilada"]["fondo"],
                                    video["apilada"].get("tapar") or [])
     elif video.get("paneles"):
-        filtros = _filtros_paneles(video["paneles"], ancho, alto, quitar)
+        filtros = _filtros_paneles(video["paneles"], ancho, alto, quitar, video.get("fondo_color", "black"))
     else:
         r = video["recorte"]
         # el crop va antes de quitar los silencios: su `t` es el de la fuente (el paneo se calcula en ese tiempo)
@@ -421,13 +421,17 @@ def _filtros_apilada(paneles: list[dict], ancho: int, alto: int, quitar: str, fo
     return filtros
 
 
-def _filtros_paneles(paneles: list[dict], ancho: int, alto: int, quitar: str = "") -> list[str]:
-    """Cadena de filtros de los paneles (función pura): `split`, un `crop`+`scale` por panel y `vstack` u `overlay`."""
+def _filtros_paneles(paneles: list[dict], ancho: int, alto: int, quitar: str = "", fondo: str = "black") -> list[str]:
+    """Cadena de filtros de los paneles (función pura): `split`, un `crop`+`scale` por panel y `vstack` u `overlay`.
+    `fondo`: color del cuadro bajo los paneles (la titulada: el papel del título)."""
     n = len(paneles)
-    if n < 2:
+    if n < 2 and fondo == "black":
         raise ValueError("la pantalla dividida necesita al menos 2 paneles")
+    if n < 1:
+        raise ValueError("sin paneles")
     ps = sorted(paneles, key=lambda p: (p.get("marco") or p["destino"])["y"])
-    filtros = [f"[0:v]fps=30,{quitar}" + "split=%d%s" % (n, "".join(f"[s{i}]" for i in range(n)))]
+    filtros = [f"[0:v]fps=30,{quitar}" + ("split=%d%s" % (n, "".join(f"[s{i}]" for i in range(n))) if n > 1
+                                          else "null[s0]")]
     for i, p in enumerate(ps):
         r, d = p["recorte"], p["destino"]
         if p.get("marco"):          # cámara contenida (Kevin, 30 nov): los lados, ella misma desenfocada
@@ -453,7 +457,8 @@ def _filtros_paneles(paneles: list[dict], ancho: int, alto: int, quitar: str = "
     if apilados and y == alto:
         filtros.append("".join(f"[p{i}]" for i in range(n)) + f"vstack=inputs={n}[c0]")
         return filtros
-    filtros.append(f"color=c=black:s={ancho}x{alto}:r=30,format=yuv420p[f0]")
+    color = "black" if fondo == "black" else "0x" + str(fondo).lstrip("#")
+    filtros.append(f"color=c={color}:s={ancho}x{alto}:r=30,format=yuv420p[f0]")
     for i, p in enumerate(ps):
         d = p.get("marco") or p["destino"]
         filtros.append(f"[f{i}][p{i}]overlay={d['x']}:{d['y']}[f{i + 1}]")
@@ -711,6 +716,22 @@ def _disposicion_apilada(marca: Marca, t: Toma, lineas: list[Linea], duracion: f
             "cara": geo["cara"], "deteccion": det_ok, "posicion": "apilada", "apilada": geo}
 
 
+def _disposicion_titulada(marca: Marca, t: Toma, lineas: list[Linea], duracion: float, logo, fuente_video: Path,
+                          inicio: float, info: dict, lectura: float | None = None) -> dict | None:
+    """Sin facecam (Kevin, 3 dic): el título en papel arriba y el juego abajo, a alto completo. None si no se puede
+    (y la toma sale con el 9:16 de siempre)."""
+    try:
+        geo = mod_dividida.paneles_titulada(marca, fuente_video, inicio, lectura or duracion, info["ancho"],
+                                            info["alto"])
+        todas = placas.construir(marca, t, lineas, duracion, logo, "titulada")
+    except ValueError:
+        return None
+    capas = [p.capa() for p in todas]
+    if placas.problemas_capas(capas, marca, marca.datos["dividida"]["zona_accion"]):
+        return None
+    return {"placas": todas, "capas": capas, "paneles": geo["paneles"], "titulo": geo["titulo"]}
+
+
 def _componer_pantalla_completa(marca: Marca, t: Toma, lineas: list[Linea], salida: Path, *, duracion: float,
                                 trabajo: Path, fuente_video: Path, inicio: float, plan_salida: Path | None,
                                 ficha: dict | None, musica: dict | None = None, tramos: list | None = None,
@@ -769,7 +790,14 @@ def _componer_pantalla_completa(marca: Marca, t: Toma, lineas: list[Linea], sali
     else:
         div = (None if tramos_h else
                _disposicion_dividida(marca, t, lineas, duracion, logo, ficha, fuente_video, inicio, info, fin_fuente))
-    if div is not None and div["modo"] == mod_dividida.DIVIDIDA:
+    titulada = None
+    if (div is not None and div["modo"] != mod_dividida.DIVIDIDA and not tramos_h
+            and mod_dividida.sin_camara(marca) == "titulada"):
+        titulada = _disposicion_titulada(marca, t, lineas, duracion, logo, fuente_video, inicio, info, fin_fuente)
+    if titulada is not None:
+        todas, capas, paneles = titulada["placas"], titulada["capas"], titulada["paneles"]
+        recorte = None
+    elif div is not None and div["modo"] == mod_dividida.DIVIDIDA:
         todas, capas, paneles = div["placas"], div["capas"], div["paneles"]
         recorte = None
     else:
@@ -797,7 +825,9 @@ def _componer_pantalla_completa(marca: Marca, t: Toma, lineas: list[Linea], sali
     video = {"ruta": str(fuente_video), "inicio": inicio, "recorte": recorte, "audio": info["audio"]}
     if paneles is not None:
         video["paneles"] = [{k: p[k] for k in ("recorte", "destino", "marco", "relleno") if k in p} for p in paneles]
-        if div.get("apilada"):
+        if titulada is not None:
+            video["fondo_color"] = titulada["titulo"]["color"]
+        elif div.get("apilada"):
             video["apilada"] = {"fondo": div["apilada"]["fondo"], "tapar": div["apilada"]["tapar"]}
     efectos = []
     if tramos_h:
@@ -826,7 +856,11 @@ def _componer_pantalla_completa(marca: Marca, t: Toma, lineas: list[Linea], sali
               "inicio": inicio, "duracion": duracion, "audio": "original" if info["audio"] else "silencio"}
     if tramos:
         origen["tramos"] = [[round(a, 3), round(b, 3)] for a, b in tramos]       # sólo si hay silencios cortados
-    if paneles is not None:
+    if titulada is not None:
+        geo = {"cuerpo": cuerpo, "disposicion": mod_dividida.DIVIDIDA, "estilo": "titulada", "paneles": paneles,
+               "titulo": titulada["titulo"], "cara": None, "deteccion": div["deteccion"],
+               "posicion_placas": "titulada", "capas": capas}
+    elif paneles is not None:
         geo = {"cuerpo": cuerpo, "disposicion": mod_dividida.DIVIDIDA, "paneles": paneles, "cara": div["cara"],
                "deteccion": div["deteccion"], "posicion_placas": div["posicion"], "capas": capas}
         if div.get("apilada"):

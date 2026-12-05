@@ -403,9 +403,12 @@ def generar(salida: Path, marca: Marca, muestras: list[dict], descargas: Path, *
         esperada = m.get("disposicion", "completa" if ruta_video else None)
         extra = {}
         if esperada:      # cada muestra declara su disposición: las de siempre, completa; las nuevas, dividida
-            real = (plan.get("geometria") or {}).get("disposicion")
+            geo = plan.get("geometria") or {}
+            real = geo.get("disposicion")
+            if esperada == "completa" and geo.get("estilo") == "titulada":
+                real = "completa"      # sin cámara, la marca pone la titulada (Kevin, 3 dic): la completa de ahora
             puntos.append((f"[plan] Disposición {esperada} (la esperada de la muestra)", real == esperada,
-                           f"real {real}: {((plan.get('geometria') or {}).get('deteccion') or {}).get('motivo', '')}"))
+                           f"real {real}: {(geo.get('deteccion') or {}).get('motivo', '')}"))
         if esperada == mod_dividida.DIVIDIDA:
             png = f"deteccion-{mid}.png"
             _dibujar_deteccion(ruta_video, inicio + duracion / 2, plan["geometria"]["deteccion"], salida / png)

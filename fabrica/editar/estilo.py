@@ -404,6 +404,20 @@ def _fuente_dividida(ruta: Path, t_fuente: float, paneles: list[dict], marca: Ma
     f = _fotograma(ruta, t_fuente)
     if f is None:
         return None
+    if mod_dividida.es_titulada(geo or {}):
+        papel = str(geo["titulo"]["color"]).lstrip("#")
+        lienzo_ = Image.new("RGBA", (marca.ancho, marca.alto), tuple(int(papel[i:i + 2], 16) for i in (0, 2, 4)) + (255,))
+        try:
+            for p in paneles:
+                r, d = p["recorte"], p["destino"]
+                x, y, w, h = (int(r[k]) for k in ("x", "y", "ancho", "alto"))
+                if w <= 0 or h <= 0 or x < 0 or y < 0 or x + w > f.width or y + h > f.height:
+                    return None
+                lienzo_.paste(f.crop((x, y, x + w, y + h)).resize((int(d["ancho"]), int(d["alto"])), Image.LANCZOS)
+                              .convert("RGBA"), (int(d["x"]), int(d["y"])))
+        except (KeyError, TypeError, ValueError):
+            return None
+        return lienzo_
     if mod_dividida.es_apilada(geo or {}):
         try:
             lienzo_ = fondo_apilada(f, geo["fondo"], marca)
@@ -989,6 +1003,8 @@ def logo_extra_en_esquina(video: Path, plan: dict, marca: Marca, cuerpo_ok: bool
     cuerpo = geo.get("cuerpo")
     if not origen or not cuerpo:
         return True, "no aplica"
+    if mod_dividida.es_titulada(geo):
+        return True, "no aplica (titulada: esa esquina es el papel del título, sin video debajo)"
     if cuerpo_ok is None:
         cuerpo_ok = cuerpo_coincide(video, plan, marca)[0]
     if not cuerpo_ok:      # si el cuerpo ya está en rojo, ese punto lo dice; no se duplica

@@ -51,7 +51,9 @@ def config_en_tmp(request):
 
 @pytest.fixture(scope="module")
 def marca():
-    return Marca.cargar(RAIZ_REAL)
+    m = Marca.cargar(RAIZ_REAL)
+    m.datos["dividida"]["sin_camara"] = "completa"     # estas pruebas miden la 9:16 completa (la titulada, aparte)
+    return m
 
 
 # ---------------------------------------------------------------- transportes y respuestas falsas
@@ -969,3 +971,14 @@ def test_r9_el_contrato_de_la_respuesta_está_en_las_instrucciones_y_el_esquema_
     assert "1 a 4" in juez and "200 caracteres" in juez and "300 caracteres" in juez
     assert criticos.esquema_critica()["properties"]["motivos"]["maxItems"] == 4
     assert criticos.esquema_juez()["properties"]["motivos"]["maxItems"] == 4
+
+
+def test_en_la_titulada_la_zona_de_accion_es_la_del_panel_del_juego(marca):
+    # 3 dic: sin cámara va la titulada (título en papel arriba, fijo); medir ahí haría pasar un clip por «imagen fija»
+    from PIL import Image
+    img = Image.new("RGB", (540, 960))
+    z = marca.datos["dividida"]["zona_accion"]
+    t = criticos.en_accion(img, marca, {"geometria": {"estilo": "titulada"}})
+    c = criticos.en_accion(img, marca, {"geometria": {"estilo": "completa"}})
+    assert t.size == ((z["x1"] - z["x0"]) // 2, (z["y1"] - z["y0"]) // 2)
+    assert c.size == criticos.en_accion(img, marca).size != t.size

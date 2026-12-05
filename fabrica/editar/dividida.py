@@ -674,6 +674,65 @@ def es_apilada(geo: dict) -> bool:
     return (geo or {}).get("estilo") == "apilada"
 
 
+# ---------------------------------------------------------------- titulada (Kevin, 3 dic 2026)
+#
+# «Me gusta la propuesta nueva para los videos sin cámara»: sin facecam, el mismo 30/70 que con cámara. Arriba, el
+# título en papel (la fila, la cabecera con el gancho todo el clip y la mosca, en su sitio de siempre); abajo, el juego
+# a alto completo y sólo recortado de los lados (zoom ~1,24 en vez del 1,78 del 9:16).
+
+def sin_camara(marca) -> str:
+    """Qué sale cuando no hay facecam: «titulada» (título arriba, juego abajo) o «completa» (el 9:16 de antes)."""
+    cfg = config(marca) or {}
+    return str(cfg.get("sin_camara", "completa"))
+
+
+def es_titulada(geo: dict) -> bool:
+    return (geo or {}).get("estilo") == "titulada"
+
+
+def paneles_titulada(marca, ruta, inicio: float, duracion: float, ancho_v: int, alto_v: int) -> dict:
+    """{"paneles": [juego], "titulo": {"alto", "color"}}: el recorte del juego con la proporción del panel de abajo,
+    a alto completo, donde está la acción (sin paneo: el panel va fijo, como el de la dividida)."""
+    cfg = config(marca)
+    alto_t = int(cfg["alto_facecam"])
+    dest_j = {"x": 0, "y": alto_t, "ancho": marca.ancho, "alto": marca.alto - alto_t}
+    ajustes = {**marca.pc["recorte"], "paneo": {**(marca.pc["recorte"].get("paneo") or {}), "activo": False}}
+    r = encuadre.elegir_recorte(ruta, inicio, duracion, ancho_v, alto_v, dest_j["ancho"], dest_j["alto"],
+                                ajustes=ajustes)
+    rj = _recorte(r["x"], r["y"], r["ancho"], r["alto"], dest_j)
+    rj["x"] = min(rj["x"], (ancho_v - rj["ancho"]) // 2 * 2)
+    if rj["y"] + rj["alto"] > alto_v or rj["x"] < 0:
+        raise ValueError("el recorte del juego se sale de la fuente")
+    return {"paneles": [{"nombre": "juego", "recorte": rj, "destino": dest_j}],
+            "titulo": {"alto": alto_t, "color": marca.datos["colores"]["papel"]}}
+
+
+def problemas_titulada(geo: dict, marca, ancho_v: int, alto_v: int) -> list[str]:
+    """Reglas de la titulada: el título arriba con el alto de la cámara; abajo un solo panel, el juego, a todo lo ancho
+    hasta el final del cuadro, recortado a alto completo de la fuente (sólo de los lados) y sin deformar."""
+    malas = []
+    try:
+        alto_t = int(config(marca)["alto_facecam"])
+        if int((geo.get("titulo") or {}).get("alto", -1)) != alto_t:
+            malas.append(f"el título debe medir {alto_t} px de alto")
+        ps = geo["paneles"]
+        if len(ps) != 1 or ps[0].get("nombre") != "juego":
+            return malas + ["la titulada lleva un solo panel, el del juego"]
+        r, d = ps[0]["recorte"], ps[0]["destino"]
+        if d != {"x": 0, "y": alto_t, "ancho": marca.ancho, "alto": marca.alto - alto_t}:
+            malas.append(f"el juego debe ir de y={alto_t} al final del cuadro, a todo lo ancho ({d})")
+        x0, y0, w, h, esc = (float(r[k]) for k in ("x", "y", "ancho", "alto", "escala"))
+        if h < alto_v - 2:
+            malas.append(f"el juego no va a alto completo ({h:g} de {alto_v}): sólo se recorta de los lados")
+        if abs(w * esc - float(d["ancho"])) > 2 * esc or abs(h * esc - float(d["alto"])) > 2 * esc:
+            malas.append("el recorte del juego no llena su panel sin deformar")
+        if x0 < 0 or y0 < 0 or x0 + w > ancho_v or y0 + h > alto_v:
+            malas.append(f"el recorte del juego se sale de la fuente {ancho_v}x{alto_v}")
+    except (KeyError, TypeError, ValueError) as e:
+        malas.append(f"titulada mal formada ({type(e).__name__}: {e})")
+    return malas
+
+
 def problemas_apilada(geo: dict, marca, ancho_v: int, alto_v: int) -> list[str]:
     """La cámara entera arriba y TODO el juego abajo: ninguno se sale del cuadro ni de la fuente, no se tocan, la
     cámara va encima del juego, los dos a escala uniforme (sin deformar ni recortar la cámara) y el juego a todo el
@@ -841,6 +900,8 @@ def problemas_placas(capas: list[dict], cara: dict, marca) -> list[str]:
 def problemas_paneles(geo: dict, marca, ancho_v: int, alto_v: int) -> list[str]:
     """Paneles que cubren el cuadro entero sin huecos ni solapes y recortes que cubren su destino dentro de la fuente."""
     ps = geo.get("paneles")
+    if es_titulada(geo):
+        return problemas_titulada(geo, marca, ancho_v, alto_v)
     if not isinstance(ps, list) or len(ps) < 2:
         return [f"el plan no trae los paneles: {ps}"]
     if es_apilada(geo):
@@ -891,6 +952,9 @@ def problemas_division(plan: dict, marca) -> list[str]:
     cfg = config(marca)
     if es_apilada(geo):
         return _problemas_division_apilada(geo, marca)
+    if es_titulada(geo):
+        det = geo.get("deteccion") or {}
+        return ["la titulada es sólo para clips sin facecam"] if det.get("modo") == DIVIDIDA else []
     malas = []
     try:
         ps = {p["nombre"]: p for p in geo["paneles"]}

@@ -100,7 +100,9 @@ necesita_ffmpeg = pytest.mark.skipif(not hay_ffmpeg, reason="ffmpeg no está ins
 
 @pytest.fixture(scope="module")
 def marca():
-    return Marca.cargar(RAIZ_REAL)
+    m = Marca.cargar(RAIZ_REAL)
+    m.datos["dividida"]["sin_camara"] = "completa"      # estas pruebas miden el 9:16 completo (la titulada, en test_apilada)
+    return m
 
 
 def fuente_sintetica(ruta, ancho, alto, seg, patron="testsrc"):

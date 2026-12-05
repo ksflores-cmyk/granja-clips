@@ -31,6 +31,7 @@ from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
 from . import detectar as mod_detectar
+from . import juegos as mod_juegos
 from . import divulgacion, informativa, plazo, publicar, puertas, recetas, red, registro, retiros, shorts
 from . import validar as mod_validar
 from .almacen import Almacen, ErrorAlmacen
@@ -570,6 +571,7 @@ def elegir_candidatos(raiz, ahora, plataformas, out, detectar_fn=None, cliente=N
     pagadas = {fid for fid, f in fichas.items()
                if f.get("tipo") == "A" and f.get("campana") and f.get("material")}
     orden = ordenar(aprobados or [], t, pagadas)
+    orden = mod_juegos.por_turno(orden, raiz, ahora)        # Kevin, 3 dic: GTA 6 y los juegos de moda, por turnos
     quemados = ids_quemados(raiz)        # estilo v3, punto 4: los clips con subtítulos quemados van al final
     return [c for c in orden if not set(_claves_de(c)) & quemados] + \
         [c for c in orden if set(_claves_de(c)) & quemados]
