@@ -1,0 +1,38 @@
+[
+ {
+  "id": "shorts|64|2026-12-05T01:30:00.000Z",
+  "plataforma": "shorts",
+  "via": "youtube",
+  "toma": 64,
+  "dueAt": "2026-12-05T01:30:00.000Z",
+  "estado": "creado",
+  "titulo": "AARONJAUREGUII descubre por qué prefiere a otra",
+  "creado_en": "2026-12-05T01:06:39.613712+00:00",
+  "datos": {
+   "toma": {
+    "numero": 64,
+    "claves": [
+     "SuperCaringDinosaurRitzMitz-gaTQuCFHp2KDRotA"
+    ],
+    "id_origen": "SuperCaringDinosaurRitzMitz-gaTQuCFHp2KDRotA",
+    "pilar": "primeras_veces",
+    "gancho": "Elección difícil en el club",
+    "duracion_s": 11.0,
+    "fuente_id": "t-aaronjaureguii",
+    "campana": "",
+    "historia": "",
+    "prueba": "corta-10-14:corta",
+    "prueba_nota": "",
+    "nota_edicion": ""
+   },
+   "textos": {
+    "texto": "AARONJAUREGUII descubre por qué prefiere a otra\n\n🎥 twitch.tv/aaronjaureguii\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "titulo": "AARONJAUREGUII descubre por qué prefiere a otra",
+    "credito": "🎥 twitch.tv/aaronjaureguii"
+   },
+   "ficha_id": "t-aaronjaureguii"
+  },
+  "video_id": "vfesJ8fjpzU",
+  "registrado": true
+ }
+]
