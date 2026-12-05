@@ -8609,7 +8609,8 @@
     "largo": 99
    },
    "ficha_id": "t-carmensandwich"
-  }
+  },
+  "ruta_borrada": true
  },
  {
   "id": "reels|65|2026-12-05T04:00:00.000Z",
@@ -8662,6 +8663,7 @@
     "largo": 102
    },
    "ficha_id": "t-carmensandwich"
-  }
+  },
+  "ruta_borrada": true
  }
 ]
