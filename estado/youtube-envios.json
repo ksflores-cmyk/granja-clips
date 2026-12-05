@@ -33,6 +33,43 @@
    "ficha_id": "t-aaronjaureguii"
   },
   "video_id": "vfesJ8fjpzU",
+  "registrado": true,
+  "publico": true
+ },
+ {
+  "id": "shorts|65|2026-12-05T04:00:00.000Z",
+  "plataforma": "shorts",
+  "via": "youtube",
+  "toma": 65,
+  "dueAt": "2026-12-05T04:00:00.000Z",
+  "estado": "creado",
+  "titulo": "Carmensandwich descubre la peor jugada",
+  "creado_en": "2026-12-05T03:07:20.804955+00:00",
+  "datos": {
+   "toma": {
+    "numero": 65,
+    "claves": [
+     "AbrasiveObedientDonutTinyFace-bT-G_wjdw6lQy3r-"
+    ],
+    "id_origen": "AbrasiveObedientDonutTinyFace-bT-G_wjdw6lQy3r-",
+    "pilar": "primeras_veces",
+    "gancho": "Un tier list roto",
+    "duracion_s": 10.0,
+    "fuente_id": "t-carmensandwich",
+    "campana": "",
+    "historia": "",
+    "prueba": "corta-10-14:control",
+    "prueba_nota": "",
+    "nota_edicion": ""
+   },
+   "textos": {
+    "texto": "Carmensandwich descubre la peor jugada\n\n🎥 twitch.tv/carmensandwich\n#LeagueOfLegends #Gaming #Clips",
+    "titulo": "Carmensandwich descubre la peor jugada",
+    "credito": "🎥 twitch.tv/carmensandwich"
+   },
+   "ficha_id": "t-carmensandwich"
+  },
+  "video_id": "6puFfXMIFlc",
   "registrado": true
  }
 ]
