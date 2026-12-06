@@ -8773,5 +8773,111 @@
    "ficha_id": "t-taitaigamer"
   },
   "ruta_borrada": true
+ },
+ {
+  "id": "tiktok|67|2026-12-06T22:00:00.000Z",
+  "plataforma": "tiktok",
+  "toma": 67,
+  "dueAt": "2026-12-06T22:00:00.000Z",
+  "canal": "6afd2436ece6dfde5f046c7f",
+  "ruta": "tomas/2026-12-06/toma-067-e91ff520.mp4",
+  "estado": "creado",
+  "post_id": "6b15cf635a62e4e01aee46e2",
+  "intento": "3821766fb7634d2aa10b8cd4510e43d5",
+  "registrado": true,
+  "texto": "AG DEIVI descubre por qué ese cerdo no habla\n\n🎥 twitch.tv/ag_deivi\n#GTA6 #GTAVI #GrandTheftAutoVI",
+  "datos": {
+   "toma": {
+    "numero": 67,
+    "gancho": "Imitación de un cerdo hablando",
+    "pilar": "primeras_veces",
+    "fuente_id": "t-ag-deivi",
+    "caption": "AG DEIVI descubre por qué ese cerdo no habla",
+    "frase": "Ese cerdo me quiere hablar y él hace...",
+    "hablante": "AG DEIVI",
+    "campana": "",
+    "duracion_s": 22.0,
+    "historia": "",
+    "prueba": "corta-10-14:control",
+    "prueba_nota": "",
+    "nota_edicion": "",
+    "creador": "twitch.tv/ag_deivi",
+    "id_origen": "PatientWrongCodPeanutButterJellyTime-WuzMr_7ptRes7hBc",
+    "claves": [
+     "PatientWrongCodPeanutButterJellyTime-WuzMr_7ptRes7hBc"
+    ]
+   },
+   "textos": {
+    "texto": "AG DEIVI descubre por qué ese cerdo no habla\n\n🎥 twitch.tv/ag_deivi\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "titulo": null,
+    "credito": "🎥 twitch.tv/ag_deivi",
+    "etiquetas": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "descripcion": "AG DEIVI descubre por qué ese cerdo no habla\n\n🎥 twitch.tv/ag_deivi\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "hashtags": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "largo": 98
+   },
+   "ficha_id": "t-ag-deivi"
+  }
+ },
+ {
+  "id": "reels|67|2026-12-06T22:00:00.000Z",
+  "plataforma": "reels",
+  "toma": 67,
+  "dueAt": "2026-12-06T22:00:00.000Z",
+  "canal": "6afd2350ece6dfde5f045b08",
+  "ruta": "tomas/2026-12-06/toma-067-e91ff520.mp4",
+  "estado": "creado",
+  "post_id": "6b15cf635a62e4e01aee473a",
+  "intento": "1b73a8fe892143e390d5d9dc697629a3",
+  "registrado": true,
+  "texto": "AG DEIVI descubre por qué ese cerdo no habla\n\n🎥 twitch.tv/ag_deivi\n#GTA6 #GTAVI #GrandTheftAutoVI",
+  "datos": {
+   "toma": {
+    "numero": 67,
+    "gancho": "Imitación de un cerdo hablando",
+    "pilar": "primeras_veces",
+    "fuente_id": "t-ag-deivi",
+    "caption": "AG DEIVI descubre por qué ese cerdo no habla",
+    "frase": "Ese cerdo me quiere hablar y él hace...",
+    "hablante": "AG DEIVI",
+    "campana": "",
+    "duracion_s": 22.0,
+    "historia": "",
+    "prueba": "corta-10-14:control",
+    "prueba_nota": "",
+    "nota_edicion": "",
+    "creador": "twitch.tv/ag_deivi",
+    "id_origen": "PatientWrongCodPeanutButterJellyTime-WuzMr_7ptRes7hBc",
+    "claves": [
+     "PatientWrongCodPeanutButterJellyTime-WuzMr_7ptRes7hBc"
+    ]
+   },
+   "textos": {
+    "texto": "AG DEIVI descubre por qué ese cerdo no habla\n\n🎥 twitch.tv/ag_deivi\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "titulo": null,
+    "credito": "🎥 twitch.tv/ag_deivi",
+    "etiquetas": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "descripcion": "AG DEIVI descubre por qué ese cerdo no habla\n\n🎥 twitch.tv/ag_deivi\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "hashtags": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "largo": 101
+   },
+   "ficha_id": "t-ag-deivi"
+  }
  }
 ]

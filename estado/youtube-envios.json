@@ -111,5 +111,41 @@
   "video_id": "dQcMfGc0UDk",
   "registrado": true,
   "publico": true
+ },
+ {
+  "id": "shorts|67|2026-12-06T22:00:00.000Z",
+  "plataforma": "shorts",
+  "via": "youtube",
+  "toma": 67,
+  "dueAt": "2026-12-06T22:00:00.000Z",
+  "estado": "creado",
+  "titulo": "AG DEIVI descubre por qué ese cerdo no habla",
+  "creado_en": "2026-12-06T21:10:53.188747+00:00",
+  "datos": {
+   "toma": {
+    "numero": 67,
+    "claves": [
+     "PatientWrongCodPeanutButterJellyTime-WuzMr_7ptRes7hBc"
+    ],
+    "id_origen": "PatientWrongCodPeanutButterJellyTime-WuzMr_7ptRes7hBc",
+    "pilar": "primeras_veces",
+    "gancho": "Imitación de un cerdo hablando",
+    "duracion_s": 22.0,
+    "fuente_id": "t-ag-deivi",
+    "campana": "",
+    "historia": "",
+    "prueba": "corta-10-14:control",
+    "prueba_nota": "",
+    "nota_edicion": ""
+   },
+   "textos": {
+    "texto": "AG DEIVI descubre por qué ese cerdo no habla\n\n🎥 twitch.tv/ag_deivi\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "titulo": "AG DEIVI descubre por qué ese cerdo no habla",
+    "credito": "🎥 twitch.tv/ag_deivi"
+   },
+   "ficha_id": "t-ag-deivi"
+  },
+  "video_id": "MLeYo_OYxSk",
+  "registrado": true
  }
 ]
