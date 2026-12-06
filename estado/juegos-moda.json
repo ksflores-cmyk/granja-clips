@@ -1,29 +1,35 @@
 {
- "medida": "2026-12-05T15:00:51-06:00",
+ "medida": "2026-12-06T11:00:58-06:00",
  "juegos": [
   {
    "id": "33214",
    "nombre": "Fortnite",
-   "espectadores": 83623,
-   "puntaje": 125434.5
+   "espectadores": 16289,
+   "puntaje": 24433.5
   },
   {
    "id": "21779",
    "nombre": "League of Legends",
-   "espectadores": 5566,
-   "puntaje": 5566.0
+   "espectadores": 4620,
+   "puntaje": 4620.0
+  },
+  {
+   "id": "511391",
+   "nombre": "Hollow Knight: Silksong",
+   "espectadores": 3425,
+   "puntaje": 3425.0
+  },
+  {
+   "id": "513143",
+   "nombre": "Teamfight Tactics",
+   "espectadores": 3332,
+   "puntaje": 3332.0
   },
   {
    "id": "516575",
    "nombre": "VALORANT",
-   "espectadores": 4085,
-   "puntaje": 4085.0
-  },
-  {
-   "id": "1478650472",
-   "nombre": "Call of Duty: Modern Warfare 4",
-   "espectadores": 3470,
-   "puntaje": 3470.0
+   "espectadores": 3094,
+   "puntaje": 3094.0
   }
  ]
 }
