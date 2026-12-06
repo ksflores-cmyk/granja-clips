@@ -1,0 +1,37 @@
+[
+  {
+    "episodio": 1,
+    "desde": "2026-11-30",
+    "hasta": "2026-12-06",
+    "tomas": [
+      60,
+      45,
+      50,
+      47,
+      62,
+      58,
+      57,
+      54,
+      55,
+      46,
+      52,
+      51
+    ],
+    "estado": "subido",
+    "duracion_s": 208.2,
+    "titulo": "GTA 6: los momentos de streamers que no viste esta semana #1",
+    "memes": [
+      "Alerta Peru",
+      "FAAAH",
+      "Samsung Bass Boosted Alarm",
+      "CapCut explosion sound",
+      "me comi la lechuga del khebab",
+      "SE VE QUE SI LE SABES LUISITO"
+    ],
+    "armado": "2026-12-06T16:47-06:00",
+    "video_id": "qu8XIsvhp8A",
+    "url": "https://youtu.be/qu8XIsvhp8A",
+    "privacidad": "public",
+    "subido": "2026-12-06T16:52-06:00"
+  }
+]
