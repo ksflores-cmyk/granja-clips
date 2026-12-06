@@ -742,7 +742,7 @@
   origen: twitch
   twitch_login: miriam_petricor
   broadcaster_id: '577594813'
-  seguidores: 88534
+  seguidores: 88567
   seguidores_leidos: '2026-12-05'
   juego: GTA 6
   reglas:
@@ -4134,8 +4134,8 @@
   origen: twitch
   twitch_login: arandana_
   broadcaster_id: '274790501'
-  seguidores: 38740
-  seguidores_leidos: '2026-12-04'
+  seguidores: 38750
+  seguidores_leidos: '2026-12-05'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -4161,7 +4161,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-12-06'
+  vence: '2026-12-07'
   estado: vigente
   uso: produccion
   publicable: true
@@ -4503,8 +4503,8 @@
   origen: twitch
   twitch_login: gordoliv
   broadcaster_id: '126394685'
-  seguidores: 24835
-  seguidores_leidos: '2026-12-04'
+  seguidores: 24832
+  seguidores_leidos: '2026-12-05'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -4530,7 +4530,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-12-06'
+  vence: '2026-12-07'
   estado: vigente
   uso: produccion
   publicable: true
@@ -9464,7 +9464,7 @@
   origen: twitch
   twitch_login: tutituu
   broadcaster_id: '466002261'
-  seguidores: 48389
+  seguidores: 48394
   seguidores_leidos: '2026-12-05'
   juego: GTA 6
   reglas:
@@ -10735,7 +10735,7 @@
   origen: twitch
   twitch_login: satturnpower
   broadcaster_id: '591010169'
-  seguidores: 7363
+  seguidores: 7364
   seguidores_leidos: '2026-12-05'
   juego: GTA 6
   reglas:
@@ -11637,7 +11637,7 @@
   origen: twitch
   twitch_login: devas70
   broadcaster_id: '1050668015'
-  seguidores: 24795
+  seguidores: 24794
   seguidores_leidos: '2026-12-05'
   juego: GTA 6
   reglas:
@@ -13113,7 +13113,7 @@
   origen: twitch
   twitch_login: renrizevods
   broadcaster_id: '1217151441'
-  seguidores: 15712
+  seguidores: 15713
   seguidores_leidos: '2026-12-05'
   juego: GTA 6
   reglas:
@@ -14179,7 +14179,7 @@
   origen: twitch
   twitch_login: padexxx_
   broadcaster_id: '484728763'
-  seguidores: 3120
+  seguidores: 3121
   seguidores_leidos: '2026-12-05'
   juego: GTA 6
   reglas:
@@ -14999,7 +14999,7 @@
   origen: twitch
   twitch_login: samsloves
   broadcaster_id: '590686339'
-  seguidores: 4008
+  seguidores: 4010
   seguidores_leidos: '2026-12-05'
   juego: GTA 6
   reglas:
@@ -15081,7 +15081,7 @@
   origen: twitch
   twitch_login: txvox_
   broadcaster_id: '1047466297'
-  seguidores: 4818
+  seguidores: 4822
   seguidores_leidos: '2026-12-05'
   juego: GTA 6
   reglas:
@@ -15245,7 +15245,7 @@
   origen: twitch
   twitch_login: dualupeee
   broadcaster_id: '927670104'
-  seguidores: 12557
+  seguidores: 12564
   seguidores_leidos: '2026-12-05'
   juego: GTA 6
   reglas:
@@ -15286,7 +15286,7 @@
   origen: twitch
   twitch_login: shazmoon_
   broadcaster_id: '438177494'
-  seguidores: 1046
+  seguidores: 1048
   seguidores_leidos: '2026-12-05'
   juego: GTA 6
   reglas:
@@ -15409,7 +15409,7 @@
   origen: twitch
   twitch_login: creativesergi
   broadcaster_id: '38040423'
-  seguidores: 55912
+  seguidores: 55914
   seguidores_leidos: '2026-12-05'
   juego: Fortnite
   reglas:
@@ -15491,7 +15491,7 @@
   origen: twitch
   twitch_login: dheylo
   broadcaster_id: '29530640'
-  seguidores: 257298
+  seguidores: 257294
   seguidores_leidos: '2026-12-05'
   juego: Fortnite
   reglas:
@@ -15525,3 +15525,85 @@
   notas: 'Ficha T generada por el buscador: sin permiso, con crédito. Sólo el clip
     de Twitch.'
   nombre_visible: Dheylo
+- id: t-grenudogames
+  tipo: T
+  creador: twitch.tv/grenudogames
+  credito: twitch.tv/grenudogames
+  origen: twitch
+  twitch_login: grenudogames
+  broadcaster_id: '652820211'
+  seguidores: 2642
+  seguidores_leidos: '2026-12-05'
+  juego: GTA 6
+  reglas:
+    duracion_s:
+    - 10
+    - 45
+    plataformas:
+    - shorts
+    - tiktok
+    - reels
+    permite_descarga: true
+    solo_clip: true
+    etiquetas_obligatorias:
+    - '#GTA6'
+    - '#GTAVI'
+    - '#GrandTheftAutoVI'
+    divulgacion: ninguna
+    audiencia: sin restricción
+  pilares:
+  - primeras_veces
+  - momentos
+  campana: null
+  tarifa_usd_por_mil: null
+  minimo_por_clip_usd: null
+  tope_por_clip_usd: null
+  presupuesto_restante: null
+  vence: '2026-12-07'
+  estado: vigente
+  uso: produccion
+  publicable: true
+  notas: 'Ficha T generada por el buscador: sin permiso, con crédito. Sólo el clip
+    de Twitch.'
+  nombre_visible: grenudogames
+- id: t-soypainn
+  tipo: T
+  creador: twitch.tv/soypainn
+  credito: twitch.tv/soypainn
+  origen: twitch
+  twitch_login: soypainn
+  broadcaster_id: '539307477'
+  seguidores: 3173
+  seguidores_leidos: '2026-12-05'
+  juego: GTA 6
+  reglas:
+    duracion_s:
+    - 10
+    - 45
+    plataformas:
+    - shorts
+    - tiktok
+    - reels
+    permite_descarga: true
+    solo_clip: true
+    etiquetas_obligatorias:
+    - '#GTA6'
+    - '#GTAVI'
+    - '#GrandTheftAutoVI'
+    divulgacion: ninguna
+    audiencia: sin restricción
+  pilares:
+  - primeras_veces
+  - momentos
+  campana: null
+  tarifa_usd_por_mil: null
+  minimo_por_clip_usd: null
+  tope_por_clip_usd: null
+  presupuesto_restante: null
+  vence: '2026-12-07'
+  estado: vigente
+  uso: produccion
+  publicable: true
+  notas: 'Ficha T generada por el buscador: sin permiso, con crédito. Sólo el clip
+    de Twitch.'
+  nombre_visible: SoyPainn
