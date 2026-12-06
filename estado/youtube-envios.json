@@ -72,5 +72,41 @@
   "video_id": "6puFfXMIFlc",
   "registrado": true,
   "publico": true
+ },
+ {
+  "id": "shorts|66|2026-12-06T01:00:00.000Z",
+  "plataforma": "shorts",
+  "via": "youtube",
+  "toma": 66,
+  "dueAt": "2026-12-06T01:00:00.000Z",
+  "estado": "creado",
+  "titulo": "Qué pasa si apuntas a un perro en la tienda",
+  "creado_en": "2026-12-06T00:11:11.150623+00:00",
+  "datos": {
+   "toma": {
+    "numero": 66,
+    "claves": [
+     "ThankfulNurturingDoveChefFrank-LYyXW9MfKYa26v79"
+    ],
+    "id_origen": "ThankfulNurturingDoveChefFrank-LYyXW9MfKYa26v79",
+    "pilar": "primeras_veces",
+    "gancho": "Disparo al perro en la tienda",
+    "duracion_s": 10.0,
+    "fuente_id": "t-taitaigamer",
+    "campana": "",
+    "historia": "",
+    "prueba": "corta-10-14:corta",
+    "prueba_nota": "",
+    "nota_edicion": ""
+   },
+   "textos": {
+    "texto": "Qué pasa si apuntas a un perro en la tienda\n\n🎥 twitch.tv/taitaigamer\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "titulo": "Qué pasa si apuntas a un perro en la tienda",
+    "credito": "🎥 twitch.tv/taitaigamer"
+   },
+   "ficha_id": "t-taitaigamer"
+  },
+  "video_id": "dQcMfGc0UDk",
+  "registrado": true
  }
 ]

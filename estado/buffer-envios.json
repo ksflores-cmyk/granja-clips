@@ -8665,5 +8665,111 @@
    "ficha_id": "t-carmensandwich"
   },
   "ruta_borrada": true
+ },
+ {
+  "id": "tiktok|66|2026-12-06T01:00:00.000Z",
+  "plataforma": "tiktok",
+  "toma": 66,
+  "dueAt": "2026-12-06T01:00:00.000Z",
+  "canal": "6afd2436ece6dfde5f046c7f",
+  "ruta": "tomas/2026-12-05/toma-066-8467a291.mp4",
+  "estado": "creado",
+  "post_id": "6b14a825917a597feb700c5b",
+  "intento": "0e20cfa5c02440349cf5ce6c4c6d5899",
+  "registrado": true,
+  "texto": "Qué pasa si apuntas a un perro en la tienda\n\n🎥 twitch.tv/taitaigamer\n#GTA6 #GTAVI #GrandTheftAutoVI",
+  "datos": {
+   "toma": {
+    "numero": 66,
+    "gancho": "Disparo al perro en la tienda",
+    "pilar": "primeras_veces",
+    "fuente_id": "t-taitaigamer",
+    "caption": "Qué pasa si apuntas a un perro en la tienda",
+    "frase": "Hay un perro...",
+    "hablante": "TAITAIGAMER",
+    "campana": "",
+    "duracion_s": 10.0,
+    "historia": "",
+    "prueba": "corta-10-14:corta",
+    "prueba_nota": "",
+    "nota_edicion": "",
+    "creador": "twitch.tv/taitaigamer",
+    "id_origen": "ThankfulNurturingDoveChefFrank-LYyXW9MfKYa26v79",
+    "claves": [
+     "ThankfulNurturingDoveChefFrank-LYyXW9MfKYa26v79"
+    ]
+   },
+   "textos": {
+    "texto": "Qué pasa si apuntas a un perro en la tienda\n\n🎥 twitch.tv/taitaigamer\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "titulo": null,
+    "credito": "🎥 twitch.tv/taitaigamer",
+    "etiquetas": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "descripcion": "Qué pasa si apuntas a un perro en la tienda\n\n🎥 twitch.tv/taitaigamer\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "hashtags": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "largo": 100
+   },
+   "ficha_id": "t-taitaigamer"
+  }
+ },
+ {
+  "id": "reels|66|2026-12-06T01:00:00.000Z",
+  "plataforma": "reels",
+  "toma": 66,
+  "dueAt": "2026-12-06T01:00:00.000Z",
+  "canal": "6afd2350ece6dfde5f045b08",
+  "ruta": "tomas/2026-12-05/toma-066-8467a291.mp4",
+  "estado": "creado",
+  "post_id": "6b14a8266f7991d6c5f6cf8d",
+  "intento": "4f09f5d13bc944bbb2aa9bc553a67d68",
+  "registrado": true,
+  "texto": "Qué pasa si apuntas a un perro en la tienda\n\n🎥 twitch.tv/taitaigamer\n#GTA6 #GTAVI #GrandTheftAutoVI",
+  "datos": {
+   "toma": {
+    "numero": 66,
+    "gancho": "Disparo al perro en la tienda",
+    "pilar": "primeras_veces",
+    "fuente_id": "t-taitaigamer",
+    "caption": "Qué pasa si apuntas a un perro en la tienda",
+    "frase": "Hay un perro...",
+    "hablante": "TAITAIGAMER",
+    "campana": "",
+    "duracion_s": 10.0,
+    "historia": "",
+    "prueba": "corta-10-14:corta",
+    "prueba_nota": "",
+    "nota_edicion": "",
+    "creador": "twitch.tv/taitaigamer",
+    "id_origen": "ThankfulNurturingDoveChefFrank-LYyXW9MfKYa26v79",
+    "claves": [
+     "ThankfulNurturingDoveChefFrank-LYyXW9MfKYa26v79"
+    ]
+   },
+   "textos": {
+    "texto": "Qué pasa si apuntas a un perro en la tienda\n\n🎥 twitch.tv/taitaigamer\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "titulo": null,
+    "credito": "🎥 twitch.tv/taitaigamer",
+    "etiquetas": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "descripcion": "Qué pasa si apuntas a un perro en la tienda\n\n🎥 twitch.tv/taitaigamer\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "hashtags": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "largo": 103
+   },
+   "ficha_id": "t-taitaigamer"
+  }
  }
 ]
