@@ -34,7 +34,8 @@
   },
   "video_id": "vfesJ8fjpzU",
   "registrado": true,
-  "publico": true
+  "publico": true,
+  "cerrado": true
  },
  {
   "id": "shorts|65|2026-12-05T04:00:00.000Z",
@@ -71,7 +72,8 @@
   },
   "video_id": "6puFfXMIFlc",
   "registrado": true,
-  "publico": true
+  "publico": true,
+  "cerrado": true
  },
  {
   "id": "shorts|66|2026-12-06T01:00:00.000Z",
@@ -107,6 +109,7 @@
    "ficha_id": "t-taitaigamer"
   },
   "video_id": "dQcMfGc0UDk",
-  "registrado": true
+  "registrado": true,
+  "publico": true
  }
 ]

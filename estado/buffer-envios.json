@@ -8717,7 +8717,8 @@
     "largo": 100
    },
    "ficha_id": "t-taitaigamer"
-  }
+  },
+  "ruta_borrada": true
  },
  {
   "id": "reels|66|2026-12-06T01:00:00.000Z",
@@ -8770,6 +8771,7 @@
     "largo": 103
    },
    "ficha_id": "t-taitaigamer"
-  }
+  },
+  "ruta_borrada": true
  }
 ]
