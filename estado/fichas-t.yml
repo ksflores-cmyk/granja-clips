@@ -294,7 +294,7 @@
   origen: twitch
   twitch_login: mada
   broadcaster_id: '59667627'
-  seguidores: 72229
+  seguidores: 72240
   seguidores_leidos: '2026-12-06'
   juego: GTA 6
   reglas:
@@ -986,7 +986,7 @@
   origen: twitch
   twitch_login: caith_sith
   broadcaster_id: '60515258'
-  seguidores: 49306
+  seguidores: 49307
   seguidores_leidos: '2026-12-06'
   juego: GTA 6
   reglas:
@@ -1887,7 +1887,7 @@
   origen: twitch
   twitch_login: delt4forc3
   broadcaster_id: '31894912'
-  seguidores: 165486
+  seguidores: 165487
   seguidores_leidos: '2026-12-06'
   juego: GTA 6
   reglas:
@@ -2172,7 +2172,7 @@
   origen: twitch
   twitch_login: ikiimartin
   broadcaster_id: '484249913'
-  seguidores: 111047
+  seguidores: 111046
   seguidores_leidos: '2026-12-06'
   juego: GTA 6
   reglas:
@@ -5815,7 +5815,7 @@
   origen: twitch
   twitch_login: smargard13
   broadcaster_id: '1398383488'
-  seguidores: 1307
+  seguidores: 1314
   seguidores_leidos: '2026-12-06'
   juego: GTA 6
   reglas:
@@ -5856,8 +5856,8 @@
   origen: twitch
   twitch_login: capitanmander
   broadcaster_id: '496211308'
-  seguidores: 2495
-  seguidores_leidos: '2026-12-02'
+  seguidores: 2498
+  seguidores_leidos: '2026-12-06'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -5883,7 +5883,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-12-04'
+  vence: '2026-12-08'
   estado: vigente
   uso: produccion
   publicable: true
@@ -6430,7 +6430,7 @@
   origen: twitch
   twitch_login: jade_hanami
   broadcaster_id: '140612076'
-  seguidores: 5327
+  seguidores: 5328
   seguidores_leidos: '2026-12-06'
   juego: GTA 6
   reglas:
@@ -6963,8 +6963,8 @@
   origen: twitch
   twitch_login: cartanyaaa
   broadcaster_id: '120110085'
-  seguidores: 62254
-  seguidores_leidos: '2026-12-05'
+  seguidores: 62258
+  seguidores_leidos: '2026-12-06'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -6990,7 +6990,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-12-07'
+  vence: '2026-12-08'
   estado: vigente
   uso: produccion
   publicable: true
@@ -8521,8 +8521,8 @@
   origen: twitch
   twitch_login: nicolefonseca08
   broadcaster_id: '517940242'
-  seguidores: 51916
-  seguidores_leidos: '2026-12-05'
+  seguidores: 51918
+  seguidores_leidos: '2026-12-06'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -8548,7 +8548,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-12-07'
+  vence: '2026-12-08'
   estado: vigente
   uso: produccion
   publicable: true
@@ -11063,7 +11063,7 @@
   origen: twitch
   twitch_login: luciasobredo
   broadcaster_id: '526456017'
-  seguidores: 10908
+  seguidores: 10907
   seguidores_leidos: '2026-12-06'
   juego: GTA 6
   reglas:
@@ -12170,7 +12170,7 @@
   origen: twitch
   twitch_login: misspolaroid
   broadcaster_id: '113058762'
-  seguidores: 100362
+  seguidores: 100361
   seguidores_leidos: '2026-12-06'
   juego: GTA 6
   reglas:
@@ -15648,3 +15648,44 @@
   notas: 'Ficha T generada por el buscador: sin permiso, con crédito. Sólo el clip
     de Twitch.'
   nombre_visible: la_miniyogui87
+- id: t-electroquico
+  tipo: T
+  creador: twitch.tv/electroquico
+  credito: twitch.tv/electroquico
+  origen: twitch
+  twitch_login: electroquico
+  broadcaster_id: '516027823'
+  seguidores: 9426
+  seguidores_leidos: '2026-12-06'
+  juego: GTA 6
+  reglas:
+    duracion_s:
+    - 10
+    - 45
+    plataformas:
+    - shorts
+    - tiktok
+    - reels
+    permite_descarga: true
+    solo_clip: true
+    etiquetas_obligatorias:
+    - '#GTA6'
+    - '#GTAVI'
+    - '#GrandTheftAutoVI'
+    divulgacion: ninguna
+    audiencia: sin restricción
+  pilares:
+  - primeras_veces
+  - momentos
+  campana: null
+  tarifa_usd_por_mil: null
+  minimo_por_clip_usd: null
+  tope_por_clip_usd: null
+  presupuesto_restante: null
+  vence: '2026-12-08'
+  estado: vigente
+  uso: produccion
+  publicable: true
+  notas: 'Ficha T generada por el buscador: sin permiso, con crédito. Sólo el clip
+    de Twitch.'
+  nombre_visible: ElectroQuico
