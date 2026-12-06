@@ -742,7 +742,7 @@
   origen: twitch
   twitch_login: miriam_petricor
   broadcaster_id: '577594813'
-  seguidores: 88582
+  seguidores: 88583
   seguidores_leidos: '2026-12-06'
   juego: GTA 6
   reglas:
@@ -986,7 +986,7 @@
   origen: twitch
   twitch_login: caith_sith
   broadcaster_id: '60515258'
-  seguidores: 49307
+  seguidores: 49309
   seguidores_leidos: '2026-12-06'
   juego: GTA 6
   reglas:
@@ -3109,8 +3109,8 @@
   origen: twitch
   twitch_login: sadlyy_
   broadcaster_id: '557928140'
-  seguidores: 9135
-  seguidores_leidos: '2026-12-02'
+  seguidores: 9137
+  seguidores_leidos: '2026-12-06'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -3136,7 +3136,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-12-04'
+  vence: '2026-12-08'
   estado: vigente
   uso: produccion
   publicable: true
@@ -4504,7 +4504,7 @@
   twitch_login: gordoliv
   broadcaster_id: '126394685'
   seguidores: 24832
-  seguidores_leidos: '2026-12-05'
+  seguidores_leidos: '2026-12-06'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -4530,7 +4530,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-12-07'
+  vence: '2026-12-08'
   estado: vigente
   uso: produccion
   publicable: true
@@ -6184,8 +6184,8 @@
   origen: twitch
   twitch_login: maxieltormentas
   broadcaster_id: '531980252'
-  seguidores: 14140
-  seguidores_leidos: '2026-12-04'
+  seguidores: 14139
+  seguidores_leidos: '2026-12-06'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -6211,7 +6211,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-12-06'
+  vence: '2026-12-08'
   estado: vigente
   uso: produccion
   publicable: true
@@ -6430,7 +6430,7 @@
   origen: twitch
   twitch_login: jade_hanami
   broadcaster_id: '140612076'
-  seguidores: 5336
+  seguidores: 5340
   seguidores_leidos: '2026-12-06'
   juego: GTA 6
   reglas:
@@ -6799,7 +6799,7 @@
   origen: twitch
   twitch_login: greengo_maester
   broadcaster_id: '918112087'
-  seguidores: 1775
+  seguidores: 1776
   seguidores_leidos: '2026-12-06'
   juego: GTA 6
   reglas:
@@ -6963,7 +6963,7 @@
   origen: twitch
   twitch_login: cartanyaaa
   broadcaster_id: '120110085'
-  seguidores: 62264
+  seguidores: 62266
   seguidores_leidos: '2026-12-06'
   juego: GTA 6
   reglas:
@@ -8030,7 +8030,7 @@
   twitch_login: guniko7
   broadcaster_id: '8014184'
   seguidores: 1255
-  seguidores_leidos: '2026-12-05'
+  seguidores_leidos: '2026-12-06'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -8056,7 +8056,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-12-07'
+  vence: '2026-12-08'
   estado: vigente
   uso: produccion
   publicable: true
@@ -8399,7 +8399,7 @@
   twitch_login: lastsurvivorofcity
   broadcaster_id: '435564979'
   seguidores: 1809
-  seguidores_leidos: '2026-12-05'
+  seguidores_leidos: '2026-12-06'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -8425,7 +8425,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-12-07'
+  vence: '2026-12-08'
   estado: vigente
   uso: produccion
   publicable: true
@@ -9259,8 +9259,8 @@
   origen: twitch
   twitch_login: c_4tro
   broadcaster_id: '904730207'
-  seguidores: 19484
-  seguidores_leidos: '2026-12-05'
+  seguidores: 19489
+  seguidores_leidos: '2026-12-06'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -9286,7 +9286,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-12-07'
+  vence: '2026-12-08'
   estado: vigente
   uso: produccion
   publicable: true
@@ -11473,8 +11473,8 @@
   origen: twitch
   twitch_login: conangw
   broadcaster_id: '112042948'
-  seguidores: 61138
-  seguidores_leidos: '2026-12-01'
+  seguidores: 61154
+  seguidores_leidos: '2026-12-06'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -11500,7 +11500,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-12-03'
+  vence: '2026-12-08'
   estado: vigente
   uso: produccion
   publicable: true
@@ -13113,7 +13113,7 @@
   origen: twitch
   twitch_login: renrizevods
   broadcaster_id: '1217151441'
-  seguidores: 15719
+  seguidores: 15721
   seguidores_leidos: '2026-12-06'
   juego: GTA 6
   reglas:
@@ -13400,7 +13400,7 @@
   origen: twitch
   twitch_login: belenyaa
   broadcaster_id: '146758860'
-  seguidores: 37743
+  seguidores: 37741
   seguidores_leidos: '2026-12-06'
   juego: GTA 6
   reglas:
@@ -14712,7 +14712,7 @@
   origen: twitch
   twitch_login: itamich
   broadcaster_id: '171138951'
-  seguidores: 13560
+  seguidores: 13561
   seguidores_leidos: '2026-12-06'
   juego: GTA 6
   reglas:
