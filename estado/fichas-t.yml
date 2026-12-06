@@ -294,7 +294,7 @@
   origen: twitch
   twitch_login: mada
   broadcaster_id: '59667627'
-  seguidores: 72240
+  seguidores: 72244
   seguidores_leidos: '2026-12-06'
   juego: GTA 6
   reglas:
@@ -742,7 +742,7 @@
   origen: twitch
   twitch_login: miriam_petricor
   broadcaster_id: '577594813'
-  seguidores: 88578
+  seguidores: 88579
   seguidores_leidos: '2026-12-06'
   juego: GTA 6
   reglas:
@@ -2172,7 +2172,7 @@
   origen: twitch
   twitch_login: ikiimartin
   broadcaster_id: '484249913'
-  seguidores: 111046
+  seguidores: 111045
   seguidores_leidos: '2026-12-06'
   juego: GTA 6
   reglas:
@@ -3068,8 +3068,8 @@
   origen: twitch
   twitch_login: angeloso93
   broadcaster_id: '498408159'
-  seguidores: 10773
-  seguidores_leidos: '2026-12-05'
+  seguidores: 10779
+  seguidores_leidos: '2026-12-06'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -3095,7 +3095,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-12-07'
+  vence: '2026-12-08'
   estado: vigente
   uso: produccion
   publicable: true
@@ -5815,7 +5815,7 @@
   origen: twitch
   twitch_login: smargard13
   broadcaster_id: '1398383488'
-  seguidores: 1314
+  seguidores: 1317
   seguidores_leidos: '2026-12-06'
   juego: GTA 6
   reglas:
@@ -6430,7 +6430,7 @@
   origen: twitch
   twitch_login: jade_hanami
   broadcaster_id: '140612076'
-  seguidores: 5328
+  seguidores: 5333
   seguidores_leidos: '2026-12-06'
   juego: GTA 6
   reglas:
@@ -6963,7 +6963,7 @@
   origen: twitch
   twitch_login: cartanyaaa
   broadcaster_id: '120110085'
-  seguidores: 62258
+  seguidores: 62261
   seguidores_leidos: '2026-12-06'
   juego: GTA 6
   reglas:
@@ -12211,8 +12211,8 @@
   origen: twitch
   twitch_login: orthanroa
   broadcaster_id: '180378358'
-  seguidores: 2211
-  seguidores_leidos: '2026-12-02'
+  seguidores: 2208
+  seguidores_leidos: '2026-12-06'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -12238,7 +12238,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-12-04'
+  vence: '2026-12-08'
   estado: vigente
   uso: produccion
   publicable: true
@@ -13728,8 +13728,8 @@
   origen: twitch
   twitch_login: abdara12
   broadcaster_id: '212158819'
-  seguidores: 20436
-  seguidores_leidos: '2026-12-04'
+  seguidores: 20444
+  seguidores_leidos: '2026-12-06'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -13755,7 +13755,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-12-06'
+  vence: '2026-12-08'
   estado: vigente
   uso: produccion
   publicable: true
@@ -14712,7 +14712,7 @@
   origen: twitch
   twitch_login: itamich
   broadcaster_id: '171138951'
-  seguidores: 13558
+  seguidores: 13559
   seguidores_leidos: '2026-12-06'
   juego: GTA 6
   reglas:
@@ -14754,7 +14754,7 @@
   twitch_login: jesucristo69x
   broadcaster_id: '618930189'
   seguidores: 45690
-  seguidores_leidos: '2026-12-05'
+  seguidores_leidos: '2026-12-06'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -14780,7 +14780,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-12-07'
+  vence: '2026-12-08'
   estado: vigente
   uso: produccion
   publicable: true
@@ -15689,3 +15689,44 @@
   notas: 'Ficha T generada por el buscador: sin permiso, con crédito. Sólo el clip
     de Twitch.'
   nombre_visible: ElectroQuico
+- id: t-kleos
+  tipo: T
+  creador: twitch.tv/kleos
+  credito: twitch.tv/kleos
+  origen: twitch
+  twitch_login: kleos
+  broadcaster_id: '160576442'
+  seguidores: 15722
+  seguidores_leidos: '2026-12-06'
+  juego: GTA 6
+  reglas:
+    duracion_s:
+    - 10
+    - 45
+    plataformas:
+    - shorts
+    - tiktok
+    - reels
+    permite_descarga: true
+    solo_clip: true
+    etiquetas_obligatorias:
+    - '#GTA6'
+    - '#GTAVI'
+    - '#GrandTheftAutoVI'
+    divulgacion: ninguna
+    audiencia: sin restricción
+  pilares:
+  - primeras_veces
+  - momentos
+  campana: null
+  tarifa_usd_por_mil: null
+  minimo_por_clip_usd: null
+  tope_por_clip_usd: null
+  presupuesto_restante: null
+  vence: '2026-12-08'
+  estado: vigente
+  uso: produccion
+  publicable: true
+  notas: 'Ficha T generada por el buscador: sin permiso, con crédito. Sólo el clip
+    de Twitch.'
+  nombre_visible: kleos
