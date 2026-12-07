@@ -62,6 +62,10 @@ radar:
   # Descartadas a mano por su brief (el radar no lo lee): id de la campaña → motivo. Salen del Top 5 y del aviso.
   descartadas:
     "cr:749b47da-47bb-4122-8bb3-1b4a60d8f0d5": "IA; Turning GTA Characters Into Cash (radar de Claude, 7 dic)"
+    "cr:39753a1a-f1f3-491b-a8f6-0cfee0af0c97": "no acepta clips; Dylan Page GTA VI Marathon (radar de Claude, desde el 28 nov)"
+    # Por leer: misma agencia y marca que FM27 y Steam Black Friday (#Ad, logo, sólo inglés, 50 % EE. UU./Canadá, según
+    # el brief que leyó Kevin). Si su brief encaja, se borra esta línea.
+    "cr:aa0b3e29-0080-42c8-9e0d-a1cce1d3a738": "por leer, probable choque; SEGA Stranger Than Heaven (radar de Claude, 7 dic)"
   # Al Top 5 y al aviso sólo van campañas de juegos o de streamers de juegos: GTA, estas palabras en el título y, para
   # las demás, lo que diga Gemini en una sola llamada (sin cupo: «sin lectura hoy» y quedan fuera).
   palabras_juego: [game, games, gaming, gamer, juego, juegos, esports, twitch, kick, streamer, gameplay, minecraft,
