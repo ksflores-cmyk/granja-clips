@@ -223,5 +223,41 @@
   "video_id": "4aZCLXrZ6_I",
   "registrado": true,
   "publico": true
+ },
+ {
+  "id": "shorts|70|2026-12-07T17:30:00.000Z",
+  "plataforma": "shorts",
+  "via": "youtube",
+  "toma": 70,
+  "dueAt": "2026-12-07T17:30:00.000Z",
+  "estado": "creado",
+  "titulo": "Una de las primeras veces que se ve esto en el juego.",
+  "creado_en": "2026-12-07T17:09:33.872695+00:00",
+  "datos": {
+   "toma": {
+    "numero": 70,
+    "claves": [
+     "HomelyZanyGnatYee-e1hh1cfY-X3G3F8J"
+    ],
+    "id_origen": "HomelyZanyGnatYee-e1hh1cfY-X3G3F8J",
+    "pilar": "primeras_veces",
+    "gancho": "Cuatro de vida",
+    "duracion_s": 10.0,
+    "fuente_id": "t-radossb",
+    "campana": "",
+    "historia": "",
+    "prueba": "corta-10-14:corta",
+    "prueba_nota": "",
+    "nota_edicion": ""
+   },
+   "textos": {
+    "texto": "Una de las primeras veces que se ve esto en el juego.\n\n🎥 twitch.tv/radossb\n#Fortnite #Gaming #Clips",
+    "titulo": "Una de las primeras veces que se ve esto en el juego.",
+    "credito": "🎥 twitch.tv/radossb"
+   },
+   "ficha_id": "t-radossb"
+  },
+  "video_id": "67xWZH1Jjvg",
+  "registrado": true
  }
 ]

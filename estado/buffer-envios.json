@@ -9041,7 +9041,8 @@
     "largo": 99
    },
    "ficha_id": "t-welchelas"
-  }
+  },
+  "ruta_borrada": true
  },
  {
   "id": "reels|69|2026-12-07T15:00:00.000Z",
@@ -9094,6 +9095,113 @@
     "largo": 102
    },
    "ficha_id": "t-welchelas"
+  },
+  "ruta_borrada": true
+ },
+ {
+  "id": "tiktok|70|2026-12-07T17:30:00.000Z",
+  "plataforma": "tiktok",
+  "toma": 70,
+  "dueAt": "2026-12-07T17:30:00.000Z",
+  "canal": "6afd2436ece6dfde5f046c7f",
+  "ruta": "tomas/2026-12-07/toma-070-32e62e41.mp4",
+  "estado": "creado",
+  "post_id": "6b16e854b0836c702c08f68b",
+  "intento": "e3528d94380b414bb5278f4d8bbcaa51",
+  "registrado": true,
+  "texto": "Una de las primeras veces que se ve esto en el juego.\n\n🎥 twitch.tv/radossb\n#Fortnite #Gaming #Clips",
+  "datos": {
+   "toma": {
+    "numero": 70,
+    "gancho": "Cuatro de vida",
+    "pilar": "primeras_veces",
+    "fuente_id": "t-radossb",
+    "caption": "RADOSSB descubre por qué cuatro de vida",
+    "frase": "¿Cómo que cuatro de vida, tío?",
+    "hablante": "RADOSSB",
+    "campana": "",
+    "duracion_s": 10.0,
+    "historia": "",
+    "prueba": "corta-10-14:corta",
+    "prueba_nota": "",
+    "nota_edicion": "",
+    "creador": "twitch.tv/radossb",
+    "id_origen": "HomelyZanyGnatYee-e1hh1cfY-X3G3F8J",
+    "claves": [
+     "HomelyZanyGnatYee-e1hh1cfY-X3G3F8J"
+    ]
+   },
+   "textos": {
+    "texto": "Una de las primeras veces que se ve esto en el juego.\n\n🎥 twitch.tv/radossb\n#Fortnite #Gaming #Clips",
+    "titulo": null,
+    "credito": "🎥 twitch.tv/radossb",
+    "etiquetas": [
+     "#Fortnite",
+     "#Gaming",
+     "#Clips"
+    ],
+    "descripcion": "Una de las primeras veces que se ve esto en el juego.\n\n🎥 twitch.tv/radossb\n#Fortnite #Gaming #Clips",
+    "hashtags": [
+     "#Fortnite",
+     "#Gaming",
+     "#Clips"
+    ],
+    "largo": 100
+   },
+   "ficha_id": "t-radossb"
+  }
+ },
+ {
+  "id": "reels|70|2026-12-07T17:30:00.000Z",
+  "plataforma": "reels",
+  "toma": 70,
+  "dueAt": "2026-12-07T17:30:00.000Z",
+  "canal": "6afd2350ece6dfde5f045b08",
+  "ruta": "tomas/2026-12-07/toma-070-32e62e41.mp4",
+  "estado": "creado",
+  "post_id": "6b16e8556e5e5c396614ce8b",
+  "intento": "60d52031dcdf4238a5d21043dd480bc2",
+  "registrado": true,
+  "texto": "Una de las primeras veces que se ve esto en el juego.\n\n🎥 twitch.tv/radossb\n#Fortnite #Gaming #Clips",
+  "datos": {
+   "toma": {
+    "numero": 70,
+    "gancho": "Cuatro de vida",
+    "pilar": "primeras_veces",
+    "fuente_id": "t-radossb",
+    "caption": "RADOSSB descubre por qué cuatro de vida",
+    "frase": "¿Cómo que cuatro de vida, tío?",
+    "hablante": "RADOSSB",
+    "campana": "",
+    "duracion_s": 10.0,
+    "historia": "",
+    "prueba": "corta-10-14:corta",
+    "prueba_nota": "",
+    "nota_edicion": "",
+    "creador": "twitch.tv/radossb",
+    "id_origen": "HomelyZanyGnatYee-e1hh1cfY-X3G3F8J",
+    "claves": [
+     "HomelyZanyGnatYee-e1hh1cfY-X3G3F8J"
+    ]
+   },
+   "textos": {
+    "texto": "Una de las primeras veces que se ve esto en el juego.\n\n🎥 twitch.tv/radossb\n#Fortnite #Gaming #Clips",
+    "titulo": null,
+    "credito": "🎥 twitch.tv/radossb",
+    "etiquetas": [
+     "#Fortnite",
+     "#Gaming",
+     "#Clips"
+    ],
+    "descripcion": "Una de las primeras veces que se ve esto en el juego.\n\n🎥 twitch.tv/radossb\n#Fortnite #Gaming #Clips",
+    "hashtags": [
+     "#Fortnite",
+     "#Gaming",
+     "#Clips"
+    ],
+    "largo": 103
+   },
+   "ficha_id": "t-radossb"
   }
  }
 ]
