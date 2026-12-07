@@ -11,7 +11,9 @@ from __future__ import annotations
 
 import difflib
 import os
+import random
 import subprocess
+import time
 from dataclasses import dataclass
 from pathlib import Path
 from typing import Callable
@@ -21,6 +23,7 @@ from .interruptor import Modo
 
 LINEAS_DIFF = 80
 AUTOR = ("granja-sin-claude", "granja-sin-claude@users.noreply.github.com")
+INTENTOS = 5                     # los 3 flujos y la fábrica empujan a main: entre intentos, espera con azar
 
 
 class ErrorGuardado(Exception):
@@ -50,8 +53,9 @@ def escribir(ruta: Path, texto: str) -> None:
 
 
 class Efectos:
-    def __init__(self, modo: Modo, raiz=None, ejecutor=subprocess.run, salida=print, entorno=None):
+    def __init__(self, modo: Modo, raiz=None, ejecutor=subprocess.run, salida=print, entorno=None, dormir=time.sleep):
         self.modo = modo
+        self.dormir = dormir
         self.activo = bool(modo.activo)
         self.raiz = raiz_repo(raiz)
         self.ejecutor = ejecutor
@@ -99,10 +103,11 @@ class Efectos:
 
     # ---------------------------------------------------------------- archivos
 
-    def guardar(self, cambios: list[Cambio], mensaje: str) -> str:
+    def guardar(self, cambios: list[Cambio], mensaje: str, antes_de_subir=None) -> str:
+        """`antes_de_subir()` (opcional) se mira justo antes de cada push: si devuelve un motivo, no se sube nada."""
         if not self.activo:
             return self._ensayo(cambios)
-        return self._en_main(cambios, mensaje)
+        return self._en_main(cambios, mensaje, antes_de_subir)
 
     def _ensayo(self, cambios: list[Cambio]) -> str:
         n = 0
@@ -123,11 +128,13 @@ class Efectos:
         return self.ejecutor(["git", "-C", str(self.raiz), *args], check=check, capture_output=True, text=True,
                              timeout=120)
 
-    def _en_main(self, cambios: list[Cambio], mensaje: str) -> str:
+    def _en_main(self, cambios: list[Cambio], mensaje: str, antes_de_subir=None) -> str:
         if self.entorno.get("GITHUB_ACTIONS") != "true":
             raise ErrorGuardado("guardar en main sólo corre dentro de GitHub Actions")
         rutas = [c.ruta for c in cambios]
-        for _ in (1, 2, 3):
+        for intento in range(INTENTOS):
+            if intento:
+                self.dormir(random.uniform(2, 6) * intento)
             self._git("fetch", "-q", "origin", "main")
             self._git("reset", "-q", "--hard", "origin/main")
             for c in cambios:
@@ -142,10 +149,26 @@ class Efectos:
             self._git("add", "--", *rutas)
             self._git("-c", f"user.name={AUTOR[0]}", "-c", f"user.email={AUTOR[1]}", "commit", "-q", "-m",
                       f"[skip ci] {mensaje}")
+            motivo = antes_de_subir() if antes_de_subir else None
+            if motivo:
+                self._git("reset", "-q", "--hard", "origin/main")
+                self._hecho(f"no se subió: {motivo}")
+                return f"pospuesto: {motivo}"
             if self._git("push", "-q", "origin", "HEAD:main", check=False).returncode == 0:
                 self._hecho(f"guardé en main: {', '.join(rutas)}")
                 return "guardado"
-        raise ErrorGuardado("el push a main fue rechazado 3 veces")
+        raise ErrorGuardado(f"el push a main fue rechazado {INTENTOS} veces")
+
+    def guardar_seguro(self, cambios: list[Cambio], mensaje: str, antes_de_subir=None) -> str:
+        """Como `guardar`, pero un fallo de git (push rechazado, red) no tumba el flujo: se avisa en el log y en el
+        resumen, y la corrida termina en verde (la siguiente vuelve a intentarlo)."""
+        try:
+            return self.guardar(cambios, mensaje, antes_de_subir)
+        except (ErrorGuardado, subprocess.SubprocessError, OSError) as e:
+            texto = f"no se pudo guardar en main ({type(e).__name__}: {str(e)[:160]}); se reintenta en la próxima corrida"
+            self.salida(f"::warning::{texto}")
+            self.hecho.append(texto)
+            return texto
 
     # ---------------------------------------------------------------- resumen de la corrida
 

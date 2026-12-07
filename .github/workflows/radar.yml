@@ -41,7 +41,8 @@ jobs:
       PYTHONUNBUFFERED: "1"
       GH_TOKEN: ${{ github.token }}
       GRANJA_ENSAYO: ${{ (github.event_name == 'pull_request' || (github.event_name == 'workflow_dispatch' && inputs.ensayo)) && '1' || '' }}
-      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      # En una PR no hay secretos: el ensayo no gasta la cuota de Gemini que usa la fábrica.
+      GEMINI_API_KEY: ${{ github.event_name != 'pull_request' && secrets.GEMINI_API_KEY || '' }}
     steps:
       - uses: actions/checkout@v4
       - name: Partir de main al día

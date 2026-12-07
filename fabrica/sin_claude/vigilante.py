@@ -63,6 +63,7 @@ class Situacion:
     corridas: list[dict] = field(default_factory=list)
     alertas: list[dict] = field(default_factory=list)
     ciclos_hoy: list[str] = field(default_factory=list)
+    relanzadas_anotadas: list[datetime] = field(default_factory=list)
 
 
 @dataclass
@@ -73,10 +74,21 @@ class Decision:
     problemas: list[tuple[str, str]] = field(default_factory=list)     # (clave del día, texto)
 
 
-def ultima_relanzada(corridas: list[dict]) -> datetime | None:
-    """La relanzada más reciente del vigilante: un workflow_dispatch hecho con el GITHUB_TOKEN (github-actions[bot])."""
-    fechas = [_t(c.get("created_at")) for c in corridas
-              if c.get("event") == "workflow_dispatch" and (c.get("triggering_actor") or {}).get("login") == BOT]
+def _es_relanzada(c: dict) -> bool:
+    """Un workflow_dispatch que no es el de cron-job.org (que dispara en el minuto 0 de cada hora): el del vigilante
+    (github-actions[bot]) o uno a mano."""
+    if c.get("event") != "workflow_dispatch":
+        return False
+    if (c.get("triggering_actor") or {}).get("login") == BOT:
+        return True
+    t = _t(c.get("created_at"))
+    return bool(t) and t.minute not in (0, 1)
+
+
+def ultima_relanzada(corridas: list[dict], anotadas: list[datetime] | None = None) -> datetime | None:
+    """La relanzada más reciente, por dos caminos independientes (para que nunca haya un bucle de relanzadas): las
+    corridas de la fábrica que no lanzó cron-job.org y las relanzadas anotadas en estado/vigilante.json."""
+    fechas = [_t(c.get("created_at")) for c in corridas if _es_relanzada(c)] + list(anotadas or [])
     fechas = [f for f in fechas if f]
     return max(fechas) if fechas else None
 
@@ -122,7 +134,7 @@ def decidir(s: Situacion, cfg: dict) -> Decision:
                         "y PAUSA no se toca", problemas)
     if en_curso:
         return Decision("en curso", False, base + "; hay una corrida de la fábrica en curso: no se lanza otra", problemas)
-    previa = ultima_relanzada(s.corridas)
+    previa = ultima_relanzada(s.corridas, s.relanzadas_anotadas)
     if previa and s.ahora - previa < timedelta(minutes=int(cfg.get("minutos_entre_relanzadas", 170))):
         return Decision("ya relanzada", False, base + f"; ya la relancé a las {_hm(previa)}", problemas)
     return Decision("relanzar", True, base, problemas)
@@ -191,9 +203,15 @@ def situacion(raiz, ahora: datetime, gh: GitHub) -> Situacion:
         m = RE_CICLO.match(linea.strip())
         if m and m.group(1) == hoy.isoformat():
             ciclos.append(m.group(3))
+    try:
+        anotadas = json.loads(leer(raiz / RUTA_ESTADO) or "{}").get("entradas") or []
+    except (ValueError, AttributeError):
+        anotadas = []
+    relanzadas = [_t(e.get("cuando")) for e in anotadas if isinstance(e, dict) and e.get("estado") == "relanzada"]
     return Situacion(ahora=ahora, ultima_toma=max(momentos) if momentos else None, tomas_hoy=tomas_hoy,
-                     pausada=pausada, motivo_pausa=motivo, corridas=gh.corridas("fabrica.yml", 20),
-                     alertas=gh.issues_abiertos("alerta-roja"), ciclos_hoy=ciclos)
+                     pausada=pausada, motivo_pausa=motivo, corridas=gh.corridas("fabrica.yml", 30),
+                     alertas=gh.issues_abiertos("alerta-roja"), ciclos_hoy=ciclos,
+                     relanzadas_anotadas=[r for r in relanzadas if r])
 
 
 def _aplicar_entradas(nuevas: list[dict]):
@@ -245,9 +263,16 @@ def main(argv=None, raiz=None, entorno=None, ejecutor=subprocess.run, ahora: dat
     lineas += [texto for _, texto in d.problemas]
 
     relanzada = None
+    fallo_relanzar = ""
     if d.relanzar:
         antes = t
-        if ef.relanzar_fabrica(nombre):
+        try:
+            lanzada = ef.relanzar_fabrica(nombre)
+        except (subprocess.SubprocessError, OSError) as e:
+            lanzada = False
+            fallo_relanzar = f"no se pudo relanzar la fábrica ({type(e).__name__})"
+            salida(f"::warning::{fallo_relanzar}")
+        if lanzada:
             relanzada = "sin id"
             for _ in range(4):                        # el id tarda unos segundos en aparecer
                 dormir(5)
@@ -264,17 +289,20 @@ def main(argv=None, raiz=None, entorno=None, ejecutor=subprocess.run, ahora: dat
     entradas = []
     cuando = t.replace(microsecond=0).isoformat()
     if d.estado == "relanzar":
-        entradas.append({"cuando": cuando, "estado": "relanzada" if relanzada else "relanzaría",
-                         "detalle": d.detalle + (f"; {diagnostico}" if diagnostico else ""), "corrida": relanzada})
+        entradas.append({"cuando": cuando, "estado": "relanzada" if relanzada else ("problema" if fallo_relanzar
+                                                                                   else "relanzaría"),
+                         "detalle": d.detalle + (f"; {fallo_relanzar}" if fallo_relanzar else "")
+                         + (f"; {diagnostico}" if diagnostico else ""), "corrida": relanzada})
     for clave, texto in d.problemas:
         entradas.append({"cuando": cuando, "estado": "problema", "detalle": texto
                          + (f"; {diagnostico}" if diagnostico and clave.startswith("rojas") else ""), "clave": clave})
-    resultado = ef.guardar([Cambio(RUTA_ESTADO, _aplicar_entradas(entradas), "relanzadas y problemas del día")],
-                           f"vigilante {t:%Y-%m-%d %H:%M}") if entradas else "nada que anotar"
+    resultado = ef.guardar_seguro([Cambio(RUTA_ESTADO, _aplicar_entradas(entradas), "relanzadas y problemas del día")],
+                                  f"vigilante {t:%Y-%m-%d %H:%M}") if entradas else "nada que anotar"
     lineas.append(f"estado/vigilante.json: {resultado}")
 
     if d.estado == "relanzar":
-        final = f"relanzada {relanzada}" if relanzada else "relanzaría la fábrica (ensayo)"
+        final = (f"relanzada {relanzada}" if relanzada else
+                 f"problema: {fallo_relanzar}" if fallo_relanzar else "relanzaría la fábrica (ensayo)")
     elif d.estado in ("ok", "fuera de horario") and not d.problemas:
         final = "ok"
     else:

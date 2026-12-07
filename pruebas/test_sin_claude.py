@@ -97,6 +97,16 @@ class Ejecutor:
         return malas
 
 
+class EjecutorSinPush(Ejecutor):
+    """Como `Ejecutor`, pero `git push` siempre es rechazado (otro flujo subió antes, o se cayó la red)."""
+
+    def __call__(self, cmd, check=False, capture_output=True, text=True, timeout=None):
+        r = super().__call__(cmd, check, capture_output, text, timeout)
+        if list(cmd)[:1] == ["git"] and "push" in cmd:
+            return subprocess.CompletedProcess(list(cmd), 1, "", "rechazado")
+        return r
+
+
 class Respuesta(io.BytesIO):
     def __init__(self, cuerpo: bytes, status=200, headers=None):
         super().__init__(cuerpo)
@@ -122,8 +132,10 @@ def gemini_429(req, timeout=None):
 
 
 def corrida(i, minutos_atras, ahora, estado="completed", conclusion="success", actor="ksflores-cmyk",
-            evento="workflow_dispatch"):
+            evento="workflow_dispatch", a_mano=False):
     t = (ahora - timedelta(minutes=minutos_atras)).astimezone(timezone.utc)
+    if actor != "github-actions[bot]" and evento == "workflow_dispatch" and not a_mano:
+        t = t.replace(minute=0, second=10)          # cron-job.org dispara en el minuto 0 de cada hora
     return {"id": i, "status": estado, "conclusion": conclusion if estado == "completed" else None,
             "created_at": t.strftime("%Y-%m-%dT%H:%M:%SZ"), "event": evento, "triggering_actor": {"login": actor}}
 
@@ -220,6 +232,24 @@ def test_guardar_en_main_parte_de_main_aplica_y_sube(raiz):
     assert not [c for c in vacio.llamadas if "push" in c]
 
 
+def test_guardar_seguro_no_tumba_el_flujo_si_el_push_falla(raiz, monkeypatch):
+    monkeypatch.setattr(efectos.random, "uniform", lambda a, b: 0.0)
+    ej = EjecutorSinPush()
+    salidas = []
+    ef = Efectos(Modo("cierre", True, "activo"), raiz, ej, salida=salidas.append, entorno=ENTORNO_MAIN)
+    r = ef.guardar_seguro([Cambio("estado/x.json", lambda t: "{}\n")], "prueba")
+    assert r.startswith("no se pudo guardar en main") and any(s.startswith("::warning::") for s in salidas)
+    assert len([c for c in ej.llamadas if "push" in c]) == efectos.INTENTOS
+
+
+def test_antes_de_subir_pospone_sin_push(raiz):
+    ej = Ejecutor()
+    ef = Efectos(Modo("cierre", True, "activo"), raiz, ej, salida=lambda *_: None, entorno=ENTORNO_MAIN)
+    r = ef.guardar([Cambio("estado/x.json", lambda t: "{}\n")], "prueba", antes_de_subir=lambda: "fábrica en curso")
+    assert r == "pospuesto: fábrica en curso" and not [c for c in ej.llamadas if "push" in c]
+    assert [c[3] for c in ej.llamadas if c[0] == "git"][-1] == "reset"           # deja la copia igual que main
+
+
 # ---------------------------------------------------------------- vigilante: decisión
 
 AHORA = datetime(2026, 12, 7, 15, 30, tzinfo=ZONA)
@@ -255,6 +285,18 @@ def sit(**k):
 def test_vigilante_decide(cambios, estado, relanza):
     d = vigilante.decidir(sit(**cambios), CFG_V)
     assert (d.estado, d.relanzar) == (estado, relanza), d.detalle
+
+
+def test_vigilante_segunda_barrera_contra_el_bucle():
+    gap = AHORA - timedelta(hours=4)
+    # sin la marca de github-actions[bot]: una relanzada anotada en estado/vigilante.json basta
+    d = vigilante.decidir(sit(ultima_toma=gap, relanzadas_anotadas=[AHORA - timedelta(minutes=60)]), CFG_V)
+    assert d.estado == "ya relanzada"
+    # y un workflow_dispatch fuera del minuto 0 (a mano o de otro) también cuenta como relanzada reciente
+    d = vigilante.decidir(sit(ultima_toma=gap, corridas=[corrida(2, 23, AHORA, a_mano=True)]), CFG_V)
+    assert d.estado == "ya relanzada"
+    d = vigilante.decidir(sit(ultima_toma=gap, corridas=[corrida(2, 23, AHORA)]), CFG_V)     # cron-job.org: no
+    assert d.estado == "relanzar"
 
 
 def test_vigilante_anota_corridas_en_rojo_sin_disparo_y_alertas():
@@ -510,6 +552,21 @@ def test_cierre_activo_escribe_métricas_aprendizajes_y_resumen(raiz):
     assert any("ya estaba cerrado" in s for s in salidas) and ej2.llamadas == []
 
 
+def test_cierre_lee_96_h_para_que_la_toma_de_hace_3_días_llene_sus_72_h(raiz):
+    activar(raiz, "cierre")
+    texto = (raiz / "marcador.csv").read_text(encoding="utf-8")
+    fila = ("toma-899-shorts,899,2027-01-01,22:00,shorts,primeras_veces,t-uno,,Vieja,10.0,c,"
+            "https://youtube.com/shorts/AAAAAAAAAAA,,,,,,,,,,,,,origen:toma-899-shorts youtube:AAAAAAAAAAA,,")
+    (raiz / "marcador.csv").write_text(texto + fila + "\n", encoding="utf-8")
+    ahora = datetime(2027, 1, 4, 23, 10, tzinfo=ZONA)                  # 73 h después de publicar
+    env = entorno(**ENTORNO_MAIN, YT_CLIENT_ID="a", YT_CLIENT_SECRET="b", YT_REFRESH_TOKEN="c",
+                  GITHUB_EVENT_NAME="workflow_run")
+    assert cierre.main([], raiz, env, Ejecutor(), ahora, lambda *_: None, abrir_youtube=youtube_falso,
+                       abrir_gemini=gemini_429) == 0
+    filas = {(f["id_clip"], f["plataforma"]): f for f in cierre.filas_marcador((raiz / "marcador.csv").read_text())}
+    assert filas[("toma-899-shorts", "shorts")]["vistas_72h"] == "1500"
+
+
 def test_cierre_sin_cupo_de_gemini_dice_sin_lectura_hoy_y_termina_en_verde(raiz):
     _marcador_cierre(raiz)
     ahora = datetime(2027, 1, 4, 23, 10, tzinfo=ZONA)
@@ -611,6 +668,50 @@ def test_radar_sin_ninguna_fuente_no_pisa_el_top5_y_reintenta(raiz):
     assert huella(raiz) == antes and ej.escrituras() == [] and any("se reintenta" in s for s in salidas)
 
 
+def test_radar_una_página_sin_campañas_no_cuenta_como_leída(raiz):
+    activar(raiz, "radar")
+    antes = huella(raiz)
+    salidas = []
+    def web(metodo, url, encabezados, cuerpo, tiempo):
+        return (404, {}, b"") if "openclip" in url else (200, {}, b"<html><body>Cargando...</body></html>")
+    radar.main([], raiz, entorno(**ENTORNO_MAIN, GITHUB_EVENT_NAME="workflow_run"), Ejecutor(),
+               datetime(2027, 1, 4, 10, 20, tzinfo=ZONA), salidas.append, transporte_web=web, abrir_gemini=gemini_429)
+    assert huella(raiz) == antes and any("se reintenta" in s for s in salidas)
+
+
+def _radar_con_ayer(raiz):
+    activar(raiz, "radar")
+    (raiz / "estado/radar.json").write_text(json.dumps({"fecha": "2027-01-03", "campanas": {
+        "cr:aaaaaaaa-1111-4222-8333-444444444444": {"titulo": "Vieja", "url": "https://x", "fuente": "openclip-gta6",
+                                                   "ultimo_visto": "2027-01-03"}}, "streamers": {"x": "2027-01-03"}}),
+        encoding="utf-8")
+
+
+def test_radar_abre_el_issue_después_de_guardar_y_no_si_no_pudo_guardar(raiz, monkeypatch):
+    _radar_con_ayer(raiz)
+    ahora = datetime(2027, 1, 4, 10, 20, tzinfo=ZONA)
+    env = entorno(**ENTORNO_MAIN, GITHUB_EVENT_NAME="workflow_run")
+    ej = Ejecutor()
+    radar.main([], raiz, env, ej, ahora, lambda *_: None, transporte_web=web_falsa(), abrir_gemini=gemini_429)
+    push = next(i for i, c in enumerate(ej.llamadas) if c[0] == "git" and "push" in c)
+    issue = next(i for i, c in enumerate(ej.llamadas) if c[:3] == ["gh", "issue", "create"])
+    assert push < issue
+    # push rechazado: ni issue ni flujo en rojo; la próxima corrida lo intenta de nuevo
+    monkeypatch.setattr(efectos.random, "uniform", lambda a, b: 0.0)
+    _radar_con_ayer(raiz)
+    ej = EjecutorSinPush()
+    salidas = []
+    assert radar.main([], raiz, env, ej, ahora, salidas.append, transporte_web=web_falsa(),
+                      abrir_gemini=gemini_429) == 0
+    assert not [c for c in ej.llamadas if c[:3] == ["gh", "issue", "create"]]
+    assert any(s.startswith("::warning::no se pudo guardar") for s in salidas)
+
+
+def test_el_aviso_no_menciona_a_nadie():
+    assert radar.sin_menciones("Clips de @streamer y @otra") == "Clips de @\u2060streamer y @\u2060otra"
+    assert radar.sin_menciones("sin arroba") == "sin arroba"
+
+
 def test_radar_primera_corrida_es_línea_base_sin_aviso(raiz):
     activar(raiz, "radar")
     ej = Ejecutor()
@@ -647,8 +748,18 @@ def test_permisos_mínimos_por_flujo():
     permisos = {a: yaml.safe_load((FLUJOS / a).read_text(encoding="utf-8"))["permissions"]
                 for a in ("vigilante.yml", "cierre-diario.yml", "radar.yml")}
     assert permisos["vigilante.yml"].get("actions") == "write" and "issues" in permisos["vigilante.yml"]
-    assert "actions" not in permisos["cierre-diario.yml"] and permisos["cierre-diario.yml"]["issues"] == "read"
+    assert permisos["cierre-diario.yml"] == {"contents": "write", "actions": "read", "issues": "read"}
     assert permisos["radar.yml"]["issues"] == "write" and "actions" not in permisos["radar.yml"]
+
+
+@pytest.mark.parametrize("archivo", ["vigilante.yml", "cierre-diario.yml", "radar.yml"])
+def test_en_una_pr_el_ensayo_no_recibe_secretos(archivo):
+    job = next(iter(yaml.safe_load((FLUJOS / archivo).read_text(encoding="utf-8"))["jobs"].values()))
+    con_secreto = {k: v for k, v in job["env"].items() if "secrets." in str(v)}
+    for nombre, valor in con_secreto.items():
+        assert valor == f"${{{{ github.event_name != 'pull_request' && secrets.{nombre} || '' }}}}", nombre
+    if archivo != "vigilante.yml":
+        assert con_secreto                                      # cierre y radar sí usan secretos fuera de las PR
 
 
 def test_radar_no_avisa_dos_veces_el_mismo_día(raiz):
@@ -700,8 +811,8 @@ def test_al_top_sólo_van_campañas_de_juegos():
     modo = Modo("radar", False, "prueba", interruptor.POR_DEFECTO["radar"], interruptor.POR_DEFECTO["gemini"])
     cs = [{"id": "cr:a", "titulo": "Elijah Connor Clipping"}, {"id": "cr:b", "titulo": "TJR $100,000 Clipping"},
           {"id": "cr:c", "titulo": "Metallica [8557]", "juego": "GTA 6"}]
-    nota = radar.clasificar_temas(cs, modo, "g", gemini_ok({"juego": ["cr:a", "cr:inventada"], "musica": ["cr:c"],
-                                                              "otro": ["cr:b"]}))
+    # numeradas por valor (todas sin valor: quedan en su orden): 1 Elijah, 2 TJR, 3 Metallica; 9 no existe
+    nota = radar.clasificar_temas(cs, modo, "g", gemini_ok({"juego": [1, 9], "musica": ["3"], "otro": [2]}))
     assert [c.get("tema") for c in cs] == ["juego", "otro", "musica"] and "1 de juegos, 1 de canciones" in nota
     assert radar.es_juego(cs[0], palabras) and not radar.es_juego(cs[2], palabras)    # manda Gemini sobre la fuente
     sin = [{"id": "cr:a", "titulo": "Elijah Connor Clipping"}]

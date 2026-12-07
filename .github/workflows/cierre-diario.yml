@@ -31,6 +31,7 @@ on:
 
 permissions:
   contents: write      # marcador.csv, aprendizajes.md y estado/cierre-diario.md (sólo en activo)
+  actions: read        # corridas de la fábrica (en curso, minutos, ciclos del día)
   issues: read         # alertas rojas abiertas
 
 concurrency:
@@ -47,11 +48,12 @@ jobs:
       GH_TOKEN: ${{ github.token }}
       GRANJA_ENSAYO: ${{ (github.event_name == 'pull_request' || (github.event_name == 'workflow_dispatch' && inputs.ensayo)) && '1' || '' }}
       DIA: ${{ inputs.dia }}
-      BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
-      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-      YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
-      YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
-      YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+      # En una PR no hay secretos: el ensayo no gasta la cuota de Buffer, YouTube ni Gemini que usa la fábrica.
+      BUFFER_API_KEY: ${{ github.event_name != 'pull_request' && secrets.BUFFER_API_KEY || '' }}
+      GEMINI_API_KEY: ${{ github.event_name != 'pull_request' && secrets.GEMINI_API_KEY || '' }}
+      YT_CLIENT_ID: ${{ github.event_name != 'pull_request' && secrets.YT_CLIENT_ID || '' }}
+      YT_CLIENT_SECRET: ${{ github.event_name != 'pull_request' && secrets.YT_CLIENT_SECRET || '' }}
+      YT_REFRESH_TOKEN: ${{ github.event_name != 'pull_request' && secrets.YT_REFRESH_TOKEN || '' }}
     steps:
       - uses: actions/checkout@v4
       - name: Partir de main al día

@@ -25,9 +25,9 @@ EVENTOS_AUTOMATICOS = ("workflow_run", "schedule")
 POR_DEFECTO = {
     "vigilante": {"activo": False, "desde": "09:00", "hasta": "22:00", "horas_sin_toma": 3,
                   "minutos_entre_relanzadas": 170, "corridas_en_rojo": 2},
-    "cierre": {"activo": False, "hora": "23:00", "ventana_horas": 72, "max_llamadas_buffer": 6},
+    "cierre": {"activo": False, "hora": "23:00", "ventana_horas": 96, "max_llamadas_buffer": 6, "presupuesto_s": 420},
     "radar": {"activo": False, "hora": "10:00", "fuentes": [], "tarifa_min_aviso": 1.0, "queda_min_aviso": 500,
-              "excluir_palabras": []},
+              "excluir_palabras": [], "presupuesto_s": 480},
     "gemini": {"modelos": ["gemini-3.5-flash-lite", "gemini-3.1-flash-lite", "gemini-3-flash-preview"],
                "tiempo_s": 60},
 }

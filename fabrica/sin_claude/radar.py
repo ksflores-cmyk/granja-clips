@@ -23,7 +23,6 @@ import os
 import re
 import subprocess
 import sys
-import urllib.request
 from datetime import date, datetime, timedelta
 from html.parser import HTMLParser
 
@@ -229,13 +228,13 @@ def _num(v) -> float | None:
 
 
 def completar_con_gemini(campanas: list[dict], texto: str, fuente: str, juego: str | None, modo, clave: str,
-                         abrir) -> tuple[list[dict], str]:
+                         abrir, reloj=None) -> tuple[list[dict], str]:
     """Si a las tarjetas les faltan títulos o cifras (o no hay ninguna), Gemini lee el texto. Devuelve (campañas, nota)."""
     faltan = [c for c in campanas if not c["titulo"] or (c["usado"] is None and c["pozo"] is None)]
     if campanas and len(faltan) * 2 < len(campanas):
         return campanas, "leída con código"
     r, modelo, notas = gemini.pedir_json(INSTRUCCION_PAGINA, texto, list(modo.gemini.get("modelos") or []), clave,
-                                         _extraccion_valida, abrir, float(modo.gemini.get("tiempo_s", 60)))
+                                         _extraccion_valida, abrir, float(modo.gemini.get("tiempo_s", 60)), reloj)
     if not r:
         return campanas, f"sin lectura hoy de títulos y cifras ({gemini.motivo_corto(notas)})"
     por_id = {c["id"]: c for c in campanas}
@@ -316,32 +315,38 @@ def es_juego(c: dict, palabras: list[str]) -> bool:
     return any(re.search(r"(?<!\w)" + re.escape(str(p).strip()) + r"(?!\w)", texto, re.I) for p in palabras if p)
 
 
-INSTRUCCION_TEMAS = """Estas son campañas de clipping (pagan por vistas de clips cortos), con su id y su título. Clasifica
-cada una: "juego" si es de un videojuego o de un streamer o creador de videojuegos; "musica" si es para promocionar una
-canción, un artista o un sonido (aunque use clips de un juego); "otro" para marcas de otra cosa, pódcasts, trading,
-apuestas o productos. Si no se puede saber por el título, no la incluyas. Responde sólo JSON:
-{"juego": ["id", ...], "musica": ["id", ...], "otro": ["id", ...]}"""
+INSTRUCCION_TEMAS = """Estas son campañas de clipping (pagan por vistas de clips cortos), numeradas, con su título.
+Clasifica cada número: "juego" si es de un videojuego o de un streamer o creador de videojuegos; "musica" si es para
+promocionar una canción, un artista o un sonido (aunque use clips de un juego); "otro" para marcas de otra cosa,
+pódcasts, trading, apuestas o productos. Si no se puede saber por el título, no lo incluyas. Responde sólo JSON con
+los números: {"juego": [1, 4], "musica": [2], "otro": [3]}"""
 
 
 def _temas_validos(d) -> bool:
     return isinstance(d, dict) and all(isinstance(d.get(k, []), list) for k in ("juego", "musica", "otro"))
 
 
-def clasificar_temas(campanas: list[dict], modo, clave: str, abrir) -> str:
-    """Una llamada a Gemini: marca `tema` (juego, musica u otro) en las campañas que reconoce. Devuelve una nota."""
+def _indice(x) -> int | None:
+    m = re.search(r"\d+", str(x))
+    return int(m.group(0)) if m else None
+
+
+def clasificar_temas(campanas: list[dict], modo, clave: str, abrir, reloj=None) -> str:
+    """Una llamada a Gemini: marca `tema` (juego, musica u otro) en las campañas que reconoce. Devuelve una nota.
+    Se mandan numeradas (los modelos -lite copian mal los ids largos) y sólo vale un número de la lista."""
     if not campanas:
         return ""
     elegidas = sorted(campanas, key=lambda c: -(valor(c) or 0))[:80]
-    lista = "\n".join(f"{c['id']}: {c.get('titulo') or ''}" for c in elegidas)
+    lista = "\n".join(f"{i}. {c.get('titulo') or ''}" for i, c in enumerate(elegidas, 1))
     r, modelo, notas = gemini.pedir_json(INSTRUCCION_TEMAS, lista, list(modo.gemini.get("modelos") or []), clave,
-                                         _temas_validos, abrir, float(modo.gemini.get("tiempo_s", 60)))
+                                         _temas_validos, abrir, float(modo.gemini.get("tiempo_s", 60)), reloj)
     if not r:
         return f"temas sin clasificar: sin lectura hoy ({gemini.motivo_corto(notas)})"
-    por_id = {c["id"]: c for c in elegidas}
     cuenta = {"juego": 0, "musica": 0, "otro": 0}
     for tema in cuenta:
         for x in r.get(tema) or []:
-            c = por_id.get(str(x))
+            i = _indice(x)
+            c = elegidas[i - 1] if i is not None and 1 <= i <= len(elegidas) else None
             if c is not None and not c.get("tema"):
                 c["tema"] = tema
                 cuenta[tema] += 1
@@ -434,6 +439,11 @@ def streamers_t(raiz) -> list[dict]:
     return [f for f in datos if isinstance(f, dict) and f.get("twitch_login")]
 
 
+def sin_menciones(texto: str) -> str:
+    """Rompe «@usuario» con un carácter invisible para que GitHub no notifique a nadie."""
+    return re.sub(r"@(?=\w)", "@\u2060", texto)
+
+
 def _dia_gt(texto) -> date | None:
     try:
         return datetime.fromisoformat(str(texto).replace("Z", "+00:00")).astimezone(interruptor.ZONA).date()
@@ -444,7 +454,7 @@ def _dia_gt(texto) -> date | None:
 # ---------------------------------------------------------------- principal
 
 def main(argv=None, raiz=None, entorno=None, ejecutor=subprocess.run, ahora: datetime | None = None, salida=print,
-         transporte_web=None, abrir_gemini=urllib.request.urlopen) -> int:
+         transporte_web=None, abrir_gemini=gemini.abrir_seguro) -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--forzar", action="store_true", help="corre aunque ya haya corrido hoy (en activo, re-escribe)")
     a = ap.parse_args(argv)
@@ -476,6 +486,7 @@ def main(argv=None, raiz=None, entorno=None, ejecutor=subprocess.run, ahora: dat
 
     clave = entorno.get("GEMINI_API_KEY", "")
     gemini_pausa = gemini.cupo_en_pausa(raiz)
+    reloj = gemini.Reloj(float(modo.cfg.get("presupuesto_s", 480)))          # el job tiene 12 min
     campanas: dict[str, dict] = {}
     leidas_ok: set[str] = set()
     fuentes_txt: list[str] = []
@@ -499,8 +510,11 @@ def main(argv=None, raiz=None, entorno=None, ejecutor=subprocess.run, ahora: dat
             if gemini_pausa:
                 nota = f"{len(lista)} ids; sin lectura hoy de títulos y cifras (Gemini en pausa por cuota)"
             else:
-                lista, como = completar_con_gemini(lista, texto, fid, juego, modo, clave, abrir_gemini)
+                lista, como = completar_con_gemini(lista, texto, fid, juego, modo, clave, abrir_gemini, reloj)
                 nota = f"{len(lista)} campañas; {como}"
+            if not lista:                            # página sin campañas legibles: no cuenta como leída
+                fuentes_txt.append(f"[{fid}]({f['url']}): sin campañas legibles")
+                continue
         leidas_ok.add(fid)
         fuentes_txt.append(f"[{fid}]({f['url']}): {nota}")
         for c in lista:
@@ -565,7 +579,7 @@ def main(argv=None, raiz=None, entorno=None, ejecutor=subprocess.run, ahora: dat
                       and (valor(c) is not None or c["id"] in ids_nuevas)]
     nota_temas = ""
     if por_clasificar and not gemini_pausa:
-        nota_temas = clasificar_temas(por_clasificar, modo, clave, abrir_gemini)
+        nota_temas = clasificar_temas(por_clasificar, modo, clave, abrir_gemini, reloj)
     elif por_clasificar:
         nota_temas = "temas sin clasificar: sin lectura hoy (Gemini en pausa por cuota)"
     # Al Top 5 y al aviso sólo van campañas de juegos que no chocan con la marca; lo que sólo vio el modelo (sin un id
@@ -613,6 +627,7 @@ def main(argv=None, raiz=None, entorno=None, ejecutor=subprocess.run, ahora: dat
               f"- Resumen: {resumen}."]
 
     aviso = ""
+    aviso_pendiente = None
     if encajan:
         ya_aviso = previo.get("ultimo_aviso") == dia.isoformat()
         try:
@@ -633,23 +648,32 @@ def main(argv=None, raiz=None, entorno=None, ejecutor=subprocess.run, ahora: dat
                                + ["", "No me uno ni creo cuentas: eso lo haces tú. Detalle en fuentes-candidatas.md."])
             titulo = f"Radar {dia.isoformat()}: {mejores[0].get('titulo') or 'campaña nueva'}" \
                      + (f" y {len(mejores) - 1} más" if len(mejores) > 1 else "")
-            hecho = ef.abrir_issue(repo_de(entorno), titulo[:120], cuerpo, "radar")
-            aviso = f"issue abierto: {hecho}" if hecho else "abriría el issue de aviso (ensayo)"
-            if hecho:
-                previo["ultimo_aviso"] = dia.isoformat()
+            # Un título de una página ajena con «@alguien» no debe notificar a nadie.
+            aviso_pendiente = (sin_menciones(titulo)[:120], sin_menciones(cuerpo))
+            aviso = f"sí, issue `radar` de hoy con {len(mejores)} campaña(s)"
+            previo["ultimo_aviso"] = dia.isoformat()
         lineas.append(f"- Aviso a Kevin: {aviso}.")
     else:
         lineas.append("- Aviso a Kevin: no (ninguna campaña nueva que encaje).")
 
     estado = {"fecha": dia.isoformat(), "resumen": resumen, "campanas": estado_campanas, "streamers": estado_streamers,
               "ultimo_aviso": previo.get("ultimo_aviso")}
-    resultado = ef.guardar([
+    resultado = ef.guardar_seguro([
         # Sin ninguna fuente leída, el Top 5 de ayer se queda como está (no se pisa con una tabla vacía).
         Cambio(RUTA_CANDIDATAS, aplicar_candidatas(seccion_top(dia, top, fuentes_txt) if leidas_ok else None,
                                                    "\n".join(lineas) + "\n", dia), "Top 5 y sección del día"),
         Cambio(RUTA_ESTADO, aplicar_estado(estado), "campañas y streamers vistos"),
     ], f"Radar {dia}: {resumen} (sin Claude)")
-    salida(f"Radar {dia}: {resumen} · {resultado}")
+    if aviso_pendiente and (not ef.activo or resultado in ("guardado", "nada que guardar")):
+        # El aviso va después de guardar `ultimo_aviso`: si guardar falla, la próxima corrida lo intenta de nuevo y
+        # nunca hay dos avisos el mismo día.
+        try:
+            hecho = ef.abrir_issue(repo_de(entorno), aviso_pendiente[0], aviso_pendiente[1], "radar")
+            aviso = f"issue abierto: {hecho}" if hecho else "abriría el issue de aviso (ensayo)"
+        except (subprocess.SubprocessError, OSError) as e:
+            aviso = f"no se pudo abrir el issue de aviso ({type(e).__name__})"
+            salida(f"::warning::{aviso}")
+    salida(f"Radar {dia}: {resumen} · {resultado}" + (f" · aviso: {aviso}" if aviso_pendiente else ""))
     ef.resumen(f"Radar {dia}", fuentes_txt + [resumen, f"aviso: {aviso or 'no'}", resultado])
     return 0
 

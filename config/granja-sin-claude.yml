@@ -26,8 +26,9 @@ vigilante:
 cierre:
   activo: false
   hora: "23:00"                   # desde esta hora GT se cierra el día de hoy; antes, el de ayer si falta
-  ventana_horas: 72               # tomas cuyas métricas se completan
+  ventana_horas: 96               # tomas cuyas métricas se completan (96 h: las de hace 3 días llegan a su lectura de 72 h)
   max_llamadas_buffer: 6          # la cuota mensual de Buffer es compartida con la fábrica
+  presupuesto_s: 420              # tope de tiempo para Gemini dentro del job de 10 min
 
 radar:
   activo: false
@@ -43,6 +44,7 @@ radar:
   # es de GTA 6, o paga al menos `tarifa_min_aviso` por mil con al menos `queda_min_aviso` de presupuesto.
   tarifa_min_aviso: 1.0
   queda_min_aviso: 500
+  presupuesto_s: 480              # tope de tiempo para Gemini dentro del job de 12 min
   # Un título con cualquiera de estas palabras sueltas choca con la marca (logo, canción, IA, apuestas, producto) y no
   # entra al Top 5 ni al aviso. Sin distinguir mayúsculas («bet» no excluye «Better»).
   excluir_palabras: [logo, music, música, song, canción, edits, sound, audio, ai, ia, bet, apuestas, casino, 1win,

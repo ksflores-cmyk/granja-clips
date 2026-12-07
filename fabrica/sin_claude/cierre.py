@@ -26,6 +26,8 @@ import urllib.request
 from dataclasses import dataclass, field
 from datetime import date, datetime, timedelta, timezone
 
+import yaml
+
 from .. import red
 from ..config import cargar_yaml, raiz_repo
 from . import gemini, interruptor
@@ -35,6 +37,7 @@ from .marcador import a_texto, cabecera, filas as filas_marcador, momento, numer
 
 RUTA_CIERRE = "estado/cierre-diario.md"
 DIAS_GUARDADOS = 30
+ESTADISTICAS_HORAS = 72
 ENDPOINT_BUFFER = "https://api.buffer.com"
 URL_YT = "https://www.googleapis.com/youtube/v3/videos?part=statistics&id={ids}"
 MARCA = "(cierre sin Claude)"
@@ -46,6 +49,7 @@ ENCABEZADO = ("# Cierre diario de la Granja (sin Claude)\n\n"
 # Métrica de Buffer -> columna del marcador (las vistas van aparte, por horas).
 COLUMNAS = {"reactions": "likes", "shares": "compartidos", "comments": "comentarios", "saves": "guardados",
             "follows": "seguidores"}
+EN_CURSO = ("queued", "in_progress", "waiting", "requested", "pending")
 
 
 class ErrorLectura(Exception):
@@ -150,7 +154,7 @@ def leer_buffer(clave: str, org: str, canales: list[str], desde: datetime, hasta
 def leer_youtube(ids: list[str], publicados: dict, ahora: datetime, env=None, abrir=urllib.request.urlopen) \
         -> tuple[dict, list[str]]:
     """{video_id: Lectura} con la API de YouTube (al día, sin el retraso de Buffer). Usa los secretos YT_*."""
-    from ..largo.youtube import Cliente, ErrorYouTube, _leer
+    from ..largo.youtube import Cliente, _leer
     if not ids:
         return {}, []
     try:
@@ -169,8 +173,8 @@ def leer_youtube(ids: list[str], publicados: dict, ahora: datetime, env=None, ab
                 lecturas[vid] = Lectura("youtube", publicados[vid], ahora,
                                         {k: v for k, v in metricas.items() if v is not None})
         return lecturas, []
-    except (ErrorYouTube, OSError, ValueError) as e:
-        return {}, [f"YouTube: sin lectura ({str(e)[:120]})"]
+    except Exception as e:  # noqa: BLE001 — una lectura que falla no tumba el cierre: queda «sin lectura»
+        return {}, [f"YouTube: sin lectura ({type(e).__name__}: {str(e)[:120]})"]
 
 
 # ---------------------------------------------------------------- marcador
@@ -223,6 +227,8 @@ def actualizar_fila(fila: dict, lectura: Lectura, dia: date) -> dict:
         nuevo = f"{medio:.2f}".rstrip("0").rstrip(".")
         if fila.get("visto_medio_s") != nuevo:
             cambios["visto_medio_s"] = nuevo
+    if not cambios:
+        return {}                                    # la lectura no cambia nada: tampoco se agrega nota
     nota = f"{lectura.fuente} {dia.isoformat()} cierre sin Claude: lectura {sello} (~{horas:.0f} h tras publicar), {texto_v}"
     cambios["notas"] = f"{notas}; {nota}" if notas else nota
     return cambios
@@ -490,7 +496,7 @@ def _ciclos(raiz, dia: date) -> tuple[int, int]:
 # ---------------------------------------------------------------- principal
 
 def main(argv=None, raiz=None, entorno=None, ejecutor=subprocess.run, ahora: datetime | None = None, salida=print,
-         transporte_buffer=None, abrir_youtube=urllib.request.urlopen, abrir_gemini=urllib.request.urlopen) -> int:
+         transporte_buffer=None, abrir_youtube=urllib.request.urlopen, abrir_gemini=gemini.abrir_seguro) -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--dia", help="AAAA-MM-DD (por defecto: hoy desde las 23:00 GT; antes, ayer)")
     a = ap.parse_args(argv)
@@ -510,7 +516,10 @@ def main(argv=None, raiz=None, entorno=None, ejecutor=subprocess.run, ahora: dat
         return 0
 
     fin = min(t, datetime.combine(dia, datetime.max.time(), tzinfo=interruptor.ZONA))
-    inicio = fin - timedelta(hours=int(modo.cfg.get("ventana_horas", 72)))
+    # Métricas: 96 h, para que la lectura de las tomas de hace 72-96 h llene `vistas_72h`. Números del día: 72 h.
+    inicio = fin - timedelta(hours=int(modo.cfg.get("ventana_horas", 96)))
+    inicio_72 = fin - timedelta(hours=ESTADISTICAS_HORAS)
+    reloj = gemini.Reloj(float(modo.cfg.get("presupuesto_s", 420)))
     texto_m = leer(raiz / "marcador.csv")
     lista = filas_marcador(texto_m)
     ventana = [f for f in lista if momento(f) and inicio <= momento(f) <= fin]
@@ -529,10 +538,10 @@ def main(argv=None, raiz=None, entorno=None, ejecutor=subprocess.run, ahora: dat
                                        transporte_buffer, int(modo.cfg.get("max_llamadas_buffer", 6)))
             lecturas.update(leido)
             ultima = max((x.leido for x in leido.values()), default=None)
-            leidas.append(f"Buffer {len(leido)} de {len(buscados)} posts"
+            leidas.append(f"Buffer {len(set(leido) & buscados)} de {len(buscados)} posts del marcador"
                           + (f" (hasta {ultima.astimezone(timezone.utc):%d %b %H:%MZ})" if ultima else "")
                           + (f"; {'; '.join(notas)}" if notas else ""))
-        except (ErrorLectura, red.ErrorRed, StopIteration, KeyError, OSError, ValueError) as e:
+        except (ErrorLectura, red.ErrorRed, StopIteration, KeyError, OSError, ValueError, yaml.YAMLError) as e:
             leidas.append(f"Buffer sin lectura ({str(e)[:120] or type(e).__name__})")
     elif buscados:
         leidas.append("Buffer sin lectura (falta BUFFER_API_KEY)")
@@ -551,7 +560,7 @@ def main(argv=None, raiz=None, entorno=None, ejecutor=subprocess.run, ahora: dat
     cambios = calcular_cambios(lista, lecturas, dia, inicio, fin)
     nuevo_m = aplicar_marcador(cambios)(texto_m)
     lista_nueva = filas_marcador(nuevo_m) if nuevo_m else lista
-    st = estadisticas(lista_nueva, inicio, fin)
+    st = estadisticas(lista_nueva, inicio_72, fin)
     lineas = lineas_aprendizajes(st, dia)
 
     # Lenguaje: lección y propuesta con Gemini; si no hay cupo, «sin lectura hoy».
@@ -566,7 +575,7 @@ def main(argv=None, raiz=None, entorno=None, ejecutor=subprocess.run, ahora: dat
                                               "retencion", "arriba", "abajo")}, ensure_ascii=False)
         r, modelo, notas = gemini.pedir_json(INSTRUCCION, datos, list(modo.gemini.get("modelos") or []),
                                              entorno.get("GEMINI_API_KEY", ""), _propuesta_valida, abrir_gemini,
-                                             float(modo.gemini.get("tiempo_s", 60)))
+                                             float(modo.gemini.get("tiempo_s", 60)), reloj)
         if r:
             leccion = _limpio(r["leccion"], 400)
             puntos = [_limpio(x, 300) for x in r["propuesta"]]
@@ -584,8 +593,7 @@ def main(argv=None, raiz=None, entorno=None, ejecutor=subprocess.run, ahora: dat
     if modo.activo:
         # La fábrica guarda el marcador al final de su corrida: con una en curso, el cierre espera a la siguiente.
         try:
-            en_curso = [c for c in gh.corridas("fabrica.yml", 5) if c.get("status") in ("queued", "in_progress",
-                                                                                      "waiting", "requested", "pending")]
+            en_curso = [c for c in gh.corridas("fabrica.yml", 5) if c.get("status") in EN_CURSO]
         except (subprocess.SubprocessError, OSError, ValueError):
             en_curso = [{"id": "sin dato"}]
         if en_curso:
@@ -595,11 +603,18 @@ def main(argv=None, raiz=None, entorno=None, ejecutor=subprocess.run, ahora: dat
             return 0
     seccion = seccion_del_dia(dia, lista_nueva, st, leidas, leccion, propuesta, _vigilante_del_dia(raiz, dia),
                               _radar_del_dia(raiz, dia), alertas, _minutos(raiz, dia), _ciclos(raiz, dia))
-    resultado = ef.guardar([
+    def fabrica_en_curso() -> str | None:
+        try:
+            vivas = [c for c in gh.corridas("fabrica.yml", 5) if c.get("status") in EN_CURSO]
+        except (subprocess.SubprocessError, OSError, ValueError):
+            return "no se pudo mirar si la fábrica está corriendo"
+        return f"hay una corrida de la fábrica en curso ({vivas[0].get('id')})" if vivas else None
+
+    resultado = ef.guardar_seguro([
         Cambio("marcador.csv", aplicar_marcador(cambios), f"métricas de {len(cambios)} filas"),
         Cambio("aprendizajes.md", aplicar_aprendizajes(lineas, linea_prop, dia), "3 líneas y la propuesta"),
         Cambio(RUTA_CIERRE, aplicar_cierre(seccion, dia), "resumen del día para el Cuartel General"),
-    ], f"cierre {dia}: métricas y aprendizajes (sin Claude)")
+    ], f"cierre {dia}: métricas y aprendizajes (sin Claude)", antes_de_subir=fabrica_en_curso)
     tomas_dia = len({f.get("toma") for f in lista if f.get("fecha") == dia.isoformat()})
     salida(f"Cierre {dia}: {tomas_dia} tomas, {_miles(st['vistas'])} vistas, {RUTA_CIERRE} ({resultado})")
     ef.resumen(f"Cierre diario {dia}", [f"filas del marcador con lectura nueva: {len(cambios)}", *leidas,
