@@ -81,7 +81,11 @@ def _norm(titulo: str) -> str:
 
 def id_de(titulo: str, url: str) -> str:
     m = RE_UUID.search(url or "")
-    return f"cr:{m.group(0)}" if m and "contentrewards" in (url or "") else f"t:{_norm(titulo)}"
+    if m and "contentrewards" in (url or ""):
+        return f"cr:{m.group(0)}"
+    if m and "clipster" in (url or ""):
+        return f"cs:{m.group(0)}"
+    return f"t:{_norm(titulo)}"
 
 
 def parse_openclip(md: str, fuente: str = "openclip", juego: str | None = None) -> tuple[str | None, list[dict]]:
@@ -276,6 +280,11 @@ def queda(c: dict) -> float | None:
     return None if c.get("usado") is None or c.get("total") is None else max(0.0, c["total"] - c["usado"])
 
 
+def excluida_plataforma(c: dict, plataformas: list[str]) -> str | None:
+    p = (c.get("plataforma") or "").strip().lower()
+    return next((x for x in plataformas if p and str(x).strip().lower() == p), None)
+
+
 def excluida(c: dict, palabras: list[str]) -> str | None:
     """La primera palabra de la lista que aparece en el título o en las etiquetas de la tarjeta como palabra suelta
     («bet» no excluye «Better»)."""
@@ -289,6 +298,39 @@ def excluida(c: dict, palabras: list[str]) -> str | None:
 
 def es_gta(c: dict) -> bool:
     return bool(re.search(r"gta|grand theft", f"{c.get('juego') or ''} {c.get('titulo') or ''}", re.I))
+
+
+def es_juego(c: dict, palabras: list[str]) -> bool:
+    """De videojuegos o de streamers de juegos: GTA, una fuente de juego, una palabra de juego en el título o en las
+    etiquetas, o que Gemini la haya clasificado así."""
+    if es_gta(c) or c.get("es_juego"):
+        return True
+    texto = " ".join([c.get("titulo") or "", c.get("juego") or "", *(c.get("etiquetas") or [])])
+    return any(re.search(r"(?<!\w)" + re.escape(str(p).strip()) + r"(?!\w)", texto, re.I) for p in palabras if p)
+
+
+INSTRUCCION_JUEGOS = """Estas son campañas de clipping (pagan por vistas de clips cortos), con su id y su título. Di cuáles
+son de videojuegos o de streamers o creadores de videojuegos (no marcas de otra cosa, música, pódcasts, trading,
+apuestas ni productos). Si no se puede saber por el título, no la incluyas. Responde sólo JSON: {"juego": ["id", ...]}"""
+
+
+def clasificar_juegos(campanas: list[dict], modo, clave: str, abrir) -> str:
+    """Marca `es_juego` en las que Gemini reconoce como de juegos (una llamada). Devuelve una nota."""
+    if not campanas:
+        return ""
+    lista = "\n".join(f"{c['id']}: {c.get('titulo') or ''}" for c in campanas[:80])
+    ids = {c["id"] for c in campanas}
+    r, modelo, notas = gemini.pedir_json(
+        INSTRUCCION_JUEGOS, lista, list(modo.gemini.get("modelos") or []), clave,
+        lambda d: isinstance(d, dict) and isinstance(d.get("juego"), list), abrir, float(modo.gemini.get("tiempo_s", 60)))
+    if not r:
+        return f"temas sin clasificar: sin lectura hoy ({gemini.motivo_corto(notas)})"
+    marcadas = 0
+    for c in campanas:
+        if c["id"] in {str(x) for x in r["juego"]} & ids:
+            c["es_juego"] = True
+            marcadas += 1
+    return f"temas: {marcadas} de {len(campanas)} son de juegos según Gemini {modelo}"
 
 
 def _usd(v: float | None) -> str:
@@ -464,6 +506,12 @@ def main(argv=None, raiz=None, entorno=None, ejecutor=subprocess.run, ahora: dat
     vistas_antes = previo.get("campanas") if isinstance(previo.get("campanas"), dict) else {}
     linea_base = not vistas_antes
     palabras = list(modo.cfg.get("excluir_palabras") or [])
+    plataformas_fuera = list(modo.cfg.get("excluir_plataformas") or [])
+    palabras_juego = list(modo.cfg.get("palabras_juego") or [])
+
+    def motivo_fuera(c: dict) -> str | None:
+        return excluida(c, palabras) or excluida_plataforma(c, plataformas_fuera)
+
     nuevas = [c for c in campanas.values()
               if c["id"] not in vistas_antes and c["id"] not in ids_conocidos and c["id"] not in titulos_conocidos
               and f"t:{_norm(c.get('titulo') or '')}" not in titulos_conocidos]
@@ -492,12 +540,21 @@ def main(argv=None, raiz=None, entorno=None, ejecutor=subprocess.run, ahora: dat
                                 "total": c.get("total"), "primer_visto": antes.get("primer_visto") or dia.isoformat(),
                                 "ultimo_visto": dia.isoformat()}
 
-    # Lo que sólo vio el modelo (sin un id de campaña en la página) se lista, pero no entra al Top 5 ni al aviso.
-    candidatas = [c for c in campanas.values() if valor(c) is not None and not excluida(c, palabras)
-                  and not c.get("solo_modelo")]
+    # Las de otros temas que no se reconocen como de juegos por el título: una llamada a Gemini para clasificarlas.
+    dudosas = [c for c in campanas.values() if not motivo_fuera(c) and not es_juego(c, palabras_juego)
+               and not c.get("solo_modelo") and (valor(c) is not None or c in nuevas)]
+    nota_temas = ""
+    if dudosas and not gemini_pausa:
+        nota_temas = clasificar_juegos(dudosas, modo, clave, abrir_gemini)
+    elif dudosas:
+        nota_temas = "temas sin clasificar: sin lectura hoy (Gemini en pausa por cuota)"
+    # Al Top 5 y al aviso sólo van campañas de juegos que no chocan con la marca; lo que sólo vio el modelo (sin un id
+    # de campaña en la página) se lista, pero no entra.
+    apta = lambda c: not motivo_fuera(c) and not c.get("solo_modelo") and es_juego(c, palabras_juego)  # noqa: E731
+    candidatas = [c for c in campanas.values() if valor(c) is not None and apta(c)]
     top = sorted(candidatas, key=lambda c: (-valor(c), not es_gta(c)))[:5]
     tarifa_min, queda_min = float(modo.cfg.get("tarifa_min_aviso", 1.0)), float(modo.cfg.get("queda_min_aviso", 500))
-    encajan = [c for c in nuevas if not excluida(c, palabras) and not c.get("solo_modelo")
+    encajan = [c for c in nuevas if apta(c)
                and (es_gta(c) or ((c.get("tarifa") or 0) >= tarifa_min and (queda(c) or 0) >= queda_min))]
 
     fichas = streamers_t(raiz)
@@ -508,15 +565,24 @@ def main(argv=None, raiz=None, entorno=None, ejecutor=subprocess.run, ahora: dat
                         **{f["twitch_login"]: dia.isoformat() for f in fichas}}
     retiros = retiros_recientes(raiz, dia)
 
+    relevantes = sorted([c for c in nuevas if apta(c)], key=lambda c: (not es_gta(c), -(valor(c) or 0)))
+    fuera = [c for c in nuevas if motivo_fuera(c)]
+    solo_modelo = [c for c in nuevas if c.get("solo_modelo") and not motivo_fuera(c)]
+    otros_temas = [c for c in nuevas if not apta(c) and not motivo_fuera(c) and not c.get("solo_modelo")]
     n_gta = sum(1 for c in nuevas if es_gta(c))
-    resumen = (f"{len(nuevas)} campañas nuevas ({n_gta} GTA 6), {len(cerradas)} cerradas, {len(st_nuevos)} streamers "
-               f"nuevos, 0 vetos nuevos" + (" (línea base: primera corrida)" if linea_base else ""))
+    resumen = (f"{len(nuevas)} campañas nuevas ({n_gta} GTA 6; {len(relevantes)} de juegos sin choque con la marca), "
+               f"{len(cerradas)} cerradas, {len(st_nuevos)} streamers nuevos, 0 vetos nuevos"
+               + (" (línea base: primera corrida)" if linea_base else ""))
     lineas = [f"## Radar del {dia.isoformat()} (sin Claude)", "",
               "- Fuentes: " + "; ".join(fuentes_txt) + ".",
-              "- Nuevas: " + ("; ".join(("**excluida (" + excluida(c, palabras) + ")** " if excluida(c, palabras) else "")
-                                        + ("(sólo la vio Gemini, sin confirmar) " if c.get("solo_modelo") else "")
-                                        + linea_campana(c) for c in nuevas[:12]) or "ninguna")
-              + (f" (y {len(nuevas) - 12} más)" if len(nuevas) > 12 else "") + ".",
+              "- Nuevas de juegos que no chocan con la marca: "
+              + ("; ".join(linea_campana(c) for c in relevantes[:10]) or "ninguna")
+              + (f" (y {len(relevantes) - 10} más)" if len(relevantes) > 10 else "") + ".",
+              f"- Otras nuevas: {len(fuera)} que chocan con la marca por el título o la plataforma"
+              + (f" ({', '.join(sorted({str(motivo_fuera(c)) for c in fuera}))})" if fuera else "")
+              + f", {len(otros_temas)} de otros temas o sin clasificar"
+              + (f", {len(solo_modelo)} que sólo vio Gemini (sin confirmar)" if solo_modelo else "")
+              + (f". {nota_temas}" if nota_temas else "") + ".",
               "- Probables cierres (2 días sin aparecer): " + ("; ".join(f"[{d.get('titulo') or '?'}]({d.get('url') or ''})"
                                                                          for d in cerradas) or "ninguno") + ".",
               "- Streamers nuevos del buscador T (1,000 a 300,000 seguidores, español): "

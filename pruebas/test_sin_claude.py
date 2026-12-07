@@ -690,3 +690,18 @@ def test_radar_sin_cupo_de_gemini_deja_la_página_sin_lectura_y_sigue():
     base = radar._tarjeta("749b47da-47bb-4122-8bb3-1b4a60d8f0d5", [], "cr-gtavi", "GTA 6")
     cs, nota = radar.completar_con_gemini([base], "texto", "cr-gtavi", "GTA 6", modo, "g", gemini_429)
     assert cs == [base] and nota.startswith("sin lectura hoy")
+
+
+def test_al_top_sólo_van_campañas_de_juegos():
+    palabras = ["gaming", "pokemon", "sega"]
+    assert radar.es_juego({"titulo": "Pokemon Clipping !"}, palabras)
+    assert radar.es_juego({"titulo": "Cualquiera", "juego": "GTA 6"}, palabras)
+    assert not radar.es_juego({"titulo": "Samsung Galaxy Foldable Phone Clipping Campaign"}, palabras)
+    assert radar.excluida_plataforma({"plataforma": "Clipster"}, ["Clipster"]) == "Clipster"
+    modo = Modo("radar", False, "prueba", interruptor.POR_DEFECTO["radar"], interruptor.POR_DEFECTO["gemini"])
+    cs = [{"id": "cr:a", "titulo": "Elijah Connor Clipping"}, {"id": "cr:b", "titulo": "TJR $100,000 Clipping"}]
+    nota = radar.clasificar_juegos(cs, modo, "g", gemini_ok({"juego": ["cr:a", "cr:inventada"]}))
+    assert cs[0].get("es_juego") is True and not cs[1].get("es_juego") and "1 de 2" in nota
+    assert radar.clasificar_juegos(cs, modo, "g", gemini_429).startswith("temas sin clasificar: sin lectura hoy")
+    assert radar.id_de("X", "https://www.clipster.com/discover?openedCampaignId=0ac597fe-3459-4c0f-ab2a-0673ac5b43bd") \
+        == "cs:0ac597fe-3459-4c0f-ab2a-0673ac5b43bd"

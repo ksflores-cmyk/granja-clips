@@ -47,6 +47,14 @@ radar:
   # entra al Top 5 ni al aviso. Sin distinguir mayúsculas («bet» no excluye «Better»).
   excluir_palabras: [logo, music, música, song, canción, edits, sound, audio, ai, ia, bet, apuestas, casino, 1win,
                      crypto, perfume, trading]
+  # Las campañas de Clipster del tablero de GTA 6 son de canciones («[EDITS]», tema de un artista; radar de Claude, 6 y
+  # 7 dic): se listan, pero no entran al Top 5 ni al aviso.
+  excluir_plataformas: [Clipster]
+  # Al Top 5 y al aviso sólo van campañas de juegos o de streamers de juegos: GTA, estas palabras en el título y, para
+  # las demás, lo que diga Gemini en una sola llamada (sin cupo: «sin lectura hoy» y quedan fuera).
+  palabras_juego: [game, games, gaming, gamer, juego, juegos, esports, twitch, kick, streamer, gameplay, minecraft,
+                   fortnite, roblox, valorant, "league of legends", warzone, "call of duty", pokemon, nintendo,
+                   playstation, xbox, steam, sega, blizzard, rpg, mmo, "battle royale", speedrun]
 
 gemini:
   # Sólo donde hace falta lenguaje (propuesta del cierre, títulos y cifras de las páginas del radar). Primero los -lite
