@@ -300,37 +300,53 @@ def es_gta(c: dict) -> bool:
     return bool(re.search(r"gta|grand theft", f"{c.get('juego') or ''} {c.get('titulo') or ''}", re.I))
 
 
+# Señales de campaña de canción en el título (sin modelo): «ft.», «feat.», «'Tema' by Artista», «official audio»…
+RE_CANCION = re.compile(r"(?<!\w)(ft|feat)\.?\s|['\"‘“][^'\"’”]{2,60}['\"’”]\s+by\s|\b(official audio|lyrics|remix|"
+                        r"single|album|soundtrack)\b", re.I)
+
+
 def es_juego(c: dict, palabras: list[str]) -> bool:
-    """De videojuegos o de streamers de juegos: GTA, una fuente de juego, una palabra de juego en el título o en las
-    etiquetas, o que Gemini la haya clasificado así."""
-    if es_gta(c) or c.get("es_juego"):
+    """De videojuegos o de streamers de juegos. Manda lo que dijo Gemini (`tema`); sin eso: GTA, una fuente de juego o
+    una palabra de juego en el título o en las etiquetas."""
+    if c.get("tema"):
+        return c["tema"] == "juego"
+    if es_gta(c):
         return True
     texto = " ".join([c.get("titulo") or "", c.get("juego") or "", *(c.get("etiquetas") or [])])
     return any(re.search(r"(?<!\w)" + re.escape(str(p).strip()) + r"(?!\w)", texto, re.I) for p in palabras if p)
 
 
-INSTRUCCION_JUEGOS = """Estas son campañas de clipping (pagan por vistas de clips cortos), con su id y su título. Di cuáles
-son de videojuegos o de streamers o creadores de videojuegos (no marcas de otra cosa, música, pódcasts, trading,
-apuestas ni productos). Si no se puede saber por el título, no la incluyas. Responde sólo JSON: {"juego": ["id", ...]}"""
+INSTRUCCION_TEMAS = """Estas son campañas de clipping (pagan por vistas de clips cortos), con su id y su título. Clasifica
+cada una: "juego" si es de un videojuego o de un streamer o creador de videojuegos; "musica" si es para promocionar una
+canción, un artista o un sonido (aunque use clips de un juego); "otro" para marcas de otra cosa, pódcasts, trading,
+apuestas o productos. Si no se puede saber por el título, no la incluyas. Responde sólo JSON:
+{"juego": ["id", ...], "musica": ["id", ...], "otro": ["id", ...]}"""
 
 
-def clasificar_juegos(campanas: list[dict], modo, clave: str, abrir) -> str:
-    """Marca `es_juego` en las que Gemini reconoce como de juegos (una llamada). Devuelve una nota."""
+def _temas_validos(d) -> bool:
+    return isinstance(d, dict) and all(isinstance(d.get(k, []), list) for k in ("juego", "musica", "otro"))
+
+
+def clasificar_temas(campanas: list[dict], modo, clave: str, abrir) -> str:
+    """Una llamada a Gemini: marca `tema` (juego, musica u otro) en las campañas que reconoce. Devuelve una nota."""
     if not campanas:
         return ""
-    lista = "\n".join(f"{c['id']}: {c.get('titulo') or ''}" for c in campanas[:80])
-    ids = {c["id"] for c in campanas}
-    r, modelo, notas = gemini.pedir_json(
-        INSTRUCCION_JUEGOS, lista, list(modo.gemini.get("modelos") or []), clave,
-        lambda d: isinstance(d, dict) and isinstance(d.get("juego"), list), abrir, float(modo.gemini.get("tiempo_s", 60)))
+    elegidas = sorted(campanas, key=lambda c: -(valor(c) or 0))[:80]
+    lista = "\n".join(f"{c['id']}: {c.get('titulo') or ''}" for c in elegidas)
+    r, modelo, notas = gemini.pedir_json(INSTRUCCION_TEMAS, lista, list(modo.gemini.get("modelos") or []), clave,
+                                         _temas_validos, abrir, float(modo.gemini.get("tiempo_s", 60)))
     if not r:
         return f"temas sin clasificar: sin lectura hoy ({gemini.motivo_corto(notas)})"
-    marcadas = 0
-    for c in campanas:
-        if c["id"] in {str(x) for x in r["juego"]} & ids:
-            c["es_juego"] = True
-            marcadas += 1
-    return f"temas: {marcadas} de {len(campanas)} son de juegos según Gemini {modelo}"
+    por_id = {c["id"]: c for c in elegidas}
+    cuenta = {"juego": 0, "musica": 0, "otro": 0}
+    for tema in cuenta:
+        for x in r.get(tema) or []:
+            c = por_id.get(str(x))
+            if c is not None and not c.get("tema"):
+                c["tema"] = tema
+                cuenta[tema] += 1
+    return (f"temas según Gemini {modelo}: {cuenta['juego']} de juegos, {cuenta['musica']} de canciones, "
+            f"{cuenta['otro']} de otros temas, de {len(elegidas)}")
 
 
 def _usd(v: float | None) -> str:
@@ -510,6 +526,8 @@ def main(argv=None, raiz=None, entorno=None, ejecutor=subprocess.run, ahora: dat
     palabras_juego = list(modo.cfg.get("palabras_juego") or [])
 
     def motivo_fuera(c: dict) -> str | None:
+        if c.get("tema") == "musica" or RE_CANCION.search(c.get("titulo") or ""):
+            return "canción"
         return excluida(c, palabras) or excluida_plataforma(c, plataformas_fuera)
 
     nuevas = [c for c in campanas.values()
@@ -540,13 +558,15 @@ def main(argv=None, raiz=None, entorno=None, ejecutor=subprocess.run, ahora: dat
                                 "total": c.get("total"), "primer_visto": antes.get("primer_visto") or dia.isoformat(),
                                 "ultimo_visto": dia.isoformat()}
 
-    # Las de otros temas que no se reconocen como de juegos por el título: una llamada a Gemini para clasificarlas.
-    dudosas = [c for c in campanas.values() if not motivo_fuera(c) and not es_juego(c, palabras_juego)
-               and not c.get("solo_modelo") and (valor(c) is not None or c in nuevas)]
+    # Tema de cada campaña que podría entrar al Top 5 o al aviso: una sola llamada a Gemini (juego, canción u otro).
+    # Sin cupo: GTA y las palabras de juego deciden, y lo demás queda fuera.
+    ids_nuevas = {c["id"] for c in nuevas}
+    por_clasificar = [c for c in campanas.values() if not motivo_fuera(c) and not c.get("solo_modelo")
+                      and (valor(c) is not None or c["id"] in ids_nuevas)]
     nota_temas = ""
-    if dudosas and not gemini_pausa:
-        nota_temas = clasificar_juegos(dudosas, modo, clave, abrir_gemini)
-    elif dudosas:
+    if por_clasificar and not gemini_pausa:
+        nota_temas = clasificar_temas(por_clasificar, modo, clave, abrir_gemini)
+    elif por_clasificar:
         nota_temas = "temas sin clasificar: sin lectura hoy (Gemini en pausa por cuota)"
     # Al Top 5 y al aviso sólo van campañas de juegos que no chocan con la marca; lo que sólo vio el modelo (sin un id
     # de campaña en la página) se lista, pero no entra.

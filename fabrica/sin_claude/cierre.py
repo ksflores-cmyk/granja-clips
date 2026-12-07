@@ -3,8 +3,10 @@
 Corre al terminar la corrida de la fábrica de las 23:00 GT (y con cron de respaldo); si el día ya está cerrado, sale
 enseguida. Sin modelo, salvo la propuesta:
 1. Métricas de las tomas de las últimas 72 h al marcador: Buffer (TikTok, Reels y los Shorts viejos) con su API
-   GraphQL, y los Shorts subidos directo con la API de YouTube. Lectura por debajo de 12 h: sólo nota; 12-24 h:
-   `vistas_12h`; 24-72 h: `vistas_24h`; más: `vistas_72h`. Una lectura en 0 o vieja no se escribe (nunca se inventa).
+   GraphQL, y los Shorts subidos directo con la API de YouTube. Lectura de menos de 12 h: no toca la fila (la recoge
+   el cierre siguiente); 12-24 h: `vistas_12h`; 24-72 h: `vistas_24h`; más: `vistas_72h`. Una lectura en 0 o anterior a
+   la publicación no se escribe (nunca se inventa). En activo, con una corrida de la fábrica en curso no escribe: la
+   fábrica guarda el marcador al final de su corrida y el cierre espera a la siguiente.
 2. Tres líneas fechadas en `aprendizajes.md` (gancho y pilar, red y ritmo, hora y streamer), con números del marcador.
 3. La lección y la propuesta (no aplicada) las redacta Gemini; si no hay cupo, «sin lectura hoy» y sigue en verde.
 4. `estado/cierre-diario.md`: el resumen del día para el Cuartel General, que ya no se escribe en cuartel-general.
@@ -184,9 +186,13 @@ def columna(horas: float) -> str | None:
 
 
 def actualizar_fila(fila: dict, lectura: Lectura, dia: date) -> dict:
-    """Los cambios de una fila (columna -> valor nuevo, y `notas`). Vacío si la lectura no trae nada nuevo."""
+    """Los cambios de una fila (columna -> valor nuevo, y `notas`). Vacío si la lectura no trae nada nuevo.
+
+    Una lectura de menos de 12 h no toca la fila (no tiene casilla y la recoge el cierre siguiente): así las filas más
+    nuevas del marcador, que son las que la fábrica tiene al lado de lo que agrega al final, nunca cambian por el
+    cierre y el rebase de la fábrica no choca con él."""
     horas = (lectura.leido - lectura.publicado).total_seconds() / 3600
-    if horas < 0:
+    if horas < 12:
         return {}
     sello = lectura.leido.astimezone(timezone.utc).strftime("%d %b %H:%MZ")
     notas = fila.get("notas") or ""
@@ -198,8 +204,6 @@ def actualizar_fila(fila: dict, lectura: Lectura, dia: date) -> dict:
         texto_v = "vistas sin dato"
     elif v <= 0:
         texto_v = "vistas=0 (sin dato)"
-    elif col is None:
-        texto_v = f"vistas={_n(v)} (<12 h, sin casilla) (piso)"
     else:
         actual = numero(fila.get(col))
         if actual is None or v > actual:
@@ -572,10 +576,23 @@ def main(argv=None, raiz=None, entorno=None, ejecutor=subprocess.run, ahora: dat
         else:
             leccion = propuesta = f"sin lectura hoy ({gemini.motivo_corto(notas)})"
 
+    gh = GitHub(repo_de(entorno), ejecutor)
     try:
-        alertas = GitHub(repo_de(entorno), ejecutor).issues_abiertos("alerta-roja")
+        alertas = gh.issues_abiertos("alerta-roja")
     except (subprocess.SubprocessError, OSError, ValueError):
         alertas = []
+    if modo.activo:
+        # La fábrica guarda el marcador al final de su corrida: con una en curso, el cierre espera a la siguiente.
+        try:
+            en_curso = [c for c in gh.corridas("fabrica.yml", 5) if c.get("status") in ("queued", "in_progress",
+                                                                                      "waiting", "requested", "pending")]
+        except (subprocess.SubprocessError, OSError, ValueError):
+            en_curso = [{"id": "sin dato"}]
+        if en_curso:
+            salida(f"Cierre {dia}: hay una corrida de la fábrica en curso ({en_curso[0].get('id')}); "
+                   "cierro al terminar la siguiente")
+            ef.resumen(f"Cierre diario {dia}", ["fábrica en curso: no se escribe; se cierra en la próxima corrida"])
+            return 0
     seccion = seccion_del_dia(dia, lista_nueva, st, leidas, leccion, propuesta, _vigilante_del_dia(raiz, dia),
                               _radar_del_dia(raiz, dia), alertas, _minutos(raiz, dia), _ciclos(raiz, dia))
     resultado = ef.guardar([

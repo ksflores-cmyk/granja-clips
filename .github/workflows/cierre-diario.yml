@@ -41,7 +41,7 @@ jobs:
   cierre:
     if: ${{ github.event_name != 'workflow_run' || github.event.workflow_run.head_branch == 'main' }}
     runs-on: ubuntu-latest
-    timeout-minutes: 8
+    timeout-minutes: 10
     env:
       PYTHONUNBUFFERED: "1"
       GH_TOKEN: ${{ github.token }}

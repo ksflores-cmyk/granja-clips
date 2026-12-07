@@ -434,8 +434,7 @@ def test_actualizar_fila_no_inventa_ni_baja():
     fila = {"vistas_12h": "", "vistas_24h": "500", "vistas_72h": "", "likes": "", "visto_medio_s": "", "notas": "x",
             "compartidos": "", "comentarios": "", "guardados": "", "seguidores": ""}
     dia = date(2027, 1, 4)
-    assert "vistas_12h" not in cierre.actualizar_fila(fila, _lectura(5, 300), dia)            # < 12 h: sólo nota
-    assert "(<12 h, sin casilla)" in cierre.actualizar_fila(fila, _lectura(5, 300), dia)["notas"]
+    assert cierre.actualizar_fila(fila, _lectura(5, 300), dia) == {}                          # < 12 h: no toca la fila
     assert "vistas_24h" not in cierre.actualizar_fila(fila, _lectura(30, 0), dia)              # 0 = sin dato
     assert "vistas_24h" not in cierre.actualizar_fila(fila, _lectura(30, 400), dia)            # nunca baja
     c = cierre.actualizar_fila(fila, _lectura(30, 900, reactions=7, averageTimeWatched=6.5), dia)
@@ -633,7 +632,7 @@ def test_workflows_enganchados_a_la_fábrica_con_respaldo_y_ensayo(archivo, modu
     assert on["schedule"] and on["workflow_dispatch"]["inputs"]["ensayo"]["default"] is True
     assert "fabrica/sin_claude/**" in on["pull_request"]["paths"]
     job = next(iter(wf["jobs"].values()))
-    assert job["timeout-minutes"] <= 8 and "concurrency" in wf
+    assert job["timeout-minutes"] <= 12 and "concurrency" in wf
     assert "head_branch == 'main'" in job["if"]
     assert "github.event_name == 'pull_request'" in job["env"]["GRANJA_ENSAYO"]
     pasos = " ".join(p.get("run", "") for p in job["steps"])
@@ -699,9 +698,30 @@ def test_al_top_sólo_van_campañas_de_juegos():
     assert not radar.es_juego({"titulo": "Samsung Galaxy Foldable Phone Clipping Campaign"}, palabras)
     assert radar.excluida_plataforma({"plataforma": "Clipster"}, ["Clipster"]) == "Clipster"
     modo = Modo("radar", False, "prueba", interruptor.POR_DEFECTO["radar"], interruptor.POR_DEFECTO["gemini"])
-    cs = [{"id": "cr:a", "titulo": "Elijah Connor Clipping"}, {"id": "cr:b", "titulo": "TJR $100,000 Clipping"}]
-    nota = radar.clasificar_juegos(cs, modo, "g", gemini_ok({"juego": ["cr:a", "cr:inventada"]}))
-    assert cs[0].get("es_juego") is True and not cs[1].get("es_juego") and "1 de 2" in nota
-    assert radar.clasificar_juegos(cs, modo, "g", gemini_429).startswith("temas sin clasificar: sin lectura hoy")
+    cs = [{"id": "cr:a", "titulo": "Elijah Connor Clipping"}, {"id": "cr:b", "titulo": "TJR $100,000 Clipping"},
+          {"id": "cr:c", "titulo": "Metallica [8557]", "juego": "GTA 6"}]
+    nota = radar.clasificar_temas(cs, modo, "g", gemini_ok({"juego": ["cr:a", "cr:inventada"], "musica": ["cr:c"],
+                                                              "otro": ["cr:b"]}))
+    assert [c.get("tema") for c in cs] == ["juego", "otro", "musica"] and "1 de juegos, 1 de canciones" in nota
+    assert radar.es_juego(cs[0], palabras) and not radar.es_juego(cs[2], palabras)    # manda Gemini sobre la fuente
+    sin = [{"id": "cr:a", "titulo": "Elijah Connor Clipping"}]
+    assert radar.clasificar_temas(sin, modo, "g", gemini_429).startswith("temas sin clasificar: sin lectura hoy")
+    assert "tema" not in sin[0]
+    assert radar.RE_CANCION.search("KSHMR ft. Sarah Herz – My Baby's Gone | Clipping")
+    assert radar.RE_CANCION.search("Use GTA Clips for 'White Basil' by Irys in Blue")
+    assert not radar.RE_CANCION.search("Call of Duty MW4 (en Français)")
     assert radar.id_de("X", "https://www.clipster.com/discover?openedCampaignId=0ac597fe-3459-4c0f-ab2a-0673ac5b43bd") \
         == "cs:0ac597fe-3459-4c0f-ab2a-0673ac5b43bd"
+
+
+def test_cierre_activo_espera_si_la_fábrica_está_corriendo(raiz):
+    activar(raiz, "cierre")
+    _marcador_cierre(raiz)
+    antes = huella(raiz)
+    ahora = datetime(2027, 1, 4, 23, 10, tzinfo=ZONA)
+    ej = Ejecutor(api={"workflows/fabrica.yml/runs": {"workflow_runs": [corrida(5, 1, ahora, estado="in_progress")]}})
+    salidas = []
+    cierre.main([], raiz, entorno(**ENTORNO_MAIN, BUFFER_API_KEY="clave-falsa-de-prueba", GITHUB_EVENT_NAME="workflow_run"),
+                ej, ahora, salidas.append, transporte_buffer=buffer_falso(ahora), abrir_youtube=youtube_falso,
+                abrir_gemini=gemini_429)
+    assert any("fábrica en curso" in s for s in salidas) and huella(raiz) == antes and ej.escrituras() == []
