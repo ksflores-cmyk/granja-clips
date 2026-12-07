@@ -48,8 +48,8 @@
   origen: twitch
   twitch_login: stephaniemx_
   broadcaster_id: '449091900'
-  seguidores: 125516
-  seguidores_leidos: '2026-12-04'
+  seguidores: 125584
+  seguidores_leidos: '2026-12-07'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -75,7 +75,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-12-06'
+  vence: '2026-12-09'
   estado: vigente
   uso: produccion
   publicable: true
@@ -458,9 +458,9 @@
   origen: twitch
   twitch_login: radossb
   broadcaster_id: '174042680'
-  seguidores: 94643
-  seguidores_leidos: '2026-11-20'
-  juego: GTA 6
+  seguidores: 129123
+  seguidores_leidos: '2026-12-07'
+  juego: Fortnite
   reglas:
     duracion_s:
     - 10
@@ -472,9 +472,9 @@
     permite_descarga: true
     solo_clip: true
     etiquetas_obligatorias:
-    - '#GTA6'
-    - '#GTAVI'
-    - '#GrandTheftAutoVI'
+    - '#Fortnite'
+    - '#Gaming'
+    - '#Clips'
     divulgacion: ninguna
     audiencia: sin restricción
   pilares:
@@ -485,12 +485,13 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-11-22'
+  vence: '2026-12-09'
   estado: vigente
   uso: produccion
   publicable: true
   notas: 'Ficha T generada por el buscador: sin permiso, con crédito. Sólo el clip
     de Twitch.'
+  nombre_visible: Radossb
 - id: t-herbittt
   tipo: T
   creador: twitch.tv/herbittt
@@ -742,7 +743,7 @@
   origen: twitch
   twitch_login: miriam_petricor
   broadcaster_id: '577594813'
-  seguidores: 88744
+  seguidores: 88747
   seguidores_leidos: '2026-12-07'
   juego: GTA 6
   reglas:
@@ -1191,8 +1192,8 @@
   origen: twitch
   twitch_login: agustinitita
   broadcaster_id: '547214346'
-  seguidores: 35929
-  seguidores_leidos: '2026-12-04'
+  seguidores: 35938
+  seguidores_leidos: '2026-12-07'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -1218,7 +1219,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-12-06'
+  vence: '2026-12-09'
   estado: vigente
   uso: produccion
   publicable: true
@@ -2904,8 +2905,8 @@
   origen: twitch
   twitch_login: mastervland
   broadcaster_id: '120779507'
-  seguidores: 11504
-  seguidores_leidos: '2026-12-04'
+  seguidores: 11506
+  seguidores_leidos: '2026-12-07'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -2931,7 +2932,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-12-06'
+  vence: '2026-12-09'
   estado: vigente
   uso: produccion
   publicable: true
@@ -3068,7 +3069,7 @@
   origen: twitch
   twitch_login: angeloso93
   broadcaster_id: '498408159'
-  seguidores: 10778
+  seguidores: 10785
   seguidores_leidos: '2026-12-07'
   juego: GTA 6
   reglas:
@@ -7865,8 +7866,8 @@
   origen: twitch
   twitch_login: elpiroboot
   broadcaster_id: '604374224'
-  seguidores: 2564
-  seguidores_leidos: '2026-12-02'
+  seguidores: 2575
+  seguidores_leidos: '2026-12-07'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -7892,7 +7893,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-12-04'
+  vence: '2026-12-09'
   estado: vigente
   uso: produccion
   publicable: true
@@ -8357,9 +8358,9 @@
   origen: twitch
   twitch_login: chorifletes
   broadcaster_id: '488262881'
-  seguidores: 256333
-  seguidores_leidos: '2026-11-27'
-  juego: GTA 6
+  seguidores: 256927
+  seguidores_leidos: '2026-12-07'
+  juego: Fortnite
   reglas:
     duracion_s:
     - 10
@@ -8371,9 +8372,9 @@
     permite_descarga: true
     solo_clip: true
     etiquetas_obligatorias:
-    - '#GTA6'
-    - '#GTAVI'
-    - '#GrandTheftAutoVI'
+    - '#Fortnite'
+    - '#Gaming'
+    - '#Clips'
     divulgacion: ninguna
     audiencia: sin restricción
   pilares:
@@ -8384,7 +8385,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-11-29'
+  vence: '2026-12-09'
   estado: vigente
   uso: produccion
   publicable: true
@@ -9177,8 +9178,8 @@
   origen: twitch
   twitch_login: adrianranaa
   broadcaster_id: '1362594020'
-  seguidores: 5468
-  seguidores_leidos: '2026-12-04'
+  seguidores: 5503
+  seguidores_leidos: '2026-12-07'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -9204,7 +9205,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-12-06'
+  vence: '2026-12-09'
   estado: vigente
   uso: produccion
   publicable: true
@@ -12170,7 +12171,7 @@
   origen: twitch
   twitch_login: misspolaroid
   broadcaster_id: '113058762'
-  seguidores: 100364
+  seguidores: 100365
   seguidores_leidos: '2026-12-07'
   juego: GTA 6
   reglas:
@@ -13031,8 +13032,8 @@
   origen: twitch
   twitch_login: christolp
   broadcaster_id: '803379948'
-  seguidores: 6643
-  seguidores_leidos: '2026-12-04'
+  seguidores: 6645
+  seguidores_leidos: '2026-12-07'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -13058,7 +13059,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-12-06'
+  vence: '2026-12-09'
   estado: vigente
   uso: produccion
   publicable: true
@@ -15491,8 +15492,8 @@
   origen: twitch
   twitch_login: dheylo
   broadcaster_id: '29530640'
-  seguidores: 257294
-  seguidores_leidos: '2026-12-05'
+  seguidores: 257751
+  seguidores_leidos: '2026-12-07'
   juego: Fortnite
   reglas:
     duracion_s:
@@ -15518,7 +15519,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-12-07'
+  vence: '2026-12-09'
   estado: vigente
   uso: produccion
   publicable: true
@@ -16311,7 +16312,7 @@
   origen: twitch
   twitch_login: dylanboyc
   broadcaster_id: '419392637'
-  seguidores: 6298
+  seguidores: 6299
   seguidores_leidos: '2026-12-07'
   juego: GTA 6
   reglas:
@@ -16468,3 +16469,44 @@
   notas: 'Ficha T generada por el buscador: sin permiso, con crédito. Sólo el clip
     de Twitch.'
   nombre_visible: MeoowLoDy
+- id: t-gordeteefn
+  tipo: T
+  creador: twitch.tv/gordeteefn
+  credito: twitch.tv/gordeteefn
+  origen: twitch
+  twitch_login: gordeteefn
+  broadcaster_id: '560001818'
+  seguidores: 46974
+  seguidores_leidos: '2026-12-07'
+  juego: Fortnite
+  reglas:
+    duracion_s:
+    - 10
+    - 45
+    plataformas:
+    - shorts
+    - tiktok
+    - reels
+    permite_descarga: true
+    solo_clip: true
+    etiquetas_obligatorias:
+    - '#Fortnite'
+    - '#Gaming'
+    - '#Clips'
+    divulgacion: ninguna
+    audiencia: sin restricción
+  pilares:
+  - primeras_veces
+  - momentos
+  campana: null
+  tarifa_usd_por_mil: null
+  minimo_por_clip_usd: null
+  tope_por_clip_usd: null
+  presupuesto_restante: null
+  vence: '2026-12-09'
+  estado: vigente
+  uso: produccion
+  publicable: true
+  notas: 'Ficha T generada por el buscador: sin permiso, con crédito. Sólo el clip
+    de Twitch.'
+  nombre_visible: GordeteeFN
