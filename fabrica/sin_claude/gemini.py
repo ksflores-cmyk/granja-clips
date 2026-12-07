@@ -7,7 +7,6 @@ import re
 import time
 import urllib.error
 import urllib.request
-from datetime import datetime, timezone
 
 from ..config import raiz_repo
 
@@ -71,7 +70,3 @@ def pedir_json(instruccion: str, datos: str, modelos: list[str], clave: str, val
 
 def motivo_corto(notas: list[str]) -> str:
     return "; ".join(notas)[:200] or "sin respuesta"
-
-
-def hoy_utc() -> str:
-    return datetime.now(timezone.utc).date().isoformat()
