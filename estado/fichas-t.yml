@@ -742,7 +742,7 @@
   origen: twitch
   twitch_login: miriam_petricor
   broadcaster_id: '577594813'
-  seguidores: 88613
+  seguidores: 88669
   seguidores_leidos: '2026-12-06'
   juego: GTA 6
   reglas:
@@ -1519,7 +1519,7 @@
   origen: twitch
   twitch_login: superblazing_
   broadcaster_id: '573251394'
-  seguidores: 29174
+  seguidores: 29186
   seguidores_leidos: '2026-12-06'
   juego: GTA 6
   reglas:
@@ -3068,7 +3068,7 @@
   origen: twitch
   twitch_login: angeloso93
   broadcaster_id: '498408159'
-  seguidores: 10779
+  seguidores: 10777
   seguidores_leidos: '2026-12-06'
   juego: GTA 6
   reglas:
@@ -3109,7 +3109,7 @@
   origen: twitch
   twitch_login: sadlyy_
   broadcaster_id: '557928140'
-  seguidores: 9144
+  seguidores: 9148
   seguidores_leidos: '2026-12-06'
   juego: GTA 6
   reglas:
@@ -4462,8 +4462,8 @@
   origen: twitch
   twitch_login: mysticentwitch
   broadcaster_id: '661542274'
-  seguidores: 43351
-  seguidores_leidos: '2026-12-03'
+  seguidores: 43340
+  seguidores_leidos: '2026-12-06'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -4489,7 +4489,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-12-05'
+  vence: '2026-12-08'
   estado: vigente
   uso: produccion
   publicable: true
@@ -4995,7 +4995,7 @@
   origen: twitch
   twitch_login: itsmidnaa
   broadcaster_id: '463362244'
-  seguidores: 135602
+  seguidores: 135616
   seguidores_leidos: '2026-12-06'
   juego: GTA 6
   reglas:
@@ -9464,7 +9464,7 @@
   origen: twitch
   twitch_login: tutituu
   broadcaster_id: '466002261'
-  seguidores: 48397
+  seguidores: 48407
   seguidores_leidos: '2026-12-06'
   juego: GTA 6
   reglas:
@@ -9505,8 +9505,8 @@
   origen: twitch
   twitch_login: relyk
   broadcaster_id: '204080849'
-  seguidores: 44205
-  seguidores_leidos: '2026-12-05'
+  seguidores: 44208
+  seguidores_leidos: '2026-12-06'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -9532,7 +9532,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-12-07'
+  vence: '2026-12-08'
   estado: vigente
   uso: produccion
   publicable: true
@@ -11473,7 +11473,7 @@
   origen: twitch
   twitch_login: conangw
   broadcaster_id: '112042948'
-  seguidores: 61154
+  seguidores: 61155
   seguidores_leidos: '2026-12-06'
   juego: GTA 6
   reglas:
@@ -12539,8 +12539,8 @@
   origen: twitch
   twitch_login: amigobo
   broadcaster_id: '225962842'
-  seguidores: 3901
-  seguidores_leidos: '2026-12-05'
+  seguidores: 3904
+  seguidores_leidos: '2026-12-06'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -12566,7 +12566,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-12-07'
+  vence: '2026-12-08'
   estado: vigente
   uso: produccion
   publicable: true
@@ -13072,8 +13072,8 @@
   origen: twitch
   twitch_login: renna_vt
   broadcaster_id: '934042859'
-  seguidores: 5968
-  seguidores_leidos: '2026-12-04'
+  seguidores: 5975
+  seguidores_leidos: '2026-12-06'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -13099,7 +13099,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-12-06'
+  vence: '2026-12-08'
   estado: vigente
   uso: produccion
   publicable: true
@@ -14794,8 +14794,8 @@
   origen: twitch
   twitch_login: its__barto
   broadcaster_id: '413405319'
-  seguidores: 4115
-  seguidores_leidos: '2026-12-05'
+  seguidores: 4114
+  seguidores_leidos: '2026-12-06'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -14821,7 +14821,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-12-07'
+  vence: '2026-12-08'
   estado: vigente
   uso: produccion
   publicable: true
@@ -15853,3 +15853,290 @@
   notas: 'Ficha T generada por el buscador: sin permiso, con crédito. Sólo el clip
     de Twitch.'
   nombre_visible: Campeche_Gaming
+- id: t-demutigen
+  tipo: T
+  creador: twitch.tv/demutigen
+  credito: twitch.tv/demutigen
+  origen: twitch
+  twitch_login: demutigen
+  broadcaster_id: '44520547'
+  seguidores: 1354
+  seguidores_leidos: '2026-12-06'
+  juego: GTA 6
+  reglas:
+    duracion_s:
+    - 10
+    - 45
+    plataformas:
+    - shorts
+    - tiktok
+    - reels
+    permite_descarga: true
+    solo_clip: true
+    etiquetas_obligatorias:
+    - '#GTA6'
+    - '#GTAVI'
+    - '#GrandTheftAutoVI'
+    divulgacion: ninguna
+    audiencia: sin restricción
+  pilares:
+  - primeras_veces
+  - momentos
+  campana: null
+  tarifa_usd_por_mil: null
+  minimo_por_clip_usd: null
+  tope_por_clip_usd: null
+  presupuesto_restante: null
+  vence: '2026-12-08'
+  estado: vigente
+  uso: produccion
+  publicable: true
+  notas: 'Ficha T generada por el buscador: sin permiso, con crédito. Sólo el clip
+    de Twitch.'
+  nombre_visible: Demutigen
+- id: t-skyferg
+  tipo: T
+  creador: twitch.tv/skyferg
+  credito: twitch.tv/skyferg
+  origen: twitch
+  twitch_login: skyferg
+  broadcaster_id: '806009616'
+  seguidores: 2252
+  seguidores_leidos: '2026-12-06'
+  juego: GTA 6
+  reglas:
+    duracion_s:
+    - 10
+    - 45
+    plataformas:
+    - shorts
+    - tiktok
+    - reels
+    permite_descarga: true
+    solo_clip: true
+    etiquetas_obligatorias:
+    - '#GTA6'
+    - '#GTAVI'
+    - '#GrandTheftAutoVI'
+    divulgacion: ninguna
+    audiencia: sin restricción
+  pilares:
+  - primeras_veces
+  - momentos
+  campana: null
+  tarifa_usd_por_mil: null
+  minimo_por_clip_usd: null
+  tope_por_clip_usd: null
+  presupuesto_restante: null
+  vence: '2026-12-08'
+  estado: vigente
+  uso: produccion
+  publicable: true
+  notas: 'Ficha T generada por el buscador: sin permiso, con crédito. Sólo el clip
+    de Twitch.'
+  nombre_visible: SkyFerg
+- id: t-just-bbc
+  tipo: T
+  creador: twitch.tv/just_bbc
+  credito: twitch.tv/just_bbc
+  origen: twitch
+  twitch_login: just_bbc
+  broadcaster_id: '494421071'
+  seguidores: 37734
+  seguidores_leidos: '2026-12-06'
+  juego: GTA 6
+  reglas:
+    duracion_s:
+    - 10
+    - 45
+    plataformas:
+    - shorts
+    - tiktok
+    - reels
+    permite_descarga: true
+    solo_clip: true
+    etiquetas_obligatorias:
+    - '#GTA6'
+    - '#GTAVI'
+    - '#GrandTheftAutoVI'
+    divulgacion: ninguna
+    audiencia: sin restricción
+  pilares:
+  - primeras_veces
+  - momentos
+  campana: null
+  tarifa_usd_por_mil: null
+  minimo_por_clip_usd: null
+  tope_por_clip_usd: null
+  presupuesto_restante: null
+  vence: '2026-12-08'
+  estado: vigente
+  uso: produccion
+  publicable: true
+  notas: 'Ficha T generada por el buscador: sin permiso, con crédito. Sólo el clip
+    de Twitch.'
+  nombre_visible: Just_BBC
+- id: t-heyhiro1
+  tipo: T
+  creador: twitch.tv/heyhiro1
+  credito: twitch.tv/heyhiro1
+  origen: twitch
+  twitch_login: heyhiro1
+  broadcaster_id: '436098402'
+  seguidores: 1497
+  seguidores_leidos: '2026-12-06'
+  juego: GTA 6
+  reglas:
+    duracion_s:
+    - 10
+    - 45
+    plataformas:
+    - shorts
+    - tiktok
+    - reels
+    permite_descarga: true
+    solo_clip: true
+    etiquetas_obligatorias:
+    - '#GTA6'
+    - '#GTAVI'
+    - '#GrandTheftAutoVI'
+    divulgacion: ninguna
+    audiencia: sin restricción
+  pilares:
+  - primeras_veces
+  - momentos
+  campana: null
+  tarifa_usd_por_mil: null
+  minimo_por_clip_usd: null
+  tope_por_clip_usd: null
+  presupuesto_restante: null
+  vence: '2026-12-08'
+  estado: vigente
+  uso: produccion
+  publicable: true
+  notas: 'Ficha T generada por el buscador: sin permiso, con crédito. Sólo el clip
+    de Twitch.'
+  nombre_visible: heyhiro1
+- id: t-freyaliity
+  tipo: T
+  creador: twitch.tv/freyaliity
+  credito: twitch.tv/freyaliity
+  origen: twitch
+  twitch_login: freyaliity
+  broadcaster_id: '400377064'
+  seguidores: 3708
+  seguidores_leidos: '2026-12-06'
+  juego: GTA 6
+  reglas:
+    duracion_s:
+    - 10
+    - 45
+    plataformas:
+    - shorts
+    - tiktok
+    - reels
+    permite_descarga: true
+    solo_clip: true
+    etiquetas_obligatorias:
+    - '#GTA6'
+    - '#GTAVI'
+    - '#GrandTheftAutoVI'
+    divulgacion: ninguna
+    audiencia: sin restricción
+  pilares:
+  - primeras_veces
+  - momentos
+  campana: null
+  tarifa_usd_por_mil: null
+  minimo_por_clip_usd: null
+  tope_por_clip_usd: null
+  presupuesto_restante: null
+  vence: '2026-12-08'
+  estado: vigente
+  uso: produccion
+  publicable: true
+  notas: 'Ficha T generada por el buscador: sin permiso, con crédito. Sólo el clip
+    de Twitch.'
+  nombre_visible: Freyaliity
+- id: t-realyisus-
+  tipo: T
+  creador: twitch.tv/realyisus_
+  credito: twitch.tv/realyisus_
+  origen: twitch
+  twitch_login: realyisus_
+  broadcaster_id: '168714624'
+  seguidores: 1154
+  seguidores_leidos: '2026-12-06'
+  juego: GTA 6
+  reglas:
+    duracion_s:
+    - 10
+    - 45
+    plataformas:
+    - shorts
+    - tiktok
+    - reels
+    permite_descarga: true
+    solo_clip: true
+    etiquetas_obligatorias:
+    - '#GTA6'
+    - '#GTAVI'
+    - '#GrandTheftAutoVI'
+    divulgacion: ninguna
+    audiencia: sin restricción
+  pilares:
+  - primeras_veces
+  - momentos
+  campana: null
+  tarifa_usd_por_mil: null
+  minimo_por_clip_usd: null
+  tope_por_clip_usd: null
+  presupuesto_restante: null
+  vence: '2026-12-08'
+  estado: vigente
+  uso: produccion
+  publicable: true
+  notas: 'Ficha T generada por el buscador: sin permiso, con crédito. Sólo el clip
+    de Twitch.'
+  nombre_visible: RealYisus_
+- id: t-danyfishy
+  tipo: T
+  creador: twitch.tv/danyfishy
+  credito: twitch.tv/danyfishy
+  origen: twitch
+  twitch_login: danyfishy
+  broadcaster_id: '482795228'
+  seguidores: 165207
+  seguidores_leidos: '2026-12-06'
+  juego: Fortnite
+  reglas:
+    duracion_s:
+    - 10
+    - 45
+    plataformas:
+    - shorts
+    - tiktok
+    - reels
+    permite_descarga: true
+    solo_clip: true
+    etiquetas_obligatorias:
+    - '#Fortnite'
+    - '#Gaming'
+    - '#Clips'
+    divulgacion: ninguna
+    audiencia: sin restricción
+  pilares:
+  - primeras_veces
+  - momentos
+  campana: null
+  tarifa_usd_por_mil: null
+  minimo_por_clip_usd: null
+  tope_por_clip_usd: null
+  presupuesto_restante: null
+  vence: '2026-12-08'
+  estado: vigente
+  uso: produccion
+  publicable: true
+  notas: 'Ficha T generada por el buscador: sin permiso, con crédito. Sólo el clip
+    de Twitch.'
+  nombre_visible: danyfishy
