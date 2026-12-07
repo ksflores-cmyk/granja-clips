@@ -295,6 +295,43 @@
    "ficha_id": "t-welchelas"
   },
   "video_id": "vKZjX4EQhIU",
+  "registrado": true,
+  "publico": true
+ },
+ {
+  "id": "shorts|72|2026-12-07T22:00:00.000Z",
+  "plataforma": "shorts",
+  "via": "youtube",
+  "toma": 72,
+  "dueAt": "2026-12-07T22:00:00.000Z",
+  "estado": "creado",
+  "titulo": "X9NIUM descubre por qué lanzan humo en el pasillo",
+  "creado_en": "2026-12-07T21:09:06.662672+00:00",
+  "datos": {
+   "toma": {
+    "numero": 72,
+    "claves": [
+     "BlatantBillowingCakeBrokeBack-GGuBWvjRoagCQ0uD"
+    ],
+    "id_origen": "BlatantBillowingCakeBrokeBack-GGuBWvjRoagCQ0uD",
+    "pilar": "primeras_veces",
+    "gancho": "Lanzamiento de humo táctico",
+    "duracion_s": 10.0,
+    "fuente_id": "t-x9nium",
+    "campana": "",
+    "historia": "",
+    "prueba": "corta-10-14:corta",
+    "prueba_nota": "",
+    "nota_edicion": ""
+   },
+   "textos": {
+    "texto": "X9NIUM descubre por qué lanzan humo en el pasillo\n\n🎥 twitch.tv/x9nium\n#CounterStrike #Gaming #Clips",
+    "titulo": "X9NIUM descubre por qué lanzan humo en el pasillo",
+    "credito": "🎥 twitch.tv/x9nium"
+   },
+   "ficha_id": "t-x9nium"
+  },
+  "video_id": "dg9v3ngZdl8",
   "registrado": true
  }
 ]

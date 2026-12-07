@@ -9257,7 +9257,8 @@
     "largo": 91
    },
    "ficha_id": "t-welchelas"
-  }
+  },
+  "ruta_borrada": true
  },
  {
   "id": "reels|71|2026-12-07T19:00:00.000Z",
@@ -9310,6 +9311,113 @@
     "largo": 94
    },
    "ficha_id": "t-welchelas"
+  },
+  "ruta_borrada": true
+ },
+ {
+  "id": "tiktok|72|2026-12-07T22:00:00.000Z",
+  "plataforma": "tiktok",
+  "toma": 72,
+  "dueAt": "2026-12-07T22:00:00.000Z",
+  "canal": "6afd2436ece6dfde5f046c7f",
+  "ruta": "tomas/2026-12-07/toma-072-3060d4b0.mp4",
+  "estado": "creado",
+  "post_id": "6b1720795e784f6756d597cd",
+  "intento": "dfd95016aedb443797c320f92ce4c63a",
+  "registrado": true,
+  "texto": "X9NIUM descubre por qué lanzan humo en el pasillo\n\n🎥 twitch.tv/x9nium\n#CounterStrike #Gaming #Clips",
+  "datos": {
+   "toma": {
+    "numero": 72,
+    "gancho": "Lanzamiento de humo táctico",
+    "pilar": "primeras_veces",
+    "fuente_id": "t-x9nium",
+    "caption": "X9NIUM descubre por qué lanzan humo en el pasillo",
+    "frase": "Que locura, chaval.",
+    "hablante": "X9NIUM",
+    "campana": "",
+    "duracion_s": 10.0,
+    "historia": "",
+    "prueba": "corta-10-14:corta",
+    "prueba_nota": "",
+    "nota_edicion": "",
+    "creador": "twitch.tv/x9nium",
+    "id_origen": "BlatantBillowingCakeBrokeBack-GGuBWvjRoagCQ0uD",
+    "claves": [
+     "BlatantBillowingCakeBrokeBack-GGuBWvjRoagCQ0uD"
+    ]
+   },
+   "textos": {
+    "texto": "X9NIUM descubre por qué lanzan humo en el pasillo\n\n🎥 twitch.tv/x9nium\n#CounterStrike #Gaming #Clips",
+    "titulo": null,
+    "credito": "🎥 twitch.tv/x9nium",
+    "etiquetas": [
+     "#CounterStrike",
+     "#Gaming",
+     "#Clips"
+    ],
+    "descripcion": "X9NIUM descubre por qué lanzan humo en el pasillo\n\n🎥 twitch.tv/x9nium\n#CounterStrike #Gaming #Clips",
+    "hashtags": [
+     "#CounterStrike",
+     "#Gaming",
+     "#Clips"
+    ],
+    "largo": 100
+   },
+   "ficha_id": "t-x9nium"
+  }
+ },
+ {
+  "id": "reels|72|2026-12-07T22:00:00.000Z",
+  "plataforma": "reels",
+  "toma": 72,
+  "dueAt": "2026-12-07T22:00:00.000Z",
+  "canal": "6afd2350ece6dfde5f045b08",
+  "ruta": "tomas/2026-12-07/toma-072-3060d4b0.mp4",
+  "estado": "creado",
+  "post_id": "6b17207a509b37cfc283bf6f",
+  "intento": "adf6e800c8d442cbb7d14d6d585e476b",
+  "registrado": true,
+  "texto": "X9NIUM descubre por qué lanzan humo en el pasillo\n\n🎥 twitch.tv/x9nium\n#CounterStrike #Gaming #Clips",
+  "datos": {
+   "toma": {
+    "numero": 72,
+    "gancho": "Lanzamiento de humo táctico",
+    "pilar": "primeras_veces",
+    "fuente_id": "t-x9nium",
+    "caption": "X9NIUM descubre por qué lanzan humo en el pasillo",
+    "frase": "Que locura, chaval.",
+    "hablante": "X9NIUM",
+    "campana": "",
+    "duracion_s": 10.0,
+    "historia": "",
+    "prueba": "corta-10-14:corta",
+    "prueba_nota": "",
+    "nota_edicion": "",
+    "creador": "twitch.tv/x9nium",
+    "id_origen": "BlatantBillowingCakeBrokeBack-GGuBWvjRoagCQ0uD",
+    "claves": [
+     "BlatantBillowingCakeBrokeBack-GGuBWvjRoagCQ0uD"
+    ]
+   },
+   "textos": {
+    "texto": "X9NIUM descubre por qué lanzan humo en el pasillo\n\n🎥 twitch.tv/x9nium\n#CounterStrike #Gaming #Clips",
+    "titulo": null,
+    "credito": "🎥 twitch.tv/x9nium",
+    "etiquetas": [
+     "#CounterStrike",
+     "#Gaming",
+     "#Clips"
+    ],
+    "descripcion": "X9NIUM descubre por qué lanzan humo en el pasillo\n\n🎥 twitch.tv/x9nium\n#CounterStrike #Gaming #Clips",
+    "hashtags": [
+     "#CounterStrike",
+     "#Gaming",
+     "#Clips"
+    ],
+    "largo": 103
+   },
+   "ficha_id": "t-x9nium"
   }
  }
 ]
