@@ -8825,7 +8825,8 @@
     "largo": 98
    },
    "ficha_id": "t-ag-deivi"
-  }
+  },
+  "ruta_borrada": true
  },
  {
   "id": "reels|67|2026-12-06T22:00:00.000Z",
@@ -8878,6 +8879,113 @@
     "largo": 101
    },
    "ficha_id": "t-ag-deivi"
+  },
+  "ruta_borrada": true
+ },
+ {
+  "id": "tiktok|68|2026-12-07T04:30:00.000Z",
+  "plataforma": "tiktok",
+  "toma": 68,
+  "dueAt": "2026-12-07T04:30:00.000Z",
+  "canal": "6afd2436ece6dfde5f046c7f",
+  "ruta": "tomas/2026-12-06/toma-068-a73ce989.mp4",
+  "estado": "creado",
+  "post_id": "6b163107e32eb2caf2123787",
+  "intento": "fb7071afa64a4697ae6e4c14b7e34c92",
+  "registrado": true,
+  "texto": "Así se conduce (o no) en Vice City\n\n🎥 twitch.tv/manulanda\n#GTA6 #GTAVI #GrandTheftAutoVI",
+  "datos": {
+   "toma": {
+    "numero": 68,
+    "gancho": "Conducción técnica en Vice City",
+    "pilar": "primeras_veces",
+    "fuente_id": "t-manulanda",
+    "caption": "Así se conduce (o no) en Vice City",
+    "frase": "Vamos.",
+    "hablante": "MANULANDA",
+    "campana": "",
+    "duracion_s": 12.0,
+    "historia": "",
+    "prueba": "corta-10-14:corta",
+    "prueba_nota": "",
+    "nota_edicion": "",
+    "creador": "twitch.tv/manulanda",
+    "id_origen": "AstuteBlightedPieNotATK-N3LUx63Teu2n-xEP",
+    "claves": [
+     "AstuteBlightedPieNotATK-N3LUx63Teu2n-xEP"
+    ]
+   },
+   "textos": {
+    "texto": "Así se conduce (o no) en Vice City\n\n🎥 twitch.tv/manulanda\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "titulo": null,
+    "credito": "🎥 twitch.tv/manulanda",
+    "etiquetas": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "descripcion": "Así se conduce (o no) en Vice City\n\n🎥 twitch.tv/manulanda\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "hashtags": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "largo": 89
+   },
+   "ficha_id": "t-manulanda"
+  }
+ },
+ {
+  "id": "reels|68|2026-12-07T04:30:00.000Z",
+  "plataforma": "reels",
+  "toma": 68,
+  "dueAt": "2026-12-07T04:30:00.000Z",
+  "canal": "6afd2350ece6dfde5f045b08",
+  "ruta": "tomas/2026-12-06/toma-068-a73ce989.mp4",
+  "estado": "creado",
+  "post_id": "6b163108c706e62d562e2b39",
+  "intento": "d13ded00af174d2c8d336b9b821459a0",
+  "registrado": true,
+  "texto": "Así se conduce (o no) en Vice City\n\n🎥 twitch.tv/manulanda\n#GTA6 #GTAVI #GrandTheftAutoVI",
+  "datos": {
+   "toma": {
+    "numero": 68,
+    "gancho": "Conducción técnica en Vice City",
+    "pilar": "primeras_veces",
+    "fuente_id": "t-manulanda",
+    "caption": "Así se conduce (o no) en Vice City",
+    "frase": "Vamos.",
+    "hablante": "MANULANDA",
+    "campana": "",
+    "duracion_s": 12.0,
+    "historia": "",
+    "prueba": "corta-10-14:corta",
+    "prueba_nota": "",
+    "nota_edicion": "",
+    "creador": "twitch.tv/manulanda",
+    "id_origen": "AstuteBlightedPieNotATK-N3LUx63Teu2n-xEP",
+    "claves": [
+     "AstuteBlightedPieNotATK-N3LUx63Teu2n-xEP"
+    ]
+   },
+   "textos": {
+    "texto": "Así se conduce (o no) en Vice City\n\n🎥 twitch.tv/manulanda\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "titulo": null,
+    "credito": "🎥 twitch.tv/manulanda",
+    "etiquetas": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "descripcion": "Así se conduce (o no) en Vice City\n\n🎥 twitch.tv/manulanda\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "hashtags": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "largo": 92
+   },
+   "ficha_id": "t-manulanda"
   }
  }
 ]

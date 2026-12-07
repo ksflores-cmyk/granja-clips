@@ -1519,7 +1519,7 @@
   origen: twitch
   twitch_login: superblazing_
   broadcaster_id: '573251394'
-  seguidores: 29191
+  seguidores: 29193
   seguidores_leidos: '2026-12-06'
   juego: GTA 6
   reglas:
@@ -8481,7 +8481,7 @@
   twitch_login: extremebreaker1
   broadcaster_id: '35978160'
   seguidores: 41232
-  seguidores_leidos: '2026-12-02'
+  seguidores_leidos: '2026-12-06'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -8507,7 +8507,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-12-04'
+  vence: '2026-12-08'
   estado: vigente
   uso: produccion
   publicable: true
@@ -8644,7 +8644,7 @@
   origen: twitch
   twitch_login: luuuklz
   broadcaster_id: '523267558'
-  seguidores: 80933
+  seguidores: 80934
   seguidores_leidos: '2026-12-06'
   juego: GTA 6
   reglas:
@@ -9423,7 +9423,7 @@
   origen: twitch
   twitch_login: godfreddy
   broadcaster_id: '91956764'
-  seguidores: 47927
+  seguidores: 47928
   seguidores_leidos: '2026-12-06'
   juego: GTA 6
   reglas:
@@ -10981,7 +10981,7 @@
   origen: twitch
   twitch_login: ariplaytc
   broadcaster_id: '136956910'
-  seguidores: 27948
+  seguidores: 27947
   seguidores_leidos: '2026-12-06'
   juego: GTA 6
   reglas:
@@ -16147,7 +16147,7 @@
   origen: twitch
   twitch_login: arecita_xzx
   broadcaster_id: '985215188'
-  seguidores: 10564
+  seguidores: 10565
   seguidores_leidos: '2026-12-06'
   juego: GTA 6
   reglas:
@@ -16270,7 +16270,7 @@
   origen: twitch
   twitch_login: valdesmike
   broadcaster_id: '611280389'
-  seguidores: 35574
+  seguidores: 35579
   seguidores_leidos: '2026-12-06'
   juego: GTA 6
   reglas:
@@ -16345,3 +16345,126 @@
   notas: 'Ficha T generada por el buscador: sin permiso, con crédito. Sólo el clip
     de Twitch.'
   nombre_visible: DylanBoyc
+- id: t-gordorlztv
+  tipo: T
+  creador: twitch.tv/gordorlztv
+  credito: twitch.tv/gordorlztv
+  origen: twitch
+  twitch_login: gordorlztv
+  broadcaster_id: '46786916'
+  seguidores: 3072
+  seguidores_leidos: '2026-12-06'
+  juego: GTA 6
+  reglas:
+    duracion_s:
+    - 10
+    - 45
+    plataformas:
+    - shorts
+    - tiktok
+    - reels
+    permite_descarga: true
+    solo_clip: true
+    etiquetas_obligatorias:
+    - '#GTA6'
+    - '#GTAVI'
+    - '#GrandTheftAutoVI'
+    divulgacion: ninguna
+    audiencia: sin restricción
+  pilares:
+  - primeras_veces
+  - momentos
+  campana: null
+  tarifa_usd_por_mil: null
+  minimo_por_clip_usd: null
+  tope_por_clip_usd: null
+  presupuesto_restante: null
+  vence: '2026-12-08'
+  estado: vigente
+  uso: produccion
+  publicable: true
+  notas: 'Ficha T generada por el buscador: sin permiso, con crédito. Sólo el clip
+    de Twitch.'
+  nombre_visible: GordoRlzTV
+- id: t-juaanch1
+  tipo: T
+  creador: twitch.tv/juaanch1
+  credito: twitch.tv/juaanch1
+  origen: twitch
+  twitch_login: juaanch1
+  broadcaster_id: '507208712'
+  seguidores: 26027
+  seguidores_leidos: '2026-12-06'
+  juego: GTA 6
+  reglas:
+    duracion_s:
+    - 10
+    - 45
+    plataformas:
+    - shorts
+    - tiktok
+    - reels
+    permite_descarga: true
+    solo_clip: true
+    etiquetas_obligatorias:
+    - '#GTA6'
+    - '#GTAVI'
+    - '#GrandTheftAutoVI'
+    divulgacion: ninguna
+    audiencia: sin restricción
+  pilares:
+  - primeras_veces
+  - momentos
+  campana: null
+  tarifa_usd_por_mil: null
+  minimo_por_clip_usd: null
+  tope_por_clip_usd: null
+  presupuesto_restante: null
+  vence: '2026-12-08'
+  estado: vigente
+  uso: produccion
+  publicable: true
+  notas: 'Ficha T generada por el buscador: sin permiso, con crédito. Sólo el clip
+    de Twitch.'
+  nombre_visible: juaanch1
+- id: t-meoowlody
+  tipo: T
+  creador: twitch.tv/meoowlody
+  credito: twitch.tv/meoowlody
+  origen: twitch
+  twitch_login: meoowlody
+  broadcaster_id: '58690551'
+  seguidores: 3837
+  seguidores_leidos: '2026-12-06'
+  juego: GTA 6
+  reglas:
+    duracion_s:
+    - 10
+    - 45
+    plataformas:
+    - shorts
+    - tiktok
+    - reels
+    permite_descarga: true
+    solo_clip: true
+    etiquetas_obligatorias:
+    - '#GTA6'
+    - '#GTAVI'
+    - '#GrandTheftAutoVI'
+    divulgacion: ninguna
+    audiencia: sin restricción
+  pilares:
+  - primeras_veces
+  - momentos
+  campana: null
+  tarifa_usd_por_mil: null
+  minimo_por_clip_usd: null
+  tope_por_clip_usd: null
+  presupuesto_restante: null
+  vence: '2026-12-08'
+  estado: vigente
+  uso: produccion
+  publicable: true
+  notas: 'Ficha T generada por el buscador: sin permiso, con crédito. Sólo el clip
+    de Twitch.'
+  nombre_visible: MeoowLoDy

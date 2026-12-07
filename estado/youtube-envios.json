@@ -110,7 +110,8 @@
   },
   "video_id": "dQcMfGc0UDk",
   "registrado": true,
-  "publico": true
+  "publico": true,
+  "cerrado": true
  },
  {
   "id": "shorts|67|2026-12-06T22:00:00.000Z",
@@ -146,6 +147,43 @@
    "ficha_id": "t-ag-deivi"
   },
   "video_id": "MLeYo_OYxSk",
+  "registrado": true,
+  "publico": true
+ },
+ {
+  "id": "shorts|68|2026-12-07T04:30:00.000Z",
+  "plataforma": "shorts",
+  "via": "youtube",
+  "toma": 68,
+  "dueAt": "2026-12-07T04:30:00.000Z",
+  "estado": "creado",
+  "titulo": "Así se conduce (o no) en Vice City",
+  "creado_en": "2026-12-07T04:07:29.926586+00:00",
+  "datos": {
+   "toma": {
+    "numero": 68,
+    "claves": [
+     "AstuteBlightedPieNotATK-N3LUx63Teu2n-xEP"
+    ],
+    "id_origen": "AstuteBlightedPieNotATK-N3LUx63Teu2n-xEP",
+    "pilar": "primeras_veces",
+    "gancho": "Conducción técnica en Vice City",
+    "duracion_s": 12.0,
+    "fuente_id": "t-manulanda",
+    "campana": "",
+    "historia": "",
+    "prueba": "corta-10-14:corta",
+    "prueba_nota": "",
+    "nota_edicion": ""
+   },
+   "textos": {
+    "texto": "Así se conduce (o no) en Vice City\n\n🎥 twitch.tv/manulanda\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "titulo": "Así se conduce (o no) en Vice City",
+    "credito": "🎥 twitch.tv/manulanda"
+   },
+   "ficha_id": "t-manulanda"
+  },
+  "video_id": "8qorfBxPsGA",
   "registrado": true
  }
 ]
