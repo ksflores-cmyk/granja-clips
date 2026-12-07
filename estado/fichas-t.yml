@@ -212,8 +212,8 @@
   origen: twitch
   twitch_login: sajonarco
   broadcaster_id: '93191106'
-  seguidores: 67547
-  seguidores_leidos: '2026-12-06'
+  seguidores: 67549
+  seguidores_leidos: '2026-12-07'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -239,7 +239,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-12-08'
+  vence: '2026-12-09'
   estado: vigente
   uso: produccion
   publicable: true
@@ -376,8 +376,8 @@
   origen: twitch
   twitch_login: flowstreetvi
   broadcaster_id: '175772774'
-  seguidores: 18831
-  seguidores_leidos: '2026-12-01'
+  seguidores: 18872
+  seguidores_leidos: '2026-12-07'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -403,7 +403,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-12-03'
+  vence: '2026-12-09'
   estado: vigente
   uso: produccion
   publicable: true
@@ -742,8 +742,8 @@
   origen: twitch
   twitch_login: miriam_petricor
   broadcaster_id: '577594813'
-  seguidores: 88728
-  seguidores_leidos: '2026-12-06'
+  seguidores: 88744
+  seguidores_leidos: '2026-12-07'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -769,7 +769,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-12-08'
+  vence: '2026-12-09'
   estado: vigente
   uso: produccion
   publicable: true
@@ -3068,8 +3068,8 @@
   origen: twitch
   twitch_login: angeloso93
   broadcaster_id: '498408159'
-  seguidores: 10777
-  seguidores_leidos: '2026-12-06'
+  seguidores: 10778
+  seguidores_leidos: '2026-12-07'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -3095,7 +3095,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-12-08'
+  vence: '2026-12-09'
   estado: vigente
   uso: produccion
   publicable: true
@@ -3109,8 +3109,8 @@
   origen: twitch
   twitch_login: sadlyy_
   broadcaster_id: '557928140'
-  seguidores: 9148
-  seguidores_leidos: '2026-12-06'
+  seguidores: 9154
+  seguidores_leidos: '2026-12-07'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -3136,7 +3136,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-12-08'
+  vence: '2026-12-09'
   estado: vigente
   uso: produccion
   publicable: true
@@ -6471,8 +6471,8 @@
   origen: twitch
   twitch_login: welchelas
   broadcaster_id: '714967809'
-  seguidores: 53596
-  seguidores_leidos: '2026-12-01'
+  seguidores: 53669
+  seguidores_leidos: '2026-12-07'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -6498,7 +6498,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-12-03'
+  vence: '2026-12-09'
   estado: vigente
   uso: produccion
   publicable: true
@@ -11063,8 +11063,8 @@
   origen: twitch
   twitch_login: luciasobredo
   broadcaster_id: '526456017'
-  seguidores: 10907
-  seguidores_leidos: '2026-12-06'
+  seguidores: 10906
+  seguidores_leidos: '2026-12-07'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -11090,7 +11090,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-12-08'
+  vence: '2026-12-09'
   estado: vigente
   uso: produccion
   publicable: true
@@ -12170,8 +12170,8 @@
   origen: twitch
   twitch_login: misspolaroid
   broadcaster_id: '113058762'
-  seguidores: 100359
-  seguidores_leidos: '2026-12-06'
+  seguidores: 100364
+  seguidores_leidos: '2026-12-07'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -12197,7 +12197,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-12-08'
+  vence: '2026-12-09'
   estado: vigente
   uso: produccion
   publicable: true
@@ -13441,8 +13441,8 @@
   origen: twitch
   twitch_login: zweit
   broadcaster_id: '431965461'
-  seguidores: 2449
-  seguidores_leidos: '2026-12-05'
+  seguidores: 2448
+  seguidores_leidos: '2026-12-07'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -13468,7 +13468,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-12-07'
+  vence: '2026-12-09'
   estado: vigente
   uso: produccion
   publicable: true
@@ -16311,8 +16311,8 @@
   origen: twitch
   twitch_login: dylanboyc
   broadcaster_id: '419392637'
-  seguidores: 6293
-  seguidores_leidos: '2026-12-06'
+  seguidores: 6298
+  seguidores_leidos: '2026-12-07'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -16338,7 +16338,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-12-08'
+  vence: '2026-12-09'
   estado: vigente
   uso: produccion
   publicable: true

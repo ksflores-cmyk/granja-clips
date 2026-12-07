@@ -116,3 +116,4 @@
 {"fecha": "2026-12-06T11:06:40-06:00", "fuente": "ZanyFrigidShieldKippa-N29_tr1ZT87hstE3", "ronda": 2, "decision": "todavia_no", "motivos": ["historia: ritmo: sólo 1 de 5 pares de fotogramas cambian (imagen casi fija)", "subtitulos: botones: 7% de la franja de los botones de la app es papel de marca (máximo 6%)"], "proveedores": ["regla", "sin-ia"]}
 {"fecha": "2026-12-06T15:10:30-06:00", "fuente": "PatientWrongCodPeanutButterJellyTime-WuzMr_7ptRes7hBc", "ronda": 1, "decision": "pasa", "motivos": [], "proveedores": ["regla", "sin-ia"]}
 {"fecha": "2026-12-06T22:05:40-06:00", "fuente": "AstuteBlightedPieNotATK-N3LUx63Teu2n-xEP", "ronda": 1, "decision": "pasa", "motivos": [], "proveedores": ["regla", "sin-ia"]}
+{"fecha": "2026-12-07T08:07:28-06:00", "fuente": "TawdryKnottyElephantDoubleRainbow-Z96Ohj_zfn93V7YR", "ronda": 1, "decision": "pasa", "motivos": [], "proveedores": ["regla", "sin-ia"]}

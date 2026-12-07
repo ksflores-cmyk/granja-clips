@@ -8989,5 +8989,111 @@
    "ficha_id": "t-manulanda"
   },
   "ruta_borrada": true
+ },
+ {
+  "id": "tiktok|69|2026-12-07T15:00:00.000Z",
+  "plataforma": "tiktok",
+  "toma": 69,
+  "dueAt": "2026-12-07T15:00:00.000Z",
+  "canal": "6afd2436ece6dfde5f046c7f",
+  "ruta": "tomas/2026-12-07/toma-069-13a53f07.mp4",
+  "estado": "creado",
+  "post_id": "6b16bdae838a4f4c916e0743",
+  "intento": "403c2ce145f64478b629223781fd1ba5",
+  "registrado": true,
+  "texto": "Nunca dispares sin cobertura en este tiroteo\n\n🎥 twitch.tv/welchelas\n#GTA6 #GTAVI #GrandTheftAutoVI",
+  "datos": {
+   "toma": {
+    "numero": 69,
+    "gancho": "Muerte repentina en el tiroteo",
+    "pilar": "primeras_veces",
+    "fuente_id": "t-welchelas",
+    "caption": "Nunca dispares sin cobertura en este tiroteo",
+    "frase": "¡Y eso! ¡No! ¡Qué mierda! ¡Qué mierda, no!",
+    "hablante": "WELCHELAS",
+    "campana": "",
+    "duracion_s": 16.5,
+    "historia": "",
+    "prueba": "corta-10-14:control",
+    "prueba_nota": "",
+    "nota_edicion": "",
+    "creador": "twitch.tv/welchelas",
+    "id_origen": "TawdryKnottyElephantDoubleRainbow-Z96Ohj_zfn93V7YR",
+    "claves": [
+     "TawdryKnottyElephantDoubleRainbow-Z96Ohj_zfn93V7YR"
+    ]
+   },
+   "textos": {
+    "texto": "Nunca dispares sin cobertura en este tiroteo\n\n🎥 twitch.tv/welchelas\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "titulo": null,
+    "credito": "🎥 twitch.tv/welchelas",
+    "etiquetas": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "descripcion": "Nunca dispares sin cobertura en este tiroteo\n\n🎥 twitch.tv/welchelas\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "hashtags": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "largo": 99
+   },
+   "ficha_id": "t-welchelas"
+  }
+ },
+ {
+  "id": "reels|69|2026-12-07T15:00:00.000Z",
+  "plataforma": "reels",
+  "toma": 69,
+  "dueAt": "2026-12-07T15:00:00.000Z",
+  "canal": "6afd2350ece6dfde5f045b08",
+  "ruta": "tomas/2026-12-07/toma-069-13a53f07.mp4",
+  "estado": "creado",
+  "post_id": "6b16bdaf2c080d45f8144208",
+  "intento": "bca3312bf06b44428261b744aa7fe88f",
+  "registrado": true,
+  "texto": "Nunca dispares sin cobertura en este tiroteo\n\n🎥 twitch.tv/welchelas\n#GTA6 #GTAVI #GrandTheftAutoVI",
+  "datos": {
+   "toma": {
+    "numero": 69,
+    "gancho": "Muerte repentina en el tiroteo",
+    "pilar": "primeras_veces",
+    "fuente_id": "t-welchelas",
+    "caption": "Nunca dispares sin cobertura en este tiroteo",
+    "frase": "¡Y eso! ¡No! ¡Qué mierda! ¡Qué mierda, no!",
+    "hablante": "WELCHELAS",
+    "campana": "",
+    "duracion_s": 16.5,
+    "historia": "",
+    "prueba": "corta-10-14:control",
+    "prueba_nota": "",
+    "nota_edicion": "",
+    "creador": "twitch.tv/welchelas",
+    "id_origen": "TawdryKnottyElephantDoubleRainbow-Z96Ohj_zfn93V7YR",
+    "claves": [
+     "TawdryKnottyElephantDoubleRainbow-Z96Ohj_zfn93V7YR"
+    ]
+   },
+   "textos": {
+    "texto": "Nunca dispares sin cobertura en este tiroteo\n\n🎥 twitch.tv/welchelas\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "titulo": null,
+    "credito": "🎥 twitch.tv/welchelas",
+    "etiquetas": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "descripcion": "Nunca dispares sin cobertura en este tiroteo\n\n🎥 twitch.tv/welchelas\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "hashtags": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "largo": 102
+   },
+   "ficha_id": "t-welchelas"
+  }
  }
 ]

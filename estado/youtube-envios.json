@@ -186,5 +186,41 @@
   "video_id": "8qorfBxPsGA",
   "registrado": true,
   "publico": true
+ },
+ {
+  "id": "shorts|69|2026-12-07T15:00:00.000Z",
+  "plataforma": "shorts",
+  "via": "youtube",
+  "toma": 69,
+  "dueAt": "2026-12-07T15:00:00.000Z",
+  "estado": "creado",
+  "titulo": "Nunca dispares sin cobertura en este tiroteo",
+  "creado_en": "2026-12-07T14:07:36.746896+00:00",
+  "datos": {
+   "toma": {
+    "numero": 69,
+    "claves": [
+     "TawdryKnottyElephantDoubleRainbow-Z96Ohj_zfn93V7YR"
+    ],
+    "id_origen": "TawdryKnottyElephantDoubleRainbow-Z96Ohj_zfn93V7YR",
+    "pilar": "primeras_veces",
+    "gancho": "Muerte repentina en el tiroteo",
+    "duracion_s": 16.5,
+    "fuente_id": "t-welchelas",
+    "campana": "",
+    "historia": "",
+    "prueba": "corta-10-14:control",
+    "prueba_nota": "",
+    "nota_edicion": ""
+   },
+   "textos": {
+    "texto": "Nunca dispares sin cobertura en este tiroteo\n\n🎥 twitch.tv/welchelas\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "titulo": "Nunca dispares sin cobertura en este tiroteo",
+    "credito": "🎥 twitch.tv/welchelas"
+   },
+   "ficha_id": "t-welchelas"
+  },
+  "video_id": "4aZCLXrZ6_I",
+  "registrado": true
  }
 ]
