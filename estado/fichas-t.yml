@@ -743,7 +743,7 @@
   origen: twitch
   twitch_login: miriam_petricor
   broadcaster_id: '577594813'
-  seguidores: 88749
+  seguidores: 88752
   seguidores_leidos: '2026-12-07'
   juego: GTA 6
   reglas:
@@ -1151,7 +1151,7 @@
   origen: twitch
   twitch_login: ishika
   broadcaster_id: '157248383'
-  seguidores: 30339
+  seguidores: 30343
   seguidores_leidos: '2026-12-07'
   juego: GTA 6
   reglas:
@@ -1192,7 +1192,7 @@
   origen: twitch
   twitch_login: agustinitita
   broadcaster_id: '547214346'
-  seguidores: 35939
+  seguidores: 35940
   seguidores_leidos: '2026-12-07'
   juego: GTA 6
   reglas:
@@ -6964,8 +6964,8 @@
   origen: twitch
   twitch_login: cartanyaaa
   broadcaster_id: '120110085'
-  seguidores: 62268
-  seguidores_leidos: '2026-12-06'
+  seguidores: 62270
+  seguidores_leidos: '2026-12-07'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -6991,7 +6991,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-12-08'
+  vence: '2026-12-09'
   estado: vigente
   uso: produccion
   publicable: true
@@ -9178,7 +9178,7 @@
   origen: twitch
   twitch_login: adrianranaa
   broadcaster_id: '1362594020'
-  seguidores: 5503
+  seguidores: 5504
   seguidores_leidos: '2026-12-07'
   juego: GTA 6
   reglas:
@@ -9260,7 +9260,7 @@
   origen: twitch
   twitch_login: c_4tro
   broadcaster_id: '904730207'
-  seguidores: 19510
+  seguidores: 19513
   seguidores_leidos: '2026-12-07'
   juego: GTA 6
   reglas:
@@ -10080,8 +10080,8 @@
   origen: twitch
   twitch_login: nuriapikotre
   broadcaster_id: '243696791'
-  seguidores: 3065
-  seguidores_leidos: '2026-11-29'
+  seguidores: 3087
+  seguidores_leidos: '2026-12-07'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -10107,7 +10107,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-12-01'
+  vence: '2026-12-09'
   estado: vigente
   uso: produccion
   publicable: true
@@ -13032,7 +13032,7 @@
   origen: twitch
   twitch_login: christolp
   broadcaster_id: '803379948'
-  seguidores: 6645
+  seguidores: 6646
   seguidores_leidos: '2026-12-07'
   juego: GTA 6
   reglas:
@@ -16510,3 +16510,44 @@
   notas: 'Ficha T generada por el buscador: sin permiso, con crédito. Sólo el clip
     de Twitch.'
   nombre_visible: GordeteeFN
+- id: t-javinakama
+  tipo: T
+  creador: twitch.tv/javinakama
+  credito: twitch.tv/javinakama
+  origen: twitch
+  twitch_login: javinakama
+  broadcaster_id: '92696179'
+  seguidores: 4448
+  seguidores_leidos: '2026-12-07'
+  juego: GTA 6
+  reglas:
+    duracion_s:
+    - 10
+    - 45
+    plataformas:
+    - shorts
+    - tiktok
+    - reels
+    permite_descarga: true
+    solo_clip: true
+    etiquetas_obligatorias:
+    - '#GTA6'
+    - '#GTAVI'
+    - '#GrandTheftAutoVI'
+    divulgacion: ninguna
+    audiencia: sin restricción
+  pilares:
+  - primeras_veces
+  - momentos
+  campana: null
+  tarifa_usd_por_mil: null
+  minimo_por_clip_usd: null
+  tope_por_clip_usd: null
+  presupuesto_restante: null
+  vence: '2026-12-09'
+  estado: vigente
+  uso: produccion
+  publicable: true
+  notas: 'Ficha T generada por el buscador: sin permiso, con crédito. Sólo el clip
+    de Twitch.'
+  nombre_visible: JaviNakama

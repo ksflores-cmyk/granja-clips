@@ -258,6 +258,43 @@
    "ficha_id": "t-radossb"
   },
   "video_id": "67xWZH1Jjvg",
+  "registrado": true,
+  "publico": true
+ },
+ {
+  "id": "shorts|71|2026-12-07T19:00:00.000Z",
+  "plataforma": "shorts",
+  "via": "youtube",
+  "toma": 71,
+  "dueAt": "2026-12-07T19:00:00.000Z",
+  "estado": "creado",
+  "titulo": "Welchelas cae en una trampa insólita",
+  "creado_en": "2026-12-07T18:09:42.722509+00:00",
+  "datos": {
+   "toma": {
+    "numero": 71,
+    "claves": [
+     "CuriousJollySalmonPoooound-A4_zfSDfx-kdBoIP"
+    ],
+    "id_origen": "CuriousJollySalmonPoooound-A4_zfSDfx-kdBoIP",
+    "pilar": "primeras_veces",
+    "gancho": "Caída en plataforma elevadora",
+    "duracion_s": 29.82,
+    "fuente_id": "t-welchelas",
+    "campana": "",
+    "historia": "",
+    "prueba": "corta-10-14:control",
+    "prueba_nota": "",
+    "nota_edicion": ""
+   },
+   "textos": {
+    "texto": "Welchelas cae en una trampa insólita\n\n🎥 twitch.tv/welchelas\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "titulo": "Welchelas cae en una trampa insólita",
+    "credito": "🎥 twitch.tv/welchelas"
+   },
+   "ficha_id": "t-welchelas"
+  },
+  "video_id": "vKZjX4EQhIU",
   "registrado": true
  }
 ]

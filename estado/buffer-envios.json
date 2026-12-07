@@ -9149,7 +9149,8 @@
     "largo": 100
    },
    "ficha_id": "t-radossb"
-  }
+  },
+  "ruta_borrada": true
  },
  {
   "id": "reels|70|2026-12-07T17:30:00.000Z",
@@ -9202,6 +9203,113 @@
     "largo": 103
    },
    "ficha_id": "t-radossb"
+  },
+  "ruta_borrada": true
+ },
+ {
+  "id": "tiktok|71|2026-12-07T19:00:00.000Z",
+  "plataforma": "tiktok",
+  "toma": 71,
+  "dueAt": "2026-12-07T19:00:00.000Z",
+  "canal": "6afd2436ece6dfde5f046c7f",
+  "ruta": "tomas/2026-12-07/toma-071-6f91adf1.mp4",
+  "estado": "creado",
+  "post_id": "6b16f670cc739b9e61cbf558",
+  "intento": "24b494547e67477fb6a064068f545093",
+  "registrado": true,
+  "texto": "Welchelas cae en una trampa insólita\n\n🎥 twitch.tv/welchelas\n#GTA6 #GTAVI #GrandTheftAutoVI",
+  "datos": {
+   "toma": {
+    "numero": 71,
+    "gancho": "Caída en plataforma elevadora",
+    "pilar": "primeras_veces",
+    "fuente_id": "t-welchelas",
+    "caption": "Welchelas cae en una trampa insólita",
+    "frase": "Siempre he querido subirme a uno de estos, madres.",
+    "hablante": "WELCHELAS",
+    "campana": "",
+    "duracion_s": 29.82,
+    "historia": "",
+    "prueba": "corta-10-14:control",
+    "prueba_nota": "",
+    "nota_edicion": "",
+    "creador": "twitch.tv/welchelas",
+    "id_origen": "CuriousJollySalmonPoooound-A4_zfSDfx-kdBoIP",
+    "claves": [
+     "CuriousJollySalmonPoooound-A4_zfSDfx-kdBoIP"
+    ]
+   },
+   "textos": {
+    "texto": "Welchelas cae en una trampa insólita\n\n🎥 twitch.tv/welchelas\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "titulo": null,
+    "credito": "🎥 twitch.tv/welchelas",
+    "etiquetas": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "descripcion": "Welchelas cae en una trampa insólita\n\n🎥 twitch.tv/welchelas\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "hashtags": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "largo": 91
+   },
+   "ficha_id": "t-welchelas"
+  }
+ },
+ {
+  "id": "reels|71|2026-12-07T19:00:00.000Z",
+  "plataforma": "reels",
+  "toma": 71,
+  "dueAt": "2026-12-07T19:00:00.000Z",
+  "canal": "6afd2350ece6dfde5f045b08",
+  "ruta": "tomas/2026-12-07/toma-071-6f91adf1.mp4",
+  "estado": "creado",
+  "post_id": "6b16f670b0836c702c125649",
+  "intento": "4d5f659f26f049119a30e8a1c2b0bb7b",
+  "registrado": true,
+  "texto": "Welchelas cae en una trampa insólita\n\n🎥 twitch.tv/welchelas\n#GTA6 #GTAVI #GrandTheftAutoVI",
+  "datos": {
+   "toma": {
+    "numero": 71,
+    "gancho": "Caída en plataforma elevadora",
+    "pilar": "primeras_veces",
+    "fuente_id": "t-welchelas",
+    "caption": "Welchelas cae en una trampa insólita",
+    "frase": "Siempre he querido subirme a uno de estos, madres.",
+    "hablante": "WELCHELAS",
+    "campana": "",
+    "duracion_s": 29.82,
+    "historia": "",
+    "prueba": "corta-10-14:control",
+    "prueba_nota": "",
+    "nota_edicion": "",
+    "creador": "twitch.tv/welchelas",
+    "id_origen": "CuriousJollySalmonPoooound-A4_zfSDfx-kdBoIP",
+    "claves": [
+     "CuriousJollySalmonPoooound-A4_zfSDfx-kdBoIP"
+    ]
+   },
+   "textos": {
+    "texto": "Welchelas cae en una trampa insólita\n\n🎥 twitch.tv/welchelas\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "titulo": null,
+    "credito": "🎥 twitch.tv/welchelas",
+    "etiquetas": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "descripcion": "Welchelas cae en una trampa insólita\n\n🎥 twitch.tv/welchelas\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "hashtags": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "largo": 94
+   },
+   "ficha_id": "t-welchelas"
   }
  }
 ]
