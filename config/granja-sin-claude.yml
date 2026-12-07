@@ -1,0 +1,55 @@
+# Granja sin Claude (Kevin, 5 dic 2026: «Migra y apaga»; 7 dic: «cuidado no quiebres algo importante»).
+# Interruptor de los 3 flujos de GitHub Actions que reemplazan a las tareas programadas de Claude:
+#   .github/workflows/vigilante.yml      (antes «Clips · Vigilante cada 3 h»)
+#   .github/workflows/cierre-diario.yml  (antes «Clips · Cierre diario»)
+#   .github/workflows/radar.yml          (antes «Clips · Radar diario de campañas y streamers»)
+#
+# Con `activo: false` TODO corre en ensayo: lee y muestra lo que haría (y el diff de cada archivo), pero no escribe
+# en el repo, no hace commits, no relanza la fábrica y no abre issues. Fusionar la PR no cambia nada.
+# Un flujo sólo actúa si `activo: true` aquí arriba Y `activo: true` en su bloque. Cualquier otro valor = ensayo.
+# Fuera de `main` (una PR, otra rama) o con el ensayo pedido a mano, también es ensayo, diga lo que diga este archivo.
+#
+# Activación (Kevin, con su «Sí» en cada paso; detalle en procedimientos/granja-sin-claude.md):
+#   1) fusionar la PR; 2) ensayo de cada flujo comparado con la tarea de Claude del mismo día;
+#   3) `activo: true` y `vigilante.activo: true` (después cierre y radar);
+#   4) con 2 corridas reales en verde de un flujo, PAUSAR (no borrar) su tarea de Claude.
+activo: false
+
+vigilante:
+  activo: false
+  desde: "09:00"                  # horario de publicación (GT): fuera de él sólo informa
+  hasta: "22:00"
+  horas_sin_toma: 3               # dentro del horario, más de esto sin toma publicada o programada = relanzar
+  minutos_entre_relanzadas: 170   # una relanzada como mucho cada ~3 h (como la tarea de Claude, que corría cada 3 h)
+  corridas_en_rojo: 2             # tantas corridas seguidas de la fábrica en rojo = fallo de código (se anota, no se parchea)
+
+cierre:
+  activo: false
+  hora: "23:00"                   # desde esta hora GT se cierra el día de hoy; antes, el de ayer si falta
+  ventana_horas: 72               # tomas cuyas métricas se completan
+  max_llamadas_buffer: 6          # la cuota mensual de Buffer es compartida con la fábrica
+
+radar:
+  activo: false
+  hora: "10:00"                   # primera corrida del día desde esta hora GT
+  fuentes:
+    # openclip: tablero en markdown, se lee con código (sin modelo).
+    - {id: openclip-gta6, tipo: openclip, juego: GTA 6, url: "https://openclip.app/clipping/gta-6-clipping.md"}
+    # pagina: los ids de campaña se leen con código; títulos y cifras, con Gemini (si no hay cupo: «sin lectura hoy»).
+    - {id: cr-gtavi, tipo: pagina, juego: GTA 6, url: "https://contentrewards.com/c/discover/gtavi"}
+    - {id: cr-clipping, tipo: pagina, url: "https://contentrewards.com/c/discover/clipping"}
+    - {id: clipeamos, tipo: pagina, url: "https://www.clipeamos.com/"}
+  # Aviso a Kevin (issue con la etiqueta `radar`, uno al día como mucho): campaña nueva que no choca con la marca y
+  # es de GTA 6, o paga al menos `tarifa_min_aviso` por mil con al menos `queda_min_aviso` de presupuesto.
+  tarifa_min_aviso: 1.0
+  queda_min_aviso: 500
+  # Un título con cualquiera de estas palabras sueltas choca con la marca (logo, canción, IA, apuestas, producto) y no
+  # entra al Top 5 ni al aviso. Sin distinguir mayúsculas («bet» no excluye «Better»).
+  excluir_palabras: [logo, music, música, song, canción, edits, sound, audio, ai, ia, bet, apuestas, casino, 1win,
+                     crypto, perfume, trading]
+
+gemini:
+  # Sólo donde hace falta lenguaje (propuesta del cierre, títulos y cifras de las páginas del radar). Primero los -lite
+  # (500 llamadas al día en el nivel gratis, A-20261120-9). Si ninguno responde: «sin lectura hoy» y el flujo sigue en verde.
+  modelos: [gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-3-flash-preview]
+  tiempo_s: 60

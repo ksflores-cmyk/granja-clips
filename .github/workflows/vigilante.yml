@@ -1,0 +1,54 @@
+name: vigilante
+
+# Granja sin Claude (Kevin, 5 y 7 dic 2026: «Migra y apaga»): reemplaza la tarea de Claude «Clips · Vigilante cada 3 h».
+# Script sin modelo: fabrica/sin_claude/vigilante.py. Con el interruptor de config/granja-sin-claude.yml en false, en
+# una PR o con «ensayo» pedido a mano, sólo muestra lo que haría (no relanza la fábrica ni escribe nada).
+# Disparos: al terminar cada corrida de la fábrica (que dispara cron-job.org cada hora), un cron de respaldo por si la
+# fábrica deja de correr, a mano, y en ensayo en las PR que tocan estos archivos. No hace falta otro disparo externo.
+# Minutos: ~1 por corrida (~30 al día); el repo es público, sin tope (si vuelve a privado, cuentan).
+on:
+  workflow_run:
+    workflows: [fabrica]
+    types: [completed]
+  schedule:
+    - cron: "47 15,18,21,0,3 * * *"     # 09:47, 12:47, 15:47, 18:47 y 21:47 GT: respaldo si la fábrica no corre
+  workflow_dispatch:
+    inputs:
+      ensayo:
+        description: "Sólo mostrar lo que haría (no escribe ni relanza), diga lo que diga el interruptor"
+        type: boolean
+        default: true
+  pull_request:
+    types: [opened, synchronize, reopened, ready_for_review]
+    paths: [".github/workflows/vigilante.yml", "fabrica/sin_claude/**", "config/granja-sin-claude.yml"]
+
+permissions:
+  contents: write      # estado/vigilante.json (sólo en activo)
+  actions: write       # leer las corridas de la fábrica y relanzarla (sólo en activo)
+  issues: read         # alertas rojas abiertas
+
+concurrency:
+  group: vigilante-${{ github.event_name == 'pull_request' && github.ref || 'main' }}
+  cancel-in-progress: false
+
+jobs:
+  vigilante:
+    # Sólo las corridas de la fábrica en main (un ensayo de la fábrica desde otra rama no cuenta).
+    if: ${{ github.event_name != 'workflow_run' || github.event.workflow_run.head_branch == 'main' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    env:
+      PYTHONUNBUFFERED: "1"
+      GH_TOKEN: ${{ github.token }}
+      GRANJA_ENSAYO: ${{ (github.event_name == 'pull_request' || (github.event_name == 'workflow_dispatch' && inputs.ensayo)) && '1' || '' }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Partir de main al día
+        if: ${{ github.ref == 'refs/heads/main' }}
+        run: git fetch origin main && git reset --hard origin/main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install PyYAML==6.0.3 tzdata==2025.2
+      - name: Vigilante
+        run: python -m fabrica.sin_claude.vigilante

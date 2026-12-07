@@ -1,0 +1,55 @@
+name: radar
+
+# Granja sin Claude (Kevin, 5 y 7 dic 2026: «Migra y apaga»): reemplaza la tarea de Claude «Clips · Radar diario de
+# campañas y streamers». Script fabrica/sin_claude/radar.py: tablero de OpenClip con código, páginas de Content Rewards
+# y Clipeamos con código y, si faltan títulos o cifras, con Gemini gratis (sin cupo: «sin lectura hoy», en verde);
+# streamers nuevos del buscador T; Top 5 en fuentes-candidatas.md; aviso a Kevin con un issue `radar` (uno al día).
+# Con el interruptor de config/granja-sin-claude.yml en false, en una PR o con «ensayo» pedido a mano, sólo muestra lo
+# que haría y no escribe ni abre issues.
+# Disparos: al terminar cada corrida de la fábrica (corre una vez al día, desde las 10:00 GT), un cron de respaldo y a
+# mano. En ensayo, los disparos automáticos sólo leen en la hora de las 10 GT (como la tarea de Claude).
+on:
+  workflow_run:
+    workflows: [fabrica]
+    types: [completed]
+  schedule:
+    - cron: "13 17 * * *"      # 11:13 GT: respaldo si las corridas de la fábrica no lo dispararon
+  workflow_dispatch:
+    inputs:
+      ensayo:
+        description: "Sólo mostrar lo que haría (no escribe ni abre issues), diga lo que diga el interruptor"
+        type: boolean
+        default: true
+  pull_request:
+    types: [opened, synchronize, reopened, ready_for_review]
+    paths: [".github/workflows/radar.yml", "fabrica/sin_claude/**", "config/granja-sin-claude.yml"]
+
+permissions:
+  contents: write      # fuentes-candidatas.md y estado/radar.json (sólo en activo)
+  issues: write        # aviso a Kevin con la etiqueta `radar` (sólo en activo)
+
+concurrency:
+  group: radar-${{ github.event_name == 'pull_request' && github.ref || 'main' }}
+  cancel-in-progress: false
+
+jobs:
+  radar:
+    if: ${{ github.event_name != 'workflow_run' || github.event.workflow_run.head_branch == 'main' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    env:
+      PYTHONUNBUFFERED: "1"
+      GH_TOKEN: ${{ github.token }}
+      GRANJA_ENSAYO: ${{ (github.event_name == 'pull_request' || (github.event_name == 'workflow_dispatch' && inputs.ensayo)) && '1' || '' }}
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Partir de main al día
+        if: ${{ github.ref == 'refs/heads/main' }}
+        run: git fetch origin main && git reset --hard origin/main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install PyYAML==6.0.3 tzdata==2025.2
+      - name: Radar
+        run: python -m fabrica.sin_claude.radar

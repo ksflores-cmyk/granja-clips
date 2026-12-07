@@ -4,7 +4,8 @@ Lo llama `.github/workflows/auto-fusion.yml` cuando la puerta de una PR de una r
 checkout del código de la PR: lee la lista de archivos y el diff por la API de GitHub.
 
 Reglas fijas, por código (sin modelo), que mandan a Kevin en vez de fusionar:
-- toca `.github/` (workflows con secretos o permisos), `PAUSA`, `retiros.md` o `config/divulgacion.yml`;
+- toca `.github/` (workflows con secretos o permisos), `PAUSA`, `retiros.md`, `config/divulgacion.yml` o el
+  interruptor de la Granja sin Claude (`config/granja-sin-claude.yml`: encender cada flujo es un «Sí» de Kevin, 7 dic);
 - el diff trae algo con forma de clave (Google, GitHub, Supabase, Buffer, bloque PRIVATE KEY);
 - borra pruebas sin añadir otras (más de 20 líneas de `pruebas/` borradas y ninguna añadida).
 
@@ -27,7 +28,7 @@ from pathlib import Path
 from .config import cargar_yaml
 
 TOPE_DIFF = 180_000            # caracteres del diff que se le mandan al modelo
-PROTEGIDOS = (".github/", "PAUSA", "retiros.md", "config/divulgacion.yml")
+PROTEGIDOS = (".github/", "PAUSA", "retiros.md", "config/divulgacion.yml", "config/granja-sin-claude.yml")
 CLAVES = [re.compile(p) for p in (
     r"AIza[0-9A-Za-z_\-]{30,}",                    # Google
     r"gh[pousr]_[0-9A-Za-z]{30,}",                 # GitHub
