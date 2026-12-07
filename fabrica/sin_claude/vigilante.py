@@ -75,14 +75,14 @@ class Decision:
 
 
 def _es_relanzada(c: dict) -> bool:
-    """Un workflow_dispatch que no es el de cron-job.org (que dispara en el minuto 0 de cada hora): el del vigilante
-    (github-actions[bot]) o uno a mano."""
+    """Un workflow_dispatch que no es el de cron-job.org (que dispara en el minuto 0 de cada hora; con hasta 5 min de
+    retraso): el del vigilante (github-actions[bot]) o uno a mano."""
     if c.get("event") != "workflow_dispatch":
         return False
     if (c.get("triggering_actor") or {}).get("login") == BOT:
         return True
     t = _t(c.get("created_at"))
-    return bool(t) and t.minute not in (0, 1)
+    return bool(t) and t.minute > 5
 
 
 def ultima_relanzada(corridas: list[dict], anotadas: list[datetime] | None = None) -> datetime | None:
@@ -311,7 +311,7 @@ def main(argv=None, raiz=None, entorno=None, ejecutor=subprocess.run, ahora: dat
     for l in lineas:
         salida("  " + l)
     ef.resumen("Vigilante", lineas)
-    return 0
+    return 1 if ef.grave else 0
 
 
 if __name__ == "__main__":

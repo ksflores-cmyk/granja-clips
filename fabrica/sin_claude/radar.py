@@ -295,6 +295,30 @@ def excluida(c: dict, palabras: list[str]) -> str | None:
     return None
 
 
+# Un título en otro alfabeto (cirílico, hebreo, árabe, devanagari, tailandés, japonés, chino, coreano) pide otro idioma.
+RE_OTRA_ESCRITURA = re.compile("[\u0400-\u04FF\u0590-\u05FF\u0600-\u06FF\u0900-\u097F\u0E00-\u0E7F"
+                               "\u3040-\u30FF\u4E00-\u9FFF\uAC00-\uD7AF]")
+
+
+def otro_idioma(c: dict, palabras: list[str]) -> str | None:
+    """El canal es en español: una campaña que pide otro idioma (una palabra de idioma en el título o en las etiquetas,
+    o el título en otro alfabeto). Sin marca de idioma, entra."""
+    if RE_OTRA_ESCRITURA.search(c.get("titulo") or "") or excluida(c, palabras):
+        return "otro idioma"
+    return None
+
+
+def descartada(c: dict, descartes: dict) -> str | None:
+    """Descartada a mano por su brief (que el radar no lee): por id (`cr:<uuid>`), por uuid suelto o por título."""
+    uuid = RE_UUID.search(c.get("id") or "")
+    titulo = _norm(c.get("titulo") or "")
+    for clave, motivo in (descartes or {}).items():
+        clave = str(clave or "").strip()
+        if clave and (clave == c.get("id") or (uuid and uuid.group(0) in clave) or _norm(clave) == titulo):
+            return f"descartada ({str(motivo or 'a mano').split(';')[0].strip()})"
+    return None
+
+
 def es_gta(c: dict) -> bool:
     return bool(re.search(r"gta|grand theft", f"{c.get('juego') or ''} {c.get('titulo') or ''}", re.I))
 
@@ -440,8 +464,8 @@ def streamers_t(raiz) -> list[dict]:
 
 
 def sin_menciones(texto: str) -> str:
-    """Rompe «@usuario» con un carácter invisible para que GitHub no notifique a nadie."""
-    return re.sub(r"@(?=\w)", "@\u2060", texto)
+    """Rompe «@usuario» con un carácter invisible para que GitHub no notifique a nadie (sin tocar URLs ni correos)."""
+    return re.sub(r"(?<![\w/.])@(?=\w)", "@\u2060", texto)
 
 
 def _dia_gt(texto) -> date | None:
@@ -538,11 +562,14 @@ def main(argv=None, raiz=None, entorno=None, ejecutor=subprocess.run, ahora: dat
     palabras = list(modo.cfg.get("excluir_palabras") or [])
     plataformas_fuera = list(modo.cfg.get("excluir_plataformas") or [])
     palabras_juego = list(modo.cfg.get("palabras_juego") or [])
+    idiomas_fuera = list(modo.cfg.get("excluir_idiomas") or [])
+    descartes = modo.cfg.get("descartadas") if isinstance(modo.cfg.get("descartadas"), dict) else {}
 
     def motivo_fuera(c: dict) -> str | None:
         if c.get("tema") == "musica" or RE_CANCION.search(c.get("titulo") or ""):
             return "canción"
-        return excluida(c, palabras) or excluida_plataforma(c, plataformas_fuera)
+        return (descartada(c, descartes) or excluida(c, palabras) or excluida_plataforma(c, plataformas_fuera)
+                or otro_idioma(c, idiomas_fuera))
 
     nuevas = [c for c in campanas.values()
               if c["id"] not in vistas_antes and c["id"] not in ids_conocidos and c["id"] not in titulos_conocidos
@@ -612,11 +639,11 @@ def main(argv=None, raiz=None, entorno=None, ejecutor=subprocess.run, ahora: dat
               "- Nuevas de juegos que no chocan con la marca: "
               + ("; ".join(linea_campana(c) for c in relevantes[:10]) or "ninguna")
               + (f" (y {len(relevantes) - 10} más)" if len(relevantes) > 10 else "") + ".",
-              f"- Otras nuevas: {len(fuera)} que chocan con la marca por el título o la plataforma"
+              f"- Otras nuevas: {len(fuera)} que chocan con la marca (título, idioma, plataforma o descarte a mano)"
               + (f" ({', '.join(sorted({str(motivo_fuera(c)) for c in fuera}))})" if fuera else "")
               + f", {len(otros_temas)} de otros temas o sin clasificar"
               + (f", {len(solo_modelo)} que sólo vio Gemini (sin confirmar)" if solo_modelo else "")
-              + (f". {nota_temas}" if nota_temas else "") + ".",
+              + (f". {nota_temas[:1].upper()}{nota_temas[1:]}" if nota_temas else "") + ".",
               "- Probables cierres (2 días sin aparecer): " + ("; ".join(f"[{d.get('titulo') or '?'}]({d.get('url') or ''})"
                                                                          for d in cerradas) or "ninguno") + ".",
               "- Streamers nuevos del buscador T (1,000 a 300,000 seguidores, español): "
@@ -671,11 +698,16 @@ def main(argv=None, raiz=None, entorno=None, ejecutor=subprocess.run, ahora: dat
             hecho = ef.abrir_issue(repo_de(entorno), aviso_pendiente[0], aviso_pendiente[1], "radar")
             aviso = f"issue abierto: {hecho}" if hecho else "abriría el issue de aviso (ensayo)"
         except (subprocess.SubprocessError, OSError) as e:
+            # `ultimo_aviso` ya quedó guardado: sin esto el aviso se perdería sin que nadie lo vea. En rojo, GitHub le
+            # avisa a Kevin por correo, y el aviso queda entero en el log.
             aviso = f"no se pudo abrir el issue de aviso ({type(e).__name__})"
-            salida(f"::warning::{aviso}")
+            ef.grave = aviso
+            salida(f"::error::{aviso}: {aviso_pendiente[0]}")
+            for linea in aviso_pendiente[1].splitlines():
+                salida("  " + linea)
     salida(f"Radar {dia}: {resumen} · {resultado}" + (f" · aviso: {aviso}" if aviso_pendiente else ""))
     ef.resumen(f"Radar {dia}", fuentes_txt + [resumen, f"aviso: {aviso or 'no'}", resultado])
-    return 0
+    return 1 if ef.grave else 0
 
 
 if __name__ == "__main__":

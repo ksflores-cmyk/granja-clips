@@ -52,6 +52,16 @@ radar:
   # Las campañas de Clipster del tablero de GTA 6 son de canciones («[EDITS]», tema de un artista; radar de Claude, 6 y
   # 7 dic): se listan, pero no entran al Top 5 ni al aviso.
   excluir_plataformas: [Clipster]
+  # El canal es en español: fuera del Top 5 y del aviso la campaña que pide otro idioma (una de estas palabras en el
+  # título, o el título en otro alfabeto: árabe, cirílico, chino...). Sin marca de idioma, entra (radar de Claude, 7 dic:
+  # «Call of Duty MW4 en francés y en árabe»).
+  # (Sin «german» ni «ruso», que también son nombres: Germán Garmendia, El Ruso; los alfabetos no latinos van solos.)
+  excluir_idiomas: [français, francais, french, francés, arabic, árabe, deutsch, alemán, português, portugues,
+                    portuguese, brasil, brazil, italiano, italian, türkçe, turkish, polski, polish, russian, hindi,
+                    japanese, japonés, korean, coreano, vietnamese, "en ingles", "en inglés"]
+  # Descartadas a mano por su brief (el radar no lo lee): id de la campaña → motivo. Salen del Top 5 y del aviso.
+  descartadas:
+    "cr:749b47da-47bb-4122-8bb3-1b4a60d8f0d5": "IA; Turning GTA Characters Into Cash (radar de Claude, 7 dic)"
   # Al Top 5 y al aviso sólo van campañas de juegos o de streamers de juegos: GTA, estas palabras en el título y, para
   # las demás, lo que diga Gemini en una sola llamada (sin cupo: «sin lectura hoy» y quedan fuera).
   palabras_juego: [game, games, gaming, gamer, juego, juegos, esports, twitch, kick, streamer, gameplay, minecraft,

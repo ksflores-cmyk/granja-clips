@@ -98,13 +98,27 @@ class Ejecutor:
 
 
 class EjecutorSinPush(Ejecutor):
-    """Como `Ejecutor`, pero `git push` siempre es rechazado (otro flujo subió antes, o se cayó la red)."""
+    """Como `Ejecutor`, pero `git push` siempre es rechazado (por defecto, porque otro flujo subió antes)."""
+
+    def __init__(self, *a, stderr=" ! [rejected] HEAD -> main (fetch first)", **k):
+        super().__init__(*a, **k)
+        self.stderr = stderr
 
     def __call__(self, cmd, check=False, capture_output=True, text=True, timeout=None):
         r = super().__call__(cmd, check, capture_output, text, timeout)
         if list(cmd)[:1] == ["git"] and "push" in cmd:
-            return subprocess.CompletedProcess(list(cmd), 1, "", "rechazado")
+            return subprocess.CompletedProcess(list(cmd), 1, "", self.stderr)
         return r
+
+
+class EjecutorSinIssue(Ejecutor):
+    """Como `Ejecutor`, pero `gh issue create` falla (la API de GitHub no respondió)."""
+
+    def __call__(self, cmd, check=False, capture_output=True, text=True, timeout=None):
+        if list(cmd)[:3] == ["gh", "issue", "create"]:
+            self.llamadas.append(list(cmd))
+            raise subprocess.CalledProcessError(1, list(cmd), "", "HTTP 502")
+        return super().__call__(cmd, check, capture_output, text, timeout)
 
 
 class Respuesta(io.BytesIO):
@@ -242,6 +256,26 @@ def test_guardar_seguro_no_tumba_el_flujo_si_el_push_falla(raiz, monkeypatch):
     assert len([c for c in ej.llamadas if "push" in c]) == efectos.INTENTOS
 
 
+def test_un_push_sin_permiso_termina_en_rojo_sin_reintentar(raiz):
+    ej = EjecutorSinPush(stderr="remote: error: GH006: Protected branch update failed for refs/heads/main.")
+    salidas = []
+    ef = Efectos(Modo("cierre", True, "activo"), raiz, ej, salida=salidas.append, entorno=ENTORNO_MAIN)
+    r = ef.guardar_seguro([Cambio("estado/x.json", lambda t: "{}\n")], "prueba")
+    assert "no tiene permiso" in r and ef.grave and any(s.startswith("::error::") for s in salidas)
+    assert len([c for c in ej.llamadas if "push" in c]) == 1
+
+
+def test_cierre_sin_permiso_para_subir_termina_en_rojo(raiz):
+    activar(raiz, "cierre")
+    _marcador_cierre(raiz)
+    ahora = datetime(2027, 1, 4, 23, 10, tzinfo=ZONA)
+    ej = EjecutorSinPush(stderr="remote: Permission to ksflores-cmyk/granja-clips.git denied to github-actions[bot].")
+    salidas = []
+    assert cierre.main([], raiz, entorno(**ENTORNO_MAIN, GITHUB_EVENT_NAME="workflow_run"), ej, ahora, salidas.append,
+                       abrir_youtube=youtube_falso, abrir_gemini=gemini_429) == 1
+    assert any(s.startswith("::error::") for s in salidas)
+
+
 def test_antes_de_subir_pospone_sin_push(raiz):
     ej = Ejecutor()
     ef = Efectos(Modo("cierre", True, "activo"), raiz, ej, salida=lambda *_: None, entorno=ENTORNO_MAIN)
@@ -297,6 +331,9 @@ def test_vigilante_segunda_barrera_contra_el_bucle():
     assert d.estado == "ya relanzada"
     d = vigilante.decidir(sit(ultima_toma=gap, corridas=[corrida(2, 23, AHORA)]), CFG_V)     # cron-job.org: no
     assert d.estado == "relanzar"
+    tarde = corrida(3, 23, AHORA, a_mano=True)
+    tarde["created_at"] = tarde["created_at"][:14] + "04:50Z"       # cron-job.org con 4 min de retraso: tampoco
+    assert not vigilante._es_relanzada(tarde)
 
 
 def test_vigilante_anota_corridas_en_rojo_sin_disparo_y_alertas():
@@ -708,8 +745,35 @@ def test_radar_abre_el_issue_después_de_guardar_y_no_si_no_pudo_guardar(raiz, m
 
 
 def test_el_aviso_no_menciona_a_nadie():
-    assert radar.sin_menciones("Clips de @streamer y @otra") == "Clips de @\u2060streamer y @\u2060otra"
+    assert radar.sin_menciones("Clips de @streamer y (@otra)") == "Clips de @\u2060streamer y (@\u2060otra)"
     assert radar.sin_menciones("sin arroba") == "sin arroba"
+    texto = "[x](https://x.com/@usuario) y correo@ejemplo.com"
+    assert radar.sin_menciones(texto) == texto                      # URLs y correos, intactos
+
+
+def test_radar_si_no_puede_abrir_el_issue_termina_en_rojo_con_el_aviso_en_el_log(raiz):
+    _radar_con_ayer(raiz)
+    ej = EjecutorSinIssue()
+    salidas = []
+    assert radar.main([], raiz, entorno(**ENTORNO_MAIN, GITHUB_EVENT_NAME="workflow_run"), ej,
+                      datetime(2027, 1, 4, 10, 20, tzinfo=ZONA), salidas.append, transporte_web=web_falsa(),
+                      abrir_gemini=gemini_429) == 1
+    log = "\n".join(salidas)
+    assert "::error::no se pudo abrir el issue de aviso" in log and "Vice City Streamers" in log
+
+
+def test_otro_idioma_y_descartadas_fuera_del_top():
+    cfg = yaml.safe_load((RAIZ_REAL / "config/granja-sin-claude.yml").read_text(encoding="utf-8"))["radar"]
+    idiomas = cfg["excluir_idiomas"]
+    assert radar.otro_idioma({"titulo": "Call of Duty MW4 (en Français)"}, idiomas) == "otro idioma"
+    assert radar.otro_idioma({"titulo": "Call of Duty MW4 عربي V2"}, idiomas) == "otro idioma"
+    assert radar.otro_idioma({"titulo": "GTA 6 Clipping en español"}, idiomas) is None
+    assert radar.otro_idioma({"titulo": "Brasileirão highlights"}, idiomas) is None    # palabra suelta, no prefijo
+    turning = {"id": "cr:749b47da-47bb-4122-8bb3-1b4a60d8f0d5", "titulo": "Turning GTA Characters Into Cash"}
+    assert radar.descartada(turning, cfg["descartadas"]) == "descartada (IA)"
+    assert radar.descartada({"id": "cr:6e9ca548-f36c-42c2-abc0-61f89b4b53ba", "titulo": "GTA Clips"},
+                            cfg["descartadas"]) is None
+    assert radar.descartada({"id": "t:x", "titulo": "Otra Cosa"}, {"otra cosa": "logo"}) == "descartada (logo)"
 
 
 def test_radar_primera_corrida_es_línea_base_sin_aviso(raiz):
@@ -742,6 +806,11 @@ def test_workflows_enganchados_a_la_fábrica_con_respaldo_y_ensayo(archivo, modu
     for prohibido in ("rm PAUSA", "> PAUSA", "git rm", "retiros.md", "workflows/fabrica.yml", "largo.yml",
                       "auto-fusion", "puerta.yml", "secrets: inherit"):
         assert prohibido not in texto
+
+
+def test_respaldos_del_cierre_cuando_la_fábrica_ya_terminó():
+    on = yaml.safe_load((FLUJOS / "cierre-diario.yml").read_text(encoding="utf-8"))[True]
+    assert [c["cron"].split()[0] for c in on["schedule"]] == ["50", "50"]
 
 
 def test_permisos_mínimos_por_flujo():

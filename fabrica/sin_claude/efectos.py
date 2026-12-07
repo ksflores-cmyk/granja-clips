@@ -12,6 +12,7 @@ from __future__ import annotations
 import difflib
 import os
 import random
+import re
 import subprocess
 import time
 from dataclasses import dataclass
@@ -24,10 +25,16 @@ from .interruptor import Modo
 LINEAS_DIFF = 80
 AUTOR = ("granja-sin-claude", "granja-sin-claude@users.noreply.github.com")
 INTENTOS = 5                     # los 3 flujos y la fábrica empujan a main: entre intentos, espera con azar
+# Push rechazado por permisos o por una regla de la rama (GH006, GH013): reintentar no lo arregla.
+RE_SIN_PERMISO = re.compile(r"GH006|GH013|protected branch|permission|denied|\b403\b|not allowed|write access", re.I)
 
 
 class ErrorGuardado(Exception):
-    """No se pudo guardar en main (fuera de Actions, o push rechazado 3 veces)."""
+    """No se pudo guardar en main (fuera de Actions, o push rechazado INTENTOS veces)."""
+
+
+class ErrorPermiso(ErrorGuardado):
+    """El push a main no tiene permiso (rama protegida, token sin escritura): no es pasajero."""
 
 
 @dataclass
@@ -63,6 +70,7 @@ class Efectos:
         self.entorno = os.environ if entorno is None else entorno
         self.plan: list[str] = []        # ensayo: lo que haría
         self.hecho: list[str] = []       # activo: lo que hizo
+        self.grave: str | None = None    # un fallo que no se arregla solo: el flujo termina en rojo
 
     # ---------------------------------------------------------------- anotar
 
@@ -154,9 +162,13 @@ class Efectos:
                 self._git("reset", "-q", "--hard", "origin/main")
                 self._hecho(f"no se subió: {motivo}")
                 return f"pospuesto: {motivo}"
-            if self._git("push", "-q", "origin", "HEAD:main", check=False).returncode == 0:
+            push = self._git("push", "-q", "origin", "HEAD:main", check=False)
+            if push.returncode == 0:
                 self._hecho(f"guardé en main: {', '.join(rutas)}")
                 return "guardado"
+            if RE_SIN_PERMISO.search(push.stderr or ""):
+                # No se arregla reintentando (rama protegida, token sin `contents: write`): que se vea en rojo.
+                raise ErrorPermiso(f"el push a main no tiene permiso: {(push.stderr or '').strip()[:160]}")
         raise ErrorGuardado(f"el push a main fue rechazado {INTENTOS} veces")
 
     def guardar_seguro(self, cambios: list[Cambio], mensaje: str, antes_de_subir=None) -> str:
@@ -164,6 +176,12 @@ class Efectos:
         resumen, y la corrida termina en verde (la siguiente vuelve a intentarlo)."""
         try:
             return self.guardar(cambios, mensaje, antes_de_subir)
+        except ErrorPermiso as e:
+            texto = f"no se pudo guardar en main: {e}"
+            self.salida(f"::error::{texto}")
+            self.hecho.append(texto)
+            self.grave = texto              # el flujo termina en rojo: GitHub le avisa a Kevin por correo
+            return texto
         except (ErrorGuardado, subprocess.SubprocessError, OSError) as e:
             texto = f"no se pudo guardar en main ({type(e).__name__}: {str(e)[:160]}); se reintenta en la próxima corrida"
             self.salida(f"::warning::{texto}")

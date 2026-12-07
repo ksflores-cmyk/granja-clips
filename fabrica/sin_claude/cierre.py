@@ -619,7 +619,7 @@ def main(argv=None, raiz=None, entorno=None, ejecutor=subprocess.run, ahora: dat
     salida(f"Cierre {dia}: {tomas_dia} tomas, {_miles(st['vistas'])} vistas, {RUTA_CIERRE} ({resultado})")
     ef.resumen(f"Cierre diario {dia}", [f"filas del marcador con lectura nueva: {len(cambios)}", *leidas,
                                         f"lección: {leccion}", f"propuesta: {propuesta}", resultado])
-    return 0
+    return 1 if ef.grave else 0
 
 
 if __name__ == "__main__":

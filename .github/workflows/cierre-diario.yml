@@ -13,8 +13,9 @@ on:
     workflows: [fabrica]
     types: [completed]
   schedule:
-    - cron: "41 5 * * *"       # 23:41 GT: respaldo si la corrida de las 23:00 no llegó
-    - cron: "17 13 * * *"      # 07:17 GT: segundo respaldo (cierra el día anterior si faltó)
+    # En el minuto 50, cuando la corrida de la fábrica de esa hora ya terminó (con una en curso, el cierre no sube).
+    - cron: "50 5 * * *"       # 23:50 GT: respaldo si la corrida de las 23:00 no lo disparó
+    - cron: "50 13 * * *"      # 07:50 GT: segundo respaldo (cierra el día anterior si faltó)
   workflow_dispatch:
     inputs:
       ensayo:
