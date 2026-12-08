@@ -148,7 +148,8 @@
   },
   "video_id": "MLeYo_OYxSk",
   "registrado": true,
-  "publico": true
+  "publico": true,
+  "cerrado": true
  },
  {
   "id": "shorts|68|2026-12-07T04:30:00.000Z",
@@ -332,6 +333,43 @@
    "ficha_id": "t-x9nium"
   },
   "video_id": "dg9v3ngZdl8",
+  "registrado": true,
+  "publico": true
+ },
+ {
+  "id": "shorts|73|2026-12-08T01:00:00.000Z",
+  "plataforma": "shorts",
+  "via": "youtube",
+  "toma": 73,
+  "dueAt": "2026-12-08T01:00:00.000Z",
+  "estado": "creado",
+  "titulo": "Nunca corras con un vaso de agua en plena calle",
+  "creado_en": "2026-12-08T00:10:13.528221+00:00",
+  "datos": {
+   "toma": {
+    "numero": 73,
+    "claves": [
+     "HappyBrainyTirePunchTrees-Lm1ZTLTZEnUCoasm"
+    ],
+    "id_origen": "HappyBrainyTirePunchTrees-Lm1ZTLTZEnUCoasm",
+    "pilar": "primeras_veces",
+    "gancho": "Persecución por la calle con vaso",
+    "duracion_s": 19.0,
+    "fuente_id": "t-lamejorclase",
+    "campana": "",
+    "historia": "",
+    "prueba": "corta-10-14:control",
+    "prueba_nota": "",
+    "nota_edicion": ""
+   },
+   "textos": {
+    "texto": "Nunca corras con un vaso de agua en plena calle\n\n🎥 twitch.tv/lamejorclase\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "titulo": "Nunca corras con un vaso de agua en plena calle",
+    "credito": "🎥 twitch.tv/lamejorclase"
+   },
+   "ficha_id": "t-lamejorclase"
+  },
+  "video_id": "7vWkNLhyOk4",
   "registrado": true
  }
 ]
