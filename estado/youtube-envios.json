@@ -300,7 +300,8 @@
   },
   "video_id": "vKZjX4EQhIU",
   "registrado": true,
-  "publico": true
+  "publico": true,
+  "cerrado": true
  },
  {
   "id": "shorts|72|2026-12-07T22:00:00.000Z",
@@ -337,7 +338,8 @@
   },
   "video_id": "dg9v3ngZdl8",
   "registrado": true,
-  "publico": true
+  "publico": true,
+  "cerrado": true
  },
  {
   "id": "shorts|73|2026-12-08T01:00:00.000Z",
@@ -410,6 +412,43 @@
    "ficha_id": "t-aaronjaureguii"
   },
   "video_id": "NvyamX5cncU",
+  "registrado": true,
+  "publico": true
+ },
+ {
+  "id": "shorts|76|2026-12-08T22:30:00.000Z",
+  "plataforma": "shorts",
+  "via": "youtube",
+  "toma": 76,
+  "dueAt": "2026-12-08T22:30:00.000Z",
+  "estado": "creado",
+  "titulo": "Nunca insultes asi en la calle",
+  "creado_en": "2026-12-08T22:08:25.072425+00:00",
+  "datos": {
+   "toma": {
+    "numero": 76,
+    "claves": [
+     "AbstruseTenuousCarabeefCharlieBitMe-Qt9CsjPMz8Naw8zu"
+    ],
+    "id_origen": "AbstruseTenuousCarabeefCharlieBitMe-Qt9CsjPMz8Naw8zu",
+    "pilar": "primeras_veces",
+    "gancho": "Insulto furioso en la calle",
+    "duracion_s": 10.0,
+    "fuente_id": "t-aaronjaureguii",
+    "campana": "",
+    "historia": "",
+    "prueba": "corta-10-14:corta",
+    "prueba_nota": "",
+    "nota_edicion": ""
+   },
+   "textos": {
+    "texto": "Nunca insultes asi en la calle\n\n🎥 twitch.tv/aaronjaureguii\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "titulo": "Nunca insultes asi en la calle",
+    "credito": "🎥 twitch.tv/aaronjaureguii"
+   },
+   "ficha_id": "t-aaronjaureguii"
+  },
+  "video_id": "zY2drV9DzfQ",
   "registrado": true
  }
 ]

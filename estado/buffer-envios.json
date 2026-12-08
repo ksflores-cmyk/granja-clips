@@ -9689,7 +9689,8 @@
     "largo": 111
    },
    "ficha_id": "t-aaronjaureguii"
-  }
+  },
+  "ruta_borrada": true
  },
  {
   "id": "reels|75|2026-12-08T19:00:00.000Z",
@@ -9740,6 +9741,113 @@
      "#GrandTheftAutoVI"
     ],
     "largo": 114
+   },
+   "ficha_id": "t-aaronjaureguii"
+  },
+  "ruta_borrada": true
+ },
+ {
+  "id": "tiktok|76|2026-12-08T22:30:00.000Z",
+  "plataforma": "tiktok",
+  "toma": 76,
+  "dueAt": "2026-12-08T22:30:00.000Z",
+  "canal": "6afd2436ece6dfde5f046c7f",
+  "ruta": "tomas/2026-12-08/toma-076-3a048814.mp4",
+  "estado": "creado",
+  "post_id": "6b187fe0935b6cbd932e0744",
+  "intento": "200660ca03fe45e58e7503502d0c10bc",
+  "registrado": true,
+  "texto": "Nunca insultes asi en la calle\n\n🎥 twitch.tv/aaronjaureguii\n#GTA6 #GTAVI #GrandTheftAutoVI",
+  "datos": {
+   "toma": {
+    "numero": 76,
+    "gancho": "Insulto furioso en la calle",
+    "pilar": "primeras_veces",
+    "fuente_id": "t-aaronjaureguii",
+    "caption": "Nunca insultes asi en la calle",
+    "frase": "Puta vieja, te lo mereces, me cago en tus muelas del juicio. Puta zorra, y te mato porque es que me cago en tus hijos.",
+    "hablante": "AARONJAUREGUII",
+    "campana": "",
+    "duracion_s": 10.0,
+    "historia": "",
+    "prueba": "corta-10-14:corta",
+    "prueba_nota": "",
+    "nota_edicion": "",
+    "creador": "twitch.tv/aaronjaureguii",
+    "id_origen": "AbstruseTenuousCarabeefCharlieBitMe-Qt9CsjPMz8Naw8zu",
+    "claves": [
+     "AbstruseTenuousCarabeefCharlieBitMe-Qt9CsjPMz8Naw8zu"
+    ]
+   },
+   "textos": {
+    "texto": "Nunca insultes asi en la calle\n\n🎥 twitch.tv/aaronjaureguii\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "titulo": null,
+    "credito": "🎥 twitch.tv/aaronjaureguii",
+    "etiquetas": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "descripcion": "Nunca insultes asi en la calle\n\n🎥 twitch.tv/aaronjaureguii\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "hashtags": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "largo": 90
+   },
+   "ficha_id": "t-aaronjaureguii"
+  }
+ },
+ {
+  "id": "reels|76|2026-12-08T22:30:00.000Z",
+  "plataforma": "reels",
+  "toma": 76,
+  "dueAt": "2026-12-08T22:30:00.000Z",
+  "canal": "6afd2350ece6dfde5f045b08",
+  "ruta": "tomas/2026-12-08/toma-076-3a048814.mp4",
+  "estado": "creado",
+  "post_id": "6b187fe0935b6cbd932e07ae",
+  "intento": "9485c99b3d6046bcac778daf2b7712ed",
+  "registrado": true,
+  "texto": "Nunca insultes asi en la calle\n\n🎥 twitch.tv/aaronjaureguii\n#GTA6 #GTAVI #GrandTheftAutoVI",
+  "datos": {
+   "toma": {
+    "numero": 76,
+    "gancho": "Insulto furioso en la calle",
+    "pilar": "primeras_veces",
+    "fuente_id": "t-aaronjaureguii",
+    "caption": "Nunca insultes asi en la calle",
+    "frase": "Puta vieja, te lo mereces, me cago en tus muelas del juicio. Puta zorra, y te mato porque es que me cago en tus hijos.",
+    "hablante": "AARONJAUREGUII",
+    "campana": "",
+    "duracion_s": 10.0,
+    "historia": "",
+    "prueba": "corta-10-14:corta",
+    "prueba_nota": "",
+    "nota_edicion": "",
+    "creador": "twitch.tv/aaronjaureguii",
+    "id_origen": "AbstruseTenuousCarabeefCharlieBitMe-Qt9CsjPMz8Naw8zu",
+    "claves": [
+     "AbstruseTenuousCarabeefCharlieBitMe-Qt9CsjPMz8Naw8zu"
+    ]
+   },
+   "textos": {
+    "texto": "Nunca insultes asi en la calle\n\n🎥 twitch.tv/aaronjaureguii\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "titulo": null,
+    "credito": "🎥 twitch.tv/aaronjaureguii",
+    "etiquetas": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "descripcion": "Nunca insultes asi en la calle\n\n🎥 twitch.tv/aaronjaureguii\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "hashtags": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "largo": 93
    },
    "ficha_id": "t-aaronjaureguii"
   }
