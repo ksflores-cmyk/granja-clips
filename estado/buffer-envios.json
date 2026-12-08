@@ -9581,7 +9581,8 @@
     "largo": 83
    },
    "ficha_id": "t-dheylo"
-  }
+  },
+  "ruta_borrada": true
  },
  {
   "id": "reels|74|2026-12-08T04:00:00.000Z",
@@ -9634,6 +9635,7 @@
     "largo": 86
    },
    "ficha_id": "t-dheylo"
-  }
+  },
+  "ruta_borrada": true
  }
 ]
