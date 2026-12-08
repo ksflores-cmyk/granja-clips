@@ -9473,7 +9473,8 @@
     "largo": 105
    },
    "ficha_id": "t-lamejorclase"
-  }
+  },
+  "ruta_borrada": true
  },
  {
   "id": "reels|73|2026-12-08T01:00:00.000Z",
@@ -9526,6 +9527,113 @@
     "largo": 108
    },
    "ficha_id": "t-lamejorclase"
+  },
+  "ruta_borrada": true
+ },
+ {
+  "id": "tiktok|74|2026-12-08T04:00:00.000Z",
+  "plataforma": "tiktok",
+  "toma": 74,
+  "dueAt": "2026-12-08T04:00:00.000Z",
+  "canal": "6afd2436ece6dfde5f046c7f",
+  "ruta": "tomas/2026-12-07/toma-074-06aa54fa.mp4",
+  "estado": "creado",
+  "post_id": "6b177514b0e92e6cb1b93686",
+  "intento": "bc7c9e488f99468cad38917ae0450f13",
+  "registrado": true,
+  "texto": "DHEYLO descubre por qué no esconderse\n\n🎥 twitch.tv/dheylo\n#Fortnite #Gaming #Clips",
+  "datos": {
+   "toma": {
+    "numero": 74,
+    "gancho": "Enemigo oculto tras la tienda",
+    "pilar": "primeras_veces",
+    "fuente_id": "t-dheylo",
+    "caption": "DHEYLO descubre por qué no esconderse",
+    "frase": "¡Está aquí!",
+    "hablante": "DHEYLO",
+    "campana": "",
+    "duracion_s": 10.0,
+    "historia": "",
+    "prueba": "corta-10-14:corta",
+    "prueba_nota": "",
+    "nota_edicion": "",
+    "creador": "twitch.tv/dheylo",
+    "id_origen": "FunnyAbrasiveCiderKevinTurtle-7wVeL3sPdr_67wVG",
+    "claves": [
+     "FunnyAbrasiveCiderKevinTurtle-7wVeL3sPdr_67wVG"
+    ]
+   },
+   "textos": {
+    "texto": "DHEYLO descubre por qué no esconderse\n\n🎥 twitch.tv/dheylo\n#Fortnite #Gaming #Clips",
+    "titulo": null,
+    "credito": "🎥 twitch.tv/dheylo",
+    "etiquetas": [
+     "#Fortnite",
+     "#Gaming",
+     "#Clips"
+    ],
+    "descripcion": "DHEYLO descubre por qué no esconderse\n\n🎥 twitch.tv/dheylo\n#Fortnite #Gaming #Clips",
+    "hashtags": [
+     "#Fortnite",
+     "#Gaming",
+     "#Clips"
+    ],
+    "largo": 83
+   },
+   "ficha_id": "t-dheylo"
+  }
+ },
+ {
+  "id": "reels|74|2026-12-08T04:00:00.000Z",
+  "plataforma": "reels",
+  "toma": 74,
+  "dueAt": "2026-12-08T04:00:00.000Z",
+  "canal": "6afd2350ece6dfde5f045b08",
+  "ruta": "tomas/2026-12-07/toma-074-06aa54fa.mp4",
+  "estado": "creado",
+  "post_id": "6b177515633bd0885ba8102a",
+  "intento": "4fd7c519ba3b4489978af29ba2526db3",
+  "registrado": true,
+  "texto": "DHEYLO descubre por qué no esconderse\n\n🎥 twitch.tv/dheylo\n#Fortnite #Gaming #Clips",
+  "datos": {
+   "toma": {
+    "numero": 74,
+    "gancho": "Enemigo oculto tras la tienda",
+    "pilar": "primeras_veces",
+    "fuente_id": "t-dheylo",
+    "caption": "DHEYLO descubre por qué no esconderse",
+    "frase": "¡Está aquí!",
+    "hablante": "DHEYLO",
+    "campana": "",
+    "duracion_s": 10.0,
+    "historia": "",
+    "prueba": "corta-10-14:corta",
+    "prueba_nota": "",
+    "nota_edicion": "",
+    "creador": "twitch.tv/dheylo",
+    "id_origen": "FunnyAbrasiveCiderKevinTurtle-7wVeL3sPdr_67wVG",
+    "claves": [
+     "FunnyAbrasiveCiderKevinTurtle-7wVeL3sPdr_67wVG"
+    ]
+   },
+   "textos": {
+    "texto": "DHEYLO descubre por qué no esconderse\n\n🎥 twitch.tv/dheylo\n#Fortnite #Gaming #Clips",
+    "titulo": null,
+    "credito": "🎥 twitch.tv/dheylo",
+    "etiquetas": [
+     "#Fortnite",
+     "#Gaming",
+     "#Clips"
+    ],
+    "descripcion": "DHEYLO descubre por qué no esconderse\n\n🎥 twitch.tv/dheylo\n#Fortnite #Gaming #Clips",
+    "hashtags": [
+     "#Fortnite",
+     "#Gaming",
+     "#Clips"
+    ],
+    "largo": 86
+   },
+   "ficha_id": "t-dheylo"
   }
  }
 ]
