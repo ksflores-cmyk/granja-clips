@@ -9637,5 +9637,111 @@
    "ficha_id": "t-dheylo"
   },
   "ruta_borrada": true
+ },
+ {
+  "id": "tiktok|75|2026-12-08T19:00:00.000Z",
+  "plataforma": "tiktok",
+  "toma": 75,
+  "dueAt": "2026-12-08T19:00:00.000Z",
+  "canal": "6afd2436ece6dfde5f046c7f",
+  "ruta": "tomas/2026-12-08/toma-075-eb7670dd.mp4",
+  "estado": "creado",
+  "post_id": "6b18481a469aeabef77f7bae",
+  "intento": "3416334c4e3f4a8f85e17915720bd8b0",
+  "registrado": true,
+  "texto": "Así se estrena el juego en directo. ¿Qué harías tú?\n\n🎥 twitch.tv/aaronjaureguii\n#GTA6 #GTAVI #GrandTheftAutoVI",
+  "datos": {
+   "toma": {
+    "numero": 75,
+    "gancho": "3,751 DEL MUNDO OS QUIERO MIL",
+    "pilar": "primeras_veces",
+    "fuente_id": "t-aaronjaureguii",
+    "caption": "",
+    "frase": "",
+    "hablante": "AARONJAUREGUII",
+    "campana": "",
+    "duracion_s": 16.47,
+    "historia": "",
+    "prueba": "corta-10-14:control",
+    "prueba_nota": "",
+    "nota_edicion": "",
+    "creador": "twitch.tv/aaronjaureguii",
+    "id_origen": "SparklingMistyKoalaBCouch-2K6jpWJcTLdt1x3D",
+    "claves": [
+     "SparklingMistyKoalaBCouch-2K6jpWJcTLdt1x3D"
+    ]
+   },
+   "textos": {
+    "texto": "Así se estrena el juego en directo. ¿Qué harías tú?\n\n🎥 twitch.tv/aaronjaureguii\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "titulo": null,
+    "credito": "🎥 twitch.tv/aaronjaureguii",
+    "etiquetas": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "descripcion": "Así se estrena el juego en directo. ¿Qué harías tú?\n\n🎥 twitch.tv/aaronjaureguii\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "hashtags": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "largo": 111
+   },
+   "ficha_id": "t-aaronjaureguii"
+  }
+ },
+ {
+  "id": "reels|75|2026-12-08T19:00:00.000Z",
+  "plataforma": "reels",
+  "toma": 75,
+  "dueAt": "2026-12-08T19:00:00.000Z",
+  "canal": "6afd2350ece6dfde5f045b08",
+  "ruta": "tomas/2026-12-08/toma-075-eb7670dd.mp4",
+  "estado": "creado",
+  "post_id": "6b18481bd5d2bab5ac5c4a15",
+  "intento": "7356a78eab9649f1963440203ae37c3d",
+  "registrado": true,
+  "texto": "Así se estrena el juego en directo. ¿Qué harías tú?\n\n🎥 twitch.tv/aaronjaureguii\n#GTA6 #GTAVI #GrandTheftAutoVI",
+  "datos": {
+   "toma": {
+    "numero": 75,
+    "gancho": "3,751 DEL MUNDO OS QUIERO MIL",
+    "pilar": "primeras_veces",
+    "fuente_id": "t-aaronjaureguii",
+    "caption": "",
+    "frase": "",
+    "hablante": "AARONJAUREGUII",
+    "campana": "",
+    "duracion_s": 16.47,
+    "historia": "",
+    "prueba": "corta-10-14:control",
+    "prueba_nota": "",
+    "nota_edicion": "",
+    "creador": "twitch.tv/aaronjaureguii",
+    "id_origen": "SparklingMistyKoalaBCouch-2K6jpWJcTLdt1x3D",
+    "claves": [
+     "SparklingMistyKoalaBCouch-2K6jpWJcTLdt1x3D"
+    ]
+   },
+   "textos": {
+    "texto": "Así se estrena el juego en directo. ¿Qué harías tú?\n\n🎥 twitch.tv/aaronjaureguii\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "titulo": null,
+    "credito": "🎥 twitch.tv/aaronjaureguii",
+    "etiquetas": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "descripcion": "Así se estrena el juego en directo. ¿Qué harías tú?\n\n🎥 twitch.tv/aaronjaureguii\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "hashtags": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "largo": 114
+   },
+   "ficha_id": "t-aaronjaureguii"
+  }
  }
 ]

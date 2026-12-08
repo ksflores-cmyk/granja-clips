@@ -224,7 +224,8 @@
   },
   "video_id": "4aZCLXrZ6_I",
   "registrado": true,
-  "publico": true
+  "publico": true,
+  "cerrado": true
  },
  {
   "id": "shorts|70|2026-12-07T17:30:00.000Z",
@@ -261,7 +262,8 @@
   },
   "video_id": "67xWZH1Jjvg",
   "registrado": true,
-  "publico": true
+  "publico": true,
+  "cerrado": true
  },
  {
   "id": "shorts|71|2026-12-07T19:00:00.000Z",
@@ -373,5 +375,41 @@
   "video_id": "7vWkNLhyOk4",
   "registrado": true,
   "publico": true
+ },
+ {
+  "id": "shorts|75|2026-12-08T19:00:00.000Z",
+  "plataforma": "shorts",
+  "via": "youtube",
+  "toma": 75,
+  "dueAt": "2026-12-08T19:00:00.000Z",
+  "estado": "creado",
+  "titulo": "Así se estrena el juego en directo. ¿Qué harías tú?",
+  "creado_en": "2026-12-08T18:10:23.095403+00:00",
+  "datos": {
+   "toma": {
+    "numero": 75,
+    "claves": [
+     "SparklingMistyKoalaBCouch-2K6jpWJcTLdt1x3D"
+    ],
+    "id_origen": "SparklingMistyKoalaBCouch-2K6jpWJcTLdt1x3D",
+    "pilar": "primeras_veces",
+    "gancho": "3,751 DEL MUNDO OS QUIERO MIL",
+    "duracion_s": 16.47,
+    "fuente_id": "t-aaronjaureguii",
+    "campana": "",
+    "historia": "",
+    "prueba": "corta-10-14:control",
+    "prueba_nota": "",
+    "nota_edicion": ""
+   },
+   "textos": {
+    "texto": "Así se estrena el juego en directo. ¿Qué harías tú?\n\n🎥 twitch.tv/aaronjaureguii\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "titulo": "Así se estrena el juego en directo. ¿Qué harías tú?",
+    "credito": "🎥 twitch.tv/aaronjaureguii"
+   },
+   "ficha_id": "t-aaronjaureguii"
+  },
+  "video_id": "NvyamX5cncU",
+  "registrado": true
  }
 ]
