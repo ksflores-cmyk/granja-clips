@@ -526,5 +526,41 @@
   "video_id": "L3JljH9THf8",
   "registrado": true,
   "publico": true
+ },
+ {
+  "id": "shorts|79|2026-12-09T15:00:00.000Z",
+  "plataforma": "shorts",
+  "via": "youtube",
+  "toma": 79,
+  "dueAt": "2026-12-09T15:00:00.000Z",
+  "estado": "creado",
+  "titulo": "Así se compite en las carreras de GTA 6",
+  "creado_en": "2026-12-09T14:11:29.526832+00:00",
+  "datos": {
+   "toma": {
+    "numero": 79,
+    "claves": [
+     "FunnyExuberantNostrilPastaThat-4V6R7NM6V5llj27_"
+    ],
+    "id_origen": "FunnyExuberantNostrilPastaThat-4V6R7NM6V5llj27_",
+    "pilar": "primeras_veces",
+    "gancho": "Salto final en el lodo",
+    "duracion_s": 18.0,
+    "fuente_id": "t-jennsanli",
+    "campana": "",
+    "historia": "",
+    "prueba": "corta-10-14:control",
+    "prueba_nota": "",
+    "nota_edicion": ""
+   },
+   "textos": {
+    "texto": "Así se compite en las carreras de GTA 6\n\n🎥 twitch.tv/jennsanli\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "titulo": "Así se compite en las carreras de GTA 6",
+    "credito": "🎥 twitch.tv/jennsanli"
+   },
+   "ficha_id": "t-jennsanli"
+  },
+  "video_id": "0RuVpL1FLEA",
+  "registrado": true
  }
 ]
