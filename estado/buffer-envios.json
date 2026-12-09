@@ -10013,7 +10013,8 @@
     "largo": 106
    },
    "ficha_id": "t-valtymorta1"
-  }
+  },
+  "ruta_borrada": true
  },
  {
   "id": "reels|78|2026-12-09T04:30:00.000Z",
@@ -10066,6 +10067,7 @@
     "largo": 109
    },
    "ficha_id": "t-valtymorta1"
-  }
+  },
+  "ruta_borrada": true
  }
 ]
