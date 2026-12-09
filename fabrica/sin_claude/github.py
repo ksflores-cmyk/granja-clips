@@ -30,6 +30,16 @@ class GitHub:
         datos = self.api(f"repos/{self.repo}/actions/workflows/{workflow}/runs?per_page={n}") or {}
         return [c for c in datos.get("workflow_runs") or [] if isinstance(c, dict)]
 
+    def hay_pausa_en_main(self) -> bool:
+        """¿Existe PAUSA en main ahora mismo? (404 = no; cualquier otro error se propaga)."""
+        try:
+            datos = self.api(f"repos/{self.repo}/contents/PAUSA?ref=main")
+        except subprocess.CalledProcessError as e:
+            if "404" in str(e.stderr or "") or "Not Found" in str(e.stderr or ""):
+                return False
+            raise
+        return isinstance(datos, dict) and bool(datos.get("sha"))
+
     def issues_abiertos(self, etiqueta: str) -> list[dict]:
         datos = self.api(f"repos/{self.repo}/issues?state=open&labels={etiqueta}&per_page=30") or []
         return [i for i in datos if isinstance(i, dict) and "pull_request" not in i]

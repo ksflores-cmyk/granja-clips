@@ -252,6 +252,17 @@ def calcular_cambios(lista: list[dict], lecturas: dict, dia: date, desde: dateti
     return salida
 
 
+def recalcular_marcador(lecturas: dict, dia: date, desde: datetime, hasta: datetime):
+    """Como `aplicar_marcador`, pero calcula los cambios sobre el marcador que hay en main en ese momento: si la fábrica
+    lo cambió entre un intento de subir y el siguiente, nunca se pisa su trabajo (nunca baja un valor y la nota se
+    agrega a las notas que hay ahora)."""
+    def aplicar(texto: str | None) -> str | None:
+        if not texto:
+            return None
+        return aplicar_marcador(calcular_cambios(filas_marcador(texto), lecturas, dia, desde, hasta))(texto)
+    return aplicar
+
+
 def aplicar_marcador(cambios: dict):
     def aplicar(texto: str | None) -> str | None:
         if not texto or not cambios:
@@ -324,7 +335,11 @@ def _toma_txt(r: dict) -> str:
 def lineas_aprendizajes(st: dict, dia: date) -> list[str]:
     d = dia.isoformat()
     if not st["lecturas"]:
-        return [f"- {d} {MARCA}: sin lecturas nuevas de Buffer ni de YouTube en las 72 h; nada que concluir hoy."]
+        rango = f" (tomas {st['tomas'][0]:03d} a {st['tomas'][1]:03d})" if st["tomas"] else ""
+        return [f"- {d} {MARCA}: gancho y pilar: sin lecturas nuevas de Buffer ni de YouTube en las 72 h{rango}; "
+                "nada que concluir hoy.",
+                f"- {d} {MARCA}: red y ritmo: sin datos para comparar redes ni horas hoy.",
+                f"- {d} {MARCA}: estilo: sin cambios propuestos; el cierre de mañana vuelve a leer estas tomas."]
     rango = f"tomas {st['tomas'][0]:03d} a {st['tomas'][1]:03d}; " if st["tomas"] else ""
     l1 = (f"- {d} {MARCA}: gancho y pilar: en las 72 h ({rango}{st['lecturas']} lecturas, {_miles(st['vistas'])} vistas "
           f"y {_miles(st['likes'])} likes, pisos) arriba: " + "; ".join(_toma_txt(r) for r in st["arriba"]))
@@ -511,8 +526,9 @@ def main(argv=None, raiz=None, entorno=None, ejecutor=subprocess.run, ahora: dat
     if modo.activo and ya_cerrado(leer(raiz / RUTA_CIERRE), dia):
         salida(f"Cierre {dia}: ya estaba cerrado")
         return 0
-    if not modo.activo and automatico and not a.dia and not interruptor.en_hora_de_ensayo(t, modo.cfg.get("hora", "23:00")):
-        salida(f"Cierre {dia}: ensayo fuera de su hora ({modo.cfg.get('hora')} GT): no se lee nada")
+    if not modo.activo and automatico and not a.dia:
+        # Apagado, el disparo automático no gasta la cuota de Buffer, YouTube ni Gemini que usa la fábrica.
+        salida(f"Cierre {dia}: ensayo automático: no se lee nada (para compararlo, lánzalo a mano en ensayo)")
         return 0
 
     fin = min(t, datetime.combine(dia, datetime.max.time(), tzinfo=interruptor.ZONA))
@@ -611,7 +627,7 @@ def main(argv=None, raiz=None, entorno=None, ejecutor=subprocess.run, ahora: dat
         return f"hay una corrida de la fábrica en curso ({vivas[0].get('id')})" if vivas else None
 
     resultado = ef.guardar_seguro([
-        Cambio("marcador.csv", aplicar_marcador(cambios), f"métricas de {len(cambios)} filas"),
+        Cambio("marcador.csv", recalcular_marcador(lecturas, dia, inicio, fin), f"métricas de {len(cambios)} filas"),
         Cambio("aprendizajes.md", aplicar_aprendizajes(lineas, linea_prop, dia), "3 líneas y la propuesta"),
         Cambio(RUTA_CIERRE, aplicar_cierre(seccion, dia), "resumen del día para el Cuartel General"),
     ], f"cierre {dia}: métricas y aprendizajes (sin Claude)", antes_de_subir=fabrica_en_curso)

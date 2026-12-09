@@ -232,6 +232,19 @@ def _aplicar_entradas(nuevas: list[dict]):
     return aplicar
 
 
+def sigue_haciendo_falta(gh) -> str | None:
+    """Justo antes de relanzar vuelve a mirar, porque leer el log tarda: si arrancó una corrida o apareció PAUSA en ese
+    rato, no se relanza. Si no se puede mirar, tampoco (la corrida siguiente lo intenta)."""
+    try:
+        if any(c.get("status") in EN_CURSO for c in gh.corridas("fabrica.yml", 5)):
+            return "una corrida de la fábrica arrancó mientras revisaba"
+        if gh.hay_pausa_en_main():
+            return "apareció PAUSA en main mientras revisaba"
+    except (subprocess.SubprocessError, OSError, ValueError) as e:
+        return f"no se pudo volver a mirar GitHub ({type(e).__name__})"
+    return None
+
+
 def main(argv=None, raiz=None, entorno=None, ejecutor=subprocess.run, ahora: datetime | None = None,
          salida=print, dormir=reloj.sleep) -> int:
     raiz = raiz_repo(raiz)
@@ -264,7 +277,11 @@ def main(argv=None, raiz=None, entorno=None, ejecutor=subprocess.run, ahora: dat
 
     relanzada = None
     fallo_relanzar = ""
-    if d.relanzar:
+    ya_no = sigue_haciendo_falta(gh) if d.relanzar else None
+    if ya_no:
+        lineas.append(f"no se relanza: {ya_no}")
+        salida(f"no se relanza: {ya_no}")
+    if d.relanzar and not ya_no:
         antes = t
         try:
             lanzada = ef.relanzar_fabrica(nombre)
