@@ -13,10 +13,10 @@
 #   1) fusionar la PR; 2) ensayo de cada flujo comparado con la tarea de Claude del mismo día;
 #   3) `activo: true` y `vigilante.activo: true` (después cierre y radar);
 #   4) con 2 corridas reales en verde de un flujo, PAUSAR (no borrar) su tarea de Claude.
-activo: false
+activo: true
 
 vigilante:
-  activo: false
+  activo: true
   desde: "09:00"                  # horario de publicación (GT): fuera de él sólo informa
   hasta: "22:00"
   horas_sin_toma: 3               # dentro del horario, más de esto sin toma publicada o programada = relanzar
