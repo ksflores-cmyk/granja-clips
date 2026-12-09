@@ -396,7 +396,9 @@ def seccion_top(dia: date, top: list[dict], fuentes_txt: list[str]) -> str:
     for i, c in enumerate(top, 1):
         filas.append(f"| {i} | [{c['titulo']}]({c['url']}) | {c['tarifa']:.2f} × {_usd(queda(c))} = {_usd(valor(c))} | "
                      f"{c.get('juego') or 'sin dato'} | {c.get('redes') or 'sin dato'} | "
-                     f"{c.get('fuente')}; reglas sin leer (radar sin Claude) |")
+                     f"{c.get('fuente')}; "
+                     + ("sin verificar: sólo la vio Gemini; " if c.get("solo_modelo") else "")
+                     + "reglas sin leer (radar sin Claude) |")
     if not top:
         filas.append("| — | ninguna con tarifa y presupuesto legibles hoy | — | — | — | — |")
     return "\n".join([
@@ -508,7 +510,8 @@ def main(argv=None, raiz=None, entorno=None, ejecutor=subprocess.run, ahora: dat
         salida(f"Radar {dia}: ensayo fuera de su hora ({hora:%H:%M} GT): no se lee nada")
         return 0
 
-    clave = entorno.get("GEMINI_API_KEY", "")
+    # Apagado, el disparo automático no gasta la cuota de Gemini que usa la fábrica (las páginas sí se leen).
+    clave = "" if (not modo.activo and automatico) else entorno.get("GEMINI_API_KEY", "")
     gemini_pausa = gemini.cupo_en_pausa(raiz)
     reloj = gemini.Reloj(float(modo.cfg.get("presupuesto_s", 480)))          # el job tiene 12 min
     campanas: dict[str, dict] = {}
@@ -602,17 +605,18 @@ def main(argv=None, raiz=None, entorno=None, ejecutor=subprocess.run, ahora: dat
     # Tema de cada campaña que podría entrar al Top 5 o al aviso: una sola llamada a Gemini (juego, canción u otro).
     # Sin cupo: GTA y las palabras de juego deciden, y lo demás queda fuera.
     ids_nuevas = {c["id"] for c in nuevas}
-    por_clasificar = [c for c in campanas.values() if not motivo_fuera(c) and not c.get("solo_modelo")
+    por_clasificar = [c for c in campanas.values() if not motivo_fuera(c)
                       and (valor(c) is not None or c["id"] in ids_nuevas)]
     nota_temas = ""
     if por_clasificar and not gemini_pausa:
         nota_temas = clasificar_temas(por_clasificar, modo, clave, abrir_gemini, reloj)
     elif por_clasificar:
         nota_temas = "temas sin clasificar: sin lectura hoy (Gemini en pausa por cuota)"
-    # Al Top 5 y al aviso sólo van campañas de juegos que no chocan con la marca; lo que sólo vio el modelo (sin un id
-    # de campaña en la página) se lista, pero no entra.
+    # Al Top 5 y al aviso sólo van campañas de juegos que no chocan con la marca. Lo que sólo vio el modelo (sin un id
+    # de campaña en la página, como Clipeamos) entra al Top 5 marcado «sin verificar», pero nunca al aviso.
     apta = lambda c: not motivo_fuera(c) and not c.get("solo_modelo") and es_juego(c, palabras_juego)  # noqa: E731
-    candidatas = [c for c in campanas.values() if valor(c) is not None and apta(c)]
+    apta_top = lambda c: not motivo_fuera(c) and es_juego(c, palabras_juego)  # noqa: E731
+    candidatas = [c for c in campanas.values() if valor(c) is not None and apta_top(c)]
     top = sorted(candidatas, key=lambda c: (-valor(c), not es_gta(c)))[:5]
     tarifa_min, queda_min = float(modo.cfg.get("tarifa_min_aviso", 1.0)), float(modo.cfg.get("queda_min_aviso", 500))
     encajan = [c for c in nuevas if apta(c)

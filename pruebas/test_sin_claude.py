@@ -256,6 +256,35 @@ def test_guardar_seguro_no_tumba_el_flujo_si_el_push_falla(raiz, monkeypatch):
     assert len([c for c in ej.llamadas if "push" in c]) == efectos.INTENTOS
 
 
+@pytest.mark.parametrize("cambio", ["corrida", "pausa"])
+def test_vigilante_vuelve_a_mirar_antes_de_relanzar(raiz, cambio):
+    activar(raiz, "vigilante")
+    ahora = datetime(2027, 1, 4, 19, 30, tzinfo=ZONA)
+    _marcador_con_ultima(raiz, datetime(2027, 1, 4, 13, 0, tzinfo=ZONA))
+    ej = _api_vigilante(ahora)
+    corridas_iniciales = ej.api["workflows/fabrica.yml/runs"]
+    llamadas = {"n": 0}
+
+    class EjecutorQueCambia(Ejecutor):
+        def __call__(self, cmd, check=False, capture_output=True, text=True, timeout=None):
+            if list(cmd)[:2] == ["gh", "api"] and "actions/workflows/fabrica.yml/runs" in cmd[2]:
+                llamadas["n"] += 1
+                if cambio == "corrida" and llamadas["n"] > 1:      # arrancó una corrida mientras leía el log
+                    self.api["workflows/fabrica.yml/runs"] = {"workflow_runs": [
+                        corrida(1, 1, ahora, estado="in_progress")] + corridas_iniciales["workflow_runs"]}
+            if cambio == "pausa" and list(cmd)[:2] == ["gh", "api"] and "contents/PAUSA" in cmd[2]:
+                self.llamadas.append(list(cmd))
+                return subprocess.CompletedProcess(list(cmd), 0, json.dumps({"sha": "abc"}), "")
+            return super().__call__(cmd, check, capture_output, text, timeout)
+
+    ej2 = EjecutorQueCambia(api=dict(ej.api), textos=dict(ej.textos))
+    salidas = []
+    assert vigilante.main([], raiz, entorno(**ENTORNO_MAIN, GITHUB_EVENT_NAME="workflow_run"), ej2, ahora,
+                          salidas.append, dormir=lambda s: None) == 0
+    assert not [c for c in ej2.llamadas if c[:3] == ["gh", "workflow", "run"]]
+    assert any(s.startswith("no se relanza:") for s in salidas)
+
+
 def test_un_push_sin_permiso_termina_en_rojo_sin_reintentar(raiz):
     ej = EjecutorSinPush(stderr="remote: error: GH006: Protected branch update failed for refs/heads/main.")
     salidas = []
@@ -398,13 +427,13 @@ def test_con_activo_false_ningún_flujo_escribe_ni_relanza_ni_abre_issues(raiz):
     assert any("relanzaría la fábrica" in s for s in salidas)
     assert ej.escrituras() == [] and huella(raiz) == antes
 
-    # Cierre: con métricas nuevas de Buffer y YouTube, y Gemini respondiendo.
+    # Cierre: con métricas nuevas de Buffer y YouTube, y Gemini respondiendo (lanzado a mano: el automático ni lee).
     ahora_c = datetime(2027, 1, 4, 23, 10, tzinfo=ZONA)
     _marcador_cierre(raiz)
     antes = huella(raiz)
     ej = Ejecutor()
     salidas.clear()
-    env = entorno(GITHUB_EVENT_NAME="workflow_run", BUFFER_API_KEY="clave-falsa-de-prueba", GEMINI_API_KEY="g",
+    env = entorno(GITHUB_EVENT_NAME="workflow_dispatch", BUFFER_API_KEY="clave-falsa-de-prueba", GEMINI_API_KEY="g",
                   YT_CLIENT_ID="a", YT_CLIENT_SECRET="b", YT_REFRESH_TOKEN="c")
     assert cierre.main([], raiz, env, ej, ahora_c, salidas.append, transporte_buffer=buffer_falso(ahora_c),
                        abrir_youtube=youtube_falso, abrir_gemini=gemini_ok(PROPUESTA)) == 0
@@ -589,6 +618,30 @@ def test_cierre_activo_escribe_métricas_aprendizajes_y_resumen(raiz):
     assert any("ya estaba cerrado" in s for s in salidas) and ej2.llamadas == []
 
 
+def test_aprendizajes_siempre_tres_líneas():
+    st = {"lecturas": 0, "tomas": (70, 72)}
+    lineas = cierre.lineas_aprendizajes(st, date(2027, 1, 4))
+    assert len(lineas) == 3 and all(x.startswith("- 2027-01-04") for x in lineas)
+
+
+def test_el_marcador_se_recalcula_sobre_el_de_main_y_no_pisa_a_la_fábrica(raiz):
+    _marcador_cierre(raiz)
+    texto = (raiz / "marcador.csv").read_text(encoding="utf-8")
+    lista = cierre.filas_marcador(texto)
+    fila = next(f for f in lista if f["id_clip"] == "toma-901-shorts")
+    publicado = cierre.momento(fila)
+    lect = {"AAAAAAAAAAA": cierre.Lectura("youtube", publicado, publicado + timedelta(hours=30),
+                                          {"views": 900.0})}
+    aplicar = cierre.recalcular_marcador(lect, date(2027, 1, 4), publicado - timedelta(hours=1),
+                                         publicado + timedelta(hours=40))
+    # Entre el primer intento y el reintento, otro proceso subió una lectura mayor y una nota.
+    fila["vistas_24h"] = "1200"
+    fila["notas"] = (fila.get("notas") or "") + "; nota de la fábrica"
+    main_ahora = cierre.a_texto(lista, cierre.cabecera(texto))
+    nuevo = {f["id_clip"]: f for f in cierre.filas_marcador(aplicar(main_ahora) or main_ahora)}["toma-901-shorts"]
+    assert nuevo["vistas_24h"] == "1200" and "nota de la fábrica" in nuevo["notas"]
+
+
 def test_cierre_lee_96_h_para_que_la_toma_de_hace_3_días_llene_sus_72_h(raiz):
     activar(raiz, "cierre")
     texto = (raiz / "marcador.csv").read_text(encoding="utf-8")
@@ -615,12 +668,23 @@ def test_cierre_sin_cupo_de_gemini_dice_sin_lectura_hoy_y_termina_en_verde(raiz)
     assert "Lección: sin lectura hoy (" in texto and "HTTP 429" in texto
 
 
-def test_cierre_en_ensayo_automático_fuera_de_su_hora_no_lee_nada(raiz):
+@pytest.mark.parametrize("hora", [15, 23])
+def test_cierre_en_ensayo_automático_no_gasta_cuota_ni_en_su_hora(raiz, hora):
     salidas = []
-    cierre.main([], raiz, entorno(GITHUB_EVENT_NAME="workflow_run"), Ejecutor(),
-                datetime(2027, 1, 4, 15, 0, tzinfo=ZONA), salidas.append,
-                transporte_buffer=lambda *a: pytest.fail("no debe leer Buffer"))
-    assert any("fuera de su hora" in s for s in salidas)
+    env = entorno(GITHUB_EVENT_NAME="workflow_run", BUFFER_API_KEY="k", GEMINI_API_KEY="g")
+    assert cierre.main([], raiz, env, Ejecutor(), datetime(2027, 1, 4, hora, 10, tzinfo=ZONA), salidas.append,
+                       transporte_buffer=lambda *a: pytest.fail("no debe leer Buffer"),
+                       abrir_youtube=lambda *a, **k: pytest.fail("no debe leer YouTube"),
+                       abrir_gemini=lambda *a, **k: pytest.fail("no debe llamar a Gemini")) == 0
+    assert any("ensayo automático: no se lee nada" in s for s in salidas)
+
+
+def test_radar_en_ensayo_automático_lee_páginas_sin_gemini(raiz):
+    salidas = []
+    env = entorno(GITHUB_EVENT_NAME="workflow_run", GEMINI_API_KEY="g")
+    assert radar.main([], raiz, env, Ejecutor(), datetime(2027, 1, 4, 10, 20, tzinfo=ZONA), salidas.append,
+                      transporte_web=web_falsa(), abrir_gemini=lambda *a, **k: pytest.fail("no debe llamar a Gemini")) == 0
+    assert any(s.startswith("Radar 2027-01-04:") for s in salidas)
 
 
 # ---------------------------------------------------------------- radar
@@ -742,6 +806,12 @@ def test_radar_abre_el_issue_después_de_guardar_y_no_si_no_pudo_guardar(raiz, m
                       abrir_gemini=gemini_429) == 0
     assert not [c for c in ej.llamadas if c[:3] == ["gh", "issue", "create"]]
     assert any(s.startswith("::warning::no se pudo guardar") for s in salidas)
+
+
+def test_top_marca_sin_verificar_lo_que_sólo_vio_gemini():
+    c = {"titulo": "Clipeamos GTA", "url": "https://www.clipeamos.com/", "tarifa": 1.0, "total": 1000.0, "usado": 0.0,
+         "fuente": "clipeamos", "solo_modelo": True}
+    assert "sin verificar: sólo la vio Gemini" in radar.seccion_top(date(2027, 1, 4), [c], ["x"])
 
 
 def test_el_aviso_no_menciona_a_nadie():
