@@ -1,0 +1,80 @@
+# Granja sin Claude (Kevin, 5 dic 2026: «Migra y apaga»; 7 dic: «cuidado no quiebres algo importante»).
+# Interruptor de los 3 flujos de GitHub Actions que reemplazan a las tareas programadas de Claude:
+#   .github/workflows/vigilante.yml      (antes «Clips · Vigilante cada 3 h»)
+#   .github/workflows/cierre-diario.yml  (antes «Clips · Cierre diario»)
+#   .github/workflows/radar.yml          (antes «Clips · Radar diario de campañas y streamers»)
+#
+# Con `activo: false` TODO corre en ensayo: lee y muestra lo que haría (y el diff de cada archivo), pero no escribe
+# en el repo, no hace commits, no relanza la fábrica y no abre issues. Fusionar la PR no cambia nada.
+# Un flujo sólo actúa si `activo: true` aquí arriba Y `activo: true` en su bloque. Cualquier otro valor = ensayo.
+# Fuera de `main` (una PR, otra rama) o con el ensayo pedido a mano, también es ensayo, diga lo que diga este archivo.
+#
+# Activación (Kevin, con su «Sí» en cada paso; detalle en procedimientos/granja-sin-claude.md):
+#   1) fusionar la PR; 2) ensayo de cada flujo comparado con la tarea de Claude del mismo día;
+#   3) `activo: true` y `vigilante.activo: true` (después cierre y radar);
+#   4) con 2 corridas reales en verde de un flujo, PAUSAR (no borrar) su tarea de Claude.
+activo: false
+
+vigilante:
+  activo: false
+  desde: "09:00"                  # horario de publicación (GT): fuera de él sólo informa
+  hasta: "22:00"
+  horas_sin_toma: 3               # dentro del horario, más de esto sin toma publicada o programada = relanzar
+  minutos_entre_relanzadas: 170   # una relanzada como mucho cada ~3 h (como la tarea de Claude, que corría cada 3 h)
+  corridas_en_rojo: 2             # tantas corridas seguidas de la fábrica en rojo = fallo de código (se anota, no se parchea)
+
+cierre:
+  activo: false
+  hora: "23:00"                   # desde esta hora GT se cierra el día de hoy; antes, el de ayer si falta
+  ventana_horas: 96               # tomas cuyas métricas se completan (96 h: las de hace 3 días llegan a su lectura de 72 h)
+  max_llamadas_buffer: 6          # la cuota mensual de Buffer es compartida con la fábrica
+  presupuesto_s: 420              # tope de tiempo para Gemini dentro del job de 10 min
+
+radar:
+  activo: false
+  hora: "10:00"                   # primera corrida del día desde esta hora GT
+  fuentes:
+    # openclip: tablero en markdown, se lee con código (sin modelo).
+    - {id: openclip-gta6, tipo: openclip, juego: GTA 6, url: "https://openclip.app/clipping/gta-6-clipping.md"}
+    # pagina: los ids de campaña se leen con código; títulos y cifras, con Gemini (si no hay cupo: «sin lectura hoy»).
+    - {id: cr-gtavi, tipo: pagina, juego: GTA 6, url: "https://contentrewards.com/c/discover/gtavi"}
+    - {id: cr-clipping, tipo: pagina, url: "https://contentrewards.com/c/discover/clipping"}
+    - {id: clipeamos, tipo: pagina, url: "https://www.clipeamos.com/"}
+  # Aviso a Kevin (issue con la etiqueta `radar`, uno al día como mucho): campaña nueva que no choca con la marca y
+  # es de GTA 6, o paga al menos `tarifa_min_aviso` por mil con al menos `queda_min_aviso` de presupuesto.
+  tarifa_min_aviso: 1.0
+  queda_min_aviso: 500
+  presupuesto_s: 480              # tope de tiempo para Gemini dentro del job de 12 min
+  # Un título con cualquiera de estas palabras sueltas choca con la marca (logo, canción, IA, apuestas, producto) y no
+  # entra al Top 5 ni al aviso. Sin distinguir mayúsculas («bet» no excluye «Better»).
+  excluir_palabras: [logo, music, música, song, canción, edits, sound, audio, ai, ia, bet, apuestas, casino, 1win,
+                     crypto, perfume, trading]
+  # Las campañas de Clipster del tablero de GTA 6 son de canciones («[EDITS]», tema de un artista; radar de Claude, 6 y
+  # 7 dic): se listan, pero no entran al Top 5 ni al aviso.
+  excluir_plataformas: [Clipster]
+  # El canal es en español: fuera del Top 5 y del aviso la campaña que pide otro idioma (una de estas palabras en el
+  # título, o el título en otro alfabeto: árabe, cirílico, chino...). Sin marca de idioma, entra (radar de Claude, 7 dic:
+  # «Call of Duty MW4 en francés y en árabe»).
+  # (Sin «german» ni «ruso», que también son nombres: Germán Garmendia, El Ruso; los alfabetos no latinos van solos.)
+  excluir_idiomas: [français, francais, french, francés, arabic, árabe, deutsch, alemán, português, portugues,
+                    portuguese, brasil, brazil, italiano, italian, türkçe, turkish, polski, polish, russian, hindi,
+                    japanese, japonés, korean, coreano, vietnamese, "en ingles", "en inglés"]
+  # Descartadas a mano por su brief (el radar no lo lee): id de la campaña → motivo. Salen del Top 5 y del aviso.
+  descartadas:
+    "cr:749b47da-47bb-4122-8bb3-1b4a60d8f0d5": "IA; Turning GTA Characters Into Cash (radar de Claude, 7 dic)"
+    "cr:39753a1a-f1f3-491b-a8f6-0cfee0af0c97": "no acepta clips; Dylan Page GTA VI Marathon (radar de Claude, desde el 28 nov)"
+    "cr:9dedcdfc-7e4d-4e56-8036-846bfdbdc676": "producto (perfumes); Ishowspeed spotted with Rayhaan (radar de Claude, 7 dic)"
+    # Por leer: misma agencia y marca que FM27 y Steam Black Friday (#Ad, logo, sólo inglés, 50 % EE. UU./Canadá, según
+    # el brief que leyó Kevin). Si su brief encaja, se borra esta línea.
+    "cr:aa0b3e29-0080-42c8-9e0d-a1cce1d3a738": "por leer, probable choque; SEGA Stranger Than Heaven (radar de Claude, 7 dic)"
+  # Al Top 5 y al aviso sólo van campañas de juegos o de streamers de juegos: GTA, estas palabras en el título y, para
+  # las demás, lo que diga Gemini en una sola llamada (sin cupo: «sin lectura hoy» y quedan fuera).
+  palabras_juego: [game, games, gaming, gamer, juego, juegos, esports, twitch, kick, streamer, gameplay, minecraft,
+                   fortnite, roblox, valorant, "league of legends", warzone, "call of duty", pokemon, nintendo,
+                   playstation, xbox, steam, sega, blizzard, rpg, mmo, "battle royale", speedrun]
+
+gemini:
+  # Sólo donde hace falta lenguaje (propuesta del cierre, títulos y cifras de las páginas del radar). Primero los -lite
+  # (500 llamadas al día en el nivel gratis, A-20261120-9). Si ninguno responde: «sin lectura hoy» y el flujo sigue en verde.
+  modelos: [gemini-3.5-flash-lite, gemini-3.1-flash-lite, gemini-3-flash-preview]
+  tiempo_s: 60

@@ -13,6 +13,7 @@ def test_toca_workflows_o_pausa_va_a_kevin():
     assert revisor.reglas_fijas([a(".github/workflows/fabrica.yml")], "")
     assert revisor.reglas_fijas([a("PAUSA")], "")
     assert revisor.reglas_fijas([a("config/divulgacion.yml")], "")
+    assert revisor.reglas_fijas([a("config/granja-sin-claude.yml")], "")      # encender un flujo: lo fusiona Kevin
     assert not revisor.reglas_fijas([a("fabrica/shorts.py"), a("pruebas/test_shorts.py")], "+x = 1")
 
 

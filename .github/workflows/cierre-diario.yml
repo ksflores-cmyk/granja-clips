@@ -1,0 +1,73 @@
+name: cierre-diario
+
+# Granja sin Claude (Kevin, 5 y 7 dic 2026: «Migra y apaga»): reemplaza la tarea de Claude «Clips · Cierre diario».
+# Script fabrica/sin_claude/cierre.py: métricas de Buffer y YouTube al marcador, 3 líneas en aprendizajes.md, la
+# propuesta con Gemini gratis (sin cupo: «sin lectura hoy», en verde) y estado/cierre-diario.md para el Cuartel General
+# (desde Actions ya no se escribe en cuartel-general). Con el interruptor de config/granja-sin-claude.yml en false, en una
+# PR o con «ensayo» pedido a mano, sólo muestra lo que haría (con el diff de cada archivo) y no escribe nada.
+# Disparos: al terminar cada corrida de la fábrica (desde las 23:00 GT cierra el día; antes, el de ayer si falta; si ya
+# está cerrado sale en segundos), dos crons de respaldo y a mano. En ensayo, los disparos automáticos sólo leen en la
+# hora de las 23 GT (una vez al día, como la tarea de Claude). Buffer: 1 o 2 llamadas por cierre.
+on:
+  workflow_run:
+    workflows: [fabrica]
+    types: [completed]
+  schedule:
+    # En el minuto 50, cuando la corrida de la fábrica de esa hora ya terminó (con una en curso, el cierre no sube).
+    - cron: "50 5 * * *"       # 23:50 GT: respaldo si la corrida de las 23:00 no lo disparó
+    - cron: "50 13 * * *"      # 07:50 GT: segundo respaldo (cierra el día anterior si faltó)
+  workflow_dispatch:
+    inputs:
+      ensayo:
+        description: "Sólo mostrar lo que haría (no escribe), diga lo que diga el interruptor"
+        type: boolean
+        default: true
+      dia:
+        description: "Día a cerrar, AAAA-MM-DD (vacío: hoy desde las 23:00 GT; antes, ayer)"
+        type: string
+        default: ""
+  pull_request:
+    types: [opened, synchronize, reopened, ready_for_review]
+    paths: [".github/workflows/cierre-diario.yml", "fabrica/sin_claude/**", "config/granja-sin-claude.yml"]
+
+permissions:
+  contents: write      # marcador.csv, aprendizajes.md y estado/cierre-diario.md (sólo en activo)
+  actions: read        # corridas de la fábrica (en curso, minutos, ciclos del día)
+  issues: read         # alertas rojas abiertas
+
+concurrency:
+  group: cierre-diario-${{ github.event_name == 'pull_request' && github.ref || 'main' }}
+  cancel-in-progress: false
+
+jobs:
+  cierre:
+    if: ${{ github.event_name != 'workflow_run' || github.event.workflow_run.head_branch == 'main' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      PYTHONUNBUFFERED: "1"
+      GH_TOKEN: ${{ github.token }}
+      GRANJA_ENSAYO: ${{ (github.event_name == 'pull_request' || (github.event_name == 'workflow_dispatch' && inputs.ensayo)) && '1' || '' }}
+      DIA: ${{ inputs.dia }}
+      # En una PR no hay secretos: el ensayo no gasta la cuota de Buffer, YouTube ni Gemini que usa la fábrica.
+      BUFFER_API_KEY: ${{ github.event_name != 'pull_request' && secrets.BUFFER_API_KEY || '' }}
+      GEMINI_API_KEY: ${{ github.event_name != 'pull_request' && secrets.GEMINI_API_KEY || '' }}
+      YT_CLIENT_ID: ${{ github.event_name != 'pull_request' && secrets.YT_CLIENT_ID || '' }}
+      YT_CLIENT_SECRET: ${{ github.event_name != 'pull_request' && secrets.YT_CLIENT_SECRET || '' }}
+      YT_REFRESH_TOKEN: ${{ github.event_name != 'pull_request' && secrets.YT_REFRESH_TOKEN || '' }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Partir de main al día
+        if: ${{ github.ref == 'refs/heads/main' }}
+        run: git fetch origin main && git reset --hard origin/main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install PyYAML==6.0.3 tzdata==2025.2
+      - name: Cierre diario
+        run: |
+          if [ -n "$DIA" ]; then
+            python -m fabrica.sin_claude.cierre --dia "$DIA"
+          else
+            python -m fabrica.sin_claude.cierre
+          fi
