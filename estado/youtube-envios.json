@@ -449,6 +449,43 @@
    "ficha_id": "t-aaronjaureguii"
   },
   "video_id": "zY2drV9DzfQ",
+  "registrado": true,
+  "publico": true
+ },
+ {
+  "id": "shorts|77|2026-12-09T01:00:00.000Z",
+  "plataforma": "shorts",
+  "via": "youtube",
+  "toma": 77,
+  "dueAt": "2026-12-09T01:00:00.000Z",
+  "estado": "creado",
+  "titulo": "VICTORIARODRGZZ mima a su gato en directo",
+  "creado_en": "2026-12-09T00:08:06.132578+00:00",
+  "datos": {
+   "toma": {
+    "numero": 77,
+    "claves": [
+     "BlightedSparklingTurtleImGlitch-6x1Pcvn43TqkA9s9"
+    ],
+    "id_origen": "BlightedSparklingTurtleImGlitch-6x1Pcvn43TqkA9s9",
+    "pilar": "primeras_veces",
+    "gancho": "Streamer abraza a su gato",
+    "duracion_s": 25.0,
+    "fuente_id": "t-victoriarodrgzz",
+    "campana": "",
+    "historia": "",
+    "prueba": "corta-10-14:control",
+    "prueba_nota": "",
+    "nota_edicion": ""
+   },
+   "textos": {
+    "texto": "VICTORIARODRGZZ mima a su gato en directo\n\n🎥 twitch.tv/victoriarodrgzz\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "titulo": "VICTORIARODRGZZ mima a su gato en directo",
+    "credito": "🎥 twitch.tv/victoriarodrgzz"
+   },
+   "ficha_id": "t-victoriarodrgzz"
+  },
+  "video_id": "NwSC5WIgvMw",
   "registrado": true
  }
 ]
