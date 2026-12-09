@@ -376,7 +376,8 @@
   },
   "video_id": "7vWkNLhyOk4",
   "registrado": true,
-  "publico": true
+  "publico": true,
+  "cerrado": true
  },
  {
   "id": "shorts|75|2026-12-08T19:00:00.000Z",
@@ -486,6 +487,43 @@
    "ficha_id": "t-victoriarodrgzz"
   },
   "video_id": "NwSC5WIgvMw",
+  "registrado": true,
+  "publico": true
+ },
+ {
+  "id": "shorts|78|2026-12-09T04:30:00.000Z",
+  "plataforma": "shorts",
+  "via": "youtube",
+  "toma": 78,
+  "dueAt": "2026-12-09T04:30:00.000Z",
+  "estado": "creado",
+  "titulo": "VALTYMORTA1 descubre por qué entrar así al taller",
+  "creado_en": "2026-12-09T04:10:53.859299+00:00",
+  "datos": {
+   "toma": {
+    "numero": 78,
+    "claves": [
+     "IcyUgliestStinkbugShazBotstix-lWU72lZzx1v5C-8v"
+    ],
+    "id_origen": "IcyUgliestStinkbugShazBotstix-lWU72lZzx1v5C-8v",
+    "pilar": "primeras_veces",
+    "gancho": "Camioneta entrando al taller",
+    "duracion_s": 11.0,
+    "fuente_id": "t-valtymorta1",
+    "campana": "",
+    "historia": "",
+    "prueba": "corta-10-14:corta",
+    "prueba_nota": "",
+    "nota_edicion": ""
+   },
+   "textos": {
+    "texto": "VALTYMORTA1 descubre por qué entrar así al taller\n\n🎥 twitch.tv/valtymorta1\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "titulo": "VALTYMORTA1 descubre por qué entrar así al taller",
+    "credito": "🎥 twitch.tv/valtymorta1"
+   },
+   "ficha_id": "t-valtymorta1"
+  },
+  "video_id": "L3JljH9THf8",
   "registrado": true
  }
 ]

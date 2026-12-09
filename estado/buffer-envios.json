@@ -9905,7 +9905,8 @@
     "largo": 102
    },
    "ficha_id": "t-victoriarodrgzz"
-  }
+  },
+  "ruta_borrada": true
  },
  {
   "id": "reels|77|2026-12-09T01:00:00.000Z",
@@ -9958,6 +9959,113 @@
     "largo": 105
    },
    "ficha_id": "t-victoriarodrgzz"
+  },
+  "ruta_borrada": true
+ },
+ {
+  "id": "tiktok|78|2026-12-09T04:30:00.000Z",
+  "plataforma": "tiktok",
+  "toma": 78,
+  "dueAt": "2026-12-09T04:30:00.000Z",
+  "canal": "6afd2436ece6dfde5f046c7f",
+  "ruta": "tomas/2026-12-08/toma-078-8ba0a85e.mp4",
+  "estado": "creado",
+  "post_id": "6b18d4d26c8b830c75f8761d",
+  "intento": "95d3d60613a34861b5f50523ba5dafb4",
+  "registrado": true,
+  "texto": "VALTYMORTA1 descubre por qué entrar así al taller\n\n🎥 twitch.tv/valtymorta1\n#GTA6 #GTAVI #GrandTheftAutoVI",
+  "datos": {
+   "toma": {
+    "numero": 78,
+    "gancho": "Camioneta entrando al taller",
+    "pilar": "primeras_veces",
+    "fuente_id": "t-valtymorta1",
+    "caption": "VALTYMORTA1 descubre por qué entrar así al taller",
+    "frase": "A ver qué tienes para ofrecer.",
+    "hablante": "VALTYMORTA1",
+    "campana": "",
+    "duracion_s": 11.0,
+    "historia": "",
+    "prueba": "corta-10-14:corta",
+    "prueba_nota": "",
+    "nota_edicion": "",
+    "creador": "twitch.tv/valtymorta1",
+    "id_origen": "IcyUgliestStinkbugShazBotstix-lWU72lZzx1v5C-8v",
+    "claves": [
+     "IcyUgliestStinkbugShazBotstix-lWU72lZzx1v5C-8v"
+    ]
+   },
+   "textos": {
+    "texto": "VALTYMORTA1 descubre por qué entrar así al taller\n\n🎥 twitch.tv/valtymorta1\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "titulo": null,
+    "credito": "🎥 twitch.tv/valtymorta1",
+    "etiquetas": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "descripcion": "VALTYMORTA1 descubre por qué entrar así al taller\n\n🎥 twitch.tv/valtymorta1\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "hashtags": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "largo": 106
+   },
+   "ficha_id": "t-valtymorta1"
+  }
+ },
+ {
+  "id": "reels|78|2026-12-09T04:30:00.000Z",
+  "plataforma": "reels",
+  "toma": 78,
+  "dueAt": "2026-12-09T04:30:00.000Z",
+  "canal": "6afd2350ece6dfde5f045b08",
+  "ruta": "tomas/2026-12-08/toma-078-8ba0a85e.mp4",
+  "estado": "creado",
+  "post_id": "6b18d4d303621d507166c998",
+  "intento": "1dd98a36096a48f1afaa748e6b1da942",
+  "registrado": true,
+  "texto": "VALTYMORTA1 descubre por qué entrar así al taller\n\n🎥 twitch.tv/valtymorta1\n#GTA6 #GTAVI #GrandTheftAutoVI",
+  "datos": {
+   "toma": {
+    "numero": 78,
+    "gancho": "Camioneta entrando al taller",
+    "pilar": "primeras_veces",
+    "fuente_id": "t-valtymorta1",
+    "caption": "VALTYMORTA1 descubre por qué entrar así al taller",
+    "frase": "A ver qué tienes para ofrecer.",
+    "hablante": "VALTYMORTA1",
+    "campana": "",
+    "duracion_s": 11.0,
+    "historia": "",
+    "prueba": "corta-10-14:corta",
+    "prueba_nota": "",
+    "nota_edicion": "",
+    "creador": "twitch.tv/valtymorta1",
+    "id_origen": "IcyUgliestStinkbugShazBotstix-lWU72lZzx1v5C-8v",
+    "claves": [
+     "IcyUgliestStinkbugShazBotstix-lWU72lZzx1v5C-8v"
+    ]
+   },
+   "textos": {
+    "texto": "VALTYMORTA1 descubre por qué entrar así al taller\n\n🎥 twitch.tv/valtymorta1\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "titulo": null,
+    "credito": "🎥 twitch.tv/valtymorta1",
+    "etiquetas": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "descripcion": "VALTYMORTA1 descubre por qué entrar así al taller\n\n🎥 twitch.tv/valtymorta1\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "hashtags": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "largo": 109
+   },
+   "ficha_id": "t-valtymorta1"
   }
  }
 ]
