@@ -47,6 +47,15 @@ def huella(raiz: Path) -> dict:
             for p in sorted(raiz.rglob("*")) if p.is_file()}
 
 
+def apagar(raiz: Path):
+    """Config apagada, pase lo que pase con la real (que se enciende de a poco)."""
+    cfg = yaml.safe_load((raiz / "config/granja-sin-claude.yml").read_text(encoding="utf-8"))
+    cfg["activo"] = False
+    for f in interruptor.FLUJOS:
+        cfg[f]["activo"] = False
+    (raiz / "config/granja-sin-claude.yml").write_text(yaml.safe_dump(cfg, allow_unicode=True), encoding="utf-8")
+
+
 def activar(raiz: Path, *flujos):
     cfg = yaml.safe_load((raiz / "config/granja-sin-claude.yml").read_text(encoding="utf-8"))
     cfg["activo"] = True
@@ -165,12 +174,16 @@ ENTORNO_MAIN = {"GITHUB_ACTIONS": "true", "GITHUB_REF": "refs/heads/main"}
 
 # ---------------------------------------------------------------- interruptor
 
-def test_la_config_real_viene_apagada_en_todos_los_flujos():
+def test_la_config_real_solo_enciende_lo_autorizado():
+    # Se enciende de a poco (Kevin, 9 dic): primero el vigilante; cierre y radar siguen en ensayo.
     cfg = yaml.safe_load((RAIZ_REAL / "config/granja-sin-claude.yml").read_text(encoding="utf-8"))
-    assert cfg["activo"] is False
-    for f in interruptor.FLUJOS:
-        assert cfg[f]["activo"] is False
+    assert cfg["cierre"]["activo"] is False and cfg["radar"]["activo"] is False
+    for f in ("cierre", "radar"):
         assert interruptor.modo(f, RAIZ_REAL, {}).activo is False
+    # En una rama que no es main, ni el vigilante actúa.
+    rama = {"GITHUB_ACTIONS": "true", "GITHUB_REF": "refs/pull/50/merge"}
+    for f in interruptor.FLUJOS:
+        assert interruptor.modo(f, RAIZ_REAL, rama).activo is False
 
 
 @pytest.mark.parametrize("caso", ["sin_archivo", "roto", "texto_true", "general_false", "flujo_false", "ensayo_pedido",
@@ -410,6 +423,7 @@ def _marcador_con_ultima(raiz, cuando: datetime):
 # ---------------------------------------------------------------- LA prueba: activo false no escribe ni relanza
 
 def test_con_activo_false_ningún_flujo_escribe_ni_relanza_ni_abre_issues(raiz):
+    apagar(raiz)
     # Escenario que en activo SÍ escribiría, relanzaría y avisaría en los tres flujos.
     ahora_v = datetime(2027, 1, 4, 19, 30, tzinfo=ZONA)
     (raiz / "estado/radar.json").write_text(json.dumps({"fecha": "2027-01-03", "campanas": {
