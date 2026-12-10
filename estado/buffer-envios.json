@@ -10285,5 +10285,111 @@
    "ficha_id": "t-stepz2"
   },
   "ruta_borrada": true
+ },
+ {
+  "id": "tiktok|81|2026-12-10T15:30:00.000Z",
+  "plataforma": "tiktok",
+  "toma": 81,
+  "dueAt": "2026-12-10T15:30:00.000Z",
+  "canal": "6afd2436ece6dfde5f046c7f",
+  "ruta": "tomas/2026-12-10/toma-081-ea8ace89.mp4",
+  "estado": "creado",
+  "post_id": "6b1ac1110266f19b4f6cd847",
+  "intento": "4df0e7ab19fd48ce80a8c2cf1716bc10",
+  "registrado": true,
+  "texto": "Nunca abraces a un desconocido en la calle\n\n🎥 twitch.tv/jennsanli\n#GTA6 #GTAVI #GrandTheftAutoVI",
+  "datos": {
+   "toma": {
+    "numero": 81,
+    "gancho": "Rechazado en la entrada",
+    "pilar": "primeras_veces",
+    "fuente_id": "t-jennsanli",
+    "caption": "Nunca abraces a un desconocido en la calle",
+    "frase": "Una petición. ¡Necesitamos más culos en el escenario lateral!",
+    "hablante": "JENNSANLI",
+    "campana": "",
+    "duracion_s": 20.0,
+    "historia": "",
+    "prueba": "corta-10-14:control",
+    "prueba_nota": "",
+    "nota_edicion": "",
+    "creador": "twitch.tv/jennsanli",
+    "id_origen": "BenevolentCorrectMetalGivePLZ-_jUEVxJziHcG-ylX",
+    "claves": [
+     "BenevolentCorrectMetalGivePLZ-_jUEVxJziHcG-ylX"
+    ]
+   },
+   "textos": {
+    "texto": "Nunca abraces a un desconocido en la calle\n\n🎥 twitch.tv/jennsanli\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "titulo": null,
+    "credito": "🎥 twitch.tv/jennsanli",
+    "etiquetas": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "descripcion": "Nunca abraces a un desconocido en la calle\n\n🎥 twitch.tv/jennsanli\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "hashtags": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "largo": 97
+   },
+   "ficha_id": "t-jennsanli"
+  }
+ },
+ {
+  "id": "reels|81|2026-12-10T15:30:00.000Z",
+  "plataforma": "reels",
+  "toma": 81,
+  "dueAt": "2026-12-10T15:30:00.000Z",
+  "canal": "6afd2350ece6dfde5f045b08",
+  "ruta": "tomas/2026-12-10/toma-081-ea8ace89.mp4",
+  "estado": "creado",
+  "post_id": "6b1ac113e968c730bc5c48ee",
+  "intento": "cc91203743a74e1d9f1fb542e6e809c4",
+  "registrado": true,
+  "texto": "Nunca abraces a un desconocido en la calle\n\n🎥 twitch.tv/jennsanli\n#GTA6 #GTAVI #GrandTheftAutoVI",
+  "datos": {
+   "toma": {
+    "numero": 81,
+    "gancho": "Rechazado en la entrada",
+    "pilar": "primeras_veces",
+    "fuente_id": "t-jennsanli",
+    "caption": "Nunca abraces a un desconocido en la calle",
+    "frase": "Una petición. ¡Necesitamos más culos en el escenario lateral!",
+    "hablante": "JENNSANLI",
+    "campana": "",
+    "duracion_s": 20.0,
+    "historia": "",
+    "prueba": "corta-10-14:control",
+    "prueba_nota": "",
+    "nota_edicion": "",
+    "creador": "twitch.tv/jennsanli",
+    "id_origen": "BenevolentCorrectMetalGivePLZ-_jUEVxJziHcG-ylX",
+    "claves": [
+     "BenevolentCorrectMetalGivePLZ-_jUEVxJziHcG-ylX"
+    ]
+   },
+   "textos": {
+    "texto": "Nunca abraces a un desconocido en la calle\n\n🎥 twitch.tv/jennsanli\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "titulo": null,
+    "credito": "🎥 twitch.tv/jennsanli",
+    "etiquetas": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "descripcion": "Nunca abraces a un desconocido en la calle\n\n🎥 twitch.tv/jennsanli\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "hashtags": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "largo": 100
+   },
+   "ficha_id": "t-jennsanli"
+  }
  }
 ]

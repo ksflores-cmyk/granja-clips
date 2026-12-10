@@ -566,7 +566,8 @@
   },
   "video_id": "0RuVpL1FLEA",
   "registrado": true,
-  "publico": true
+  "publico": true,
+  "cerrado": true
  },
  {
   "id": "shorts|80|2026-12-10T04:00:00.000Z",
@@ -604,5 +605,41 @@
   "video_id": "IWzqRPU-LqY",
   "registrado": true,
   "publico": true
+ },
+ {
+  "id": "shorts|81|2026-12-10T15:30:00.000Z",
+  "plataforma": "shorts",
+  "via": "youtube",
+  "toma": 81,
+  "dueAt": "2026-12-10T15:30:00.000Z",
+  "estado": "creado",
+  "titulo": "Nunca abraces a un desconocido en la calle",
+  "creado_en": "2026-12-10T15:11:07.933722+00:00",
+  "datos": {
+   "toma": {
+    "numero": 81,
+    "claves": [
+     "BenevolentCorrectMetalGivePLZ-_jUEVxJziHcG-ylX"
+    ],
+    "id_origen": "BenevolentCorrectMetalGivePLZ-_jUEVxJziHcG-ylX",
+    "pilar": "primeras_veces",
+    "gancho": "Rechazado en la entrada",
+    "duracion_s": 20.0,
+    "fuente_id": "t-jennsanli",
+    "campana": "",
+    "historia": "",
+    "prueba": "corta-10-14:control",
+    "prueba_nota": "",
+    "nota_edicion": ""
+   },
+   "textos": {
+    "texto": "Nunca abraces a un desconocido en la calle\n\n🎥 twitch.tv/jennsanli\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "titulo": "Nunca abraces a un desconocido en la calle",
+    "credito": "🎥 twitch.tv/jennsanli"
+   },
+   "ficha_id": "t-jennsanli"
+  },
+  "video_id": "jiGMRRs1byQ",
+  "registrado": true
  }
 ]
