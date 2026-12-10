@@ -177,9 +177,8 @@ ENTORNO_MAIN = {"GITHUB_ACTIONS": "true", "GITHUB_REF": "refs/heads/main"}
 def test_la_config_real_solo_enciende_lo_autorizado():
     # Se enciende de a poco (Kevin, 9 dic): primero el vigilante; cierre y radar siguen en ensayo.
     cfg = yaml.safe_load((RAIZ_REAL / "config/granja-sin-claude.yml").read_text(encoding="utf-8"))
-    assert cfg["cierre"]["activo"] is False and cfg["radar"]["activo"] is False
-    for f in ("cierre", "radar"):
-        assert interruptor.modo(f, RAIZ_REAL, {}).activo is False
+    # (9 dic, tarde: cierre y radar ya se encienden también; el vigilante corrió 2 veces real.)
+    assert cfg["vigilante"]["activo"] is True
     # En una rama que no es main, ni el vigilante actúa.
     rama = {"GITHUB_ACTIONS": "true", "GITHUB_REF": "refs/pull/50/merge"}
     for f in interruptor.FLUJOS:
@@ -211,6 +210,7 @@ def test_el_interruptor_falla_cerrado(raiz, caso):
 
 
 def test_activo_sólo_con_los_dos_true_en_main(raiz):
+    apagar(raiz)
     activar(raiz, "vigilante")
     assert interruptor.modo("vigilante", raiz, ENTORNO_MAIN).activo is True
     assert interruptor.modo("cierre", raiz, ENTORNO_MAIN).activo is False      # su bloque sigue en false
@@ -672,6 +672,7 @@ def test_cierre_lee_96_h_para_que_la_toma_de_hace_3_días_llene_sus_72_h(raiz):
 
 
 def test_cierre_sin_cupo_de_gemini_dice_sin_lectura_hoy_y_termina_en_verde(raiz):
+    apagar(raiz)
     _marcador_cierre(raiz)
     ahora = datetime(2027, 1, 4, 23, 10, tzinfo=ZONA)
     env = entorno(BUFFER_API_KEY="clave-falsa-de-prueba", GEMINI_API_KEY="g", GITHUB_EVENT_NAME="workflow_dispatch")
@@ -684,6 +685,7 @@ def test_cierre_sin_cupo_de_gemini_dice_sin_lectura_hoy_y_termina_en_verde(raiz)
 
 @pytest.mark.parametrize("hora", [15, 23])
 def test_cierre_en_ensayo_automático_no_gasta_cuota_ni_en_su_hora(raiz, hora):
+    apagar(raiz)
     salidas = []
     env = entorno(GITHUB_EVENT_NAME="workflow_run", BUFFER_API_KEY="k", GEMINI_API_KEY="g")
     assert cierre.main([], raiz, env, Ejecutor(), datetime(2027, 1, 4, hora, 10, tzinfo=ZONA), salidas.append,
@@ -694,6 +696,7 @@ def test_cierre_en_ensayo_automático_no_gasta_cuota_ni_en_su_hora(raiz, hora):
 
 
 def test_radar_en_ensayo_automático_lee_páginas_sin_gemini(raiz):
+    apagar(raiz)
     salidas = []
     env = entorno(GITHUB_EVENT_NAME="workflow_run", GEMINI_API_KEY="g")
     assert radar.main([], raiz, env, Ejecutor(), datetime(2027, 1, 4, 10, 20, tzinfo=ZONA), salidas.append,
