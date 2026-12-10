@@ -1,11 +1,29 @@
 {
- "medida": "2026-12-09T08:01:06-06:00",
+ "medida": "2026-12-10T08:01:00-06:00",
  "juegos": [
+  {
+   "id": "32399",
+   "nombre": "Counter-Strike",
+   "espectadores": 5272,
+   "puntaje": 5272.0
+  },
+  {
+   "id": "263490",
+   "nombre": "Rust",
+   "espectadores": 4700,
+   "puntaje": 4700.0
+  },
   {
    "id": "21779",
    "nombre": "League of Legends",
-   "espectadores": 3955,
-   "puntaje": 3955.0
+   "espectadores": 4080,
+   "puntaje": 4080.0
+  },
+  {
+   "id": "18122",
+   "nombre": "World of Warcraft",
+   "espectadores": 3674,
+   "puntaje": 3674.0
   }
  ]
 }
