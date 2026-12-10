@@ -10229,7 +10229,8 @@
     "largo": 87
    },
    "ficha_id": "t-stepz2"
-  }
+  },
+  "ruta_borrada": true
  },
  {
   "id": "reels|80|2026-12-10T04:00:00.000Z",
@@ -10282,6 +10283,7 @@
     "largo": 90
    },
    "ficha_id": "t-stepz2"
-  }
+  },
+  "ruta_borrada": true
  }
 ]

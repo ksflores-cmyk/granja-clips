@@ -528,7 +528,8 @@
   },
   "video_id": "L3JljH9THf8",
   "registrado": true,
-  "publico": true
+  "publico": true,
+  "cerrado": true
  },
  {
   "id": "shorts|79|2026-12-09T15:00:00.000Z",
@@ -601,6 +602,7 @@
    "ficha_id": "t-stepz2"
   },
   "video_id": "IWzqRPU-LqY",
-  "registrado": true
+  "registrado": true,
+  "publico": true
  }
 ]
