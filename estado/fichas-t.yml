@@ -48,7 +48,7 @@
   origen: twitch
   twitch_login: stephaniemx_
   broadcaster_id: '449091900'
-  seguidores: 125723
+  seguidores: 125724
   seguidores_leidos: '2026-12-10'
   juego: GTA 6
   reglas:
@@ -212,7 +212,7 @@
   origen: twitch
   twitch_login: sajonarco
   broadcaster_id: '93191106'
-  seguidores: 67559
+  seguidores: 67558
   seguidores_leidos: '2026-12-10'
   juego: GTA 6
   reglas:
@@ -294,7 +294,7 @@
   origen: twitch
   twitch_login: mada
   broadcaster_id: '59667627'
-  seguidores: 72299
+  seguidores: 72298
   seguidores_leidos: '2026-12-10'
   juego: GTA 6
   reglas:
@@ -580,7 +580,7 @@
   origen: twitch
   twitch_login: aaronjaureguii
   broadcaster_id: '1382351624'
-  seguidores: 39073
+  seguidores: 39076
   seguidores_leidos: '2026-12-10'
   juego: GTA 6
   reglas:
@@ -1274,7 +1274,7 @@
   origen: twitch
   twitch_login: vicesat
   broadcaster_id: '110387651'
-  seguidores: 20409
+  seguidores: 20415
   seguidores_leidos: '2026-12-10'
   juego: GTA 6
   reglas:
@@ -2905,8 +2905,8 @@
   origen: twitch
   twitch_login: mastervland
   broadcaster_id: '120779507'
-  seguidores: 11507
-  seguidores_leidos: '2026-12-09'
+  seguidores: 11506
+  seguidores_leidos: '2026-12-10'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -2932,7 +2932,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-12-11'
+  vence: '2026-12-12'
   estado: vigente
   uso: produccion
   publicable: true
@@ -3069,7 +3069,7 @@
   origen: twitch
   twitch_login: angeloso93
   broadcaster_id: '498408159'
-  seguidores: 10801
+  seguidores: 10802
   seguidores_leidos: '2026-12-10'
   juego: GTA 6
   reglas:
@@ -4914,7 +4914,7 @@
   origen: twitch
   twitch_login: pacodelmazo
   broadcaster_id: '471077270'
-  seguidores: 4604
+  seguidores: 4606
   seguidores_leidos: '2026-12-10'
   juego: GTA 6
   reglas:
@@ -5119,7 +5119,7 @@
   origen: twitch
   twitch_login: jennsanli
   broadcaster_id: '547235609'
-  seguidores: 175946
+  seguidores: 175949
   seguidores_leidos: '2026-12-10'
   juego: GTA 6
   reglas:
@@ -5693,8 +5693,8 @@
   origen: twitch
   twitch_login: labeuchi_official
   broadcaster_id: '752413818'
-  seguidores: 1128
-  seguidores_leidos: '2026-11-26'
+  seguidores: 1176
+  seguidores_leidos: '2026-12-10'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -5720,7 +5720,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-11-28'
+  vence: '2026-12-12'
   estado: vigente
   uso: produccion
   publicable: true
@@ -8112,7 +8112,7 @@
   origen: twitch
   twitch_login: watilive
   broadcaster_id: '558531077'
-  seguidores: 34034
+  seguidores: 34033
   seguidores_leidos: '2026-12-10'
   juego: GTA 6
   reglas:
@@ -11147,7 +11147,7 @@
   twitch_login: minimuhyt
   broadcaster_id: '114555326'
   seguidores: 37185
-  seguidores_leidos: '2026-12-08'
+  seguidores_leidos: '2026-12-10'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -11173,7 +11173,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-12-10'
+  vence: '2026-12-12'
   estado: vigente
   uso: produccion
   publicable: true
@@ -11228,8 +11228,8 @@
   origen: twitch
   twitch_login: byzapi
   broadcaster_id: '185655293'
-  seguidores: 109940
-  seguidores_leidos: '2026-12-07'
+  seguidores: 109937
+  seguidores_leidos: '2026-12-10'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -11255,7 +11255,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-12-09'
+  vence: '2026-12-12'
   estado: vigente
   uso: produccion
   publicable: true
@@ -12336,7 +12336,7 @@
   twitch_login: hornetsparta
   broadcaster_id: '800922801'
   seguidores: 10825
-  seguidores_leidos: '2026-12-09'
+  seguidores_leidos: '2026-12-10'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -12362,7 +12362,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-12-11'
+  vence: '2026-12-12'
   estado: vigente
   uso: produccion
   publicable: true
@@ -13442,7 +13442,7 @@
   origen: twitch
   twitch_login: zweit
   broadcaster_id: '431965461'
-  seguidores: 2450
+  seguidores: 2449
   seguidores_leidos: '2026-12-10'
   juego: GTA 6
   reglas:
@@ -17091,8 +17091,8 @@
   origen: twitch
   twitch_login: theadrianlopez99
   broadcaster_id: '673226989'
-  seguidores: 1758
-  seguidores_leidos: '2026-12-09'
+  seguidores: 1760
+  seguidores_leidos: '2026-12-10'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -17118,7 +17118,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-12-11'
+  vence: '2026-12-12'
   estado: vigente
   uso: produccion
   publicable: true
@@ -18724,3 +18724,208 @@
   notas: 'Ficha T generada por el buscador: sin permiso, con crédito. Sólo el clip
     de Twitch.'
   nombre_visible: IchimonTV
+- id: t-claus-mo
+  tipo: T
+  creador: twitch.tv/claus_mo
+  credito: twitch.tv/claus_mo
+  origen: twitch
+  twitch_login: claus_mo
+  broadcaster_id: '593189535'
+  seguidores: 1261
+  seguidores_leidos: '2026-12-10'
+  juego: GTA 6
+  reglas:
+    duracion_s:
+    - 10
+    - 45
+    plataformas:
+    - shorts
+    - tiktok
+    - reels
+    permite_descarga: true
+    solo_clip: true
+    etiquetas_obligatorias:
+    - '#GTA6'
+    - '#GTAVI'
+    - '#GrandTheftAutoVI'
+    divulgacion: ninguna
+    audiencia: sin restricción
+  pilares:
+  - primeras_veces
+  - momentos
+  campana: null
+  tarifa_usd_por_mil: null
+  minimo_por_clip_usd: null
+  tope_por_clip_usd: null
+  presupuesto_restante: null
+  vence: '2026-12-12'
+  estado: vigente
+  uso: produccion
+  publicable: true
+  notas: 'Ficha T generada por el buscador: sin permiso, con crédito. Sólo el clip
+    de Twitch.'
+  nombre_visible: claus_mo
+- id: t-naoww
+  tipo: T
+  creador: twitch.tv/naoww
+  credito: twitch.tv/naoww
+  origen: twitch
+  twitch_login: naoww
+  broadcaster_id: '106194428'
+  seguidores: 9470
+  seguidores_leidos: '2026-12-10'
+  juego: Counter-Strike
+  reglas:
+    duracion_s:
+    - 10
+    - 45
+    plataformas:
+    - shorts
+    - tiktok
+    - reels
+    permite_descarga: true
+    solo_clip: true
+    etiquetas_obligatorias:
+    - '#CounterStrike'
+    - '#Gaming'
+    - '#Clips'
+    divulgacion: ninguna
+    audiencia: sin restricción
+  pilares:
+  - primeras_veces
+  - momentos
+  campana: null
+  tarifa_usd_por_mil: null
+  minimo_por_clip_usd: null
+  tope_por_clip_usd: null
+  presupuesto_restante: null
+  vence: '2026-12-12'
+  estado: vigente
+  uso: produccion
+  publicable: true
+  notas: 'Ficha T generada por el buscador: sin permiso, con crédito. Sólo el clip
+    de Twitch.'
+  nombre_visible: naoww
+- id: t-branuel
+  tipo: T
+  creador: twitch.tv/branuel
+  credito: twitch.tv/branuel
+  origen: twitch
+  twitch_login: branuel
+  broadcaster_id: '788802429'
+  seguidores: 37575
+  seguidores_leidos: '2026-12-10'
+  juego: Counter-Strike
+  reglas:
+    duracion_s:
+    - 10
+    - 45
+    plataformas:
+    - shorts
+    - tiktok
+    - reels
+    permite_descarga: true
+    solo_clip: true
+    etiquetas_obligatorias:
+    - '#CounterStrike'
+    - '#Gaming'
+    - '#Clips'
+    divulgacion: ninguna
+    audiencia: sin restricción
+  pilares:
+  - primeras_veces
+  - momentos
+  campana: null
+  tarifa_usd_por_mil: null
+  minimo_por_clip_usd: null
+  tope_por_clip_usd: null
+  presupuesto_restante: null
+  vence: '2026-12-12'
+  estado: vigente
+  uso: produccion
+  publicable: true
+  notas: 'Ficha T generada por el buscador: sin permiso, con crédito. Sólo el clip
+    de Twitch.'
+  nombre_visible: branuel
+- id: t-dav1gcs
+  tipo: T
+  creador: twitch.tv/dav1gcs
+  credito: twitch.tv/dav1gcs
+  origen: twitch
+  twitch_login: dav1gcs
+  broadcaster_id: '440386885'
+  seguidores: 6876
+  seguidores_leidos: '2026-12-10'
+  juego: Counter-Strike
+  reglas:
+    duracion_s:
+    - 10
+    - 45
+    plataformas:
+    - shorts
+    - tiktok
+    - reels
+    permite_descarga: true
+    solo_clip: true
+    etiquetas_obligatorias:
+    - '#CounterStrike'
+    - '#Gaming'
+    - '#Clips'
+    divulgacion: ninguna
+    audiencia: sin restricción
+  pilares:
+  - primeras_veces
+  - momentos
+  campana: null
+  tarifa_usd_por_mil: null
+  minimo_por_clip_usd: null
+  tope_por_clip_usd: null
+  presupuesto_restante: null
+  vence: '2026-12-12'
+  estado: vigente
+  uso: produccion
+  publicable: true
+  notas: 'Ficha T generada por el buscador: sin permiso, con crédito. Sólo el clip
+    de Twitch.'
+  nombre_visible: dav1gcs
+- id: t-imicaelax
+  tipo: T
+  creador: twitch.tv/imicaelax
+  credito: twitch.tv/imicaelax
+  origen: twitch
+  twitch_login: imicaelax
+  broadcaster_id: '192180631'
+  seguidores: 121612
+  seguidores_leidos: '2026-12-10'
+  juego: Counter-Strike
+  reglas:
+    duracion_s:
+    - 10
+    - 45
+    plataformas:
+    - shorts
+    - tiktok
+    - reels
+    permite_descarga: true
+    solo_clip: true
+    etiquetas_obligatorias:
+    - '#CounterStrike'
+    - '#Gaming'
+    - '#Clips'
+    divulgacion: ninguna
+    audiencia: sin restricción
+  pilares:
+  - primeras_veces
+  - momentos
+  campana: null
+  tarifa_usd_por_mil: null
+  minimo_por_clip_usd: null
+  tope_por_clip_usd: null
+  presupuesto_restante: null
+  vence: '2026-12-12'
+  estado: vigente
+  uso: produccion
+  publicable: true
+  notas: 'Ficha T generada por el buscador: sin permiso, con crédito. Sólo el clip
+    de Twitch.'
+  nombre_visible: imicaelax
