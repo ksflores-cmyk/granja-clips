@@ -190,3 +190,4 @@
 - 2026-12-09 16:10 GT · ciclo: sin toma
 - 2026-12-09 18:10 GT · ciclo: sin toma
 - 2026-12-09 19:11 GT · ciclo: sin tiempo, no se publicó
+- 2026-12-09 21:10 GT · ciclo: toma 80 (primeras_veces) programada en shorts, tiktok, reels

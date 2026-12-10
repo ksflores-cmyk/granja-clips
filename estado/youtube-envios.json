@@ -414,7 +414,8 @@
   },
   "video_id": "NvyamX5cncU",
   "registrado": true,
-  "publico": true
+  "publico": true,
+  "cerrado": true
  },
  {
   "id": "shorts|76|2026-12-08T22:30:00.000Z",
@@ -451,7 +452,8 @@
   },
   "video_id": "zY2drV9DzfQ",
   "registrado": true,
-  "publico": true
+  "publico": true,
+  "cerrado": true
  },
  {
   "id": "shorts|77|2026-12-09T01:00:00.000Z",
@@ -488,7 +490,8 @@
   },
   "video_id": "NwSC5WIgvMw",
   "registrado": true,
-  "publico": true
+  "publico": true,
+  "cerrado": true
  },
  {
   "id": "shorts|78|2026-12-09T04:30:00.000Z",
@@ -563,5 +566,41 @@
   "video_id": "0RuVpL1FLEA",
   "registrado": true,
   "publico": true
+ },
+ {
+  "id": "shorts|80|2026-12-10T04:00:00.000Z",
+  "plataforma": "shorts",
+  "via": "youtube",
+  "toma": 80,
+  "dueAt": "2026-12-10T04:00:00.000Z",
+  "estado": "creado",
+  "titulo": "Se descubre en directo, sin guion.",
+  "creado_en": "2026-12-10T03:10:33.321898+00:00",
+  "datos": {
+   "toma": {
+    "numero": 80,
+    "claves": [
+     "WealthyPlacidHumanSoonerLater-2ciXNnjXr9G8Vn1A"
+    ],
+    "id_origen": "WealthyPlacidHumanSoonerLater-2ciXNnjXr9G8Vn1A",
+    "pilar": "primeras_veces",
+    "gancho": "Pentakill con Master Yi",
+    "duracion_s": 10.3,
+    "fuente_id": "t-stepz2",
+    "campana": "",
+    "historia": "",
+    "prueba": "corta-10-14:corta",
+    "prueba_nota": "",
+    "nota_edicion": ""
+   },
+   "textos": {
+    "texto": "Se descubre en directo, sin guion.\n\n🎥 twitch.tv/stepz2\n#LeagueOfLegends #Gaming #Clips",
+    "titulo": "Se descubre en directo, sin guion.",
+    "credito": "🎥 twitch.tv/stepz2"
+   },
+   "ficha_id": "t-stepz2"
+  },
+  "video_id": "IWzqRPU-LqY",
+  "registrado": true
  }
 ]

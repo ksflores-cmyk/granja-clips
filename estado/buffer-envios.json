@@ -10121,7 +10121,8 @@
     "largo": 94
    },
    "ficha_id": "t-jennsanli"
-  }
+  },
+  "ruta_borrada": true
  },
  {
   "id": "reels|79|2026-12-09T15:00:00.000Z",
@@ -10174,6 +10175,113 @@
     "largo": 97
    },
    "ficha_id": "t-jennsanli"
+  },
+  "ruta_borrada": true
+ },
+ {
+  "id": "tiktok|80|2026-12-10T04:00:00.000Z",
+  "plataforma": "tiktok",
+  "toma": 80,
+  "dueAt": "2026-12-10T04:00:00.000Z",
+  "canal": "6afd2436ece6dfde5f046c7f",
+  "ruta": "tomas/2026-12-09/toma-080-592cb7f5.mp4",
+  "estado": "creado",
+  "post_id": "6b1a182fc9f3223d39ca978e",
+  "intento": "3b09101ec9674893834234cbf1320a99",
+  "registrado": true,
+  "texto": "Se descubre en directo, sin guion.\n\n🎥 twitch.tv/stepz2\n#LeagueOfLegends #Gaming #Clips",
+  "datos": {
+   "toma": {
+    "numero": 80,
+    "gancho": "Pentakill con Master Yi",
+    "pilar": "primeras_veces",
+    "fuente_id": "t-stepz2",
+    "caption": "Así se hace una Pentakill con Master Yi",
+    "frase": "",
+    "hablante": "STEPZ2",
+    "campana": "",
+    "duracion_s": 10.3,
+    "historia": "",
+    "prueba": "corta-10-14:corta",
+    "prueba_nota": "",
+    "nota_edicion": "",
+    "creador": "twitch.tv/stepz2",
+    "id_origen": "WealthyPlacidHumanSoonerLater-2ciXNnjXr9G8Vn1A",
+    "claves": [
+     "WealthyPlacidHumanSoonerLater-2ciXNnjXr9G8Vn1A"
+    ]
+   },
+   "textos": {
+    "texto": "Se descubre en directo, sin guion.\n\n🎥 twitch.tv/stepz2\n#LeagueOfLegends #Gaming #Clips",
+    "titulo": null,
+    "credito": "🎥 twitch.tv/stepz2",
+    "etiquetas": [
+     "#LeagueOfLegends",
+     "#Gaming",
+     "#Clips"
+    ],
+    "descripcion": "Se descubre en directo, sin guion.\n\n🎥 twitch.tv/stepz2\n#LeagueOfLegends #Gaming #Clips",
+    "hashtags": [
+     "#LeagueOfLegends",
+     "#Gaming",
+     "#Clips"
+    ],
+    "largo": 87
+   },
+   "ficha_id": "t-stepz2"
+  }
+ },
+ {
+  "id": "reels|80|2026-12-10T04:00:00.000Z",
+  "plataforma": "reels",
+  "toma": 80,
+  "dueAt": "2026-12-10T04:00:00.000Z",
+  "canal": "6afd2350ece6dfde5f045b08",
+  "ruta": "tomas/2026-12-09/toma-080-592cb7f5.mp4",
+  "estado": "creado",
+  "post_id": "6b1a1830355f9248a6a2215a",
+  "intento": "7253240f60fe4a35b3b46e3bfc725870",
+  "registrado": true,
+  "texto": "Se descubre en directo, sin guion.\n\n🎥 twitch.tv/stepz2\n#LeagueOfLegends #Gaming #Clips",
+  "datos": {
+   "toma": {
+    "numero": 80,
+    "gancho": "Pentakill con Master Yi",
+    "pilar": "primeras_veces",
+    "fuente_id": "t-stepz2",
+    "caption": "Así se hace una Pentakill con Master Yi",
+    "frase": "",
+    "hablante": "STEPZ2",
+    "campana": "",
+    "duracion_s": 10.3,
+    "historia": "",
+    "prueba": "corta-10-14:corta",
+    "prueba_nota": "",
+    "nota_edicion": "",
+    "creador": "twitch.tv/stepz2",
+    "id_origen": "WealthyPlacidHumanSoonerLater-2ciXNnjXr9G8Vn1A",
+    "claves": [
+     "WealthyPlacidHumanSoonerLater-2ciXNnjXr9G8Vn1A"
+    ]
+   },
+   "textos": {
+    "texto": "Se descubre en directo, sin guion.\n\n🎥 twitch.tv/stepz2\n#LeagueOfLegends #Gaming #Clips",
+    "titulo": null,
+    "credito": "🎥 twitch.tv/stepz2",
+    "etiquetas": [
+     "#LeagueOfLegends",
+     "#Gaming",
+     "#Clips"
+    ],
+    "descripcion": "Se descubre en directo, sin guion.\n\n🎥 twitch.tv/stepz2\n#LeagueOfLegends #Gaming #Clips",
+    "hashtags": [
+     "#LeagueOfLegends",
+     "#Gaming",
+     "#Clips"
+    ],
+    "largo": 90
+   },
+   "ficha_id": "t-stepz2"
   }
  }
 ]
