@@ -743,7 +743,7 @@
   origen: twitch
   twitch_login: miriam_petricor
   broadcaster_id: '577594813'
-  seguidores: 88980
+  seguidores: 88979
   seguidores_leidos: '2026-12-11'
   juego: GTA 6
   reglas:
@@ -1151,7 +1151,7 @@
   origen: twitch
   twitch_login: ishika
   broadcaster_id: '157248383'
-  seguidores: 30368
+  seguidores: 30367
   seguidores_leidos: '2026-12-11'
   juego: GTA 6
   reglas:
@@ -2092,7 +2092,7 @@
   origen: twitch
   twitch_login: elvisayomastercard
   broadcaster_id: '21565409'
-  seguidores: 233168
+  seguidores: 233167
   seguidores_leidos: '2026-12-11'
   juego: GTA 6
   reglas:
@@ -4627,7 +4627,7 @@
   origen: twitch
   twitch_login: imarixu
   broadcaster_id: '1219215658'
-  seguidores: 9131
+  seguidores: 9132
   seguidores_leidos: '2026-12-11'
   juego: GTA 6
   reglas:
@@ -4914,7 +4914,7 @@
   origen: twitch
   twitch_login: pacodelmazo
   broadcaster_id: '471077270'
-  seguidores: 4688
+  seguidores: 4691
   seguidores_leidos: '2026-12-11'
   juego: GTA 6
   reglas:
@@ -11228,7 +11228,7 @@
   origen: twitch
   twitch_login: byzapi
   broadcaster_id: '185655293'
-  seguidores: 109935
+  seguidores: 109936
   seguidores_leidos: '2026-12-11'
   juego: GTA 6
   reglas:
@@ -12376,7 +12376,7 @@
   origen: twitch
   twitch_login: laurivolpi13
   broadcaster_id: '402667936'
-  seguidores: 20580
+  seguidores: 20581
   seguidores_leidos: '2026-12-11'
   juego: GTA 6
   reglas:
@@ -20077,3 +20077,85 @@
   notas: 'Ficha T generada por el buscador: sin permiso, con crédito. Sólo el clip
     de Twitch.'
   nombre_visible: joseturboplaygames
+- id: t-paufuentes
+  tipo: T
+  creador: twitch.tv/paufuentes
+  credito: twitch.tv/paufuentes
+  origen: twitch
+  twitch_login: paufuentes
+  broadcaster_id: '427547504'
+  seguidores: 11176
+  seguidores_leidos: '2026-12-11'
+  juego: GTA 6
+  reglas:
+    duracion_s:
+    - 10
+    - 45
+    plataformas:
+    - shorts
+    - tiktok
+    - reels
+    permite_descarga: true
+    solo_clip: true
+    etiquetas_obligatorias:
+    - '#GTA6'
+    - '#GTAVI'
+    - '#GrandTheftAutoVI'
+    divulgacion: ninguna
+    audiencia: sin restricción
+  pilares:
+  - primeras_veces
+  - momentos
+  campana: null
+  tarifa_usd_por_mil: null
+  minimo_por_clip_usd: null
+  tope_por_clip_usd: null
+  presupuesto_restante: null
+  vence: '2026-12-13'
+  estado: vigente
+  uso: produccion
+  publicable: true
+  notas: 'Ficha T generada por el buscador: sin permiso, con crédito. Sólo el clip
+    de Twitch.'
+  nombre_visible: PauFuentes
+- id: t-michikat
+  tipo: T
+  creador: twitch.tv/michikat
+  credito: twitch.tv/michikat
+  origen: twitch
+  twitch_login: michikat
+  broadcaster_id: '272876933'
+  seguidores: 4453
+  seguidores_leidos: '2026-12-11'
+  juego: GTA 6
+  reglas:
+    duracion_s:
+    - 10
+    - 45
+    plataformas:
+    - shorts
+    - tiktok
+    - reels
+    permite_descarga: true
+    solo_clip: true
+    etiquetas_obligatorias:
+    - '#GTA6'
+    - '#GTAVI'
+    - '#GrandTheftAutoVI'
+    divulgacion: ninguna
+    audiencia: sin restricción
+  pilares:
+  - primeras_veces
+  - momentos
+  campana: null
+  tarifa_usd_por_mil: null
+  minimo_por_clip_usd: null
+  tope_por_clip_usd: null
+  presupuesto_restante: null
+  vence: '2026-12-13'
+  estado: vigente
+  uso: produccion
+  publicable: true
+  notas: 'Ficha T generada por el buscador: sin permiso, con crédito. Sólo el clip
+    de Twitch.'
+  nombre_visible: Michikat
