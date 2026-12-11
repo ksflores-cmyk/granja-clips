@@ -642,6 +642,43 @@
   },
   "video_id": "jiGMRRs1byQ",
   "registrado": true,
-  "publico": true
+  "publico": true,
+  "cerrado": true
+ },
+ {
+  "id": "shorts|82|2026-12-11T19:00:00.000Z",
+  "plataforma": "shorts",
+  "via": "youtube",
+  "toma": 82,
+  "dueAt": "2026-12-11T19:00:00.000Z",
+  "estado": "creado",
+  "titulo": "ELVISAYOMASTERCARD descubre por qué no conducir así",
+  "creado_en": "2026-12-11T18:09:03.932710+00:00",
+  "datos": {
+   "toma": {
+    "numero": 82,
+    "claves": [
+     "FriendlyPoisedGoblinOhMyDog-mOUrxurNbr569Uur"
+    ],
+    "id_origen": "FriendlyPoisedGoblinOhMyDog-mOUrxurNbr569Uur",
+    "pilar": "primeras_veces",
+    "gancho": "Predicción de un atropello inevitable",
+    "duracion_s": 10.0,
+    "fuente_id": "t-elvisayomastercard",
+    "campana": "",
+    "historia": "",
+    "prueba": "corta-10-14:corta",
+    "prueba_nota": "",
+    "nota_edicion": ""
+   },
+   "textos": {
+    "texto": "ELVISAYOMASTERCARD descubre por qué no conducir así\n\n🎥 twitch.tv/elvisayomastercard\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "titulo": "ELVISAYOMASTERCARD descubre por qué no conducir así",
+    "credito": "🎥 twitch.tv/elvisayomastercard"
+   },
+   "ficha_id": "t-elvisayomastercard"
+  },
+  "video_id": "PAKsIFiPALw",
+  "registrado": true
  }
 ]

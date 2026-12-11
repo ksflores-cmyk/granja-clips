@@ -10393,5 +10393,111 @@
    "ficha_id": "t-jennsanli"
   },
   "ruta_borrada": true
+ },
+ {
+  "id": "tiktok|82|2026-12-11T19:00:00.000Z",
+  "plataforma": "tiktok",
+  "toma": 82,
+  "dueAt": "2026-12-11T19:00:00.000Z",
+  "canal": "6afd2436ece6dfde5f046c7f",
+  "ruta": "tomas/2026-12-11/toma-082-7124061e.mp4",
+  "estado": "creado",
+  "post_id": "6b1c3c46493a6639d48a8099",
+  "intento": "b7f997b29c7046b2b65e88e24f6f099a",
+  "registrado": true,
+  "texto": "ELVISAYOMASTERCARD descubre por qué no conducir así\n\n🎥 twitch.tv/elvisayomastercard\n#GTA6 #GTAVI #GrandTheftAutoVI",
+  "datos": {
+   "toma": {
+    "numero": 82,
+    "gancho": "Predicción de un atropello inevitable",
+    "pilar": "primeras_veces",
+    "fuente_id": "t-elvisayomastercard",
+    "caption": "ELVISAYOMASTERCARD descubre por qué no conducir así",
+    "frase": "Me voy a llevar a alguien.",
+    "hablante": "ELVISAYOMASTERCARD",
+    "campana": "",
+    "duracion_s": 10.0,
+    "historia": "",
+    "prueba": "corta-10-14:corta",
+    "prueba_nota": "",
+    "nota_edicion": "",
+    "creador": "twitch.tv/elvisayomastercard",
+    "id_origen": "FriendlyPoisedGoblinOhMyDog-mOUrxurNbr569Uur",
+    "claves": [
+     "FriendlyPoisedGoblinOhMyDog-mOUrxurNbr569Uur"
+    ]
+   },
+   "textos": {
+    "texto": "ELVISAYOMASTERCARD descubre por qué no conducir así\n\n🎥 twitch.tv/elvisayomastercard\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "titulo": null,
+    "credito": "🎥 twitch.tv/elvisayomastercard",
+    "etiquetas": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "descripcion": "ELVISAYOMASTERCARD descubre por qué no conducir así\n\n🎥 twitch.tv/elvisayomastercard\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "hashtags": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "largo": 115
+   },
+   "ficha_id": "t-elvisayomastercard"
+  }
+ },
+ {
+  "id": "reels|82|2026-12-11T19:00:00.000Z",
+  "plataforma": "reels",
+  "toma": 82,
+  "dueAt": "2026-12-11T19:00:00.000Z",
+  "canal": "6afd2350ece6dfde5f045b08",
+  "ruta": "tomas/2026-12-11/toma-082-7124061e.mp4",
+  "estado": "creado",
+  "post_id": "6b1c3c462db604a5089562d8",
+  "intento": "7f8948c43f7546588be684e49dd97bb7",
+  "registrado": true,
+  "texto": "ELVISAYOMASTERCARD descubre por qué no conducir así\n\n🎥 twitch.tv/elvisayomastercard\n#GTA6 #GTAVI #GrandTheftAutoVI",
+  "datos": {
+   "toma": {
+    "numero": 82,
+    "gancho": "Predicción de un atropello inevitable",
+    "pilar": "primeras_veces",
+    "fuente_id": "t-elvisayomastercard",
+    "caption": "ELVISAYOMASTERCARD descubre por qué no conducir así",
+    "frase": "Me voy a llevar a alguien.",
+    "hablante": "ELVISAYOMASTERCARD",
+    "campana": "",
+    "duracion_s": 10.0,
+    "historia": "",
+    "prueba": "corta-10-14:corta",
+    "prueba_nota": "",
+    "nota_edicion": "",
+    "creador": "twitch.tv/elvisayomastercard",
+    "id_origen": "FriendlyPoisedGoblinOhMyDog-mOUrxurNbr569Uur",
+    "claves": [
+     "FriendlyPoisedGoblinOhMyDog-mOUrxurNbr569Uur"
+    ]
+   },
+   "textos": {
+    "texto": "ELVISAYOMASTERCARD descubre por qué no conducir así\n\n🎥 twitch.tv/elvisayomastercard\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "titulo": null,
+    "credito": "🎥 twitch.tv/elvisayomastercard",
+    "etiquetas": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "descripcion": "ELVISAYOMASTERCARD descubre por qué no conducir así\n\n🎥 twitch.tv/elvisayomastercard\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "hashtags": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "largo": 118
+   },
+   "ficha_id": "t-elvisayomastercard"
+  }
  }
 ]
