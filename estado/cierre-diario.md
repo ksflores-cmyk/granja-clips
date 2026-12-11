@@ -2,6 +2,20 @@
 
 Lo escribe `.github/workflows/cierre-diario.yml` cada noche después de la corrida de las 23:00 GT y reemplaza lo que la tarea de Claude «Clips · Cierre diario» dejaba en cuartel-general (`estado/proyectos/clips.md`): desde Actions ya no se escribe allá. El Cuartel General lo lee aquí. Más nuevo arriba; se guardan 30 días.
 
+## 2026-12-10
+
+- Tomas del día: 1 (081 a 081) · posts: Reels 1, Shorts 1, TikTok 1 · ciclos con toma: 1 de 12
+- Vistas de las 72 h (pisos): Reels 744 (5 lecturas) · Shorts 3 576 (7 lecturas) · TikTok 997 (7 lecturas); 72 likes.
+- Arriba: toma 080 «Pentakill con Master Yi» (t-stepz2, 10.3 s, 22:00 GT) 1 167 en Shorts. Abajo: toma 076 «Insulto furioso en la calle» (t-aaronjaureguii, 10 s, 16:30 GT) 3 en Shorts.
+- Lecturas: Buffer 25 de 26 posts del marcador (hasta 11 Dec 04:31Z); YouTube 12 de 12 videos.
+- Lección: YouTube Shorts lideró con 510.8 de media y la hora 22:00 fue la mejor con 650.0 vistas.
+- Propuesta (no aplicada): (1) Publicar en YouTube Shorts a las 22:00. (2) Usar la fuente t-stepz2. (3) Mantener la duración cerca de 10.3 segundos. [Gemini gemini-3.5-flash-lite]
+- Vigilante: 3 relanzada(s), 0 problema(s).
+- Radar: 7 campañas nuevas (2 GTA 6; 1 de juegos sin choque con la marca), 0 cerradas, 10 streamers nuevos, 0 vetos nuevos
+- Alertas rojas abiertas: ninguna.
+- Minutos de Actions: 612 el 2026-12-09 (puerta 396, fabrica 158, cierre-diario 17, radar 17); repo público, sin tope.
+- Para el Cuartel: Diario 2026-12-10 · 1 tomas · 5 317 vistas en 72 h · alertas rojas: 0.
+
 ## 2026-12-08
 
 - Tomas del día: 4 (075 a 078) · posts: Reels 4, Shorts 4, TikTok 4 · ciclos con toma: 4 de 10
