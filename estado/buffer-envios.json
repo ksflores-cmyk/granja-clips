@@ -10337,7 +10337,8 @@
     "largo": 97
    },
    "ficha_id": "t-jennsanli"
-  }
+  },
+  "ruta_borrada": true
  },
  {
   "id": "reels|81|2026-12-10T15:30:00.000Z",
@@ -10390,6 +10391,7 @@
     "largo": 100
    },
    "ficha_id": "t-jennsanli"
-  }
+  },
+  "ruta_borrada": true
  }
 ]

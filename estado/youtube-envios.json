@@ -604,7 +604,8 @@
   },
   "video_id": "IWzqRPU-LqY",
   "registrado": true,
-  "publico": true
+  "publico": true,
+  "cerrado": true
  },
  {
   "id": "shorts|81|2026-12-10T15:30:00.000Z",
@@ -640,6 +641,7 @@
    "ficha_id": "t-jennsanli"
   },
   "video_id": "jiGMRRs1byQ",
-  "registrado": true
+  "registrado": true,
+  "publico": true
  }
 ]
