@@ -539,7 +539,7 @@
   origen: twitch
   twitch_login: itsmoura
   broadcaster_id: '110286144'
-  seguidores: 59577
+  seguidores: 59578
   seguidores_leidos: '2026-12-11'
   juego: GTA 6
   reglas:
@@ -1151,7 +1151,7 @@
   origen: twitch
   twitch_login: ishika
   broadcaster_id: '157248383'
-  seguidores: 30367
+  seguidores: 30368
   seguidores_leidos: '2026-12-11'
   juego: GTA 6
   reglas:
@@ -4627,7 +4627,7 @@
   origen: twitch
   twitch_login: imarixu
   broadcaster_id: '1219215658'
-  seguidores: 9132
+  seguidores: 9133
   seguidores_leidos: '2026-12-11'
   juego: GTA 6
   reglas:
@@ -4914,7 +4914,7 @@
   origen: twitch
   twitch_login: pacodelmazo
   broadcaster_id: '471077270'
-  seguidores: 4691
+  seguidores: 4699
   seguidores_leidos: '2026-12-11'
   juego: GTA 6
   reglas:
@@ -9260,8 +9260,8 @@
   origen: twitch
   twitch_login: c_4tro
   broadcaster_id: '904730207'
-  seguidores: 19559
-  seguidores_leidos: '2026-12-09'
+  seguidores: 19562
+  seguidores_leidos: '2026-12-11'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -9287,7 +9287,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-12-11'
+  vence: '2026-12-13'
   estado: vigente
   uso: produccion
   publicable: true
@@ -11228,7 +11228,7 @@
   origen: twitch
   twitch_login: byzapi
   broadcaster_id: '185655293'
-  seguidores: 109936
+  seguidores: 109933
   seguidores_leidos: '2026-12-11'
   juego: GTA 6
   reglas:
@@ -13074,7 +13074,7 @@
   twitch_login: renna_vt
   broadcaster_id: '934042859'
   seguidores: 6016
-  seguidores_leidos: '2026-12-10'
+  seguidores_leidos: '2026-12-11'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -13100,7 +13100,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-12-12'
+  vence: '2026-12-13'
   estado: vigente
   uso: produccion
   publicable: true
@@ -13114,7 +13114,7 @@
   origen: twitch
   twitch_login: renrizevods
   broadcaster_id: '1217151441'
-  seguidores: 15752
+  seguidores: 15754
   seguidores_leidos: '2026-12-11'
   juego: GTA 6
   reglas:
@@ -20084,7 +20084,7 @@
   origen: twitch
   twitch_login: paufuentes
   broadcaster_id: '427547504'
-  seguidores: 11176
+  seguidores: 11177
   seguidores_leidos: '2026-12-11'
   juego: GTA 6
   reglas:
