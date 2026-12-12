@@ -754,6 +754,43 @@
    "ficha_id": "t-islautaarg00"
   },
   "video_id": "2SswNR03ldg",
+  "registrado": true,
+  "publico": true
+ },
+ {
+  "id": "shorts|85|2026-12-12T22:00:00.000Z",
+  "plataforma": "shorts",
+  "via": "youtube",
+  "toma": 85,
+  "dueAt": "2026-12-12T22:00:00.000Z",
+  "estado": "creado",
+  "titulo": "Qué pasa si atropellas un ave en GTA 6",
+  "creado_en": "2026-12-12T21:09:16.207455+00:00",
+  "datos": {
+   "toma": {
+    "numero": 85,
+    "claves": [
+     "CarelessStrangeHerringMcaT-ru80S8TA00J6TYGI"
+    ],
+    "id_origen": "CarelessStrangeHerringMcaT-ru80S8TA00J6TYGI",
+    "pilar": "primeras_veces",
+    "gancho": "Un cuervo se cruza",
+    "duracion_s": 17.57,
+    "fuente_id": "t-miriam-petricor",
+    "campana": "",
+    "historia": "",
+    "prueba": "corta-10-14:control",
+    "prueba_nota": "",
+    "nota_edicion": ""
+   },
+   "textos": {
+    "texto": "Qué pasa si atropellas un ave en GTA 6\n\n🎥 twitch.tv/miriam_petricor\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "titulo": "Qué pasa si atropellas un ave en GTA 6",
+    "credito": "🎥 twitch.tv/miriam_petricor"
+   },
+   "ficha_id": "t-miriam-petricor"
+  },
+  "video_id": "xqkN7JJWsmA",
   "registrado": true
  }
 ]
