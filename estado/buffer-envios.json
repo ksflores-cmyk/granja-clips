@@ -10445,7 +10445,8 @@
     "largo": 115
    },
    "ficha_id": "t-elvisayomastercard"
-  }
+  },
+  "ruta_borrada": true
  },
  {
   "id": "reels|82|2026-12-11T19:00:00.000Z",
@@ -10498,6 +10499,7 @@
     "largo": 118
    },
    "ficha_id": "t-elvisayomastercard"
-  }
+  },
+  "ruta_borrada": true
  }
 ]
