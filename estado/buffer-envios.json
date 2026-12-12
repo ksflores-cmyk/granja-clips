@@ -10501,5 +10501,111 @@
    "ficha_id": "t-elvisayomastercard"
   },
   "ruta_borrada": true
+ },
+ {
+  "id": "tiktok|83|2026-12-12T17:30:00.000Z",
+  "plataforma": "tiktok",
+  "toma": 83,
+  "dueAt": "2026-12-12T17:30:00.000Z",
+  "canal": "6afd2436ece6dfde5f046c7f",
+  "ruta": "tomas/2026-12-12/toma-083-4af18b7b.mp4",
+  "estado": "creado",
+  "post_id": "6b1d8044466ad54a077ea388",
+  "intento": "7de49a2b43534106964ec4a5c536b298",
+  "registrado": true,
+  "texto": "DAROCHI descubre por qué no chocar el coche\n\n🎥 twitch.tv/darochi\n#GTA6 #GTAVI #GrandTheftAutoVI",
+  "datos": {
+   "toma": {
+    "numero": 83,
+    "gancho": "Robo de un coche de lujo",
+    "pilar": "primeras_veces",
+    "fuente_id": "t-darochi",
+    "caption": "DAROCHI descubre por qué no chocar el coche",
+    "frase": "¡Uy papá, mirá lo que no había visto!",
+    "hablante": "DAROCHI",
+    "campana": "",
+    "duracion_s": 25.0,
+    "historia": "",
+    "prueba": "corta-10-14:control",
+    "prueba_nota": "",
+    "nota_edicion": "",
+    "creador": "twitch.tv/darochi",
+    "id_origen": "ShinyIgnorantPuppyPastaThat-b6EOh3ucpq9D_5DA",
+    "claves": [
+     "ShinyIgnorantPuppyPastaThat-b6EOh3ucpq9D_5DA"
+    ]
+   },
+   "textos": {
+    "texto": "DAROCHI descubre por qué no chocar el coche\n\n🎥 twitch.tv/darochi\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "titulo": null,
+    "credito": "🎥 twitch.tv/darochi",
+    "etiquetas": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "descripcion": "DAROCHI descubre por qué no chocar el coche\n\n🎥 twitch.tv/darochi\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "hashtags": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "largo": 96
+   },
+   "ficha_id": "t-darochi"
+  }
+ },
+ {
+  "id": "reels|83|2026-12-12T17:30:00.000Z",
+  "plataforma": "reels",
+  "toma": 83,
+  "dueAt": "2026-12-12T17:30:00.000Z",
+  "canal": "6afd2350ece6dfde5f045b08",
+  "ruta": "tomas/2026-12-12/toma-083-4af18b7b.mp4",
+  "estado": "creado",
+  "post_id": "6b1d8044669944ad5fe75fae",
+  "intento": "d7e4ed9ef6c84235a16ee8388ef61338",
+  "registrado": true,
+  "texto": "DAROCHI descubre por qué no chocar el coche\n\n🎥 twitch.tv/darochi\n#GTA6 #GTAVI #GrandTheftAutoVI",
+  "datos": {
+   "toma": {
+    "numero": 83,
+    "gancho": "Robo de un coche de lujo",
+    "pilar": "primeras_veces",
+    "fuente_id": "t-darochi",
+    "caption": "DAROCHI descubre por qué no chocar el coche",
+    "frase": "¡Uy papá, mirá lo que no había visto!",
+    "hablante": "DAROCHI",
+    "campana": "",
+    "duracion_s": 25.0,
+    "historia": "",
+    "prueba": "corta-10-14:control",
+    "prueba_nota": "",
+    "nota_edicion": "",
+    "creador": "twitch.tv/darochi",
+    "id_origen": "ShinyIgnorantPuppyPastaThat-b6EOh3ucpq9D_5DA",
+    "claves": [
+     "ShinyIgnorantPuppyPastaThat-b6EOh3ucpq9D_5DA"
+    ]
+   },
+   "textos": {
+    "texto": "DAROCHI descubre por qué no chocar el coche\n\n🎥 twitch.tv/darochi\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "titulo": null,
+    "credito": "🎥 twitch.tv/darochi",
+    "etiquetas": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "descripcion": "DAROCHI descubre por qué no chocar el coche\n\n🎥 twitch.tv/darochi\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "hashtags": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "largo": 99
+   },
+   "ficha_id": "t-darochi"
+  }
  }
 ]
