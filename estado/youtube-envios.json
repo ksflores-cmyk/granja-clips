@@ -680,7 +680,8 @@
   },
   "video_id": "PAKsIFiPALw",
   "registrado": true,
-  "publico": true
+  "publico": true,
+  "cerrado": true
  },
  {
   "id": "shorts|83|2026-12-12T17:30:00.000Z",
@@ -716,6 +717,43 @@
    "ficha_id": "t-darochi"
   },
   "video_id": "3He4M7jjeoE",
+  "registrado": true,
+  "publico": true
+ },
+ {
+  "id": "shorts|84|2026-12-12T19:30:00.000Z",
+  "plataforma": "shorts",
+  "via": "youtube",
+  "toma": 84,
+  "dueAt": "2026-12-12T19:30:00.000Z",
+  "estado": "creado",
+  "titulo": "Así se escapa de un helicóptero",
+  "creado_en": "2026-12-12T19:07:04.537928+00:00",
+  "datos": {
+   "toma": {
+    "numero": 84,
+    "claves": [
+     "EntertainingEnergeticKuduPunchTrees-fuXi9TVlaRki9thD"
+    ],
+    "id_origen": "EntertainingEnergeticKuduPunchTrees-fuXi9TVlaRki9thD",
+    "pilar": "primeras_veces",
+    "gancho": "Helicóptero de ataque por sorpresa",
+    "duracion_s": 10.03,
+    "fuente_id": "t-islautaarg00",
+    "campana": "",
+    "historia": "",
+    "prueba": "corta-10-14:corta",
+    "prueba_nota": "",
+    "nota_edicion": ""
+   },
+   "textos": {
+    "texto": "Así se escapa de un helicóptero\n\n🎥 twitch.tv/islautaarg00\n#Rust #Gaming #Clips",
+    "titulo": "Así se escapa de un helicóptero",
+    "credito": "🎥 twitch.tv/islautaarg00"
+   },
+   "ficha_id": "t-islautaarg00"
+  },
+  "video_id": "2SswNR03ldg",
   "registrado": true
  }
 ]

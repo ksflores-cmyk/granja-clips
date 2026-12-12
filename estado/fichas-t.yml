@@ -2540,8 +2540,8 @@
   origen: twitch
   twitch_login: metapodparapresidente
   broadcaster_id: '564302532'
-  seguidores: 88225
-  seguidores_leidos: '2026-12-11'
+  seguidores: 88224
+  seguidores_leidos: '2026-12-12'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -2567,7 +2567,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-12-13'
+  vence: '2026-12-14'
   estado: vigente
   uso: produccion
   publicable: true
@@ -3069,7 +3069,7 @@
   origen: twitch
   twitch_login: angeloso93
   broadcaster_id: '498408159'
-  seguidores: 10809
+  seguidores: 10808
   seguidores_leidos: '2026-12-12'
   juego: GTA 6
   reglas:
@@ -4914,7 +4914,7 @@
   origen: twitch
   twitch_login: pacodelmazo
   broadcaster_id: '471077270'
-  seguidores: 5390
+  seguidores: 5392
   seguidores_leidos: '2026-12-12'
   juego: GTA 6
   reglas:
@@ -6349,8 +6349,8 @@
   origen: twitch
   twitch_login: chiqui_ibai_twitch
   broadcaster_id: '1060658199'
-  seguidores: 2235
-  seguidores_leidos: '2026-11-25'
+  seguidores: 2988
+  seguidores_leidos: '2026-12-12'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -6376,7 +6376,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-11-27'
+  vence: '2026-12-14'
   estado: vigente
   uso: produccion
   publicable: true
@@ -9260,7 +9260,7 @@
   origen: twitch
   twitch_login: c_4tro
   broadcaster_id: '904730207'
-  seguidores: 19572
+  seguidores: 19573
   seguidores_leidos: '2026-12-12'
   juego: GTA 6
   reglas:
@@ -11679,7 +11679,7 @@
   origen: twitch
   twitch_login: sramilcar
   broadcaster_id: '485682941'
-  seguidores: 243938
+  seguidores: 243942
   seguidores_leidos: '2026-12-12'
   juego: Rust
   reglas:
@@ -12171,8 +12171,8 @@
   origen: twitch
   twitch_login: misspolaroid
   broadcaster_id: '113058762'
-  seguidores: 100380
-  seguidores_leidos: '2026-12-09'
+  seguidores: 100353
+  seguidores_leidos: '2026-12-12'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -12198,7 +12198,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-12-11'
+  vence: '2026-12-14'
   estado: vigente
   uso: produccion
   publicable: true
@@ -13114,7 +13114,7 @@
   origen: twitch
   twitch_login: renrizevods
   broadcaster_id: '1217151441'
-  seguidores: 15767
+  seguidores: 15766
   seguidores_leidos: '2026-12-12'
   juego: GTA 6
   reglas:
@@ -13442,7 +13442,7 @@
   origen: twitch
   twitch_login: zweit
   broadcaster_id: '431965461'
-  seguidores: 2447
+  seguidores: 2448
   seguidores_leidos: '2026-12-12'
   juego: GTA 6
   reglas:
@@ -20330,7 +20330,7 @@
   origen: twitch
   twitch_login: islautaarg00
   broadcaster_id: '185939499'
-  seguidores: 62193
+  seguidores: 62195
   seguidores_leidos: '2026-12-12'
   juego: Rust
   reglas:
@@ -20371,7 +20371,7 @@
   origen: twitch
   twitch_login: dilanzito
   broadcaster_id: '101373714'
-  seguidores: 84667
+  seguidores: 84674
   seguidores_leidos: '2026-12-12'
   juego: Rust
   reglas:
@@ -20412,7 +20412,7 @@
   origen: twitch
   twitch_login: poionako
   broadcaster_id: '151619866'
-  seguidores: 31520
+  seguidores: 31527
   seguidores_leidos: '2026-12-12'
   juego: Rust
   reglas:
@@ -21184,3 +21184,44 @@
   notas: 'Ficha T generada por el buscador: sin permiso, con crédito. Sólo el clip
     de Twitch.'
   nombre_visible: Tsubane
+- id: t-anini-chu
+  tipo: T
+  creador: twitch.tv/anini_chu
+  credito: twitch.tv/anini_chu
+  origen: twitch
+  twitch_login: anini_chu
+  broadcaster_id: '126837201'
+  seguidores: 1584
+  seguidores_leidos: '2026-12-12'
+  juego: GTA 6
+  reglas:
+    duracion_s:
+    - 10
+    - 45
+    plataformas:
+    - shorts
+    - tiktok
+    - reels
+    permite_descarga: true
+    solo_clip: true
+    etiquetas_obligatorias:
+    - '#GTA6'
+    - '#GTAVI'
+    - '#GrandTheftAutoVI'
+    divulgacion: ninguna
+    audiencia: sin restricción
+  pilares:
+  - primeras_veces
+  - momentos
+  campana: null
+  tarifa_usd_por_mil: null
+  minimo_por_clip_usd: null
+  tope_por_clip_usd: null
+  presupuesto_restante: null
+  vence: '2026-12-14'
+  estado: vigente
+  uso: produccion
+  publicable: true
+  notas: 'Ficha T generada por el buscador: sin permiso, con crédito. Sólo el clip
+    de Twitch.'
+  nombre_visible: Anini_Chu

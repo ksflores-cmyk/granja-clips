@@ -10553,7 +10553,8 @@
     "largo": 96
    },
    "ficha_id": "t-darochi"
-  }
+  },
+  "ruta_borrada": true
  },
  {
   "id": "reels|83|2026-12-12T17:30:00.000Z",
@@ -10606,6 +10607,113 @@
     "largo": 99
    },
    "ficha_id": "t-darochi"
+  },
+  "ruta_borrada": true
+ },
+ {
+  "id": "tiktok|84|2026-12-12T19:30:00.000Z",
+  "plataforma": "tiktok",
+  "toma": 84,
+  "dueAt": "2026-12-12T19:30:00.000Z",
+  "canal": "6afd2436ece6dfde5f046c7f",
+  "ruta": "tomas/2026-12-12/toma-084-605ec624.mp4",
+  "estado": "creado",
+  "post_id": "6b1d9b5ff30f22d706e2b59d",
+  "intento": "bd93e9bbc28a4001b336ab8899534afc",
+  "registrado": true,
+  "texto": "Así se escapa de un helicóptero\n\n🎥 twitch.tv/islautaarg00\n#Rust #Gaming #Clips",
+  "datos": {
+   "toma": {
+    "numero": 84,
+    "gancho": "Helicóptero de ataque por sorpresa",
+    "pilar": "primeras_veces",
+    "fuente_id": "t-islautaarg00",
+    "caption": "Así se escapa de un helicóptero",
+    "frase": "¡Qué susto! No, amigo, ¿qué hacen?",
+    "hablante": "ISLAUTAARG00",
+    "campana": "",
+    "duracion_s": 10.03,
+    "historia": "",
+    "prueba": "corta-10-14:corta",
+    "prueba_nota": "",
+    "nota_edicion": "",
+    "creador": "twitch.tv/islautaarg00",
+    "id_origen": "EntertainingEnergeticKuduPunchTrees-fuXi9TVlaRki9thD",
+    "claves": [
+     "EntertainingEnergeticKuduPunchTrees-fuXi9TVlaRki9thD"
+    ]
+   },
+   "textos": {
+    "texto": "Así se escapa de un helicóptero\n\n🎥 twitch.tv/islautaarg00\n#Rust #Gaming #Clips",
+    "titulo": null,
+    "credito": "🎥 twitch.tv/islautaarg00",
+    "etiquetas": [
+     "#Rust",
+     "#Gaming",
+     "#Clips"
+    ],
+    "descripcion": "Así se escapa de un helicóptero\n\n🎥 twitch.tv/islautaarg00\n#Rust #Gaming #Clips",
+    "hashtags": [
+     "#Rust",
+     "#Gaming",
+     "#Clips"
+    ],
+    "largo": 79
+   },
+   "ficha_id": "t-islautaarg00"
+  }
+ },
+ {
+  "id": "reels|84|2026-12-12T19:30:00.000Z",
+  "plataforma": "reels",
+  "toma": 84,
+  "dueAt": "2026-12-12T19:30:00.000Z",
+  "canal": "6afd2350ece6dfde5f045b08",
+  "ruta": "tomas/2026-12-12/toma-084-605ec624.mp4",
+  "estado": "creado",
+  "post_id": "6b1d9b60466ad54a078669e5",
+  "intento": "ed757b81514f4a37bf08427f2a17f94b",
+  "registrado": true,
+  "texto": "Así se escapa de un helicóptero\n\n🎥 twitch.tv/islautaarg00\n#Rust #Gaming #Clips",
+  "datos": {
+   "toma": {
+    "numero": 84,
+    "gancho": "Helicóptero de ataque por sorpresa",
+    "pilar": "primeras_veces",
+    "fuente_id": "t-islautaarg00",
+    "caption": "Así se escapa de un helicóptero",
+    "frase": "¡Qué susto! No, amigo, ¿qué hacen?",
+    "hablante": "ISLAUTAARG00",
+    "campana": "",
+    "duracion_s": 10.03,
+    "historia": "",
+    "prueba": "corta-10-14:corta",
+    "prueba_nota": "",
+    "nota_edicion": "",
+    "creador": "twitch.tv/islautaarg00",
+    "id_origen": "EntertainingEnergeticKuduPunchTrees-fuXi9TVlaRki9thD",
+    "claves": [
+     "EntertainingEnergeticKuduPunchTrees-fuXi9TVlaRki9thD"
+    ]
+   },
+   "textos": {
+    "texto": "Así se escapa de un helicóptero\n\n🎥 twitch.tv/islautaarg00\n#Rust #Gaming #Clips",
+    "titulo": null,
+    "credito": "🎥 twitch.tv/islautaarg00",
+    "etiquetas": [
+     "#Rust",
+     "#Gaming",
+     "#Clips"
+    ],
+    "descripcion": "Así se escapa de un helicóptero\n\n🎥 twitch.tv/islautaarg00\n#Rust #Gaming #Clips",
+    "hashtags": [
+     "#Rust",
+     "#Gaming",
+     "#Clips"
+    ],
+    "largo": 82
+   },
+   "ficha_id": "t-islautaarg00"
   }
  }
 ]
