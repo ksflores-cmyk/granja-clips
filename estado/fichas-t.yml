@@ -743,7 +743,7 @@
   origen: twitch
   twitch_login: miriam_petricor
   broadcaster_id: '577594813'
-  seguidores: 89060
+  seguidores: 89063
   seguidores_leidos: '2026-12-11'
   juego: GTA 6
   reglas:
@@ -1847,7 +1847,7 @@
   origen: twitch
   twitch_login: azrazk
   broadcaster_id: '1054230264'
-  seguidores: 17837
+  seguidores: 17846
   seguidores_leidos: '2026-12-11'
   juego: GTA 6
   reglas:
@@ -4914,7 +4914,7 @@
   origen: twitch
   twitch_login: pacodelmazo
   broadcaster_id: '471077270'
-  seguidores: 5028
+  seguidores: 5350
   seguidores_leidos: '2026-12-11'
   juego: GTA 6
   reglas:
@@ -6472,7 +6472,7 @@
   origen: twitch
   twitch_login: welchelas
   broadcaster_id: '714967809'
-  seguidores: 53709
+  seguidores: 53710
   seguidores_leidos: '2026-12-11'
   juego: GTA 6
   reglas:
@@ -6636,7 +6636,7 @@
   origen: twitch
   twitch_login: soyangela_5
   broadcaster_id: '584881227'
-  seguidores: 17673
+  seguidores: 17677
   seguidores_leidos: '2026-12-11'
   juego: GTA 6
   reglas:
@@ -7415,7 +7415,7 @@
   origen: twitch
   twitch_login: fervonlaiho
   broadcaster_id: '191504975'
-  seguidores: 71724
+  seguidores: 71723
   seguidores_leidos: '2026-12-11'
   juego: GTA 6
   reglas:
@@ -9424,7 +9424,7 @@
   origen: twitch
   twitch_login: godfreddy
   broadcaster_id: '91956764'
-  seguidores: 47968
+  seguidores: 47969
   seguidores_leidos: '2026-12-11'
   juego: GTA 6
   reglas:
@@ -9957,8 +9957,8 @@
   origen: twitch
   twitch_login: yocapi_pr
   broadcaster_id: '614345026'
-  seguidores: 4318
-  seguidores_leidos: '2026-12-09'
+  seguidores: 4370
+  seguidores_leidos: '2026-12-11'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -9984,7 +9984,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-12-11'
+  vence: '2026-12-13'
   estado: vigente
   uso: produccion
   publicable: true
@@ -11679,7 +11679,7 @@
   origen: twitch
   twitch_login: sramilcar
   broadcaster_id: '485682941'
-  seguidores: 243911
+  seguidores: 243914
   seguidores_leidos: '2026-12-11'
   juego: Rust
   reglas:
@@ -16271,8 +16271,8 @@
   origen: twitch
   twitch_login: valdesmike
   broadcaster_id: '611280389'
-  seguidores: 35599
-  seguidores_leidos: '2026-12-08'
+  seguidores: 35651
+  seguidores_leidos: '2026-12-11'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -16298,7 +16298,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-12-10'
+  vence: '2026-12-13'
   estado: vigente
   uso: produccion
   publicable: true
@@ -16435,7 +16435,7 @@
   origen: twitch
   twitch_login: meoowlody
   broadcaster_id: '58690551'
-  seguidores: 3844
+  seguidores: 3845
   seguidores_leidos: '2026-12-11'
   juego: GTA 6
   reglas:
@@ -20248,7 +20248,7 @@
   origen: twitch
   twitch_login: murloc_cg
   broadcaster_id: '83973866'
-  seguidores: 3156
+  seguidores: 3158
   seguidores_leidos: '2026-12-11'
   juego: Rust
   reglas:
@@ -20330,7 +20330,7 @@
   origen: twitch
   twitch_login: islautaarg00
   broadcaster_id: '185939499'
-  seguidores: 62086
+  seguidores: 62087
   seguidores_leidos: '2026-12-11'
   juego: Rust
   reglas:
@@ -20371,7 +20371,7 @@
   origen: twitch
   twitch_login: dilanzito
   broadcaster_id: '101373714'
-  seguidores: 84399
+  seguidores: 84409
   seguidores_leidos: '2026-12-11'
   juego: Rust
   reglas:
@@ -20412,7 +20412,7 @@
   origen: twitch
   twitch_login: poionako
   broadcaster_id: '151619866'
-  seguidores: 31495
+  seguidores: 31498
   seguidores_leidos: '2026-12-11'
   juego: Rust
   reglas:
@@ -20535,7 +20535,7 @@
   origen: twitch
   twitch_login: fernandavaal
   broadcaster_id: '441096273'
-  seguidores: 100065
+  seguidores: 100063
   seguidores_leidos: '2026-12-11'
   juego: GTA 6
   reglas:
@@ -21061,3 +21061,85 @@
   notas: 'Ficha T generada por el buscador: sin permiso, con crédito. Sólo el clip
     de Twitch.'
   nombre_visible: Megalia
+- id: t-net-suki
+  tipo: T
+  creador: twitch.tv/net_suki
+  credito: twitch.tv/net_suki
+  origen: twitch
+  twitch_login: net_suki
+  broadcaster_id: '746180009'
+  seguidores: 3700
+  seguidores_leidos: '2026-12-11'
+  juego: GTA 6
+  reglas:
+    duracion_s:
+    - 10
+    - 45
+    plataformas:
+    - shorts
+    - tiktok
+    - reels
+    permite_descarga: true
+    solo_clip: true
+    etiquetas_obligatorias:
+    - '#GTA6'
+    - '#GTAVI'
+    - '#GrandTheftAutoVI'
+    divulgacion: ninguna
+    audiencia: sin restricción
+  pilares:
+  - primeras_veces
+  - momentos
+  campana: null
+  tarifa_usd_por_mil: null
+  minimo_por_clip_usd: null
+  tope_por_clip_usd: null
+  presupuesto_restante: null
+  vence: '2026-12-13'
+  estado: vigente
+  uso: produccion
+  publicable: true
+  notas: 'Ficha T generada por el buscador: sin permiso, con crédito. Sólo el clip
+    de Twitch.'
+  nombre_visible: Net_Suki
+- id: t-villi-senpai
+  tipo: T
+  creador: twitch.tv/villi_senpai
+  credito: twitch.tv/villi_senpai
+  origen: twitch
+  twitch_login: villi_senpai
+  broadcaster_id: '621795629'
+  seguidores: 1605
+  seguidores_leidos: '2026-12-11'
+  juego: GTA 6
+  reglas:
+    duracion_s:
+    - 10
+    - 45
+    plataformas:
+    - shorts
+    - tiktok
+    - reels
+    permite_descarga: true
+    solo_clip: true
+    etiquetas_obligatorias:
+    - '#GTA6'
+    - '#GTAVI'
+    - '#GrandTheftAutoVI'
+    divulgacion: ninguna
+    audiencia: sin restricción
+  pilares:
+  - primeras_veces
+  - momentos
+  campana: null
+  tarifa_usd_por_mil: null
+  minimo_por_clip_usd: null
+  tope_por_clip_usd: null
+  presupuesto_restante: null
+  vence: '2026-12-13'
+  estado: vigente
+  uso: produccion
+  publicable: true
+  notas: 'Ficha T generada por el buscador: sin permiso, con crédito. Sólo el clip
+    de Twitch.'
+  nombre_visible: villi_senpai
