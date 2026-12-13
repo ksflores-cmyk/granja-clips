@@ -830,5 +830,41 @@
   "video_id": "0u9Tg_lfuiQ",
   "registrado": true,
   "publico": true
+ },
+ {
+  "id": "shorts|87|2026-12-13T17:30:00.000Z",
+  "plataforma": "shorts",
+  "via": "youtube",
+  "toma": 87,
+  "dueAt": "2026-12-13T17:30:00.000Z",
+  "estado": "creado",
+  "titulo": "El caos absoluto al organizar el maletero",
+  "creado_en": "2026-12-13T17:08:34.083502+00:00",
+  "datos": {
+   "toma": {
+    "numero": 87,
+    "claves": [
+     "SaltyBitterZucchiniJebaited-evf8JycbJhA5aZvE"
+    ],
+    "id_origen": "SaltyBitterZucchiniJebaited-evf8JycbJhA5aZvE",
+    "pilar": "primeras_veces",
+    "gancho": "Cargando dinero en el maletero",
+    "duracion_s": 12.0,
+    "fuente_id": "t-zyrpesland",
+    "campana": "",
+    "historia": "",
+    "prueba": "corta-10-14:control",
+    "prueba_nota": "",
+    "nota_edicion": ""
+   },
+   "textos": {
+    "texto": "El caos absoluto al organizar el maletero\n\n🎥 twitch.tv/zyrpesland\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "titulo": "El caos absoluto al organizar el maletero",
+    "credito": "🎥 twitch.tv/zyrpesland"
+   },
+   "ficha_id": "t-zyrpesland"
+  },
+  "video_id": "FvrPp95uzmg",
+  "registrado": true
  }
 ]
