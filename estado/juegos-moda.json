@@ -1,29 +1,35 @@
 {
- "medida": "2026-12-12T08:00:51-06:00",
+ "medida": "2026-12-13T08:00:51-06:00",
  "juegos": [
   {
-   "id": "263490",
-   "nombre": "Rust",
-   "espectadores": 6081,
-   "puntaje": 6081.0
+   "id": "21779",
+   "nombre": "League of Legends",
+   "espectadores": 4621,
+   "puntaje": 4621.0
   },
   {
    "id": "32399",
    "nombre": "Counter-Strike",
-   "espectadores": 5512,
-   "puntaje": 5512.0
+   "espectadores": 4418,
+   "puntaje": 4418.0
   },
   {
    "id": "1702520304",
    "nombre": "Path of Exile 2",
-   "espectadores": 5265,
-   "puntaje": 5265.0
+   "espectadores": 4005,
+   "puntaje": 4005.0
   },
   {
-   "id": "461221",
-   "nombre": "MARVEL Contest of Champions",
-   "espectadores": 3690,
-   "puntaje": 3690.0
+   "id": "263490",
+   "nombre": "Rust",
+   "espectadores": 3515,
+   "puntaje": 3515.0
+  },
+  {
+   "id": "30921",
+   "nombre": "Rocket League",
+   "espectadores": 3341,
+   "puntaje": 3341.0
   }
  ]
 }
