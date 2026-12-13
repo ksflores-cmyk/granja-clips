@@ -10877,7 +10877,8 @@
     "largo": 103
    },
    "ficha_id": "t-misspolaroid"
-  }
+  },
+  "ruta_borrada": true
  },
  {
   "id": "reels|86|2026-12-13T04:30:00.000Z",
@@ -10930,6 +10931,7 @@
     "largo": 106
    },
    "ficha_id": "t-misspolaroid"
-  }
+  },
+  "ruta_borrada": true
  }
 ]
