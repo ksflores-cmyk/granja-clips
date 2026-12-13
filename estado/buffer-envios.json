@@ -10769,7 +10769,8 @@
     "largo": 99
    },
    "ficha_id": "t-miriam-petricor"
-  }
+  },
+  "ruta_borrada": true
  },
  {
   "id": "reels|85|2026-12-12T22:00:00.000Z",
@@ -10822,6 +10823,113 @@
     "largo": 102
    },
    "ficha_id": "t-miriam-petricor"
+  },
+  "ruta_borrada": true
+ },
+ {
+  "id": "tiktok|86|2026-12-13T04:30:00.000Z",
+  "plataforma": "tiktok",
+  "toma": 86,
+  "dueAt": "2026-12-13T04:30:00.000Z",
+  "canal": "6afd2436ece6dfde5f046c7f",
+  "ruta": "tomas/2026-12-12/toma-086-9dd5e834.mp4",
+  "estado": "creado",
+  "post_id": "6b1e1a3b4e5641fbcc9d584d",
+  "intento": "024b9c66d2b340589f9d65159b095e70",
+  "registrado": true,
+  "texto": "Por qué no debes conducir así en la autopista\n\n🎥 twitch.tv/misspolaroid\n#GTA6 #GTAVI #GrandTheftAutoVI",
+  "datos": {
+   "toma": {
+    "numero": 86,
+    "gancho": "Final trágico en la autopista",
+    "pilar": "primeras_veces",
+    "fuente_id": "t-misspolaroid",
+    "caption": "Por qué no debes conducir así en la autopista",
+    "frase": "",
+    "hablante": "MISSPOLAROID",
+    "campana": "",
+    "duracion_s": 10.5,
+    "historia": "",
+    "prueba": "corta-10-14:corta",
+    "prueba_nota": "",
+    "nota_edicion": "",
+    "creador": "twitch.tv/misspolaroid",
+    "id_origen": "CrazyObeseCakeKappaClaus-S0B6-V3gfcK5mXJ5",
+    "claves": [
+     "CrazyObeseCakeKappaClaus-S0B6-V3gfcK5mXJ5"
+    ]
+   },
+   "textos": {
+    "texto": "Por qué no debes conducir así en la autopista\n\n🎥 twitch.tv/misspolaroid\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "titulo": null,
+    "credito": "🎥 twitch.tv/misspolaroid",
+    "etiquetas": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "descripcion": "Por qué no debes conducir así en la autopista\n\n🎥 twitch.tv/misspolaroid\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "hashtags": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "largo": 103
+   },
+   "ficha_id": "t-misspolaroid"
+  }
+ },
+ {
+  "id": "reels|86|2026-12-13T04:30:00.000Z",
+  "plataforma": "reels",
+  "toma": 86,
+  "dueAt": "2026-12-13T04:30:00.000Z",
+  "canal": "6afd2350ece6dfde5f045b08",
+  "ruta": "tomas/2026-12-12/toma-086-9dd5e834.mp4",
+  "estado": "creado",
+  "post_id": "6b1e1a3c5764005428558326",
+  "intento": "27421e39c8f44af39f53f3ef3deef1ea",
+  "registrado": true,
+  "texto": "Por qué no debes conducir así en la autopista\n\n🎥 twitch.tv/misspolaroid\n#GTA6 #GTAVI #GrandTheftAutoVI",
+  "datos": {
+   "toma": {
+    "numero": 86,
+    "gancho": "Final trágico en la autopista",
+    "pilar": "primeras_veces",
+    "fuente_id": "t-misspolaroid",
+    "caption": "Por qué no debes conducir así en la autopista",
+    "frase": "",
+    "hablante": "MISSPOLAROID",
+    "campana": "",
+    "duracion_s": 10.5,
+    "historia": "",
+    "prueba": "corta-10-14:corta",
+    "prueba_nota": "",
+    "nota_edicion": "",
+    "creador": "twitch.tv/misspolaroid",
+    "id_origen": "CrazyObeseCakeKappaClaus-S0B6-V3gfcK5mXJ5",
+    "claves": [
+     "CrazyObeseCakeKappaClaus-S0B6-V3gfcK5mXJ5"
+    ]
+   },
+   "textos": {
+    "texto": "Por qué no debes conducir así en la autopista\n\n🎥 twitch.tv/misspolaroid\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "titulo": null,
+    "credito": "🎥 twitch.tv/misspolaroid",
+    "etiquetas": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "descripcion": "Por qué no debes conducir así en la autopista\n\n🎥 twitch.tv/misspolaroid\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "hashtags": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "largo": 106
+   },
+   "ficha_id": "t-misspolaroid"
   }
  }
 ]

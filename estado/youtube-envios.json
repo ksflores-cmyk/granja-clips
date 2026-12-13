@@ -791,6 +791,43 @@
    "ficha_id": "t-miriam-petricor"
   },
   "video_id": "xqkN7JJWsmA",
+  "registrado": true,
+  "publico": true
+ },
+ {
+  "id": "shorts|86|2026-12-13T04:30:00.000Z",
+  "plataforma": "shorts",
+  "via": "youtube",
+  "toma": 86,
+  "dueAt": "2026-12-13T04:30:00.000Z",
+  "estado": "creado",
+  "titulo": "Por qué no debes conducir así en la autopista",
+  "creado_en": "2026-12-13T04:08:22.189928+00:00",
+  "datos": {
+   "toma": {
+    "numero": 86,
+    "claves": [
+     "CrazyObeseCakeKappaClaus-S0B6-V3gfcK5mXJ5"
+    ],
+    "id_origen": "CrazyObeseCakeKappaClaus-S0B6-V3gfcK5mXJ5",
+    "pilar": "primeras_veces",
+    "gancho": "Final trágico en la autopista",
+    "duracion_s": 10.5,
+    "fuente_id": "t-misspolaroid",
+    "campana": "",
+    "historia": "",
+    "prueba": "corta-10-14:corta",
+    "prueba_nota": "",
+    "nota_edicion": ""
+   },
+   "textos": {
+    "texto": "Por qué no debes conducir así en la autopista\n\n🎥 twitch.tv/misspolaroid\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "titulo": "Por qué no debes conducir así en la autopista",
+    "credito": "🎥 twitch.tv/misspolaroid"
+   },
+   "ficha_id": "t-misspolaroid"
+  },
+  "video_id": "0u9Tg_lfuiQ",
   "registrado": true
  }
 ]
