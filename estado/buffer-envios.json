@@ -10985,7 +10985,8 @@
     "largo": 97
    },
    "ficha_id": "t-zyrpesland"
-  }
+  },
+  "ruta_borrada": true
  },
  {
   "id": "reels|87|2026-12-13T17:30:00.000Z",
@@ -11038,6 +11039,113 @@
     "largo": 100
    },
    "ficha_id": "t-zyrpesland"
+  },
+  "ruta_borrada": true
+ },
+ {
+  "id": "tiktok|88|2026-12-13T22:00:00.000Z",
+  "plataforma": "tiktok",
+  "toma": 88,
+  "dueAt": "2026-12-13T22:00:00.000Z",
+  "canal": "6afd2436ece6dfde5f046c7f",
+  "ruta": "tomas/2026-12-13/toma-088-c3c5b463.mp4",
+  "estado": "creado",
+  "post_id": "6b1f0bf84e5641fbcce771e4",
+  "intento": "387d800479ab452084ff5263f2663a93",
+  "registrado": true,
+  "texto": "Así se trolea (o no) en League of Legends\n\n🎥 twitch.tv/jaimemellado_\n#LeagueOfLegends #Gaming #Clips",
+  "datos": {
+   "toma": {
+    "numero": 88,
+    "gancho": "Error fatal en la grieta",
+    "pilar": "primeras_veces",
+    "fuente_id": "t-jaimemellado-",
+    "caption": "Así se trolea (o no) en League of Legends",
+    "frase": "Hostia, ¿a dónde vas?",
+    "hablante": "JAIMEMELLADO",
+    "campana": "",
+    "duracion_s": 12.0,
+    "historia": "",
+    "prueba": "corta-10-14:corta",
+    "prueba_nota": "",
+    "nota_edicion": "",
+    "creador": "twitch.tv/jaimemellado_",
+    "id_origen": "AntsyModernCurryDatBoi-NhGBY43BD3Owa1gO",
+    "claves": [
+     "AntsyModernCurryDatBoi-NhGBY43BD3Owa1gO"
+    ]
+   },
+   "textos": {
+    "texto": "Así se trolea (o no) en League of Legends\n\n🎥 twitch.tv/jaimemellado_\n#LeagueOfLegends #Gaming #Clips",
+    "titulo": null,
+    "credito": "🎥 twitch.tv/jaimemellado_",
+    "etiquetas": [
+     "#LeagueOfLegends",
+     "#Gaming",
+     "#Clips"
+    ],
+    "descripcion": "Así se trolea (o no) en League of Legends\n\n🎥 twitch.tv/jaimemellado_\n#LeagueOfLegends #Gaming #Clips",
+    "hashtags": [
+     "#LeagueOfLegends",
+     "#Gaming",
+     "#Clips"
+    ],
+    "largo": 101
+   },
+   "ficha_id": "t-jaimemellado-"
+  }
+ },
+ {
+  "id": "reels|88|2026-12-13T22:00:00.000Z",
+  "plataforma": "reels",
+  "toma": 88,
+  "dueAt": "2026-12-13T22:00:00.000Z",
+  "canal": "6afd2350ece6dfde5f045b08",
+  "ruta": "tomas/2026-12-13/toma-088-c3c5b463.mp4",
+  "estado": "creado",
+  "post_id": "6b1f0bf8bee0e9daae04dd41",
+  "intento": "e1cff5d5a48347f09d95659d70471c3d",
+  "registrado": true,
+  "texto": "Así se trolea (o no) en League of Legends\n\n🎥 twitch.tv/jaimemellado_\n#LeagueOfLegends #Gaming #Clips",
+  "datos": {
+   "toma": {
+    "numero": 88,
+    "gancho": "Error fatal en la grieta",
+    "pilar": "primeras_veces",
+    "fuente_id": "t-jaimemellado-",
+    "caption": "Así se trolea (o no) en League of Legends",
+    "frase": "Hostia, ¿a dónde vas?",
+    "hablante": "JAIMEMELLADO",
+    "campana": "",
+    "duracion_s": 12.0,
+    "historia": "",
+    "prueba": "corta-10-14:corta",
+    "prueba_nota": "",
+    "nota_edicion": "",
+    "creador": "twitch.tv/jaimemellado_",
+    "id_origen": "AntsyModernCurryDatBoi-NhGBY43BD3Owa1gO",
+    "claves": [
+     "AntsyModernCurryDatBoi-NhGBY43BD3Owa1gO"
+    ]
+   },
+   "textos": {
+    "texto": "Así se trolea (o no) en League of Legends\n\n🎥 twitch.tv/jaimemellado_\n#LeagueOfLegends #Gaming #Clips",
+    "titulo": null,
+    "credito": "🎥 twitch.tv/jaimemellado_",
+    "etiquetas": [
+     "#LeagueOfLegends",
+     "#Gaming",
+     "#Clips"
+    ],
+    "descripcion": "Así se trolea (o no) en League of Legends\n\n🎥 twitch.tv/jaimemellado_\n#LeagueOfLegends #Gaming #Clips",
+    "hashtags": [
+     "#LeagueOfLegends",
+     "#Gaming",
+     "#Clips"
+    ],
+    "largo": 104
+   },
+   "ficha_id": "t-jaimemellado-"
   }
  }
 ]

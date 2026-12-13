@@ -718,7 +718,8 @@
   },
   "video_id": "3He4M7jjeoE",
   "registrado": true,
-  "publico": true
+  "publico": true,
+  "cerrado": true
  },
  {
   "id": "shorts|84|2026-12-12T19:30:00.000Z",
@@ -755,7 +756,8 @@
   },
   "video_id": "2SswNR03ldg",
   "registrado": true,
-  "publico": true
+  "publico": true,
+  "cerrado": true
  },
  {
   "id": "shorts|85|2026-12-12T22:00:00.000Z",
@@ -865,6 +867,43 @@
    "ficha_id": "t-zyrpesland"
   },
   "video_id": "FvrPp95uzmg",
+  "registrado": true,
+  "publico": true
+ },
+ {
+  "id": "shorts|88|2026-12-13T22:00:00.000Z",
+  "plataforma": "shorts",
+  "via": "youtube",
+  "toma": 88,
+  "dueAt": "2026-12-13T22:00:00.000Z",
+  "estado": "creado",
+  "titulo": "Así se trolea (o no) en League of Legends",
+  "creado_en": "2026-12-13T21:19:45.251546+00:00",
+  "datos": {
+   "toma": {
+    "numero": 88,
+    "claves": [
+     "AntsyModernCurryDatBoi-NhGBY43BD3Owa1gO"
+    ],
+    "id_origen": "AntsyModernCurryDatBoi-NhGBY43BD3Owa1gO",
+    "pilar": "primeras_veces",
+    "gancho": "Error fatal en la grieta",
+    "duracion_s": 12.0,
+    "fuente_id": "t-jaimemellado-",
+    "campana": "",
+    "historia": "",
+    "prueba": "corta-10-14:corta",
+    "prueba_nota": "",
+    "nota_edicion": ""
+   },
+   "textos": {
+    "texto": "Así se trolea (o no) en League of Legends\n\n🎥 twitch.tv/jaimemellado_\n#LeagueOfLegends #Gaming #Clips",
+    "titulo": "Así se trolea (o no) en League of Legends",
+    "credito": "🎥 twitch.tv/jaimemellado_"
+   },
+   "ficha_id": "t-jaimemellado-"
+  },
+  "video_id": "VZZ-BT-1m8s",
   "registrado": true
  }
 ]
