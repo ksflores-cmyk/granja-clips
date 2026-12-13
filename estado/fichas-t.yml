@@ -743,7 +743,7 @@
   origen: twitch
   twitch_login: miriam_petricor
   broadcaster_id: '577594813'
-  seguidores: 89175
+  seguidores: 89174
   seguidores_leidos: '2026-12-13'
   juego: GTA 6
   reglas:
@@ -1479,7 +1479,7 @@
   origen: twitch
   twitch_login: victoriarodrgzz
   broadcaster_id: '73577459'
-  seguidores: 46013
+  seguidores: 46016
   seguidores_leidos: '2026-12-13'
   juego: GTA 6
   reglas:
@@ -2173,7 +2173,7 @@
   origen: twitch
   twitch_login: ikiimartin
   broadcaster_id: '484249913'
-  seguidores: 111141
+  seguidores: 111142
   seguidores_leidos: '2026-12-13'
   juego: GTA 6
   reglas:
@@ -3520,8 +3520,8 @@
   origen: twitch
   twitch_login: soyalexwhite
   broadcaster_id: '176597728'
-  seguidores: 18005
-  seguidores_leidos: '2026-11-28'
+  seguidores: 18035
+  seguidores_leidos: '2026-12-13'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -3547,7 +3547,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-11-30'
+  vence: '2026-12-15'
   estado: vigente
   uso: produccion
   publicable: true
@@ -4545,8 +4545,8 @@
   origen: twitch
   twitch_login: failets
   broadcaster_id: '824203836'
-  seguidores: 9069
-  seguidores_leidos: '2026-12-09'
+  seguidores: 9065
+  seguidores_leidos: '2026-12-13'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -4572,7 +4572,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-12-11'
+  vence: '2026-12-15'
   estado: vigente
   uso: produccion
   publicable: true
@@ -5283,7 +5283,7 @@
   origen: twitch
   twitch_login: taitaigamer
   broadcaster_id: '156068451'
-  seguidores: 129120
+  seguidores: 129119
   seguidores_leidos: '2026-12-13'
   juego: GTA 6
   reglas:
@@ -6964,7 +6964,7 @@
   origen: twitch
   twitch_login: cartanyaaa
   broadcaster_id: '120110085'
-  seguidores: 62281
+  seguidores: 62282
   seguidores_leidos: '2026-12-13'
   juego: GTA 6
   reglas:
@@ -9260,8 +9260,8 @@
   origen: twitch
   twitch_login: c_4tro
   broadcaster_id: '904730207'
-  seguidores: 19574
-  seguidores_leidos: '2026-12-12'
+  seguidores: 19576
+  seguidores_leidos: '2026-12-13'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -9287,7 +9287,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-12-14'
+  vence: '2026-12-15'
   estado: vigente
   uso: produccion
   publicable: true
@@ -12171,7 +12171,7 @@
   origen: twitch
   twitch_login: misspolaroid
   broadcaster_id: '113058762'
-  seguidores: 100348
+  seguidores: 100346
   seguidores_leidos: '2026-12-13'
   juego: GTA 6
   reglas:
@@ -13114,8 +13114,8 @@
   origen: twitch
   twitch_login: renrizevods
   broadcaster_id: '1217151441'
-  seguidores: 15776
-  seguidores_leidos: '2026-12-12'
+  seguidores: 15780
+  seguidores_leidos: '2026-12-13'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -13141,7 +13141,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-12-14'
+  vence: '2026-12-15'
   estado: vigente
   uso: produccion
   publicable: true
@@ -14057,8 +14057,8 @@
   origen: twitch
   twitch_login: carmensandwich
   broadcaster_id: '232316529'
-  seguidores: 116046
-  seguidores_leidos: '2026-12-09'
+  seguidores: 116291
+  seguidores_leidos: '2026-12-13'
   juego: League of Legends
   reglas:
     duracion_s:
@@ -14084,7 +14084,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-12-11'
+  vence: '2026-12-15'
   estado: vigente
   uso: produccion
   publicable: true
@@ -16640,7 +16640,7 @@
   origen: twitch
   twitch_login: patriicia19
   broadcaster_id: '502487543'
-  seguidores: 24651
+  seguidores: 24650
   seguidores_leidos: '2026-12-13'
   juego: GTA 6
   reglas:
@@ -17296,8 +17296,8 @@
   origen: twitch
   twitch_login: adcshiiro
   broadcaster_id: '74101321'
-  seguidores: 185242
-  seguidores_leidos: '2026-12-09'
+  seguidores: 185408
+  seguidores_leidos: '2026-12-13'
   juego: League of Legends
   reglas:
     duracion_s:
@@ -17323,7 +17323,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-12-11'
+  vence: '2026-12-15'
   estado: vigente
   uso: produccion
   publicable: true
@@ -17419,8 +17419,8 @@
   origen: twitch
   twitch_login: skain
   broadcaster_id: '106867975'
-  seguidores: 246784
-  seguidores_leidos: '2026-12-09'
+  seguidores: 246832
+  seguidores_leidos: '2026-12-13'
   juego: League of Legends
   reglas:
     duracion_s:
@@ -17446,7 +17446,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-12-11'
+  vence: '2026-12-15'
   estado: vigente
   uso: produccion
   publicable: true
@@ -21601,7 +21601,7 @@
   origen: twitch
   twitch_login: mrporotv
   broadcaster_id: '196297033'
-  seguidores: 81868
+  seguidores: 81867
   seguidores_leidos: '2026-12-13'
   juego: GTA 6
   reglas:
@@ -21642,8 +21642,8 @@
   origen: twitch
   twitch_login: syncedtw
   broadcaster_id: '43864132'
-  seguidores: 37172
-  seguidores_leidos: '2026-12-12'
+  seguidores: 37167
+  seguidores_leidos: '2026-12-13'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -21669,7 +21669,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-12-14'
+  vence: '2026-12-15'
   estado: vigente
   uso: produccion
   publicable: true
@@ -22011,7 +22011,7 @@
   origen: twitch
   twitch_login: soyvitxu
   broadcaster_id: '209839447'
-  seguidores: 2288
+  seguidores: 2292
   seguidores_leidos: '2026-12-13'
   juego: GTA 6
   reglas:
@@ -22086,3 +22086,208 @@
   notas: 'Ficha T generada por el buscador: sin permiso, con crédito. Sólo el clip
     de Twitch.'
   nombre_visible: CulturaSecuencial
+- id: t-ariianaloayza
+  tipo: T
+  creador: twitch.tv/ariianaloayza
+  credito: twitch.tv/ariianaloayza
+  origen: twitch
+  twitch_login: ariianaloayza
+  broadcaster_id: '835007329'
+  seguidores: 1144
+  seguidores_leidos: '2026-12-13'
+  juego: GTA 6
+  reglas:
+    duracion_s:
+    - 10
+    - 45
+    plataformas:
+    - shorts
+    - tiktok
+    - reels
+    permite_descarga: true
+    solo_clip: true
+    etiquetas_obligatorias:
+    - '#GTA6'
+    - '#GTAVI'
+    - '#GrandTheftAutoVI'
+    divulgacion: ninguna
+    audiencia: sin restricción
+  pilares:
+  - primeras_veces
+  - momentos
+  campana: null
+  tarifa_usd_por_mil: null
+  minimo_por_clip_usd: null
+  tope_por_clip_usd: null
+  presupuesto_restante: null
+  vence: '2026-12-15'
+  estado: vigente
+  uso: produccion
+  publicable: true
+  notas: 'Ficha T generada por el buscador: sin permiso, con crédito. Sólo el clip
+    de Twitch.'
+  nombre_visible: ariianaloayza
+- id: t-tunikaso
+  tipo: T
+  creador: twitch.tv/tunikaso
+  credito: twitch.tv/tunikaso
+  origen: twitch
+  twitch_login: tunikaso
+  broadcaster_id: '93232027'
+  seguidores: 2008
+  seguidores_leidos: '2026-12-13'
+  juego: GTA 6
+  reglas:
+    duracion_s:
+    - 10
+    - 45
+    plataformas:
+    - shorts
+    - tiktok
+    - reels
+    permite_descarga: true
+    solo_clip: true
+    etiquetas_obligatorias:
+    - '#GTA6'
+    - '#GTAVI'
+    - '#GrandTheftAutoVI'
+    divulgacion: ninguna
+    audiencia: sin restricción
+  pilares:
+  - primeras_veces
+  - momentos
+  campana: null
+  tarifa_usd_por_mil: null
+  minimo_por_clip_usd: null
+  tope_por_clip_usd: null
+  presupuesto_restante: null
+  vence: '2026-12-15'
+  estado: vigente
+  uso: produccion
+  publicable: true
+  notas: 'Ficha T generada por el buscador: sin permiso, con crédito. Sólo el clip
+    de Twitch.'
+  nombre_visible: Tunikaso
+- id: t-marinaifx
+  tipo: T
+  creador: twitch.tv/marinaifx
+  credito: twitch.tv/marinaifx
+  origen: twitch
+  twitch_login: marinaifx
+  broadcaster_id: '540797549'
+  seguidores: 49222
+  seguidores_leidos: '2026-12-13'
+  juego: League of Legends
+  reglas:
+    duracion_s:
+    - 10
+    - 45
+    plataformas:
+    - shorts
+    - tiktok
+    - reels
+    permite_descarga: true
+    solo_clip: true
+    etiquetas_obligatorias:
+    - '#LeagueOfLegends'
+    - '#Gaming'
+    - '#Clips'
+    divulgacion: ninguna
+    audiencia: sin restricción
+  pilares:
+  - primeras_veces
+  - momentos
+  campana: null
+  tarifa_usd_por_mil: null
+  minimo_por_clip_usd: null
+  tope_por_clip_usd: null
+  presupuesto_restante: null
+  vence: '2026-12-15'
+  estado: vigente
+  uso: produccion
+  publicable: true
+  notas: 'Ficha T generada por el buscador: sin permiso, con crédito. Sólo el clip
+    de Twitch.'
+  nombre_visible: marinaifx
+- id: t-adrianceitor
+  tipo: T
+  creador: twitch.tv/adrianceitor
+  credito: twitch.tv/adrianceitor
+  origen: twitch
+  twitch_login: adrianceitor
+  broadcaster_id: '43383074'
+  seguidores: 5840
+  seguidores_leidos: '2026-12-13'
+  juego: League of Legends
+  reglas:
+    duracion_s:
+    - 10
+    - 45
+    plataformas:
+    - shorts
+    - tiktok
+    - reels
+    permite_descarga: true
+    solo_clip: true
+    etiquetas_obligatorias:
+    - '#LeagueOfLegends'
+    - '#Gaming'
+    - '#Clips'
+    divulgacion: ninguna
+    audiencia: sin restricción
+  pilares:
+  - primeras_veces
+  - momentos
+  campana: null
+  tarifa_usd_por_mil: null
+  minimo_por_clip_usd: null
+  tope_por_clip_usd: null
+  presupuesto_restante: null
+  vence: '2026-12-15'
+  estado: vigente
+  uso: produccion
+  publicable: true
+  notas: 'Ficha T generada por el buscador: sin permiso, con crédito. Sólo el clip
+    de Twitch.'
+  nombre_visible: Adrianceitor
+- id: t-maurogarih
+  tipo: T
+  creador: twitch.tv/maurogarih
+  credito: twitch.tv/maurogarih
+  origen: twitch
+  twitch_login: maurogarih
+  broadcaster_id: '113140725'
+  seguidores: 27182
+  seguidores_leidos: '2026-12-13'
+  juego: League of Legends
+  reglas:
+    duracion_s:
+    - 10
+    - 45
+    plataformas:
+    - shorts
+    - tiktok
+    - reels
+    permite_descarga: true
+    solo_clip: true
+    etiquetas_obligatorias:
+    - '#LeagueOfLegends'
+    - '#Gaming'
+    - '#Clips'
+    divulgacion: ninguna
+    audiencia: sin restricción
+  pilares:
+  - primeras_veces
+  - momentos
+  campana: null
+  tarifa_usd_por_mil: null
+  minimo_por_clip_usd: null
+  tope_por_clip_usd: null
+  presupuesto_restante: null
+  vence: '2026-12-15'
+  estado: vigente
+  uso: produccion
+  publicable: true
+  notas: 'Ficha T generada por el buscador: sin permiso, con crédito. Sólo el clip
+    de Twitch.'
+  nombre_visible: maurogarih
