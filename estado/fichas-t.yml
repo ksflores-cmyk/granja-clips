@@ -294,7 +294,7 @@
   origen: twitch
   twitch_login: mada
   broadcaster_id: '59667627'
-  seguidores: 72322
+  seguidores: 72324
   seguidores_leidos: '2026-12-14'
   juego: GTA 6
   reglas:
@@ -743,7 +743,7 @@
   origen: twitch
   twitch_login: miriam_petricor
   broadcaster_id: '577594813'
-  seguidores: 89277
+  seguidores: 89276
   seguidores_leidos: '2026-12-14'
   juego: GTA 6
   reglas:
@@ -866,7 +866,7 @@
   twitch_login: doublelag
   broadcaster_id: '92384279'
   seguidores: 12027
-  seguidores_leidos: '2026-12-13'
+  seguidores_leidos: '2026-12-14'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -892,7 +892,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-12-15'
+  vence: '2026-12-16'
   estado: vigente
   uso: produccion
   publicable: true
@@ -1192,7 +1192,7 @@
   origen: twitch
   twitch_login: agustinitita
   broadcaster_id: '547214346'
-  seguidores: 35967
+  seguidores: 35968
   seguidores_leidos: '2026-12-14'
   juego: GTA 6
   reglas:
@@ -2092,8 +2092,8 @@
   origen: twitch
   twitch_login: elvisayomastercard
   broadcaster_id: '21565409'
-  seguidores: 233194
-  seguidores_leidos: '2026-12-13'
+  seguidores: 233205
+  seguidores_leidos: '2026-12-14'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -2119,7 +2119,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-12-15'
+  vence: '2026-12-16'
   estado: vigente
   uso: produccion
   publicable: true
@@ -2905,7 +2905,7 @@
   origen: twitch
   twitch_login: mastervland
   broadcaster_id: '120779507'
-  seguidores: 11517
+  seguidores: 11518
   seguidores_leidos: '2026-12-14'
   juego: GTA 6
   reglas:
@@ -4545,7 +4545,7 @@
   origen: twitch
   twitch_login: failets
   broadcaster_id: '824203836'
-  seguidores: 9064
+  seguidores: 9066
   seguidores_leidos: '2026-12-14'
   juego: GTA 6
   reglas:
@@ -5898,7 +5898,7 @@
   origen: twitch
   twitch_login: penny_fer
   broadcaster_id: '216887520'
-  seguidores: 17419
+  seguidores: 17420
   seguidores_leidos: '2026-12-14'
   juego: GTA 6
   reglas:
@@ -6432,7 +6432,7 @@
   twitch_login: jade_hanami
   broadcaster_id: '140612076'
   seguidores: 5481
-  seguidores_leidos: '2026-12-13'
+  seguidores_leidos: '2026-12-14'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -6458,7 +6458,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-12-15'
+  vence: '2026-12-16'
   estado: vigente
   uso: produccion
   publicable: true
@@ -7784,8 +7784,8 @@
   origen: twitch
   twitch_login: danieliiiin
   broadcaster_id: '139344482'
-  seguidores: 1231
-  seguidores_leidos: '2026-12-12'
+  seguidores: 1234
+  seguidores_leidos: '2026-12-14'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -7811,7 +7811,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-12-14'
+  vence: '2026-12-16'
   estado: vigente
   uso: produccion
   publicable: true
@@ -11474,7 +11474,7 @@
   origen: twitch
   twitch_login: conangw
   broadcaster_id: '112042948'
-  seguidores: 61154
+  seguidores: 61152
   seguidores_leidos: '2026-12-14'
   juego: GTA 6
   reglas:
@@ -13073,8 +13073,8 @@
   origen: twitch
   twitch_login: renna_vt
   broadcaster_id: '934042859'
-  seguidores: 6029
-  seguidores_leidos: '2026-12-12'
+  seguidores: 6036
+  seguidores_leidos: '2026-12-14'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -13100,7 +13100,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-12-14'
+  vence: '2026-12-16'
   estado: vigente
   uso: produccion
   publicable: true
@@ -23152,3 +23152,44 @@
   notas: 'Ficha T generada por el buscador: sin permiso, con crédito. Sólo el clip
     de Twitch.'
   nombre_visible: zkarmalive
+- id: t-mayster-fit
+  tipo: T
+  creador: twitch.tv/mayster_fit
+  credito: twitch.tv/mayster_fit
+  origen: twitch
+  twitch_login: mayster_fit
+  broadcaster_id: '756398645'
+  seguidores: 36430
+  seguidores_leidos: '2026-12-14'
+  juego: GTA 6
+  reglas:
+    duracion_s:
+    - 10
+    - 45
+    plataformas:
+    - shorts
+    - tiktok
+    - reels
+    permite_descarga: true
+    solo_clip: true
+    etiquetas_obligatorias:
+    - '#GTA6'
+    - '#GTAVI'
+    - '#GrandTheftAutoVI'
+    divulgacion: ninguna
+    audiencia: sin restricción
+  pilares:
+  - primeras_veces
+  - momentos
+  campana: null
+  tarifa_usd_por_mil: null
+  minimo_por_clip_usd: null
+  tope_por_clip_usd: null
+  presupuesto_restante: null
+  vence: '2026-12-16'
+  estado: vigente
+  uso: produccion
+  publicable: true
+  notas: 'Ficha T generada por el buscador: sin permiso, con crédito. Sólo el clip
+    de Twitch.'
+  nombre_visible: MAYSTER_FIT
