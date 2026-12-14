@@ -11093,7 +11093,8 @@
     "largo": 101
    },
    "ficha_id": "t-jaimemellado-"
-  }
+  },
+  "ruta_borrada": true
  },
  {
   "id": "reels|88|2026-12-13T22:00:00.000Z",
@@ -11146,6 +11147,7 @@
     "largo": 104
    },
    "ficha_id": "t-jaimemellado-"
-  }
+  },
+  "ruta_borrada": true
  }
 ]
