@@ -2,6 +2,20 @@
 
 Lo escribe `.github/workflows/cierre-diario.yml` cada noche después de la corrida de las 23:00 GT y reemplaza lo que la tarea de Claude «Clips · Cierre diario» dejaba en cuartel-general (`estado/proyectos/clips.md`): desde Actions ya no se escribe allá. El Cuartel General lo lee aquí. Más nuevo arriba; se guardan 30 días.
 
+## 2026-12-13
+
+- Tomas del día: 2 (087 a 088) · posts: Reels 2, Shorts 2, TikTok 2 · ciclos con toma: 2 de 12
+- Vistas de las 72 h (pisos): Reels 469 (3 lecturas) · Shorts 5 912 (5 lecturas) · TikTok 823 (5 lecturas); 56 likes.
+- Arriba: toma 085 «Un cuervo se cruza» (t-miriam-petricor, 17.57 s, 16:00 GT) 2 192 en Shorts. Abajo: toma 082 «Predicción de un atropello inevitable» (t-elvisayomastercard, 10 s, 13:00 GT) 130 en TikTok.
+- Lecturas: Buffer 14 de 16 posts del marcador (hasta 14 Dec 01:34Z); YouTube 8 de 8 videos.
+- Lección: YouTube Shorts lideró con una media de 1182.4 vistas, destacando la toma 85 a las 16:00 con 2192 vistas.
+- Propuesta (no aplicada): (1) Publicar en YouTube Shorts a las 16:00. (2) Usar ganchos narrativos fuertes como la toma 85. (3) Mantener la duración cercana a los 17 segundos. [Gemini gemini-3.5-flash-lite]
+- Vigilante: 2 relanzada(s), 0 problema(s).
+- Radar: 7 campañas nuevas (1 GTA 6; 0 de juegos sin choque con la marca), 9 cerradas, 21 streamers nuevos, 0 vetos nuevos
+- Alertas rojas abiertas: ninguna.
+- Minutos de Actions: 235 el 2026-12-12 (fabrica 152, cierre-diario 29, radar 27, vigilante 27); repo público, sin tope.
+- Para el Cuartel: Diario 2026-12-13 · 2 tomas · 7 204 vistas en 72 h · alertas rojas: 0.
+
 ## 2026-12-12
 
 - Tomas del día: 4 (083 a 086) · posts: Reels 4, Shorts 4, TikTok 4 · ciclos con toma: 4 de 11
