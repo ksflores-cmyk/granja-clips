@@ -870,7 +870,8 @@
   },
   "video_id": "FvrPp95uzmg",
   "registrado": true,
-  "publico": true
+  "publico": true,
+  "cerrado": true
  },
  {
   "id": "shorts|88|2026-12-13T22:00:00.000Z",
@@ -908,5 +909,41 @@
   "video_id": "VZZ-BT-1m8s",
   "registrado": true,
   "publico": true
+ },
+ {
+  "id": "shorts|89|2026-12-14T22:00:00.000Z",
+  "plataforma": "shorts",
+  "via": "youtube",
+  "toma": 89,
+  "dueAt": "2026-12-14T22:00:00.000Z",
+  "estado": "creado",
+  "titulo": "Así se roba una tienda en GTA 6",
+  "creado_en": "2026-12-14T21:09:50.614380+00:00",
+  "datos": {
+   "toma": {
+    "numero": 89,
+    "claves": [
+     "ExuberantPreciousBaconYee-1oSHkz6iKxA5FjlK"
+    ],
+    "id_origen": "ExuberantPreciousBaconYee-1oSHkz6iKxA5FjlK",
+    "pilar": "primeras_veces",
+    "gancho": "Robo a mano armada en tienda",
+    "duracion_s": 18.0,
+    "fuente_id": "t-conangw",
+    "campana": "",
+    "historia": "",
+    "prueba": "corta-10-14:control",
+    "prueba_nota": "",
+    "nota_edicion": ""
+   },
+   "textos": {
+    "texto": "Así se roba una tienda en GTA 6\n\n🎥 twitch.tv/conangw\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "titulo": "Así se roba una tienda en GTA 6",
+    "credito": "🎥 twitch.tv/conangw"
+   },
+   "ficha_id": "t-conangw"
+  },
+  "video_id": "yHjVSpEXFHI",
+  "registrado": true
  }
 ]

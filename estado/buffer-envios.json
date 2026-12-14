@@ -11149,5 +11149,111 @@
    "ficha_id": "t-jaimemellado-"
   },
   "ruta_borrada": true
+ },
+ {
+  "id": "tiktok|89|2026-12-14T22:00:00.000Z",
+  "plataforma": "tiktok",
+  "toma": 89,
+  "dueAt": "2026-12-14T22:00:00.000Z",
+  "canal": "6afd2436ece6dfde5f046c7f",
+  "ruta": "tomas/2026-12-14/toma-089-43aba62a.mp4",
+  "estado": "creado",
+  "post_id": "6b205b2457d19cfb16583cde",
+  "intento": "8116943d3e144c32920f77823b7a9f22",
+  "registrado": true,
+  "texto": "Así se roba una tienda en GTA 6\n\n🎥 twitch.tv/conangw\n#GTA6 #GTAVI #GrandTheftAutoVI",
+  "datos": {
+   "toma": {
+    "numero": 89,
+    "gancho": "Robo a mano armada en tienda",
+    "pilar": "primeras_veces",
+    "fuente_id": "t-conangw",
+    "caption": "Así se roba una tienda en GTA 6",
+    "frase": "Voy a sacar el dinero.",
+    "hablante": "CONANGW",
+    "campana": "",
+    "duracion_s": 18.0,
+    "historia": "",
+    "prueba": "corta-10-14:control",
+    "prueba_nota": "",
+    "nota_edicion": "",
+    "creador": "twitch.tv/conangw",
+    "id_origen": "ExuberantPreciousBaconYee-1oSHkz6iKxA5FjlK",
+    "claves": [
+     "ExuberantPreciousBaconYee-1oSHkz6iKxA5FjlK"
+    ]
+   },
+   "textos": {
+    "texto": "Así se roba una tienda en GTA 6\n\n🎥 twitch.tv/conangw\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "titulo": null,
+    "credito": "🎥 twitch.tv/conangw",
+    "etiquetas": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "descripcion": "Así se roba una tienda en GTA 6\n\n🎥 twitch.tv/conangw\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "hashtags": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "largo": 84
+   },
+   "ficha_id": "t-conangw"
+  }
+ },
+ {
+  "id": "reels|89|2026-12-14T22:00:00.000Z",
+  "plataforma": "reels",
+  "toma": 89,
+  "dueAt": "2026-12-14T22:00:00.000Z",
+  "canal": "6afd2350ece6dfde5f045b08",
+  "ruta": "tomas/2026-12-14/toma-089-43aba62a.mp4",
+  "estado": "creado",
+  "post_id": "6b205b25f889dc38eb827b66",
+  "intento": "c36c1218db864d839e386e146383e861",
+  "registrado": true,
+  "texto": "Así se roba una tienda en GTA 6\n\n🎥 twitch.tv/conangw\n#GTA6 #GTAVI #GrandTheftAutoVI",
+  "datos": {
+   "toma": {
+    "numero": 89,
+    "gancho": "Robo a mano armada en tienda",
+    "pilar": "primeras_veces",
+    "fuente_id": "t-conangw",
+    "caption": "Así se roba una tienda en GTA 6",
+    "frase": "Voy a sacar el dinero.",
+    "hablante": "CONANGW",
+    "campana": "",
+    "duracion_s": 18.0,
+    "historia": "",
+    "prueba": "corta-10-14:control",
+    "prueba_nota": "",
+    "nota_edicion": "",
+    "creador": "twitch.tv/conangw",
+    "id_origen": "ExuberantPreciousBaconYee-1oSHkz6iKxA5FjlK",
+    "claves": [
+     "ExuberantPreciousBaconYee-1oSHkz6iKxA5FjlK"
+    ]
+   },
+   "textos": {
+    "texto": "Así se roba una tienda en GTA 6\n\n🎥 twitch.tv/conangw\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "titulo": null,
+    "credito": "🎥 twitch.tv/conangw",
+    "etiquetas": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "descripcion": "Así se roba una tienda en GTA 6\n\n🎥 twitch.tv/conangw\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "hashtags": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "largo": 87
+   },
+   "ficha_id": "t-conangw"
+  }
  }
 ]
