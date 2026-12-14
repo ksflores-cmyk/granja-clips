@@ -171,7 +171,7 @@
   origen: twitch
   twitch_login: zyrpesland
   broadcaster_id: '512025628'
-  seguidores: 160143
+  seguidores: 160145
   seguidores_leidos: '2026-12-14'
   juego: GTA 6
   reglas:
@@ -294,7 +294,7 @@
   origen: twitch
   twitch_login: mada
   broadcaster_id: '59667627'
-  seguidores: 72319
+  seguidores: 72321
   seguidores_leidos: '2026-12-14'
   juego: GTA 6
   reglas:
@@ -3069,7 +3069,7 @@
   origen: twitch
   twitch_login: angeloso93
   broadcaster_id: '498408159'
-  seguidores: 10811
+  seguidores: 10812
   seguidores_leidos: '2026-12-14'
   juego: GTA 6
   reglas:
@@ -3192,7 +3192,7 @@
   origen: twitch
   twitch_login: escocessl
   broadcaster_id: '132523000'
-  seguidores: 73534
+  seguidores: 73537
   seguidores_leidos: '2026-12-14'
   juego: GTA 6
   reglas:
@@ -3397,8 +3397,8 @@
   origen: twitch
   twitch_login: donangelillo
   broadcaster_id: '513440587'
-  seguidores: 34270
-  seguidores_leidos: '2026-12-08'
+  seguidores: 34276
+  seguidores_leidos: '2026-12-14'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -3424,7 +3424,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-12-10'
+  vence: '2026-12-16'
   estado: vigente
   uso: produccion
   publicable: true
@@ -4299,7 +4299,7 @@
   origen: twitch
   twitch_login: missiefu
   broadcaster_id: '534183306'
-  seguidores: 2009
+  seguidores: 2011
   seguidores_leidos: '2026-12-14'
   juego: GTA 6
   reglas:
@@ -5447,7 +5447,7 @@
   origen: twitch
   twitch_login: elvirayuki
   broadcaster_id: '209514370'
-  seguidores: 97668
+  seguidores: 97667
   seguidores_leidos: '2026-12-14'
   juego: GTA 6
   reglas:
@@ -5653,7 +5653,7 @@
   twitch_login: mxsurfboard
   broadcaster_id: '649781029'
   seguidores: 2839
-  seguidores_leidos: '2026-12-10'
+  seguidores_leidos: '2026-12-14'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -5679,7 +5679,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-12-12'
+  vence: '2026-12-16'
   estado: vigente
   uso: produccion
   publicable: true
@@ -5816,7 +5816,7 @@
   origen: twitch
   twitch_login: smargard13
   broadcaster_id: '1398383488'
-  seguidores: 1334
+  seguidores: 1335
   seguidores_leidos: '2026-12-14'
   juego: GTA 6
   reglas:
@@ -13114,7 +13114,7 @@
   origen: twitch
   twitch_login: renrizevods
   broadcaster_id: '1217151441'
-  seguidores: 15780
+  seguidores: 15782
   seguidores_leidos: '2026-12-14'
   juego: GTA 6
   reglas:
@@ -23077,7 +23077,7 @@
   origen: twitch
   twitch_login: magsmx
   broadcaster_id: '415251149'
-  seguidores: 111642
+  seguidores: 111641
   seguidores_leidos: '2026-12-14'
   juego: GTA 6
   reglas:
@@ -23118,7 +23118,7 @@
   origen: twitch
   twitch_login: zkarmalive
   broadcaster_id: '651515454'
-  seguidores: 2146
+  seguidores: 2149
   seguidores_leidos: '2026-12-14'
   juego: GTA 6
   reglas:
