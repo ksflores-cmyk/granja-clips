@@ -1,5 +1,5 @@
 {
- "leido": "2026-12-07T09:00:53+00:00",
+ "leido": "2026-12-14T12:01:02+00:00",
  "esquema": {
   "tipos": {
    "CreatePostInput": {
@@ -265,6 +265,16 @@
      "lista": false,
      "obligatorio": false
     },
+    "isBrandedContent": {
+     "tipo": "Boolean",
+     "lista": false,
+     "obligatorio": false
+    },
+    "isBrandOrganic": {
+     "tipo": "Boolean",
+     "lista": false,
+     "obligatorio": false
+    },
     "title": {
      "tipo": "String",
      "lista": false,
@@ -371,6 +381,17 @@
     "input"
    ],
    "configuration": [
+    "input"
+   ],
+   "postTemplateCatalog": [
+    "after",
+    "first",
+    "input"
+   ],
+   "postTemplateCatalogEntry": [
+    "input"
+   ],
+   "postTemplateTaxonomy": [
     "input"
    ],
    "postTemplate": [
