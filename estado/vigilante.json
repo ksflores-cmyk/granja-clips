@@ -71,6 +71,12 @@
    "estado": "relanzada",
    "detalle": "3.2 h sin toma en horario (última: 14 Dec 16:00 GT; tomas de hoy: 1); corrida 49434261777 (success, 14 Dec 19:00 GT)",
    "corrida": 49435882357
+  },
+  {
+   "cuando": "2026-12-15T12:09:57-06:00",
+   "estado": "relanzada",
+   "detalle": "3.2 h sin toma en horario (última: 15 Dec 09:00 GT; tomas de hoy: 1); corrida 49609407123 (success, 15 Dec 12:00 GT)",
+   "corrida": 49611471322
   }
  ]
 }
