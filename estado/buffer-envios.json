@@ -11201,7 +11201,8 @@
     "largo": 84
    },
    "ficha_id": "t-conangw"
-  }
+  },
+  "ruta_borrada": true
  },
  {
   "id": "reels|89|2026-12-14T22:00:00.000Z",
@@ -11254,6 +11255,7 @@
     "largo": 87
    },
    "ficha_id": "t-conangw"
-  }
+  },
+  "ruta_borrada": true
  }
 ]
