@@ -2,6 +2,20 @@
 
 Lo escribe `.github/workflows/cierre-diario.yml` cada noche después de la corrida de las 23:00 GT y reemplaza lo que la tarea de Claude «Clips · Cierre diario» dejaba en cuartel-general (`estado/proyectos/clips.md`): desde Actions ya no se escribe allá. El Cuartel General lo lee aquí. Más nuevo arriba; se guardan 30 días.
 
+## 2026-12-14
+
+- Tomas del día: 1 (089 a 089) · posts: Reels 1, Shorts 1, TikTok 1 · ciclos con toma: 1 de 11
+- Vistas de las 72 h (pisos): Reels 2 104 (5 lecturas) · Shorts 5 822 (6 lecturas) · TikTok 6 060 (6 lecturas); 122 likes.
+- Arriba: toma 088 «Error fatal en la grieta» (t-jaimemellado-, 12 s, 16:00 GT) 5 133 en TikTok. Abajo: toma 088 «Error fatal en la grieta» (t-jaimemellado-, 12 s, 16:00 GT) 6 en Shorts.
+- Lecturas: Buffer 15 de 16 posts del marcador (hasta 15 Dec 00:35Z); YouTube 8 de 8 videos.
+- Lección: La hora 16:00 funcionó mejor con una media de 1859.4 vistas, destacando TikTok con 5133 vistas en la toma 88.
+- Propuesta (no aplicada): (1) Publicar a las 16:00 para aprovechar el pico de audiencia. (2) Usar TikTok como red principal. (3) Mantener la fuente t-jaimemellado-. [Gemini gemini-3.5-flash-lite]
+- Vigilante: 2 relanzada(s), 0 problema(s).
+- Radar: 6 campañas nuevas (2 GTA 6; 1 de juegos sin choque con la marca), 10 cerradas, 27 streamers nuevos, 0 vetos nuevos
+- Alertas rojas abiertas: ninguna.
+- Minutos de Actions: 241 el 2026-12-13 (fabrica 161, cierre-diario 27, vigilante 27, radar 26); repo público, sin tope.
+- Para el Cuartel: Diario 2026-12-14 · 1 tomas · 13 986 vistas en 72 h · alertas rojas: 0.
+
 ## 2026-12-13
 
 - Tomas del día: 2 (087 a 088) · posts: Reels 2, Shorts 2, TikTok 2 · ciclos con toma: 2 de 12
