@@ -417,7 +417,7 @@
   origen: twitch
   twitch_login: caresapo
   broadcaster_id: '149107396'
-  seguidores: 276360
+  seguidores: 276361
   seguidores_leidos: '2026-12-15'
   juego: League of Legends
   reglas:
@@ -580,7 +580,7 @@
   origen: twitch
   twitch_login: aaronjaureguii
   broadcaster_id: '1382351624'
-  seguidores: 39201
+  seguidores: 39202
   seguidores_leidos: '2026-12-15'
   juego: GTA 6
   reglas:
@@ -9260,7 +9260,7 @@
   origen: twitch
   twitch_login: c_4tro
   broadcaster_id: '904730207'
-  seguidores: 19604
+  seguidores: 19606
   seguidores_leidos: '2026-12-15'
   juego: GTA 6
   reglas:
@@ -13114,7 +13114,7 @@
   origen: twitch
   twitch_login: renrizevods
   broadcaster_id: '1217151441'
-  seguidores: 15785
+  seguidores: 15786
   seguidores_leidos: '2026-12-15'
   juego: GTA 6
   reglas:
@@ -18034,7 +18034,7 @@
   origen: twitch
   twitch_login: donilool
   broadcaster_id: '187723793'
-  seguidores: 21818
+  seguidores: 21819
   seguidores_leidos: '2026-12-15'
   juego: League of Legends
   reglas:
@@ -23972,3 +23972,44 @@
   notas: 'Ficha T generada por el buscador: sin permiso, con crédito. Sólo el clip
     de Twitch.'
   nombre_visible: AlLioPodcast
+- id: t-champi14
+  tipo: T
+  creador: twitch.tv/champi14
+  credito: twitch.tv/champi14
+  origen: twitch
+  twitch_login: champi14
+  broadcaster_id: '47919664'
+  seguidores: 79627
+  seguidores_leidos: '2026-12-15'
+  juego: League of Legends
+  reglas:
+    duracion_s:
+    - 10
+    - 45
+    plataformas:
+    - shorts
+    - tiktok
+    - reels
+    permite_descarga: true
+    solo_clip: true
+    etiquetas_obligatorias:
+    - '#LeagueOfLegends'
+    - '#Gaming'
+    - '#Clips'
+    divulgacion: ninguna
+    audiencia: sin restricción
+  pilares:
+  - primeras_veces
+  - momentos
+  campana: null
+  tarifa_usd_por_mil: null
+  minimo_por_clip_usd: null
+  tope_por_clip_usd: null
+  presupuesto_restante: null
+  vence: '2026-12-17'
+  estado: vigente
+  uso: produccion
+  publicable: true
+  notas: 'Ficha T generada por el buscador: sin permiso, con crédito. Sólo el clip
+    de Twitch.'
+  nombre_visible: champi14
