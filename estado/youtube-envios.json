@@ -947,5 +947,41 @@
   "video_id": "yHjVSpEXFHI",
   "registrado": true,
   "publico": true
+ },
+ {
+  "id": "shorts|90|2026-12-15T15:00:00.000Z",
+  "plataforma": "shorts",
+  "via": "youtube",
+  "toma": 90,
+  "dueAt": "2026-12-15T15:00:00.000Z",
+  "estado": "creado",
+  "titulo": "Para ser de los primeros días, esto no se lo esperaba nadie.",
+  "creado_en": "2026-12-15T14:11:28.744608+00:00",
+  "datos": {
+   "toma": {
+    "numero": 90,
+    "claves": [
+     "GleamingPlumpEmuYee-2zKcWZd6sU99RK6w"
+    ],
+    "id_origen": "GleamingPlumpEmuYee-2zKcWZd6sU99RK6w",
+    "pilar": "primeras_veces",
+    "gancho": "CHUECA DEL MAZO",
+    "duracion_s": 12.0,
+    "fuente_id": "t-pacodelmazo",
+    "campana": "",
+    "historia": "",
+    "prueba": "corta-10-14:corta",
+    "prueba_nota": "",
+    "nota_edicion": ""
+   },
+   "textos": {
+    "texto": "Para ser de los primeros días, esto no se lo esperaba nadie.\n\n🎥 twitch.tv/pacodelmazo\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "titulo": "Para ser de los primeros días, esto no se lo esperaba nadie.",
+    "credito": "🎥 twitch.tv/pacodelmazo"
+   },
+   "ficha_id": "t-pacodelmazo"
+  },
+  "video_id": "rrksuSu-cQw",
+  "registrado": true
  }
 ]

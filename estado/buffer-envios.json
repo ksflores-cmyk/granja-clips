@@ -11257,5 +11257,111 @@
    "ficha_id": "t-conangw"
   },
   "ruta_borrada": true
+ },
+ {
+  "id": "tiktok|90|2026-12-15T15:00:00.000Z",
+  "plataforma": "tiktok",
+  "toma": 90,
+  "dueAt": "2026-12-15T15:00:00.000Z",
+  "canal": "6afd2436ece6dfde5f046c7f",
+  "ruta": "tomas/2026-12-15/toma-090-ae125cd1.mp4",
+  "estado": "creado",
+  "post_id": "6b214a99505406223651ba89",
+  "intento": "06b4364b0d5345caa583f7396d59db78",
+  "registrado": true,
+  "texto": "Para ser de los primeros días, esto no se lo esperaba nadie.\n\n🎥 twitch.tv/pacodelmazo\n#GTA6 #GTAVI #GrandTheftAutoVI",
+  "datos": {
+   "toma": {
+    "numero": 90,
+    "gancho": "CHUECA DEL MAZO",
+    "pilar": "primeras_veces",
+    "fuente_id": "t-pacodelmazo",
+    "caption": "",
+    "frase": "",
+    "hablante": "PACODELMAZO",
+    "campana": "",
+    "duracion_s": 12.0,
+    "historia": "",
+    "prueba": "corta-10-14:corta",
+    "prueba_nota": "",
+    "nota_edicion": "",
+    "creador": "twitch.tv/pacodelmazo",
+    "id_origen": "GleamingPlumpEmuYee-2zKcWZd6sU99RK6w",
+    "claves": [
+     "GleamingPlumpEmuYee-2zKcWZd6sU99RK6w"
+    ]
+   },
+   "textos": {
+    "texto": "Para ser de los primeros días, esto no se lo esperaba nadie.\n\n🎥 twitch.tv/pacodelmazo\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "titulo": null,
+    "credito": "🎥 twitch.tv/pacodelmazo",
+    "etiquetas": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "descripcion": "Para ser de los primeros días, esto no se lo esperaba nadie.\n\n🎥 twitch.tv/pacodelmazo\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "hashtags": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "largo": 117
+   },
+   "ficha_id": "t-pacodelmazo"
+  }
+ },
+ {
+  "id": "reels|90|2026-12-15T15:00:00.000Z",
+  "plataforma": "reels",
+  "toma": 90,
+  "dueAt": "2026-12-15T15:00:00.000Z",
+  "canal": "6afd2350ece6dfde5f045b08",
+  "ruta": "tomas/2026-12-15/toma-090-ae125cd1.mp4",
+  "estado": "creado",
+  "post_id": "6b214a996c5820fefbed0f70",
+  "intento": "e7ceb4e9b5284c0486a1436df7a17d5c",
+  "registrado": true,
+  "texto": "Para ser de los primeros días, esto no se lo esperaba nadie.\n\n🎥 twitch.tv/pacodelmazo\n#GTA6 #GTAVI #GrandTheftAutoVI",
+  "datos": {
+   "toma": {
+    "numero": 90,
+    "gancho": "CHUECA DEL MAZO",
+    "pilar": "primeras_veces",
+    "fuente_id": "t-pacodelmazo",
+    "caption": "",
+    "frase": "",
+    "hablante": "PACODELMAZO",
+    "campana": "",
+    "duracion_s": 12.0,
+    "historia": "",
+    "prueba": "corta-10-14:corta",
+    "prueba_nota": "",
+    "nota_edicion": "",
+    "creador": "twitch.tv/pacodelmazo",
+    "id_origen": "GleamingPlumpEmuYee-2zKcWZd6sU99RK6w",
+    "claves": [
+     "GleamingPlumpEmuYee-2zKcWZd6sU99RK6w"
+    ]
+   },
+   "textos": {
+    "texto": "Para ser de los primeros días, esto no se lo esperaba nadie.\n\n🎥 twitch.tv/pacodelmazo\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "titulo": null,
+    "credito": "🎥 twitch.tv/pacodelmazo",
+    "etiquetas": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "descripcion": "Para ser de los primeros días, esto no se lo esperaba nadie.\n\n🎥 twitch.tv/pacodelmazo\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "hashtags": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "largo": 120
+   },
+   "ficha_id": "t-pacodelmazo"
+  }
  }
 ]
