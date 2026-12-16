@@ -2,11 +2,13 @@
  "proveedores": {
   "gemini": {
    "ventana": [
-    1797437492.37158
+    1797440932.074954,
+    1797440946.223727,
+    1797440986.31751
    ],
    "dia": "2026-12-16",
-   "peticiones_dia": 17,
-   "tokens_dia": 4230
+   "peticiones_dia": 23,
+   "tokens_dia": 29598
   }
  }
 }
