@@ -11309,7 +11309,8 @@
     "largo": 117
    },
    "ficha_id": "t-pacodelmazo"
-  }
+  },
+  "ruta_borrada": true
  },
  {
   "id": "reels|90|2026-12-15T15:00:00.000Z",
@@ -11362,6 +11363,7 @@
     "largo": 120
    },
    "ficha_id": "t-pacodelmazo"
-  }
+  },
+  "ruta_borrada": true
  }
 ]
