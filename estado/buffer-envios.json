@@ -11365,5 +11365,111 @@
    "ficha_id": "t-pacodelmazo"
   },
   "ruta_borrada": true
+ },
+ {
+  "id": "tiktok|91|2026-12-16T22:00:00.000Z",
+  "plataforma": "tiktok",
+  "toma": 91,
+  "dueAt": "2026-12-16T22:00:00.000Z",
+  "canal": "6afd2436ece6dfde5f046c7f",
+  "ruta": "tomas/2026-12-16/toma-091-d1955d1b.mp4",
+  "estado": "creado",
+  "post_id": "6b23006595c98ae7d49ea5ff",
+  "intento": "6b23dbe091a8413896be2a15eabd2cd0",
+  "registrado": true,
+  "texto": "DENSITTA descubre una gallina en combate\n\n🎥 twitch.tv/densitta\n#GTA6 #GTAVI #GrandTheftAutoVI",
+  "datos": {
+   "toma": {
+    "numero": 91,
+    "gancho": "Gallina en medio del tiroteo",
+    "pilar": "primeras_veces",
+    "fuente_id": "t-densitta",
+    "caption": "DENSITTA descubre una gallina en combate",
+    "frase": "¡Ay, mira, una gallinita!",
+    "hablante": "DENSITTA",
+    "campana": "",
+    "duracion_s": 14.1,
+    "historia": "",
+    "prueba": "corta-10-14:control",
+    "prueba_nota": "",
+    "nota_edicion": "",
+    "creador": "twitch.tv/densitta",
+    "id_origen": "PreciousSmellyDiscWTRuck-AksJvLzZuYGZb4py",
+    "claves": [
+     "PreciousSmellyDiscWTRuck-AksJvLzZuYGZb4py"
+    ]
+   },
+   "textos": {
+    "texto": "DENSITTA descubre una gallina en combate\n\n🎥 twitch.tv/densitta\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "titulo": null,
+    "credito": "🎥 twitch.tv/densitta",
+    "etiquetas": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "descripcion": "DENSITTA descubre una gallina en combate\n\n🎥 twitch.tv/densitta\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "hashtags": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "largo": 94
+   },
+   "ficha_id": "t-densitta"
+  }
+ },
+ {
+  "id": "reels|91|2026-12-16T22:00:00.000Z",
+  "plataforma": "reels",
+  "toma": 91,
+  "dueAt": "2026-12-16T22:00:00.000Z",
+  "canal": "6afd2350ece6dfde5f045b08",
+  "ruta": "tomas/2026-12-16/toma-091-d1955d1b.mp4",
+  "estado": "creado",
+  "post_id": "6b230065d3b1d000f9e39b26",
+  "intento": "4793aa58a0ab4d4886dbb030353354f0",
+  "registrado": true,
+  "texto": "DENSITTA descubre una gallina en combate\n\n🎥 twitch.tv/densitta\n#GTA6 #GTAVI #GrandTheftAutoVI",
+  "datos": {
+   "toma": {
+    "numero": 91,
+    "gancho": "Gallina en medio del tiroteo",
+    "pilar": "primeras_veces",
+    "fuente_id": "t-densitta",
+    "caption": "DENSITTA descubre una gallina en combate",
+    "frase": "¡Ay, mira, una gallinita!",
+    "hablante": "DENSITTA",
+    "campana": "",
+    "duracion_s": 14.1,
+    "historia": "",
+    "prueba": "corta-10-14:control",
+    "prueba_nota": "",
+    "nota_edicion": "",
+    "creador": "twitch.tv/densitta",
+    "id_origen": "PreciousSmellyDiscWTRuck-AksJvLzZuYGZb4py",
+    "claves": [
+     "PreciousSmellyDiscWTRuck-AksJvLzZuYGZb4py"
+    ]
+   },
+   "textos": {
+    "texto": "DENSITTA descubre una gallina en combate\n\n🎥 twitch.tv/densitta\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "titulo": null,
+    "credito": "🎥 twitch.tv/densitta",
+    "etiquetas": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "descripcion": "DENSITTA descubre una gallina en combate\n\n🎥 twitch.tv/densitta\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "hashtags": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "largo": 97
+   },
+   "ficha_id": "t-densitta"
+  }
  }
 ]

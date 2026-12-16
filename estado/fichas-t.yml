@@ -539,7 +539,7 @@
   origen: twitch
   twitch_login: itsmoura
   broadcaster_id: '110286144'
-  seguidores: 59743
+  seguidores: 59745
   seguidores_leidos: '2026-12-16'
   juego: GTA 6
   reglas:
@@ -580,7 +580,7 @@
   origen: twitch
   twitch_login: aaronjaureguii
   broadcaster_id: '1382351624'
-  seguidores: 39213
+  seguidores: 39214
   seguidores_leidos: '2026-12-16'
   juego: GTA 6
   reglas:
@@ -4914,7 +4914,7 @@
   origen: twitch
   twitch_login: pacodelmazo
   broadcaster_id: '471077270'
-  seguidores: 6885
+  seguidores: 6887
   seguidores_leidos: '2026-12-16'
   juego: GTA 6
   reglas:
@@ -17214,8 +17214,8 @@
   origen: twitch
   twitch_login: kromajr
   broadcaster_id: '598067001'
-  seguidores: 2352
-  seguidores_leidos: '2026-12-14'
+  seguidores: 2353
+  seguidores_leidos: '2026-12-16'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -17241,7 +17241,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-12-16'
+  vence: '2026-12-18'
   estado: vigente
   uso: produccion
   publicable: true
@@ -24505,3 +24505,44 @@
   notas: 'Ficha T generada por el buscador: sin permiso, con crédito. Sólo el clip
     de Twitch.'
   nombre_visible: KRLOSO
+- id: t-di-psd
+  tipo: T
+  creador: twitch.tv/di_psd
+  credito: twitch.tv/di_psd
+  origen: twitch
+  twitch_login: di_psd
+  broadcaster_id: '229252099'
+  seguidores: 1333
+  seguidores_leidos: '2026-12-16'
+  juego: GTA 6
+  reglas:
+    duracion_s:
+    - 10
+    - 45
+    plataformas:
+    - shorts
+    - tiktok
+    - reels
+    permite_descarga: true
+    solo_clip: true
+    etiquetas_obligatorias:
+    - '#GTA6'
+    - '#GTAVI'
+    - '#GrandTheftAutoVI'
+    divulgacion: ninguna
+    audiencia: sin restricción
+  pilares:
+  - primeras_veces
+  - momentos
+  campana: null
+  tarifa_usd_por_mil: null
+  minimo_por_clip_usd: null
+  tope_por_clip_usd: null
+  presupuesto_restante: null
+  vence: '2026-12-18'
+  estado: vigente
+  uso: produccion
+  publicable: true
+  notas: 'Ficha T generada por el buscador: sin permiso, con crédito. Sólo el clip
+    de Twitch.'
+  nombre_visible: Di_psd

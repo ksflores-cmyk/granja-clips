@@ -984,6 +984,43 @@
   },
   "video_id": "rrksuSu-cQw",
   "registrado": true,
-  "publico": true
+  "publico": true,
+  "cerrado": true
+ },
+ {
+  "id": "shorts|91|2026-12-16T22:00:00.000Z",
+  "plataforma": "shorts",
+  "via": "youtube",
+  "toma": 91,
+  "dueAt": "2026-12-16T22:00:00.000Z",
+  "estado": "creado",
+  "titulo": "DENSITTA descubre una gallina en combate",
+  "creado_en": "2026-12-16T21:19:24.812196+00:00",
+  "datos": {
+   "toma": {
+    "numero": 91,
+    "claves": [
+     "PreciousSmellyDiscWTRuck-AksJvLzZuYGZb4py"
+    ],
+    "id_origen": "PreciousSmellyDiscWTRuck-AksJvLzZuYGZb4py",
+    "pilar": "primeras_veces",
+    "gancho": "Gallina en medio del tiroteo",
+    "duracion_s": 14.1,
+    "fuente_id": "t-densitta",
+    "campana": "",
+    "historia": "",
+    "prueba": "corta-10-14:control",
+    "prueba_nota": "",
+    "nota_edicion": ""
+   },
+   "textos": {
+    "texto": "DENSITTA descubre una gallina en combate\n\n🎥 twitch.tv/densitta\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "titulo": "DENSITTA descubre una gallina en combate",
+    "credito": "🎥 twitch.tv/densitta"
+   },
+   "ficha_id": "t-densitta"
+  },
+  "video_id": "BVhzKlt-XMM",
+  "registrado": true
  }
 ]
