@@ -1,11 +1,17 @@
 {
- "medida": "2026-12-15T08:01:22-06:00",
+ "medida": "2026-12-16T08:00:50-06:00",
  "juegos": [
   {
    "id": "21779",
    "nombre": "League of Legends",
-   "espectadores": 3707,
-   "puntaje": 3707.0
+   "espectadores": 5091,
+   "puntaje": 5091.0
+  },
+  {
+   "id": "32399",
+   "nombre": "Counter-Strike",
+   "espectadores": 3553,
+   "puntaje": 3553.0
   }
  ]
 }
