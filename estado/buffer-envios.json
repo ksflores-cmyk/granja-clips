@@ -11417,7 +11417,8 @@
     "largo": 94
    },
    "ficha_id": "t-densitta"
-  }
+  },
+  "ruta_borrada": true
  },
  {
   "id": "reels|91|2026-12-16T22:00:00.000Z",
@@ -11470,6 +11471,7 @@
     "largo": 97
    },
    "ficha_id": "t-densitta"
-  }
+  },
+  "ruta_borrada": true
  }
 ]
