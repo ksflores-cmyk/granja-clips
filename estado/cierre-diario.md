@@ -2,6 +2,20 @@
 
 Lo escribe `.github/workflows/cierre-diario.yml` cada noche después de la corrida de las 23:00 GT y reemplaza lo que la tarea de Claude «Clips · Cierre diario» dejaba en cuartel-general (`estado/proyectos/clips.md`): desde Actions ya no se escribe allá. El Cuartel General lo lee aquí. Más nuevo arriba; se guardan 30 días.
 
+## 2026-12-16
+
+- Tomas del día: 1 (091 a 091) · posts: Reels 1, Shorts 1, TikTok 1 · ciclos con toma: 1 de 12
+- Vistas de las 72 h (pisos): Reels 301 (2 lecturas) · Shorts 2 205 (2 lecturas) · TikTok 361 (2 lecturas); 30 likes.
+- Arriba: toma 089 «Robo a mano armada en tienda» (t-conangw, 18 s, 16:00 GT) 1 253 en Shorts. Abajo: toma 089 «Robo a mano armada en tienda» (t-conangw, 18 s, 16:00 GT) 150 en Reels.
+- Lecturas: Buffer 10 de 10 posts del marcador (hasta 17 Dec 03:34Z); YouTube 5 de 5 videos.
+- Lección: YouTube Shorts funcionó mejor con 1102.5 de media, destacando la toma 89 con 1253 vistas.
+- Propuesta (no aplicada): (1) Publicar más en YouTube Shorts. (2) Usar la fuente t-conangw. (3) Mantener la hora 16:00. [Gemini gemini-3.5-flash-lite]
+- Vigilante: 3 relanzada(s), 0 problema(s).
+- Radar: 11 campañas nuevas (4 GTA 6; 5 de juegos sin choque con la marca), 11 cerradas, 11 streamers nuevos, 0 vetos nuevos
+- Alertas rojas abiertas: ninguna.
+- Minutos de Actions: 267 el 2026-12-15 (fabrica 188, cierre-diario 27, radar 26, vigilante 26); repo público, sin tope.
+- Para el Cuartel: Diario 2026-12-16 · 1 tomas · 2 867 vistas en 72 h · alertas rojas: 0.
+
 ## 2026-12-15
 
 - Tomas del día: 1 (090 a 090) · posts: Reels 1, Shorts 1, TikTok 1 · ciclos con toma: 1 de 11
