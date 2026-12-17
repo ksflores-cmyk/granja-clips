@@ -11473,5 +11473,111 @@
    "ficha_id": "t-densitta"
   },
   "ruta_borrada": true
+ },
+ {
+  "id": "tiktok|92|2026-12-17T19:00:00.000Z",
+  "plataforma": "tiktok",
+  "toma": 92,
+  "dueAt": "2026-12-17T19:00:00.000Z",
+  "canal": "6afd2436ece6dfde5f046c7f",
+  "ruta": "tomas/2026-12-17/toma-092-8a515270.mp4",
+  "estado": "creado",
+  "post_id": "6b24257ef37d72205bd795b4",
+  "intento": "41f822e20c5c4a609c764fe4ee0341c2",
+  "registrado": true,
+  "texto": "ARANDANA descubre por qué tener cuidado al conducir\n\n🎥 twitch.tv/arandana_\n#GTA6 #GTAVI #GrandTheftAutoVI",
+  "datos": {
+   "toma": {
+    "numero": 92,
+    "gancho": "Casi atropella a un gato",
+    "pilar": "primeras_veces",
+    "fuente_id": "t-arandana-",
+    "caption": "ARANDANA descubre por qué tener cuidado al conducir",
+    "frase": "¡No me jodas! ¡No, no, no, no, no!",
+    "hablante": "ARANDANA",
+    "campana": "",
+    "duracion_s": 12.0,
+    "historia": "",
+    "prueba": "corta-10-14:corta",
+    "prueba_nota": "",
+    "nota_edicion": "",
+    "creador": "twitch.tv/arandana_",
+    "id_origen": "FurryApatheticToothFailFish-d7xIVwUVyoqYD5Pz",
+    "claves": [
+     "FurryApatheticToothFailFish-d7xIVwUVyoqYD5Pz"
+    ]
+   },
+   "textos": {
+    "texto": "ARANDANA descubre por qué tener cuidado al conducir\n\n🎥 twitch.tv/arandana_\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "titulo": null,
+    "credito": "🎥 twitch.tv/arandana_",
+    "etiquetas": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "descripcion": "ARANDANA descubre por qué tener cuidado al conducir\n\n🎥 twitch.tv/arandana_\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "hashtags": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "largo": 106
+   },
+   "ficha_id": "t-arandana-"
+  }
+ },
+ {
+  "id": "reels|92|2026-12-17T19:00:00.000Z",
+  "plataforma": "reels",
+  "toma": 92,
+  "dueAt": "2026-12-17T19:00:00.000Z",
+  "canal": "6afd2350ece6dfde5f045b08",
+  "ruta": "tomas/2026-12-17/toma-092-8a515270.mp4",
+  "estado": "creado",
+  "post_id": "6b242581d03bb74d1f152f32",
+  "intento": "df0ee00bf9a649caa93c7d835c5f6043",
+  "registrado": true,
+  "texto": "ARANDANA descubre por qué tener cuidado al conducir\n\n🎥 twitch.tv/arandana_\n#GTA6 #GTAVI #GrandTheftAutoVI",
+  "datos": {
+   "toma": {
+    "numero": 92,
+    "gancho": "Casi atropella a un gato",
+    "pilar": "primeras_veces",
+    "fuente_id": "t-arandana-",
+    "caption": "ARANDANA descubre por qué tener cuidado al conducir",
+    "frase": "¡No me jodas! ¡No, no, no, no, no!",
+    "hablante": "ARANDANA",
+    "campana": "",
+    "duracion_s": 12.0,
+    "historia": "",
+    "prueba": "corta-10-14:corta",
+    "prueba_nota": "",
+    "nota_edicion": "",
+    "creador": "twitch.tv/arandana_",
+    "id_origen": "FurryApatheticToothFailFish-d7xIVwUVyoqYD5Pz",
+    "claves": [
+     "FurryApatheticToothFailFish-d7xIVwUVyoqYD5Pz"
+    ]
+   },
+   "textos": {
+    "texto": "ARANDANA descubre por qué tener cuidado al conducir\n\n🎥 twitch.tv/arandana_\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "titulo": null,
+    "credito": "🎥 twitch.tv/arandana_",
+    "etiquetas": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "descripcion": "ARANDANA descubre por qué tener cuidado al conducir\n\n🎥 twitch.tv/arandana_\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "hashtags": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "largo": 109
+   },
+   "ficha_id": "t-arandana-"
+  }
  }
 ]

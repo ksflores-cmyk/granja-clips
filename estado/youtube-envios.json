@@ -1023,5 +1023,41 @@
   "video_id": "BVhzKlt-XMM",
   "registrado": true,
   "publico": true
+ },
+ {
+  "id": "shorts|92|2026-12-17T19:00:00.000Z",
+  "plataforma": "shorts",
+  "via": "youtube",
+  "toma": 92,
+  "dueAt": "2026-12-17T19:00:00.000Z",
+  "estado": "creado",
+  "titulo": "ARANDANA descubre por qué tener cuidado al conducir",
+  "creado_en": "2026-12-17T18:09:56.683934+00:00",
+  "datos": {
+   "toma": {
+    "numero": 92,
+    "claves": [
+     "FurryApatheticToothFailFish-d7xIVwUVyoqYD5Pz"
+    ],
+    "id_origen": "FurryApatheticToothFailFish-d7xIVwUVyoqYD5Pz",
+    "pilar": "primeras_veces",
+    "gancho": "Casi atropella a un gato",
+    "duracion_s": 12.0,
+    "fuente_id": "t-arandana-",
+    "campana": "",
+    "historia": "",
+    "prueba": "corta-10-14:corta",
+    "prueba_nota": "",
+    "nota_edicion": ""
+   },
+   "textos": {
+    "texto": "ARANDANA descubre por qué tener cuidado al conducir\n\n🎥 twitch.tv/arandana_\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "titulo": "ARANDANA descubre por qué tener cuidado al conducir",
+    "credito": "🎥 twitch.tv/arandana_"
+   },
+   "ficha_id": "t-arandana-"
+  },
+  "video_id": "-risUj0Ffbo",
+  "registrado": true
  }
 ]
