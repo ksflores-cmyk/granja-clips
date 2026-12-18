@@ -11581,5 +11581,111 @@
    "ficha_id": "t-arandana-"
   },
   "ruta_borrada": true
+ },
+ {
+  "id": "tiktok|93|2026-12-18T22:00:00.000Z",
+  "plataforma": "tiktok",
+  "toma": 93,
+  "dueAt": "2026-12-18T22:00:00.000Z",
+  "canal": "6afd2436ece6dfde5f046c7f",
+  "ruta": "tomas/2026-12-18/toma-093-d23b6615.mp4",
+  "estado": "creado",
+  "post_id": "6b25a37c025ce1998cb988c1",
+  "intento": "4865e0306c414fdba0a72b9c9f26125a",
+  "registrado": true,
+  "texto": "WELCHELAS descubre por qué no conducir así\n\n🎥 twitch.tv/welchelas\n#GTA6 #GTAVI #GrandTheftAutoVI",
+  "datos": {
+   "toma": {
+    "numero": 93,
+    "gancho": "Casi la funan por un accidente",
+    "pilar": "primeras_veces",
+    "fuente_id": "t-welchelas",
+    "caption": "WELCHELAS descubre por qué no conducir así",
+    "frase": "¡Oh! Por poco.",
+    "hablante": "WELCHELAS",
+    "campana": "",
+    "duracion_s": 19.7,
+    "historia": "",
+    "prueba": "corta-10-14:control",
+    "prueba_nota": "",
+    "nota_edicion": "mods: Gemini marcó mods: true",
+    "creador": "twitch.tv/welchelas",
+    "id_origen": "ShySillySkirretTakeNRG-xedNJP55i4IF_N16",
+    "claves": [
+     "ShySillySkirretTakeNRG-xedNJP55i4IF_N16"
+    ]
+   },
+   "textos": {
+    "texto": "WELCHELAS descubre por qué no conducir así\n\n🎥 twitch.tv/welchelas\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "titulo": null,
+    "credito": "🎥 twitch.tv/welchelas",
+    "etiquetas": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "descripcion": "WELCHELAS descubre por qué no conducir así\n\n🎥 twitch.tv/welchelas\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "hashtags": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "largo": 97
+   },
+   "ficha_id": "t-welchelas"
+  }
+ },
+ {
+  "id": "reels|93|2026-12-18T22:00:00.000Z",
+  "plataforma": "reels",
+  "toma": 93,
+  "dueAt": "2026-12-18T22:00:00.000Z",
+  "canal": "6afd2350ece6dfde5f045b08",
+  "ruta": "tomas/2026-12-18/toma-093-d23b6615.mp4",
+  "estado": "creado",
+  "post_id": "6b25a37dbbeddcdd504cdd40",
+  "intento": "90d28e7fbb4e45ea893de95ce6bb8f30",
+  "registrado": true,
+  "texto": "WELCHELAS descubre por qué no conducir así\n\n🎥 twitch.tv/welchelas\n#GTA6 #GTAVI #GrandTheftAutoVI",
+  "datos": {
+   "toma": {
+    "numero": 93,
+    "gancho": "Casi la funan por un accidente",
+    "pilar": "primeras_veces",
+    "fuente_id": "t-welchelas",
+    "caption": "WELCHELAS descubre por qué no conducir así",
+    "frase": "¡Oh! Por poco.",
+    "hablante": "WELCHELAS",
+    "campana": "",
+    "duracion_s": 19.7,
+    "historia": "",
+    "prueba": "corta-10-14:control",
+    "prueba_nota": "",
+    "nota_edicion": "mods: Gemini marcó mods: true",
+    "creador": "twitch.tv/welchelas",
+    "id_origen": "ShySillySkirretTakeNRG-xedNJP55i4IF_N16",
+    "claves": [
+     "ShySillySkirretTakeNRG-xedNJP55i4IF_N16"
+    ]
+   },
+   "textos": {
+    "texto": "WELCHELAS descubre por qué no conducir así\n\n🎥 twitch.tv/welchelas\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "titulo": null,
+    "credito": "🎥 twitch.tv/welchelas",
+    "etiquetas": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "descripcion": "WELCHELAS descubre por qué no conducir así\n\n🎥 twitch.tv/welchelas\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "hashtags": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "largo": 100
+   },
+   "ficha_id": "t-welchelas"
+  }
  }
 ]

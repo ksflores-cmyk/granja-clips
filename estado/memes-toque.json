@@ -1,6 +1,16 @@
 {
- "medida": "2026-12-11T18:06:52.464000+00:00",
+ "medida": "2026-12-18T21:19:16.860867+00:00",
  "memes": [
+  {
+   "nombre": "Original fah",
+   "mp3": "https://www.myinstants.com/media/sounds/original-fah.mp3",
+   "pagina": "https://www.myinstants.com/es/instant/original-fah-91906/",
+   "paises": [
+    "busqueda"
+   ],
+   "puesto": 1,
+   "categoria": "fail"
+  },
   {
    "nombre": "FAAAH",
    "mp3": "https://www.myinstants.com/media/sounds/faaah.mp3",
@@ -15,16 +25,26 @@
    "categoria": "sorpresa"
   },
   {
-   "nombre": "anime ahh",
-   "mp3": "https://www.myinstants.com/media/sounds/anime-ahh.mp3",
-   "pagina": "https://www.myinstants.com/es/instant/anime-ahh-73606/",
+   "nombre": "Dexter meme",
+   "mp3": "https://www.myinstants.com/media/sounds/dexter-meme.mp3",
+   "pagina": "https://www.myinstants.com/es/instant/dexter-meme-26140/",
    "paises": [
-    "es",
     "gt",
     "mx",
     "us"
    ],
-   "puesto": 13,
+   "puesto": 2,
+   "categoria": "sorpresa"
+  },
+  {
+   "nombre": "Estoy Cansado Jefe",
+   "mp3": "https://www.myinstants.com/media/sounds/estoy-cansado-jefe.mp3",
+   "pagina": "https://www.myinstants.com/es/instant/estoy-cansado-jefe-65107/",
+   "paises": [
+    "gt",
+    "mx"
+   ],
+   "puesto": 10,
    "categoria": "incomodo"
   },
   {
@@ -35,18 +55,28 @@
     "gt",
     "mx"
    ],
-   "puesto": 28,
+   "puesto": 21,
    "categoria": "risa"
   },
   {
-   "nombre": "Miau triste",
-   "mp3": "https://www.myinstants.com/media/sounds/miau-triste.mp3",
-   "pagina": "https://www.myinstants.com/es/instant/miau-triste-18533/",
+   "nombre": "asian meme huh?",
+   "mp3": "https://www.myinstants.com/media/sounds/huh_37bAoRo.mp3",
+   "pagina": "https://www.myinstants.com/es/instant/asian-meme-huh-49043/",
+   "paises": [
+    "gt"
+   ],
+   "puesto": 6,
+   "categoria": "sorpresa"
+  },
+  {
+   "nombre": "No creo",
+   "mp3": "https://www.myinstants.com/media/sounds/no-creo.mp3",
+   "pagina": "https://www.myinstants.com/es/instant/no-creo-63543/",
    "paises": [
     "mx"
    ],
-   "puesto": 9,
-   "categoria": "fail"
+   "puesto": 8,
+   "categoria": "incomodo"
   },
   {
    "nombre": "rizz sound effect",
@@ -55,68 +85,18 @@
    "paises": [
     "us"
    ],
+   "puesto": 8,
+   "categoria": "victoria"
+  },
+  {
+   "nombre": "SE VE QUE SI LE SABES LUISITO",
+   "mp3": "https://www.myinstants.com/media/sounds/se-ve-que-si-le-sabes-luisito.mp3",
+   "pagina": "https://www.myinstants.com/es/instant/se-ve-que-si-le-sabes-luisito-58838/",
+   "paises": [
+    "mx"
+   ],
    "puesto": 9,
    "categoria": "victoria"
-  },
-  {
-   "nombre": "Shocked sound",
-   "mp3": "https://www.myinstants.com/media/sounds/shocked-sound-effect.mp3",
-   "pagina": "https://www.myinstants.com/en/instant/shocked-sound-37548/",
-   "paises": [
-    "us"
-   ],
-   "puesto": 12,
-   "categoria": "sorpresa"
-  },
-  {
-   "nombre": "cat laugh meme 1",
-   "mp3": "https://www.myinstants.com/media/sounds/cat-laugh-meme-1.mp3",
-   "pagina": "https://www.myinstants.com/es/instant/cat-laugh-meme-1-15761/",
-   "paises": [
-    "gt"
-   ],
-   "puesto": 15,
-   "categoria": "risa"
-  },
-  {
-   "nombre": "The Undertaker Bell",
-   "mp3": "https://www.myinstants.com/media/sounds/undertakers-bell_2UwFCIe.mp3",
-   "pagina": "https://www.myinstants.com/en/instant/the-undertaker-bell-30938/",
-   "paises": [
-    "us"
-   ],
-   "puesto": 17,
-   "categoria": "susto"
-  },
-  {
-   "nombre": "piuw",
-   "mp3": "https://www.myinstants.com/media/sounds/piuw.mp3",
-   "pagina": "https://www.myinstants.com/es/instant/piuw-35197/",
-   "paises": [
-    "es"
-   ],
-   "puesto": 19,
-   "categoria": "fail"
-  },
-  {
-   "nombre": "Apple Pay",
-   "mp3": "https://www.myinstants.com/media/sounds/applepay.mp3",
-   "pagina": "https://www.myinstants.com/en/instant/apple-pay-45496/",
-   "paises": [
-    "us"
-   ],
-   "puesto": 20,
-   "categoria": "victoria"
-  },
-  {
-   "nombre": "KEYS KEYS KEYS O ALGO! O ALGO!",
-   "mp3": "https://www.myinstants.com/media/sounds/keys-keys-keys-o-algo-o-algo.mp3",
-   "pagina": "https://www.myinstants.com/en/instant/keys-keys-keys-o-algo-o-algo-94179/",
-   "paises": [
-    "us"
-   ],
-   "puesto": 23,
-   "categoria": "sorpresa"
   },
   {
    "nombre": "que es el aura",
@@ -125,8 +105,28 @@
    "paises": [
     "es"
    ],
-   "puesto": 24,
-   "categoria": "victoria"
+   "puesto": 9,
+   "categoria": "sorpresa"
+  },
+  {
+   "nombre": "No digas mamadas mary jane",
+   "mp3": "https://www.myinstants.com/media/sounds/no-digas-mamadas-mary-jane.mp3",
+   "pagina": "https://www.myinstants.com/es/instant/no-digas-mamadas-mary-jane-58118/",
+   "paises": [
+    "mx"
+   ],
+   "puesto": 12,
+   "categoria": "incomodo"
+  },
+  {
+   "nombre": "Por fin apareciste Malnacido -Picoro-",
+   "mp3": "https://www.myinstants.com/media/sounds/por-fin-apareciste-malnacido-picoro.mp3",
+   "pagina": "https://www.myinstants.com/es/instant/por-fin-apareciste-malnacido-picoro-20846/",
+   "paises": [
+    "mx"
+   ],
+   "puesto": 13,
+   "categoria": "sorpresa"
   },
   {
    "nombre": "HUH? Cat meme",
@@ -135,28 +135,48 @@
    "paises": [
     "us"
    ],
-   "puesto": 26,
-   "categoria": "incomodo"
-  },
-  {
-   "nombre": "Original fah",
-   "mp3": "https://www.myinstants.com/media/sounds/original-fah.mp3",
-   "pagina": "https://www.myinstants.com/en/instant/original-fah-91906/",
-   "paises": [
-    "us"
-   ],
-   "puesto": 27,
+   "puesto": 23,
    "categoria": "sorpresa"
   },
   {
-   "nombre": "Bone Crack",
-   "mp3": "https://www.myinstants.com/media/sounds/bone-crack.mp3",
-   "pagina": "https://www.myinstants.com/en/instant/bone-crack-23901/",
+   "nombre": "Apple Pay",
+   "mp3": "https://www.myinstants.com/media/sounds/applepay.mp3",
+   "pagina": "https://www.myinstants.com/en/instant/apple-pay-45496/",
    "paises": [
     "us"
    ],
-   "puesto": 28,
-   "categoria": "fail"
+   "puesto": 24,
+   "categoria": "victoria"
+  },
+  {
+   "nombre": "cat laugh meme 1",
+   "mp3": "https://www.myinstants.com/media/sounds/cat-laugh-meme-1.mp3",
+   "pagina": "https://www.myinstants.com/es/instant/cat-laugh-meme-1-15761/",
+   "paises": [
+    "gt"
+   ],
+   "puesto": 26,
+   "categoria": "risa"
+  },
+  {
+   "nombre": "Shocked sound",
+   "mp3": "https://www.myinstants.com/media/sounds/shocked-sound-effect.mp3",
+   "pagina": "https://www.myinstants.com/en/instant/shocked-sound-37548/",
+   "paises": [
+    "us"
+   ],
+   "puesto": 26,
+   "categoria": "susto"
+  },
+  {
+   "nombre": "y en ese momento cell sintio el verdadero terror",
+   "mp3": "https://www.myinstants.com/media/sounds/en-ese-momento-cell-sintio-el-verdadero-terror-v-descarga.mp3",
+   "pagina": "https://www.myinstants.com/es/instant/y-en-ese-momento-cell-sintio-el-verdadero-terror-93688/",
+   "paises": [
+    "mx"
+   ],
+   "puesto": 30,
+   "categoria": "susto"
   }
  ],
  "usados": [
@@ -175,6 +195,7 @@
   "Apple Pay",
   "piuw",
   "Shocked sound",
-  "FAAAH"
+  "FAAAH",
+  "y en ese momento cell sintio el verdadero terror"
  ]
 }

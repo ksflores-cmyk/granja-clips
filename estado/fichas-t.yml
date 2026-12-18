@@ -2092,7 +2092,7 @@
   origen: twitch
   twitch_login: elvisayomastercard
   broadcaster_id: '21565409'
-  seguidores: 233286
+  seguidores: 233285
   seguidores_leidos: '2026-12-18'
   juego: GTA 6
   reglas:
@@ -3397,7 +3397,7 @@
   origen: twitch
   twitch_login: donangelillo
   broadcaster_id: '513440587'
-  seguidores: 34307
+  seguidores: 34308
   seguidores_leidos: '2026-12-18'
   juego: GTA 6
   reglas:
@@ -4914,7 +4914,7 @@
   origen: twitch
   twitch_login: pacodelmazo
   broadcaster_id: '471077270'
-  seguidores: 7850
+  seguidores: 7851
   seguidores_leidos: '2026-12-18'
   juego: GTA 6
   reglas:
@@ -5119,7 +5119,7 @@
   origen: twitch
   twitch_login: jennsanli
   broadcaster_id: '547235609'
-  seguidores: 180187
+  seguidores: 180190
   seguidores_leidos: '2026-12-18'
   juego: GTA 6
   reglas:
@@ -5898,7 +5898,7 @@
   origen: twitch
   twitch_login: penny_fer
   broadcaster_id: '216887520'
-  seguidores: 17420
+  seguidores: 17421
   seguidores_leidos: '2026-12-18'
   juego: GTA 6
   reglas:
@@ -15984,8 +15984,8 @@
   origen: twitch
   twitch_login: heyhiro1
   broadcaster_id: '436098402'
-  seguidores: 1506
-  seguidores_leidos: '2026-12-16'
+  seguidores: 1507
+  seguidores_leidos: '2026-12-18'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -16011,7 +16011,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-12-18'
+  vence: '2026-12-20'
   estado: vigente
   uso: produccion
   publicable: true

@@ -1060,6 +1060,43 @@
   },
   "video_id": "-risUj0Ffbo",
   "registrado": true,
-  "publico": true
+  "publico": true,
+  "cerrado": true
+ },
+ {
+  "id": "shorts|93|2026-12-18T22:00:00.000Z",
+  "plataforma": "shorts",
+  "via": "youtube",
+  "toma": 93,
+  "dueAt": "2026-12-18T22:00:00.000Z",
+  "estado": "creado",
+  "titulo": "WELCHELAS descubre por qué no conducir así",
+  "creado_en": "2026-12-18T21:19:49.395415+00:00",
+  "datos": {
+   "toma": {
+    "numero": 93,
+    "claves": [
+     "ShySillySkirretTakeNRG-xedNJP55i4IF_N16"
+    ],
+    "id_origen": "ShySillySkirretTakeNRG-xedNJP55i4IF_N16",
+    "pilar": "primeras_veces",
+    "gancho": "Casi la funan por un accidente",
+    "duracion_s": 19.7,
+    "fuente_id": "t-welchelas",
+    "campana": "",
+    "historia": "",
+    "prueba": "corta-10-14:control",
+    "prueba_nota": "",
+    "nota_edicion": "mods: Gemini marcó mods: true"
+   },
+   "textos": {
+    "texto": "WELCHELAS descubre por qué no conducir así\n\n🎥 twitch.tv/welchelas\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "titulo": "WELCHELAS descubre por qué no conducir así",
+    "credito": "🎥 twitch.tv/welchelas"
+   },
+   "ficha_id": "t-welchelas"
+  },
+  "video_id": "Cl9_CVDwbvY",
+  "registrado": true
  }
 ]
