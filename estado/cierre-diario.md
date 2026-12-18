@@ -2,6 +2,20 @@
 
 Lo escribe `.github/workflows/cierre-diario.yml` cada noche después de la corrida de las 23:00 GT y reemplaza lo que la tarea de Claude «Clips · Cierre diario» dejaba en cuartel-general (`estado/proyectos/clips.md`): desde Actions ya no se escribe allá. El Cuartel General lo lee aquí. Más nuevo arriba; se guardan 30 días.
 
+## 2026-12-17
+
+- Tomas del día: 1 (092 a 092) · posts: Reels 1, Shorts 1, TikTok 1 · ciclos con toma: 1 de 10
+- Vistas de las 72 h (pisos): Reels 268 (2 lecturas) · Shorts 1 911 (2 lecturas) · TikTok 370 (2 lecturas); 28 likes.
+- Arriba: toma 090 «CHUECA DEL MAZO» (t-pacodelmazo, 12 s, 09:00 GT) 1 028 en Shorts. Abajo: toma 091 «Gallina en medio del tiroteo» (t-densitta, 14.1 s, 16:00 GT) 117 en Reels.
+- Lecturas: Buffer 8 de 8 posts del marcador (hasta 18 Dec 02:34Z); YouTube 4 de 4 videos.
+- Lección: YouTube Shorts lideró con una media de 955.5 vistas, destacando la toma 90 con 1028 vistas.
+- Propuesta (no aplicada): (1) Publicar en YouTube Shorts a las 09:00. (2) Usar la fuente t-pacodelmazo. (3) Mantener la duración en 12.0 segundos. [Gemini gemini-3.5-flash-lite]
+- Vigilante: 2 relanzada(s), 0 problema(s).
+- Radar: 8 campañas nuevas (1 GTA 6; 0 de juegos sin choque con la marca), 16 cerradas, 16 streamers nuevos, 0 vetos nuevos
+- Alertas rojas abiertas: ninguna.
+- Minutos de Actions: 270 el 2026-12-16 (fabrica 185, cierre-diario 29, radar 28, vigilante 28); repo público, sin tope.
+- Para el Cuartel: Diario 2026-12-17 · 1 tomas · 2 549 vistas en 72 h · alertas rojas: 0.
+
 ## 2026-12-16
 
 - Tomas del día: 1 (091 a 091) · posts: Reels 1, Shorts 1, TikTok 1 · ciclos con toma: 1 de 12
