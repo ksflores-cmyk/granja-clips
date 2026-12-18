@@ -11525,7 +11525,8 @@
     "largo": 106
    },
    "ficha_id": "t-arandana-"
-  }
+  },
+  "ruta_borrada": true
  },
  {
   "id": "reels|92|2026-12-17T19:00:00.000Z",
@@ -11578,6 +11579,7 @@
     "largo": 109
    },
    "ficha_id": "t-arandana-"
-  }
+  },
+  "ruta_borrada": true
  }
 ]
