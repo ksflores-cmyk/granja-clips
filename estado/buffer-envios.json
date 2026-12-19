@@ -11633,7 +11633,8 @@
     "largo": 97
    },
    "ficha_id": "t-welchelas"
-  }
+  },
+  "ruta_borrada": true
  },
  {
   "id": "reels|93|2026-12-18T22:00:00.000Z",
@@ -11686,6 +11687,7 @@
     "largo": 100
    },
    "ficha_id": "t-welchelas"
-  }
+  },
+  "ruta_borrada": true
  }
 ]
