@@ -11689,5 +11689,111 @@
    "ficha_id": "t-welchelas"
   },
   "ruta_borrada": true
+ },
+ {
+  "id": "tiktok|94|2026-12-19T17:00:00.000Z",
+  "plataforma": "tiktok",
+  "toma": 94,
+  "dueAt": "2026-12-19T17:00:00.000Z",
+  "canal": "6afd2436ece6dfde5f046c7f",
+  "ruta": "tomas/2026-12-19/toma-094-f5e24f30.mp4",
+  "estado": "creado",
+  "post_id": "6b26aca5cdca2b4c2a2228b9",
+  "intento": "d0b01b9ab73b4a4ca1b06388ae032170",
+  "registrado": true,
+  "texto": "Qué pasa si robas en esta casa en GTA 6\n\n🎥 twitch.tv/dokamdave\n#GTA6 #GTAVI #GrandTheftAutoVI",
+  "datos": {
+   "toma": {
+    "numero": 94,
+    "gancho": "Botín en la casa",
+    "pilar": "primeras_veces",
+    "fuente_id": "t-dokamdave",
+    "caption": "Qué pasa si robas en esta casa en GTA 6",
+    "frase": "",
+    "hablante": "DOKAMDAVE",
+    "campana": "",
+    "duracion_s": 10.0,
+    "historia": "",
+    "prueba": "corta-10-14:corta",
+    "prueba_nota": "",
+    "nota_edicion": "",
+    "creador": "twitch.tv/dokamdave",
+    "id_origen": "CheerfulBoldMarjoramThisIsSparta-dYZjpCo8JIi72JwV",
+    "claves": [
+     "CheerfulBoldMarjoramThisIsSparta-dYZjpCo8JIi72JwV"
+    ]
+   },
+   "textos": {
+    "texto": "Qué pasa si robas en esta casa en GTA 6\n\n🎥 twitch.tv/dokamdave\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "titulo": null,
+    "credito": "🎥 twitch.tv/dokamdave",
+    "etiquetas": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "descripcion": "Qué pasa si robas en esta casa en GTA 6\n\n🎥 twitch.tv/dokamdave\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "hashtags": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "largo": 94
+   },
+   "ficha_id": "t-dokamdave"
+  }
+ },
+ {
+  "id": "reels|94|2026-12-19T17:00:00.000Z",
+  "plataforma": "reels",
+  "toma": 94,
+  "dueAt": "2026-12-19T17:00:00.000Z",
+  "canal": "6afd2350ece6dfde5f045b08",
+  "ruta": "tomas/2026-12-19/toma-094-f5e24f30.mp4",
+  "estado": "creado",
+  "post_id": "6b26aca57e60991f2d5fbd76",
+  "intento": "ff664b86e2be477dbabc49d24f113eb7",
+  "registrado": true,
+  "texto": "Qué pasa si robas en esta casa en GTA 6\n\n🎥 twitch.tv/dokamdave\n#GTA6 #GTAVI #GrandTheftAutoVI",
+  "datos": {
+   "toma": {
+    "numero": 94,
+    "gancho": "Botín en la casa",
+    "pilar": "primeras_veces",
+    "fuente_id": "t-dokamdave",
+    "caption": "Qué pasa si robas en esta casa en GTA 6",
+    "frase": "",
+    "hablante": "DOKAMDAVE",
+    "campana": "",
+    "duracion_s": 10.0,
+    "historia": "",
+    "prueba": "corta-10-14:corta",
+    "prueba_nota": "",
+    "nota_edicion": "",
+    "creador": "twitch.tv/dokamdave",
+    "id_origen": "CheerfulBoldMarjoramThisIsSparta-dYZjpCo8JIi72JwV",
+    "claves": [
+     "CheerfulBoldMarjoramThisIsSparta-dYZjpCo8JIi72JwV"
+    ]
+   },
+   "textos": {
+    "texto": "Qué pasa si robas en esta casa en GTA 6\n\n🎥 twitch.tv/dokamdave\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "titulo": null,
+    "credito": "🎥 twitch.tv/dokamdave",
+    "etiquetas": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "descripcion": "Qué pasa si robas en esta casa en GTA 6\n\n🎥 twitch.tv/dokamdave\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "hashtags": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "largo": 97
+   },
+   "ficha_id": "t-dokamdave"
+  }
  }
 ]
