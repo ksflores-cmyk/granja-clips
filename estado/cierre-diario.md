@@ -2,6 +2,20 @@
 
 Lo escribe `.github/workflows/cierre-diario.yml` cada noche después de la corrida de las 23:00 GT y reemplaza lo que la tarea de Claude «Clips · Cierre diario» dejaba en cuartel-general (`estado/proyectos/clips.md`): desde Actions ya no se escribe allá. El Cuartel General lo lee aquí. Más nuevo arriba; se guardan 30 días.
 
+## 2026-12-18
+
+- Tomas del día: 1 (093 a 093) · posts: Reels 1, Shorts 1, TikTok 1 · ciclos con toma: 1 de 12
+- Vistas de las 72 h (pisos): Reels 243 (2 lecturas) · Shorts 1 916 (2 lecturas) · TikTok 347 (2 lecturas); 28 likes.
+- Arriba: toma 091 «Gallina en medio del tiroteo» (t-densitta, 14.1 s, 16:00 GT) 1 004 en Shorts. Abajo: toma 091 «Gallina en medio del tiroteo» (t-densitta, 14.1 s, 16:00 GT) 117 en Reels.
+- Lecturas: Buffer 7 de 8 posts del marcador (hasta 19 Dec 01:34Z); YouTube 4 de 4 videos.
+- Lección: YouTube Shorts dominó con una media de 958.0 vistas, superando claramente a TikTok y Reels.
+- Propuesta (no aplicada): (1) Publicar en YouTube Shorts (2) Usar la fuente t-densitta (3) Mantener la duración cerca de 14.1 segundos [Gemini gemini-3.5-flash-lite]
+- Vigilante: 3 relanzada(s), 0 problema(s).
+- Radar: 6 campañas nuevas (2 GTA 6; 0 de juegos sin choque con la marca), 9 cerradas, 9 streamers nuevos, 0 vetos nuevos
+- Alertas rojas abiertas: ninguna.
+- Minutos de Actions: 265 el 2026-12-17 (fabrica 178, vigilante 30, cierre-diario 29, radar 28); repo público, sin tope.
+- Para el Cuartel: Diario 2026-12-18 · 1 tomas · 2 506 vistas en 72 h · alertas rojas: 0.
+
 ## 2026-12-17
 
 - Tomas del día: 1 (092 a 092) · posts: Reels 1, Shorts 1, TikTok 1 · ciclos con toma: 1 de 10
