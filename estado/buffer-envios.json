@@ -11849,7 +11849,8 @@
     "largo": 81
    },
    "ficha_id": "t-skain"
-  }
+  },
+  "ruta_borrada": true
  },
  {
   "id": "reels|95|2026-12-19T19:00:00.000Z",
@@ -11902,6 +11903,113 @@
     "largo": 84
    },
    "ficha_id": "t-skain"
+  },
+  "ruta_borrada": true
+ },
+ {
+  "id": "tiktok|96|2026-12-19T22:00:00.000Z",
+  "plataforma": "tiktok",
+  "toma": 96,
+  "dueAt": "2026-12-19T22:00:00.000Z",
+  "canal": "6afd2436ece6dfde5f046c7f",
+  "ruta": "tomas/2026-12-19/toma-096-d74f25d2.mp4",
+  "estado": "creado",
+  "post_id": "6b26f299ba690c34a1fcfe2d",
+  "intento": "0710d2fa23fe4332b350f57f459b7818",
+  "registrado": true,
+  "texto": "MADA descubre por qué no frenar\n\n🎥 twitch.tv/mada\n#GTA6 #GTAVI #GrandTheftAutoVI",
+  "datos": {
+   "toma": {
+    "numero": 96,
+    "gancho": "Carrera de rally termina en desastre",
+    "pilar": "primeras_veces",
+    "fuente_id": "t-mada",
+    "caption": "MADA descubre por qué no frenar",
+    "frase": "¿A dónde vas?",
+    "hablante": "MADA",
+    "campana": "",
+    "duracion_s": 13.1,
+    "historia": "",
+    "prueba": "corta-10-14:corta",
+    "prueba_nota": "",
+    "nota_edicion": "",
+    "creador": "twitch.tv/mada",
+    "id_origen": "OddExuberantStapleTTours-xzS-OFU7O88Cc97W",
+    "claves": [
+     "OddExuberantStapleTTours-xzS-OFU7O88Cc97W"
+    ]
+   },
+   "textos": {
+    "texto": "MADA descubre por qué no frenar\n\n🎥 twitch.tv/mada\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "titulo": null,
+    "credito": "🎥 twitch.tv/mada",
+    "etiquetas": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "descripcion": "MADA descubre por qué no frenar\n\n🎥 twitch.tv/mada\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "hashtags": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "largo": 81
+   },
+   "ficha_id": "t-mada"
+  }
+ },
+ {
+  "id": "reels|96|2026-12-19T22:00:00.000Z",
+  "plataforma": "reels",
+  "toma": 96,
+  "dueAt": "2026-12-19T22:00:00.000Z",
+  "canal": "6afd2350ece6dfde5f045b08",
+  "ruta": "tomas/2026-12-19/toma-096-d74f25d2.mp4",
+  "estado": "creado",
+  "post_id": "6b26f299ba690c34a1fcfe2e",
+  "intento": "b97c2cb4b5c14e27a4513afe174a07ba",
+  "registrado": true,
+  "texto": "MADA descubre por qué no frenar\n\n🎥 twitch.tv/mada\n#GTA6 #GTAVI #GrandTheftAutoVI",
+  "datos": {
+   "toma": {
+    "numero": 96,
+    "gancho": "Carrera de rally termina en desastre",
+    "pilar": "primeras_veces",
+    "fuente_id": "t-mada",
+    "caption": "MADA descubre por qué no frenar",
+    "frase": "¿A dónde vas?",
+    "hablante": "MADA",
+    "campana": "",
+    "duracion_s": 13.1,
+    "historia": "",
+    "prueba": "corta-10-14:corta",
+    "prueba_nota": "",
+    "nota_edicion": "",
+    "creador": "twitch.tv/mada",
+    "id_origen": "OddExuberantStapleTTours-xzS-OFU7O88Cc97W",
+    "claves": [
+     "OddExuberantStapleTTours-xzS-OFU7O88Cc97W"
+    ]
+   },
+   "textos": {
+    "texto": "MADA descubre por qué no frenar\n\n🎥 twitch.tv/mada\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "titulo": null,
+    "credito": "🎥 twitch.tv/mada",
+    "etiquetas": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "descripcion": "MADA descubre por qué no frenar\n\n🎥 twitch.tv/mada\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "hashtags": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "largo": 84
+   },
+   "ficha_id": "t-mada"
   }
  }
 ]

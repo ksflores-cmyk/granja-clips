@@ -1171,6 +1171,43 @@
    "ficha_id": "t-skain"
   },
   "video_id": "BOLtP4LTQc0",
+  "registrado": true,
+  "publico": true
+ },
+ {
+  "id": "shorts|96|2026-12-19T22:00:00.000Z",
+  "plataforma": "shorts",
+  "via": "youtube",
+  "toma": 96,
+  "dueAt": "2026-12-19T22:00:00.000Z",
+  "estado": "creado",
+  "titulo": "MADA descubre por qué no frenar",
+  "creado_en": "2026-12-19T21:09:39.570131+00:00",
+  "datos": {
+   "toma": {
+    "numero": 96,
+    "claves": [
+     "OddExuberantStapleTTours-xzS-OFU7O88Cc97W"
+    ],
+    "id_origen": "OddExuberantStapleTTours-xzS-OFU7O88Cc97W",
+    "pilar": "primeras_veces",
+    "gancho": "Carrera de rally termina en desastre",
+    "duracion_s": 13.1,
+    "fuente_id": "t-mada",
+    "campana": "",
+    "historia": "",
+    "prueba": "corta-10-14:corta",
+    "prueba_nota": "",
+    "nota_edicion": ""
+   },
+   "textos": {
+    "texto": "MADA descubre por qué no frenar\n\n🎥 twitch.tv/mada\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "titulo": "MADA descubre por qué no frenar",
+    "credito": "🎥 twitch.tv/mada"
+   },
+   "ficha_id": "t-mada"
+  },
+  "video_id": "R21QKOucvUg",
   "registrado": true
  }
 ]
