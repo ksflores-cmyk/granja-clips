@@ -48,7 +48,7 @@
   origen: twitch
   twitch_login: stephaniemx_
   broadcaster_id: '449091900'
-  seguidores: 125877
+  seguidores: 125876
   seguidores_leidos: '2026-12-18'
   juego: GTA 6
   reglas:
@@ -1888,7 +1888,7 @@
   origen: twitch
   twitch_login: delt4forc3
   broadcaster_id: '31894912'
-  seguidores: 165491
+  seguidores: 165490
   seguidores_leidos: '2026-12-18'
   juego: GTA 6
   reglas:
@@ -3397,7 +3397,7 @@
   origen: twitch
   twitch_login: donangelillo
   broadcaster_id: '513440587'
-  seguidores: 34315
+  seguidores: 34316
   seguidores_leidos: '2026-12-18'
   juego: GTA 6
   reglas:
@@ -4094,8 +4094,8 @@
   origen: twitch
   twitch_login: elultimocirculo
   broadcaster_id: '558806680'
-  seguidores: 230613
-  seguidores_leidos: '2026-12-16'
+  seguidores: 230634
+  seguidores_leidos: '2026-12-18'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -4121,7 +4121,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-12-18'
+  vence: '2026-12-20'
   estado: vigente
   uso: produccion
   publicable: true
@@ -4914,7 +4914,7 @@
   origen: twitch
   twitch_login: pacodelmazo
   broadcaster_id: '471077270'
-  seguidores: 7871
+  seguidores: 7874
   seguidores_leidos: '2026-12-18'
   juego: GTA 6
   reglas:
@@ -6472,7 +6472,7 @@
   origen: twitch
   twitch_login: welchelas
   broadcaster_id: '714967809'
-  seguidores: 53759
+  seguidores: 53760
   seguidores_leidos: '2026-12-18'
   juego: GTA 6
   reglas:
@@ -8522,7 +8522,7 @@
   origen: twitch
   twitch_login: nicolefonseca08
   broadcaster_id: '517940242'
-  seguidores: 51954
+  seguidores: 51955
   seguidores_leidos: '2026-12-18'
   juego: GTA 6
   reglas:
@@ -25127,7 +25127,7 @@
   origen: twitch
   twitch_login: annysooul
   broadcaster_id: '752493219'
-  seguidores: 2264
+  seguidores: 2265
   seguidores_leidos: '2026-12-18'
   juego: GTA 6
   reglas:
@@ -25496,7 +25496,7 @@
   origen: twitch
   twitch_login: franpimba
   broadcaster_id: '176484712'
-  seguidores: 8528
+  seguidores: 8529
   seguidores_leidos: '2026-12-18'
   juego: GTA 6
   reglas:
