@@ -294,7 +294,7 @@
   origen: twitch
   twitch_login: mada
   broadcaster_id: '59667627'
-  seguidores: 72350
+  seguidores: 72356
   seguidores_leidos: '2026-12-19'
   juego: GTA 6
   reglas:
@@ -539,8 +539,8 @@
   origen: twitch
   twitch_login: itsmoura
   broadcaster_id: '110286144'
-  seguidores: 59787
-  seguidores_leidos: '2026-12-18'
+  seguidores: 59785
+  seguidores_leidos: '2026-12-19'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -566,7 +566,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-12-20'
+  vence: '2026-12-21'
   estado: vigente
   uso: produccion
   publicable: true
@@ -743,7 +743,7 @@
   origen: twitch
   twitch_login: miriam_petricor
   broadcaster_id: '577594813'
-  seguidores: 89582
+  seguidores: 89581
   seguidores_leidos: '2026-12-19'
   juego: GTA 6
   reglas:
@@ -906,7 +906,7 @@
   origen: twitch
   twitch_login: l0k0hgaming
   broadcaster_id: '52642922'
-  seguidores: 28552
+  seguidores: 28550
   seguidores_leidos: '2026-12-19'
   juego: GTA 6
   reglas:
@@ -1192,7 +1192,7 @@
   origen: twitch
   twitch_login: agustinitita
   broadcaster_id: '547214346'
-  seguidores: 35991
+  seguidores: 35992
   seguidores_leidos: '2026-12-19'
   juego: GTA 6
   reglas:
@@ -5283,8 +5283,8 @@
   origen: twitch
   twitch_login: taitaigamer
   broadcaster_id: '156068451'
-  seguidores: 129127
-  seguidores_leidos: '2026-12-17'
+  seguidores: 129126
+  seguidores_leidos: '2026-12-19'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -5310,7 +5310,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-12-19'
+  vence: '2026-12-21'
   estado: vigente
   uso: produccion
   publicable: true
@@ -14304,7 +14304,7 @@
   twitch_login: peguybierzo
   broadcaster_id: '63835655'
   seguidores: 1161
-  seguidores_leidos: '2026-12-12'
+  seguidores_leidos: '2026-12-19'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -14330,7 +14330,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-12-14'
+  vence: '2026-12-21'
   estado: vigente
   uso: produccion
   publicable: true
