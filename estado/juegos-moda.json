@@ -1,4 +1,17 @@
 {
- "medida": "2026-12-18T08:01:08-06:00",
- "juegos": []
+ "medida": "2026-12-19T08:00:53-06:00",
+ "juegos": [
+  {
+   "id": "27471",
+   "nombre": "Minecraft",
+   "espectadores": 7654,
+   "puntaje": 11481.0
+  },
+  {
+   "id": "461221",
+   "nombre": "MARVEL Contest of Champions",
+   "espectadores": 4520,
+   "puntaje": 4520.0
+  }
+ ]
 }
