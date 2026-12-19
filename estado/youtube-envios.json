@@ -1134,6 +1134,43 @@
    "ficha_id": "t-dokamdave"
   },
   "video_id": "OMWZ-y31hA4",
+  "registrado": true,
+  "publico": true
+ },
+ {
+  "id": "shorts|95|2026-12-19T19:00:00.000Z",
+  "plataforma": "shorts",
+  "via": "youtube",
+  "toma": 95,
+  "dueAt": "2026-12-19T19:00:00.000Z",
+  "estado": "creado",
+  "titulo": "Así se busca una casa en el pantano",
+  "creado_en": "2026-12-19T18:07:39.161798+00:00",
+  "datos": {
+   "toma": {
+    "numero": 95,
+    "claves": [
+     "HardBraveLocustPrimeMe-uqgTA3k2G3KFG4XQ"
+    ],
+    "id_origen": "HardBraveLocustPrimeMe-uqgTA3k2G3KFG4XQ",
+    "pilar": "primeras_veces",
+    "gancho": "Buscando una casa en el pantano",
+    "duracion_s": 15.0,
+    "fuente_id": "t-skain",
+    "campana": "",
+    "historia": "",
+    "prueba": "corta-10-14:control",
+    "prueba_nota": "",
+    "nota_edicion": "mods: Gemini marcó mods: true"
+   },
+   "textos": {
+    "texto": "Así se busca una casa en el pantano\n\n🎥 twitch.tv/skain\n#Minecraft #Gaming #Clips",
+    "titulo": "Así se busca una casa en el pantano",
+    "credito": "🎥 twitch.tv/skain"
+   },
+   "ficha_id": "t-skain"
+  },
+  "video_id": "BOLtP4LTQc0",
   "registrado": true
  }
 ]

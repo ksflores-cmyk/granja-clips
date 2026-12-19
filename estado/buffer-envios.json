@@ -11741,7 +11741,8 @@
     "largo": 94
    },
    "ficha_id": "t-dokamdave"
-  }
+  },
+  "ruta_borrada": true
  },
  {
   "id": "reels|94|2026-12-19T17:00:00.000Z",
@@ -11794,6 +11795,113 @@
     "largo": 97
    },
    "ficha_id": "t-dokamdave"
+  },
+  "ruta_borrada": true
+ },
+ {
+  "id": "tiktok|95|2026-12-19T19:00:00.000Z",
+  "plataforma": "tiktok",
+  "toma": 95,
+  "dueAt": "2026-12-19T19:00:00.000Z",
+  "canal": "6afd2436ece6dfde5f046c7f",
+  "ruta": "tomas/2026-12-19/toma-095-148f6433.mp4",
+  "estado": "creado",
+  "post_id": "6b26c7f28853afb10bda59ba",
+  "intento": "0c57b4ed32504682bdaddfaddf9072e4",
+  "registrado": true,
+  "texto": "Así se busca una casa en el pantano\n\n🎥 twitch.tv/skain\n#Minecraft #Gaming #Clips",
+  "datos": {
+   "toma": {
+    "numero": 95,
+    "gancho": "Buscando una casa en el pantano",
+    "pilar": "primeras_veces",
+    "fuente_id": "t-skain",
+    "caption": "Así se busca una casa en el pantano",
+    "frase": "¿Dónde la habéis visto, bro?",
+    "hablante": "SKAIN",
+    "campana": "",
+    "duracion_s": 15.0,
+    "historia": "",
+    "prueba": "corta-10-14:control",
+    "prueba_nota": "",
+    "nota_edicion": "mods: Gemini marcó mods: true",
+    "creador": "twitch.tv/skain",
+    "id_origen": "HardBraveLocustPrimeMe-uqgTA3k2G3KFG4XQ",
+    "claves": [
+     "HardBraveLocustPrimeMe-uqgTA3k2G3KFG4XQ"
+    ]
+   },
+   "textos": {
+    "texto": "Así se busca una casa en el pantano\n\n🎥 twitch.tv/skain\n#Minecraft #Gaming #Clips",
+    "titulo": null,
+    "credito": "🎥 twitch.tv/skain",
+    "etiquetas": [
+     "#Minecraft",
+     "#Gaming",
+     "#Clips"
+    ],
+    "descripcion": "Así se busca una casa en el pantano\n\n🎥 twitch.tv/skain\n#Minecraft #Gaming #Clips",
+    "hashtags": [
+     "#Minecraft",
+     "#Gaming",
+     "#Clips"
+    ],
+    "largo": 81
+   },
+   "ficha_id": "t-skain"
+  }
+ },
+ {
+  "id": "reels|95|2026-12-19T19:00:00.000Z",
+  "plataforma": "reels",
+  "toma": 95,
+  "dueAt": "2026-12-19T19:00:00.000Z",
+  "canal": "6afd2350ece6dfde5f045b08",
+  "ruta": "tomas/2026-12-19/toma-095-148f6433.mp4",
+  "estado": "creado",
+  "post_id": "6b26c7f3ba690c34a1edb7c1",
+  "intento": "c6202a5e8abe4303a86c3227f0b85e9c",
+  "registrado": true,
+  "texto": "Así se busca una casa en el pantano\n\n🎥 twitch.tv/skain\n#Minecraft #Gaming #Clips",
+  "datos": {
+   "toma": {
+    "numero": 95,
+    "gancho": "Buscando una casa en el pantano",
+    "pilar": "primeras_veces",
+    "fuente_id": "t-skain",
+    "caption": "Así se busca una casa en el pantano",
+    "frase": "¿Dónde la habéis visto, bro?",
+    "hablante": "SKAIN",
+    "campana": "",
+    "duracion_s": 15.0,
+    "historia": "",
+    "prueba": "corta-10-14:control",
+    "prueba_nota": "",
+    "nota_edicion": "mods: Gemini marcó mods: true",
+    "creador": "twitch.tv/skain",
+    "id_origen": "HardBraveLocustPrimeMe-uqgTA3k2G3KFG4XQ",
+    "claves": [
+     "HardBraveLocustPrimeMe-uqgTA3k2G3KFG4XQ"
+    ]
+   },
+   "textos": {
+    "texto": "Así se busca una casa en el pantano\n\n🎥 twitch.tv/skain\n#Minecraft #Gaming #Clips",
+    "titulo": null,
+    "credito": "🎥 twitch.tv/skain",
+    "etiquetas": [
+     "#Minecraft",
+     "#Gaming",
+     "#Clips"
+    ],
+    "descripcion": "Así se busca una casa en el pantano\n\n🎥 twitch.tv/skain\n#Minecraft #Gaming #Clips",
+    "hashtags": [
+     "#Minecraft",
+     "#Gaming",
+     "#Clips"
+    ],
+    "largo": 84
+   },
+   "ficha_id": "t-skain"
   }
  }
 ]

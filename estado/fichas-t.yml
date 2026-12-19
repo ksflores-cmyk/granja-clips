@@ -539,7 +539,7 @@
   origen: twitch
   twitch_login: itsmoura
   broadcaster_id: '110286144'
-  seguidores: 59786
+  seguidores: 59785
   seguidores_leidos: '2026-12-19'
   juego: GTA 6
   reglas:
@@ -743,7 +743,7 @@
   origen: twitch
   twitch_login: miriam_petricor
   broadcaster_id: '577594813'
-  seguidores: 89581
+  seguidores: 89583
   seguidores_leidos: '2026-12-19'
   juego: GTA 6
   reglas:
@@ -1192,7 +1192,7 @@
   origen: twitch
   twitch_login: agustinitita
   broadcaster_id: '547214346'
-  seguidores: 35992
+  seguidores: 35991
   seguidores_leidos: '2026-12-19'
   juego: GTA 6
   reglas:
@@ -8031,7 +8031,7 @@
   twitch_login: guniko7
   broadcaster_id: '8014184'
   seguidores: 1256
-  seguidores_leidos: '2026-12-18'
+  seguidores_leidos: '2026-12-19'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -8057,7 +8057,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-12-20'
+  vence: '2026-12-21'
   estado: vigente
   uso: produccion
   publicable: true
@@ -13606,7 +13606,7 @@
   origen: twitch
   twitch_login: erbombillo
   broadcaster_id: '178790276'
-  seguidores: 3070
+  seguidores: 3071
   seguidores_leidos: '2026-12-19'
   juego: GTA 6
   reglas:
@@ -17419,9 +17419,9 @@
   origen: twitch
   twitch_login: skain
   broadcaster_id: '106867975'
-  seguidores: 246917
-  seguidores_leidos: '2026-12-16'
-  juego: League of Legends
+  seguidores: 246998
+  seguidores_leidos: '2026-12-19'
+  juego: Minecraft
   reglas:
     duracion_s:
     - 10
@@ -17433,7 +17433,7 @@
     permite_descarga: true
     solo_clip: true
     etiquetas_obligatorias:
-    - '#LeagueOfLegends'
+    - '#Minecraft'
     - '#Gaming'
     - '#Clips'
     divulgacion: ninguna
@@ -17446,7 +17446,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-12-18'
+  vence: '2026-12-21'
   estado: vigente
   uso: produccion
   publicable: true
@@ -26063,3 +26063,44 @@
   notas: 'Ficha T generada por el buscador: sin permiso, con crédito. Sólo el clip
     de Twitch.'
   nombre_visible: byDaRkK10
+- id: t-mrcarlosn00b
+  tipo: T
+  creador: twitch.tv/mrcarlosn00b
+  credito: twitch.tv/mrcarlosn00b
+  origen: twitch
+  twitch_login: mrcarlosn00b
+  broadcaster_id: '91388512'
+  seguidores: 66538
+  seguidores_leidos: '2026-12-19'
+  juego: Minecraft
+  reglas:
+    duracion_s:
+    - 10
+    - 45
+    plataformas:
+    - shorts
+    - tiktok
+    - reels
+    permite_descarga: true
+    solo_clip: true
+    etiquetas_obligatorias:
+    - '#Minecraft'
+    - '#Gaming'
+    - '#Clips'
+    divulgacion: ninguna
+    audiencia: sin restricción
+  pilares:
+  - primeras_veces
+  - momentos
+  campana: null
+  tarifa_usd_por_mil: null
+  minimo_por_clip_usd: null
+  tope_por_clip_usd: null
+  presupuesto_restante: null
+  vence: '2026-12-21'
+  estado: vigente
+  uso: produccion
+  publicable: true
+  notas: 'Ficha T generada por el buscador: sin permiso, con crédito. Sólo el clip
+    de Twitch.'
+  nombre_visible: MrCarlosn00b
