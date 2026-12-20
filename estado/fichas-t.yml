@@ -48,7 +48,7 @@
   origen: twitch
   twitch_login: stephaniemx_
   broadcaster_id: '449091900'
-  seguidores: 125937
+  seguidores: 125936
   seguidores_leidos: '2026-12-20'
   juego: GTA 6
   reglas:
@@ -743,7 +743,7 @@
   origen: twitch
   twitch_login: miriam_petricor
   broadcaster_id: '577594813'
-  seguidores: 89712
+  seguidores: 89713
   seguidores_leidos: '2026-12-20'
   juego: GTA 6
   reglas:
@@ -1151,7 +1151,7 @@
   origen: twitch
   twitch_login: ishika
   broadcaster_id: '157248383'
-  seguidores: 30422
+  seguidores: 30423
   seguidores_leidos: '2026-12-20'
   juego: GTA 6
   reglas:
@@ -3069,7 +3069,7 @@
   origen: twitch
   twitch_login: angeloso93
   broadcaster_id: '498408159'
-  seguidores: 10825
+  seguidores: 10824
   seguidores_leidos: '2026-12-20'
   juego: GTA 6
   reglas:
@@ -5119,7 +5119,7 @@
   origen: twitch
   twitch_login: jennsanli
   broadcaster_id: '547235609'
-  seguidores: 180939
+  seguidores: 180941
   seguidores_leidos: '2026-12-20'
   juego: GTA 6
   reglas:
@@ -5283,7 +5283,7 @@
   origen: twitch
   twitch_login: taitaigamer
   broadcaster_id: '156068451'
-  seguidores: 129133
+  seguidores: 129132
   seguidores_leidos: '2026-12-20'
   juego: GTA 6
   reglas:
@@ -9957,8 +9957,8 @@
   origen: twitch
   twitch_login: yocapi_pr
   broadcaster_id: '614345026'
-  seguidores: 4487
-  seguidores_leidos: '2026-12-19'
+  seguidores: 4496
+  seguidores_leidos: '2026-12-20'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -9984,7 +9984,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-12-21'
+  vence: '2026-12-22'
   estado: vigente
   uso: produccion
   publicable: true
@@ -26152,7 +26152,7 @@
   origen: twitch
   twitch_login: yitioo
   broadcaster_id: '130126088'
-  seguidores: 4017
+  seguidores: 4018
   seguidores_leidos: '2026-12-20'
   juego: GTA 6
   reglas:
@@ -26596,3 +26596,44 @@
   notas: 'Ficha T generada por el buscador: sin permiso, con crédito. Sólo el clip
     de Twitch.'
   nombre_visible: PlayerReigns
+- id: t-mnnauu
+  tipo: T
+  creador: twitch.tv/mnnauu
+  credito: twitch.tv/mnnauu
+  origen: twitch
+  twitch_login: mnnauu
+  broadcaster_id: '406719621'
+  seguidores: 1004
+  seguidores_leidos: '2026-12-20'
+  juego: GTA 6
+  reglas:
+    duracion_s:
+    - 10
+    - 45
+    plataformas:
+    - shorts
+    - tiktok
+    - reels
+    permite_descarga: true
+    solo_clip: true
+    etiquetas_obligatorias:
+    - '#GTA6'
+    - '#GTAVI'
+    - '#GrandTheftAutoVI'
+    divulgacion: ninguna
+    audiencia: sin restricción
+  pilares:
+  - primeras_veces
+  - momentos
+  campana: null
+  tarifa_usd_por_mil: null
+  minimo_por_clip_usd: null
+  tope_por_clip_usd: null
+  presupuesto_restante: null
+  vence: '2026-12-22'
+  estado: vigente
+  uso: produccion
+  publicable: true
+  notas: 'Ficha T generada por el buscador: sin permiso, con crédito. Sólo el clip
+    de Twitch.'
+  nombre_visible: mnnauu

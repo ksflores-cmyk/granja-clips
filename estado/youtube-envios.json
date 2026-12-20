@@ -1136,7 +1136,8 @@
   },
   "video_id": "OMWZ-y31hA4",
   "registrado": true,
-  "publico": true
+  "publico": true,
+  "cerrado": true
  },
  {
   "id": "shorts|95|2026-12-19T19:00:00.000Z",
@@ -1211,5 +1212,41 @@
   "video_id": "R21QKOucvUg",
   "registrado": true,
   "publico": true
+ },
+ {
+  "id": "shorts|97|2026-12-20T19:00:00.000Z",
+  "plataforma": "shorts",
+  "via": "youtube",
+  "toma": 97,
+  "dueAt": "2026-12-20T19:00:00.000Z",
+  "estado": "creado",
+  "titulo": "Qué pasa si disparas en Ammu-Nation",
+  "creado_en": "2026-12-20T18:07:37.924969+00:00",
+  "datos": {
+   "toma": {
+    "numero": 97,
+    "claves": [
+     "WiseExquisiteChimpanzeePanicVis-dlu8_T5BAHn6k4Cf"
+    ],
+    "id_origen": "WiseExquisiteChimpanzeePanicVis-dlu8_T5BAHn6k4Cf",
+    "pilar": "primeras_veces",
+    "gancho": "Disparo accidental en la armería",
+    "duracion_s": 20.0,
+    "fuente_id": "t-yocapi-pr",
+    "campana": "",
+    "historia": "",
+    "prueba": "corta-10-14:control",
+    "prueba_nota": "",
+    "nota_edicion": ""
+   },
+   "textos": {
+    "texto": "Qué pasa si disparas en Ammu-Nation\n\n🎥 twitch.tv/yocapi_pr\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "titulo": "Qué pasa si disparas en Ammu-Nation",
+    "credito": "🎥 twitch.tv/yocapi_pr"
+   },
+   "ficha_id": "t-yocapi-pr"
+  },
+  "video_id": "dQWFQtJjKTo",
+  "registrado": true
  }
 ]

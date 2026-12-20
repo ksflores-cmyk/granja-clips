@@ -12013,5 +12013,111 @@
    "ficha_id": "t-mada"
   },
   "ruta_borrada": true
+ },
+ {
+  "id": "tiktok|97|2026-12-20T19:00:00.000Z",
+  "plataforma": "tiktok",
+  "toma": 97,
+  "dueAt": "2026-12-20T19:00:00.000Z",
+  "canal": "6afd2436ece6dfde5f046c7f",
+  "ruta": "tomas/2026-12-20/toma-097-80531722.mp4",
+  "estado": "creado",
+  "post_id": "6b28197078d95f3ab20773f9",
+  "intento": "3ea0e11b9dc74c869dd0557f535d6c8c",
+  "registrado": true,
+  "texto": "Qué pasa si disparas en Ammu-Nation\n\n🎥 twitch.tv/yocapi_pr\n#GTA6 #GTAVI #GrandTheftAutoVI",
+  "datos": {
+   "toma": {
+    "numero": 97,
+    "gancho": "Disparo accidental en la armería",
+    "pilar": "primeras_veces",
+    "fuente_id": "t-yocapi-pr",
+    "caption": "Qué pasa si disparas en Ammu-Nation",
+    "frase": "¡Se fue! ¡Corre!",
+    "hablante": "YOCAPI PR",
+    "campana": "",
+    "duracion_s": 20.0,
+    "historia": "",
+    "prueba": "corta-10-14:control",
+    "prueba_nota": "",
+    "nota_edicion": "",
+    "creador": "twitch.tv/yocapi_pr",
+    "id_origen": "WiseExquisiteChimpanzeePanicVis-dlu8_T5BAHn6k4Cf",
+    "claves": [
+     "WiseExquisiteChimpanzeePanicVis-dlu8_T5BAHn6k4Cf"
+    ]
+   },
+   "textos": {
+    "texto": "Qué pasa si disparas en Ammu-Nation\n\n🎥 twitch.tv/yocapi_pr\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "titulo": null,
+    "credito": "🎥 twitch.tv/yocapi_pr",
+    "etiquetas": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "descripcion": "Qué pasa si disparas en Ammu-Nation\n\n🎥 twitch.tv/yocapi_pr\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "hashtags": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "largo": 90
+   },
+   "ficha_id": "t-yocapi-pr"
+  }
+ },
+ {
+  "id": "reels|97|2026-12-20T19:00:00.000Z",
+  "plataforma": "reels",
+  "toma": 97,
+  "dueAt": "2026-12-20T19:00:00.000Z",
+  "canal": "6afd2350ece6dfde5f045b08",
+  "ruta": "tomas/2026-12-20/toma-097-80531722.mp4",
+  "estado": "creado",
+  "post_id": "6b2819710a2e7b2b4287bd95",
+  "intento": "a1cd0cac7bc54aaca416ac0dae23f809",
+  "registrado": true,
+  "texto": "Qué pasa si disparas en Ammu-Nation\n\n🎥 twitch.tv/yocapi_pr\n#GTA6 #GTAVI #GrandTheftAutoVI",
+  "datos": {
+   "toma": {
+    "numero": 97,
+    "gancho": "Disparo accidental en la armería",
+    "pilar": "primeras_veces",
+    "fuente_id": "t-yocapi-pr",
+    "caption": "Qué pasa si disparas en Ammu-Nation",
+    "frase": "¡Se fue! ¡Corre!",
+    "hablante": "YOCAPI PR",
+    "campana": "",
+    "duracion_s": 20.0,
+    "historia": "",
+    "prueba": "corta-10-14:control",
+    "prueba_nota": "",
+    "nota_edicion": "",
+    "creador": "twitch.tv/yocapi_pr",
+    "id_origen": "WiseExquisiteChimpanzeePanicVis-dlu8_T5BAHn6k4Cf",
+    "claves": [
+     "WiseExquisiteChimpanzeePanicVis-dlu8_T5BAHn6k4Cf"
+    ]
+   },
+   "textos": {
+    "texto": "Qué pasa si disparas en Ammu-Nation\n\n🎥 twitch.tv/yocapi_pr\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "titulo": null,
+    "credito": "🎥 twitch.tv/yocapi_pr",
+    "etiquetas": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "descripcion": "Qué pasa si disparas en Ammu-Nation\n\n🎥 twitch.tv/yocapi_pr\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "hashtags": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "largo": 93
+   },
+   "ficha_id": "t-yocapi-pr"
+  }
  }
 ]
