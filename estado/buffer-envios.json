@@ -12065,7 +12065,8 @@
     "largo": 90
    },
    "ficha_id": "t-yocapi-pr"
-  }
+  },
+  "ruta_borrada": true
  },
  {
   "id": "reels|97|2026-12-20T19:00:00.000Z",
@@ -12118,6 +12119,113 @@
     "largo": 93
    },
    "ficha_id": "t-yocapi-pr"
+  },
+  "ruta_borrada": true
+ },
+ {
+  "id": "tiktok|98|2026-12-20T22:00:00.000Z",
+  "plataforma": "tiktok",
+  "toma": 98,
+  "dueAt": "2026-12-20T22:00:00.000Z",
+  "canal": "6afd2436ece6dfde5f046c7f",
+  "ruta": "tomas/2026-12-20/toma-098-40878dae.mp4",
+  "estado": "creado",
+  "post_id": "6b28446af2c012c1b7808981",
+  "intento": "4abfe11f2293493097b011b0a3289e75",
+  "registrado": true,
+  "texto": "Nunca conduzcas con niebla en el juego\n\n🎥 twitch.tv/donangelillo\n#GTA6 #GTAVI #GrandTheftAutoVI",
+  "datos": {
+   "toma": {
+    "numero": 98,
+    "gancho": "Susto en la carretera con niebla",
+    "pilar": "primeras_veces",
+    "fuente_id": "t-donangelillo",
+    "caption": "Nunca conduzcas con niebla en el juego",
+    "frase": "¡Me duele!",
+    "hablante": "DONANGELILLO",
+    "campana": "",
+    "duracion_s": 14.0,
+    "historia": "",
+    "prueba": "corta-10-14:corta",
+    "prueba_nota": "",
+    "nota_edicion": "",
+    "creador": "twitch.tv/donangelillo",
+    "id_origen": "TiredRelatedWitchDatBoi-OAwMRGBHKGNhJZdo",
+    "claves": [
+     "TiredRelatedWitchDatBoi-OAwMRGBHKGNhJZdo"
+    ]
+   },
+   "textos": {
+    "texto": "Nunca conduzcas con niebla en el juego\n\n🎥 twitch.tv/donangelillo\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "titulo": null,
+    "credito": "🎥 twitch.tv/donangelillo",
+    "etiquetas": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "descripcion": "Nunca conduzcas con niebla en el juego\n\n🎥 twitch.tv/donangelillo\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "hashtags": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "largo": 96
+   },
+   "ficha_id": "t-donangelillo"
+  }
+ },
+ {
+  "id": "reels|98|2026-12-20T22:00:00.000Z",
+  "plataforma": "reels",
+  "toma": 98,
+  "dueAt": "2026-12-20T22:00:00.000Z",
+  "canal": "6afd2350ece6dfde5f045b08",
+  "ruta": "tomas/2026-12-20/toma-098-40878dae.mp4",
+  "estado": "creado",
+  "post_id": "6b28446b1ade8fa540c397c4",
+  "intento": "b9e7fb0f0e2543c782ff54170fb3bcbf",
+  "registrado": true,
+  "texto": "Nunca conduzcas con niebla en el juego\n\n🎥 twitch.tv/donangelillo\n#GTA6 #GTAVI #GrandTheftAutoVI",
+  "datos": {
+   "toma": {
+    "numero": 98,
+    "gancho": "Susto en la carretera con niebla",
+    "pilar": "primeras_veces",
+    "fuente_id": "t-donangelillo",
+    "caption": "Nunca conduzcas con niebla en el juego",
+    "frase": "¡Me duele!",
+    "hablante": "DONANGELILLO",
+    "campana": "",
+    "duracion_s": 14.0,
+    "historia": "",
+    "prueba": "corta-10-14:corta",
+    "prueba_nota": "",
+    "nota_edicion": "",
+    "creador": "twitch.tv/donangelillo",
+    "id_origen": "TiredRelatedWitchDatBoi-OAwMRGBHKGNhJZdo",
+    "claves": [
+     "TiredRelatedWitchDatBoi-OAwMRGBHKGNhJZdo"
+    ]
+   },
+   "textos": {
+    "texto": "Nunca conduzcas con niebla en el juego\n\n🎥 twitch.tv/donangelillo\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "titulo": null,
+    "credito": "🎥 twitch.tv/donangelillo",
+    "etiquetas": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "descripcion": "Nunca conduzcas con niebla en el juego\n\n🎥 twitch.tv/donangelillo\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "hashtags": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "largo": 99
+   },
+   "ficha_id": "t-donangelillo"
   }
  }
 ]
