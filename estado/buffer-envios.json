@@ -11957,7 +11957,8 @@
     "largo": 81
    },
    "ficha_id": "t-mada"
-  }
+  },
+  "ruta_borrada": true
  },
  {
   "id": "reels|96|2026-12-19T22:00:00.000Z",
@@ -12010,6 +12011,7 @@
     "largo": 84
    },
    "ficha_id": "t-mada"
-  }
+  },
+  "ruta_borrada": true
  }
 ]
