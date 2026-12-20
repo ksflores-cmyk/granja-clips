@@ -743,7 +743,7 @@
   origen: twitch
   twitch_login: miriam_petricor
   broadcaster_id: '577594813'
-  seguidores: 89646
+  seguidores: 89658
   seguidores_leidos: '2026-12-19'
   juego: GTA 6
   reglas:
@@ -3397,7 +3397,7 @@
   origen: twitch
   twitch_login: donangelillo
   broadcaster_id: '513440587'
-  seguidores: 34326
+  seguidores: 34325
   seguidores_leidos: '2026-12-19'
   juego: GTA 6
   reglas:
@@ -4094,7 +4094,7 @@
   origen: twitch
   twitch_login: elultimocirculo
   broadcaster_id: '558806680'
-  seguidores: 230707
+  seguidores: 230706
   seguidores_leidos: '2026-12-19'
   juego: GTA 6
   reglas:
@@ -21355,7 +21355,7 @@
   origen: twitch
   twitch_login: elenafructu
   broadcaster_id: '454356183'
-  seguidores: 3275
+  seguidores: 3274
   seguidores_leidos: '2026-12-19'
   juego: GTA 6
   reglas:
@@ -23077,7 +23077,7 @@
   origen: twitch
   twitch_login: magsmx
   broadcaster_id: '415251149'
-  seguidores: 112027
+  seguidores: 112030
   seguidores_leidos: '2026-12-19'
   juego: GTA 6
   reglas:
@@ -23569,7 +23569,7 @@
   origen: twitch
   twitch_login: lannesita
   broadcaster_id: '115542564'
-  seguidores: 11906
+  seguidores: 11907
   seguidores_leidos: '2026-12-19'
   juego: GTA 6
   reglas:
@@ -25579,7 +25579,7 @@
   twitch_login: sulkiest
   broadcaster_id: '68125102'
   seguidores: 3074
-  seguidores_leidos: '2026-12-18'
+  seguidores_leidos: '2026-12-19'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -25605,7 +25605,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-12-20'
+  vence: '2026-12-21'
   estado: vigente
   uso: produccion
   publicable: true
@@ -25906,7 +25906,7 @@
   origen: twitch
   twitch_login: a3sagxx
   broadcaster_id: '544264617'
-  seguidores: 111020
+  seguidores: 111021
   seguidores_leidos: '2026-12-19'
   juego: GTA 6
   reglas:
@@ -26193,7 +26193,7 @@
   origen: twitch
   twitch_login: shirobeil
   broadcaster_id: '265921853'
-  seguidores: 15050
+  seguidores: 15052
   seguidores_leidos: '2026-12-19'
   juego: GTA 6
   reglas:
@@ -26275,7 +26275,7 @@
   origen: twitch
   twitch_login: anabanana
   broadcaster_id: '470975603'
-  seguidores: 18531
+  seguidores: 18534
   seguidores_leidos: '2026-12-19'
   juego: MARVEL Contest of Champions
   reglas:
@@ -26350,3 +26350,85 @@
   notas: 'Ficha T generada por el buscador: sin permiso, con crédito. Sólo el clip
     de Twitch.'
   nombre_visible: CesGoD
+- id: t-nattaliajz
+  tipo: T
+  creador: twitch.tv/nattaliajz
+  credito: twitch.tv/nattaliajz
+  origen: twitch
+  twitch_login: nattaliajz
+  broadcaster_id: '726195760'
+  seguidores: 33211
+  seguidores_leidos: '2026-12-19'
+  juego: GTA 6
+  reglas:
+    duracion_s:
+    - 10
+    - 45
+    plataformas:
+    - shorts
+    - tiktok
+    - reels
+    permite_descarga: true
+    solo_clip: true
+    etiquetas_obligatorias:
+    - '#GTA6'
+    - '#GTAVI'
+    - '#GrandTheftAutoVI'
+    divulgacion: ninguna
+    audiencia: sin restricción
+  pilares:
+  - primeras_veces
+  - momentos
+  campana: null
+  tarifa_usd_por_mil: null
+  minimo_por_clip_usd: null
+  tope_por_clip_usd: null
+  presupuesto_restante: null
+  vence: '2026-12-21'
+  estado: vigente
+  uso: produccion
+  publicable: true
+  notas: 'Ficha T generada por el buscador: sin permiso, con crédito. Sólo el clip
+    de Twitch.'
+  nombre_visible: nattaliajz
+- id: t-mrdreibus
+  tipo: T
+  creador: twitch.tv/mrdreibus
+  credito: twitch.tv/mrdreibus
+  origen: twitch
+  twitch_login: mrdreibus
+  broadcaster_id: '91928338'
+  seguidores: 1042
+  seguidores_leidos: '2026-12-19'
+  juego: GTA 6
+  reglas:
+    duracion_s:
+    - 10
+    - 45
+    plataformas:
+    - shorts
+    - tiktok
+    - reels
+    permite_descarga: true
+    solo_clip: true
+    etiquetas_obligatorias:
+    - '#GTA6'
+    - '#GTAVI'
+    - '#GrandTheftAutoVI'
+    divulgacion: ninguna
+    audiencia: sin restricción
+  pilares:
+  - primeras_veces
+  - momentos
+  campana: null
+  tarifa_usd_por_mil: null
+  minimo_por_clip_usd: null
+  tope_por_clip_usd: null
+  presupuesto_restante: null
+  vence: '2026-12-21'
+  estado: vigente
+  uso: produccion
+  publicable: true
+  notas: 'Ficha T generada por el buscador: sin permiso, con crédito. Sólo el clip
+    de Twitch.'
+  nombre_visible: MrDreibus
