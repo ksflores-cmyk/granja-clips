@@ -2,6 +2,20 @@
 
 Lo escribe `.github/workflows/cierre-diario.yml` cada noche después de la corrida de las 23:00 GT y reemplaza lo que la tarea de Claude «Clips · Cierre diario» dejaba en cuartel-general (`estado/proyectos/clips.md`): desde Actions ya no se escribe allá. El Cuartel General lo lee aquí. Más nuevo arriba; se guardan 30 días.
 
+## 2026-12-20
+
+- Tomas del día: 4 (097 a 100) · posts: Reels 4, Shorts 4, TikTok 4 · ciclos con toma: 4 de 8
+- Vistas de las 72 h (pisos): Reels 622 (4 lecturas) · Shorts 4 125 (4 lecturas) · TikTok 736 (4 lecturas); 57 likes.
+- Arriba: toma 093 «Casi la funan por un accidente» (t-welchelas, 19.7 s, 16:00 GT) 1 259 en Shorts. Abajo: toma 093 «Casi la funan por un accidente» (t-welchelas, 19.7 s, 16:00 GT) 126 en Reels.
+- Lecturas: Buffer 12 de 18 posts del marcador (hasta 21 Dec 00:57Z); YouTube 9 de 9 videos.
+- Lección: YouTube Shorts funcionó mejor con una media de 1031.25 vistas frente a los bajas cifras de Reels.
+- Propuesta (no aplicada): (1) Priorizar YouTube Shorts para las publicaciones de mañana. (2) Usar la hora 11:00 ya que mantiene buen rendimiento. (3) Repetir ganchos basados en situaciones impactantes como en la toma 93. [Gemini gemini-3.5-flash-lite]
+- Vigilante: sin novedades.
+- Radar: 9 campañas nuevas (0 GTA 6; 2 de juegos sin choque con la marca), 13 cerradas, 12 streamers nuevos, 0 vetos nuevos
+- Alertas rojas abiertas: ninguna.
+- Minutos de Actions: 234 el 2026-12-19 (fabrica 143, vigilante 32, cierre-diario 30, radar 29); repo público, sin tope.
+- Para el Cuartel: Diario 2026-12-20 · 4 tomas · 5 483 vistas en 72 h · alertas rojas: 0.
+
 ## 2026-12-19
 
 - Tomas del día: 3 (094 a 096) · posts: Reels 3, Shorts 3, TikTok 3 · ciclos con toma: 3 de 9
