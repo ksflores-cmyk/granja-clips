@@ -1323,6 +1323,43 @@
    "ficha_id": "t-jade-hanami"
   },
   "video_id": "aFAU3DoGFNQ",
+  "registrado": true,
+  "publico": true
+ },
+ {
+  "id": "shorts|100|2026-12-21T04:00:00.000Z",
+  "plataforma": "shorts",
+  "via": "youtube",
+  "toma": 100,
+  "dueAt": "2026-12-21T04:00:00.000Z",
+  "estado": "creado",
+  "titulo": "Así se vuela por accidente en Vice City",
+  "creado_en": "2026-12-21T03:07:54.620939+00:00",
+  "datos": {
+   "toma": {
+    "numero": 100,
+    "claves": [
+     "InterestingMildNostrilTTours-8g0FuKWSuOJog8cd"
+    ],
+    "id_origen": "InterestingMildNostrilTTours-8g0FuKWSuOJog8cd",
+    "pilar": "primeras_veces",
+    "gancho": "Choque fatal en las vías",
+    "duracion_s": 10.9,
+    "fuente_id": "t-maxiraffa",
+    "campana": "",
+    "historia": "",
+    "prueba": "corta-10-14:corta",
+    "prueba_nota": "",
+    "nota_edicion": ""
+   },
+   "textos": {
+    "texto": "Así se vuela por accidente en Vice City\n\n🎥 twitch.tv/maxiraffa\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "titulo": "Así se vuela por accidente en Vice City",
+    "credito": "🎥 twitch.tv/maxiraffa"
+   },
+   "ficha_id": "t-maxiraffa"
+  },
+  "video_id": "Z3E8_1Gsk90",
   "registrado": true
  }
 ]

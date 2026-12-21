@@ -12281,7 +12281,8 @@
     "largo": 100
    },
    "ficha_id": "t-jade-hanami"
-  }
+  },
+  "ruta_borrada": true
  },
  {
   "id": "reels|99|2026-12-21T01:00:00.000Z",
@@ -12334,6 +12335,113 @@
     "largo": 103
    },
    "ficha_id": "t-jade-hanami"
+  },
+  "ruta_borrada": true
+ },
+ {
+  "id": "tiktok|100|2026-12-21T04:00:00.000Z",
+  "plataforma": "tiktok",
+  "toma": 100,
+  "dueAt": "2026-12-21T04:00:00.000Z",
+  "canal": "6afd2436ece6dfde5f046c7f",
+  "ruta": "tomas/2026-12-20/toma-100-394fc415.mp4",
+  "estado": "creado",
+  "post_id": "6b28980f1ade8fa540e0103d",
+  "intento": "0061d4fcf9f24078a1514ea956875123",
+  "registrado": true,
+  "texto": "Así se vuela por accidente en Vice City\n\n🎥 twitch.tv/maxiraffa\n#GTA6 #GTAVI #GrandTheftAutoVI",
+  "datos": {
+   "toma": {
+    "numero": 100,
+    "gancho": "Choque fatal en las vías",
+    "pilar": "primeras_veces",
+    "fuente_id": "t-maxiraffa",
+    "caption": "Así se vuela por accidente en Vice City",
+    "frase": "¡No! ¡Amigo!",
+    "hablante": "MAXIRAFFA",
+    "campana": "",
+    "duracion_s": 10.9,
+    "historia": "",
+    "prueba": "corta-10-14:corta",
+    "prueba_nota": "",
+    "nota_edicion": "",
+    "creador": "twitch.tv/maxiraffa",
+    "id_origen": "InterestingMildNostrilTTours-8g0FuKWSuOJog8cd",
+    "claves": [
+     "InterestingMildNostrilTTours-8g0FuKWSuOJog8cd"
+    ]
+   },
+   "textos": {
+    "texto": "Así se vuela por accidente en Vice City\n\n🎥 twitch.tv/maxiraffa\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "titulo": null,
+    "credito": "🎥 twitch.tv/maxiraffa",
+    "etiquetas": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "descripcion": "Así se vuela por accidente en Vice City\n\n🎥 twitch.tv/maxiraffa\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "hashtags": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "largo": 94
+   },
+   "ficha_id": "t-maxiraffa"
+  }
+ },
+ {
+  "id": "reels|100|2026-12-21T04:00:00.000Z",
+  "plataforma": "reels",
+  "toma": 100,
+  "dueAt": "2026-12-21T04:00:00.000Z",
+  "canal": "6afd2350ece6dfde5f045b08",
+  "ruta": "tomas/2026-12-20/toma-100-394fc415.mp4",
+  "estado": "creado",
+  "post_id": "6b289811544619e16057ccf9",
+  "intento": "34abd3c9511a4c3a88045e8dafaccf20",
+  "registrado": true,
+  "texto": "Así se vuela por accidente en Vice City\n\n🎥 twitch.tv/maxiraffa\n#GTA6 #GTAVI #GrandTheftAutoVI",
+  "datos": {
+   "toma": {
+    "numero": 100,
+    "gancho": "Choque fatal en las vías",
+    "pilar": "primeras_veces",
+    "fuente_id": "t-maxiraffa",
+    "caption": "Así se vuela por accidente en Vice City",
+    "frase": "¡No! ¡Amigo!",
+    "hablante": "MAXIRAFFA",
+    "campana": "",
+    "duracion_s": 10.9,
+    "historia": "",
+    "prueba": "corta-10-14:corta",
+    "prueba_nota": "",
+    "nota_edicion": "",
+    "creador": "twitch.tv/maxiraffa",
+    "id_origen": "InterestingMildNostrilTTours-8g0FuKWSuOJog8cd",
+    "claves": [
+     "InterestingMildNostrilTTours-8g0FuKWSuOJog8cd"
+    ]
+   },
+   "textos": {
+    "texto": "Así se vuela por accidente en Vice City\n\n🎥 twitch.tv/maxiraffa\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "titulo": null,
+    "credito": "🎥 twitch.tv/maxiraffa",
+    "etiquetas": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "descripcion": "Así se vuela por accidente en Vice City\n\n🎥 twitch.tv/maxiraffa\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "hashtags": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "largo": 97
+   },
+   "ficha_id": "t-maxiraffa"
   }
  }
 ]
