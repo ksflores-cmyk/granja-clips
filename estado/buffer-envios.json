@@ -12173,7 +12173,8 @@
     "largo": 96
    },
    "ficha_id": "t-donangelillo"
-  }
+  },
+  "ruta_borrada": true
  },
  {
   "id": "reels|98|2026-12-20T22:00:00.000Z",
@@ -12226,6 +12227,113 @@
     "largo": 99
    },
    "ficha_id": "t-donangelillo"
+  },
+  "ruta_borrada": true
+ },
+ {
+  "id": "tiktok|99|2026-12-21T01:00:00.000Z",
+  "plataforma": "tiktok",
+  "toma": 99,
+  "dueAt": "2026-12-21T01:00:00.000Z",
+  "canal": "6afd2436ece6dfde5f046c7f",
+  "ruta": "tomas/2026-12-20/toma-099-11110d55.mp4",
+  "estado": "creado",
+  "post_id": "6b286e3169ca630ae25e4828",
+  "intento": "cf48360e0b1647f3ac8d1fc2ff613273",
+  "registrado": true,
+  "texto": "Qué pasa si entras en esta mansión de GTA 6\n\n🎥 twitch.tv/jade_hanami\n#GTA6 #GTAVI #GrandTheftAutoVI",
+  "datos": {
+   "toma": {
+    "numero": 99,
+    "gancho": "Tigres de seguridad en la mansión",
+    "pilar": "primeras_veces",
+    "fuente_id": "t-jade-hanami",
+    "caption": "Qué pasa si entras en esta mansión de GTA 6",
+    "frase": "¡Hola!",
+    "hablante": "JADE HANAMI",
+    "campana": "",
+    "duracion_s": 16.9,
+    "historia": "",
+    "prueba": "corta-10-14:control",
+    "prueba_nota": "",
+    "nota_edicion": "spoiler: Gemini marcó spoiler: true",
+    "creador": "twitch.tv/jade_hanami",
+    "id_origen": "FuriousAmorphousSashimiTooSpicy-KOfm2NgMWqbmMQf-",
+    "claves": [
+     "FuriousAmorphousSashimiTooSpicy-KOfm2NgMWqbmMQf-"
+    ]
+   },
+   "textos": {
+    "texto": "Qué pasa si entras en esta mansión de GTA 6\n\n🎥 twitch.tv/jade_hanami\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "titulo": null,
+    "credito": "🎥 twitch.tv/jade_hanami",
+    "etiquetas": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "descripcion": "Qué pasa si entras en esta mansión de GTA 6\n\n🎥 twitch.tv/jade_hanami\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "hashtags": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "largo": 100
+   },
+   "ficha_id": "t-jade-hanami"
+  }
+ },
+ {
+  "id": "reels|99|2026-12-21T01:00:00.000Z",
+  "plataforma": "reels",
+  "toma": 99,
+  "dueAt": "2026-12-21T01:00:00.000Z",
+  "canal": "6afd2350ece6dfde5f045b08",
+  "ruta": "tomas/2026-12-20/toma-099-11110d55.mp4",
+  "estado": "creado",
+  "post_id": "6b286e310a2e7b2b42a88afa",
+  "intento": "abe5fd9f306d4e1b8b3a5eb7c7c11e96",
+  "registrado": true,
+  "texto": "Qué pasa si entras en esta mansión de GTA 6\n\n🎥 twitch.tv/jade_hanami\n#GTA6 #GTAVI #GrandTheftAutoVI",
+  "datos": {
+   "toma": {
+    "numero": 99,
+    "gancho": "Tigres de seguridad en la mansión",
+    "pilar": "primeras_veces",
+    "fuente_id": "t-jade-hanami",
+    "caption": "Qué pasa si entras en esta mansión de GTA 6",
+    "frase": "¡Hola!",
+    "hablante": "JADE HANAMI",
+    "campana": "",
+    "duracion_s": 16.9,
+    "historia": "",
+    "prueba": "corta-10-14:control",
+    "prueba_nota": "",
+    "nota_edicion": "spoiler: Gemini marcó spoiler: true",
+    "creador": "twitch.tv/jade_hanami",
+    "id_origen": "FuriousAmorphousSashimiTooSpicy-KOfm2NgMWqbmMQf-",
+    "claves": [
+     "FuriousAmorphousSashimiTooSpicy-KOfm2NgMWqbmMQf-"
+    ]
+   },
+   "textos": {
+    "texto": "Qué pasa si entras en esta mansión de GTA 6\n\n🎥 twitch.tv/jade_hanami\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "titulo": null,
+    "credito": "🎥 twitch.tv/jade_hanami",
+    "etiquetas": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "descripcion": "Qué pasa si entras en esta mansión de GTA 6\n\n🎥 twitch.tv/jade_hanami\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "hashtags": [
+     "#GTA6",
+     "#GTAVI",
+     "#GrandTheftAutoVI"
+    ],
+    "largo": 103
+   },
+   "ficha_id": "t-jade-hanami"
   }
  }
 ]
