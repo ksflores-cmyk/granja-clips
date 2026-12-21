@@ -1,5 +1,5 @@
 {
- "leido": "2026-12-14T12:01:02+00:00",
+ "leido": "2026-12-21T12:01:18+00:00",
  "esquema": {
   "tipos": {
    "CreatePostInput": {
@@ -291,24 +291,12 @@
      "tipo": "VideoMetadataInput",
      "lista": false,
      "obligatorio": false
-    },
-    "thumbnailUrl": {
-     "tipo": "String",
-     "lista": false,
-     "obligatorio": false
-    },
-    "url": {
-     "tipo": "String",
-     "lista": false,
-     "obligatorio": false
     }
    }
   },
   "consultas": {
    "account": [],
    "assets": [
-    "after",
-    "first",
     "input"
    ],
    "dailyPostingLimits": [
@@ -378,6 +366,42 @@
     "input"
    ],
    "searchInstagramAudioCatalog": [
+    "input"
+   ],
+   "engagementById": [
+    "input"
+   ],
+   "engagementConversationById": [
+    "input"
+   ],
+   "engagementConversations": [
+    "input"
+   ],
+   "engagementCountsByChannelIds": [
+    "input"
+   ],
+   "engagementCountsByPostIds": [
+    "input"
+   ],
+   "engagementInboxByChannelIds": [
+    "after",
+    "first",
+    "input"
+   ],
+   "engagementInboxByPostIds": [
+    "after",
+    "first",
+    "input"
+   ],
+   "engagementOwnCountsByPostIds": [
+    "input"
+   ],
+   "engagementScoreForChannels": [
+    "input"
+   ],
+   "postsWithEngagements": [
+    "after",
+    "first",
     "input"
    ],
    "configuration": [
