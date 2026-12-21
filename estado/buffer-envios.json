@@ -12389,7 +12389,8 @@
     "largo": 94
    },
    "ficha_id": "t-maxiraffa"
-  }
+  },
+  "ruta_borrada": true
  },
  {
   "id": "reels|100|2026-12-21T04:00:00.000Z",
@@ -12442,6 +12443,7 @@
     "largo": 97
    },
    "ficha_id": "t-maxiraffa"
-  }
+  },
+  "ruta_borrada": true
  }
 ]
