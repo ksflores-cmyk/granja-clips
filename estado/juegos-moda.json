@@ -1,4 +1,17 @@
 {
- "medida": "2026-12-20T08:00:43-06:00",
- "juegos": []
+ "medida": "2026-12-21T08:01:18-06:00",
+ "juegos": [
+  {
+   "id": "21779",
+   "nombre": "League of Legends",
+   "espectadores": 3471,
+   "puntaje": 3471.0
+  },
+  {
+   "id": "516575",
+   "nombre": "VALORANT",
+   "espectadores": 3071,
+   "puntaje": 3071.0
+  }
+ ]
 }
