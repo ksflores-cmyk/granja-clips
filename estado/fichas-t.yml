@@ -171,7 +171,7 @@
   origen: twitch
   twitch_login: zyrpesland
   broadcaster_id: '512025628'
-  seguidores: 160173
+  seguidores: 160178
   seguidores_leidos: '2026-12-21'
   juego: GTA 6
   reglas:
@@ -539,7 +539,7 @@
   origen: twitch
   twitch_login: itsmoura
   broadcaster_id: '110286144'
-  seguidores: 59816
+  seguidores: 59831
   seguidores_leidos: '2026-12-21'
   juego: GTA 6
   reglas:
@@ -743,7 +743,7 @@
   origen: twitch
   twitch_login: miriam_petricor
   broadcaster_id: '577594813'
-  seguidores: 89851
+  seguidores: 89863
   seguidores_leidos: '2026-12-21'
   juego: GTA 6
   reglas:
@@ -2092,7 +2092,7 @@
   origen: twitch
   twitch_login: elvisayomastercard
   broadcaster_id: '21565409'
-  seguidores: 233308
+  seguidores: 233314
   seguidores_leidos: '2026-12-21'
   juego: GTA 6
   reglas:
@@ -3397,7 +3397,7 @@
   origen: twitch
   twitch_login: donangelillo
   broadcaster_id: '513440587'
-  seguidores: 34348
+  seguidores: 34347
   seguidores_leidos: '2026-12-21'
   juego: GTA 6
   reglas:
@@ -4504,8 +4504,8 @@
   origen: twitch
   twitch_login: gordoliv
   broadcaster_id: '126394685'
-  seguidores: 24841
-  seguidores_leidos: '2026-12-18'
+  seguidores: 24839
+  seguidores_leidos: '2026-12-21'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -4531,7 +4531,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-12-20'
+  vence: '2026-12-23'
   estado: vigente
   uso: produccion
   publicable: true
@@ -4545,7 +4545,7 @@
   origen: twitch
   twitch_login: failets
   broadcaster_id: '824203836'
-  seguidores: 9076
+  seguidores: 9078
   seguidores_leidos: '2026-12-21'
   juego: GTA 6
   reglas:
@@ -8399,8 +8399,8 @@
   origen: twitch
   twitch_login: lastsurvivorofcity
   broadcaster_id: '435564979'
-  seguidores: 1813
-  seguidores_leidos: '2026-12-15'
+  seguidores: 1815
+  seguidores_leidos: '2026-12-21'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -8426,7 +8426,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-12-17'
+  vence: '2026-12-23'
   estado: vigente
   uso: produccion
   publicable: true
@@ -14221,7 +14221,7 @@
   origen: twitch
   twitch_login: dannyled
   broadcaster_id: '97224375'
-  seguidores: 122844
+  seguidores: 122849
   seguidores_leidos: '2026-12-21'
   juego: GTA 6
   reglas:
@@ -14837,7 +14837,7 @@
   twitch_login: thehope29
   broadcaster_id: '456304749'
   seguidores: 1351
-  seguidores_leidos: '2026-12-19'
+  seguidores_leidos: '2026-12-21'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -14863,7 +14863,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-12-21'
+  vence: '2026-12-23'
   estado: vigente
   uso: produccion
   publicable: true
@@ -17214,8 +17214,8 @@
   origen: twitch
   twitch_login: kromajr
   broadcaster_id: '598067001'
-  seguidores: 2364
-  seguidores_leidos: '2026-12-17'
+  seguidores: 2374
+  seguidores_leidos: '2026-12-21'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -17241,7 +17241,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-12-19'
+  vence: '2026-12-23'
   estado: vigente
   uso: produccion
   publicable: true
@@ -18403,8 +18403,8 @@
   origen: twitch
   twitch_login: braxxter
   broadcaster_id: '66984334'
-  seguidores: 64847
-  seguidores_leidos: '2026-12-10'
+  seguidores: 64864
+  seguidores_leidos: '2026-12-21'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -18430,7 +18430,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-12-12'
+  vence: '2026-12-23'
   estado: vigente
   uso: produccion
   publicable: true
@@ -24512,8 +24512,8 @@
   origen: twitch
   twitch_login: di_psd
   broadcaster_id: '229252099'
-  seguidores: 1340
-  seguidores_leidos: '2026-12-20'
+  seguidores: 1341
+  seguidores_leidos: '2026-12-21'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -24539,7 +24539,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-12-22'
+  vence: '2026-12-23'
   estado: vigente
   uso: produccion
   publicable: true

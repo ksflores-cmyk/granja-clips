@@ -1250,7 +1250,8 @@
   },
   "video_id": "dQWFQtJjKTo",
   "registrado": true,
-  "publico": true
+  "publico": true,
+  "cerrado": true
  },
  {
   "id": "shorts|98|2026-12-20T22:00:00.000Z",
@@ -1362,5 +1363,41 @@
   "video_id": "Z3E8_1Gsk90",
   "registrado": true,
   "publico": true
+ },
+ {
+  "id": "shorts|101|2026-12-21T22:00:00.000Z",
+  "plataforma": "shorts",
+  "via": "youtube",
+  "toma": 101,
+  "dueAt": "2026-12-21T22:00:00.000Z",
+  "estado": "creado",
+  "titulo": "Qué pasa cuando chocas el coche en GTA 6",
+  "creado_en": "2026-12-21T21:11:35.858795+00:00",
+  "datos": {
+   "toma": {
+    "numero": 101,
+    "claves": [
+     "TalentedRepleteEndiveOhMyDog-f1z6cXZIstmRgEuX"
+    ],
+    "id_origen": "TalentedRepleteEndiveOhMyDog-f1z6cXZIstmRgEuX",
+    "pilar": "primeras_veces",
+    "gancho": "Coche destrozado en la calle",
+    "duracion_s": 18.0,
+    "fuente_id": "t-lastsurvivorofcity",
+    "campana": "",
+    "historia": "",
+    "prueba": "corta-10-14:control",
+    "prueba_nota": "",
+    "nota_edicion": ""
+   },
+   "textos": {
+    "texto": "Qué pasa cuando chocas el coche en GTA 6\n\n🎥 twitch.tv/lastsurvivorofcity\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "titulo": "Qué pasa cuando chocas el coche en GTA 6",
+    "credito": "🎥 twitch.tv/lastsurvivorofcity"
+   },
+   "ficha_id": "t-lastsurvivorofcity"
+  },
+  "video_id": "ov7RT8fF2LA",
+  "registrado": true
  }
 ]
