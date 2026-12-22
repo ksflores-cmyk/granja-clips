@@ -2173,7 +2173,7 @@
   origen: twitch
   twitch_login: ikiimartin
   broadcaster_id: '484249913'
-  seguidores: 111312
+  seguidores: 111313
   seguidores_leidos: '2026-12-22'
   juego: GTA 6
   reglas:
@@ -4914,7 +4914,7 @@
   origen: twitch
   twitch_login: pacodelmazo
   broadcaster_id: '471077270'
-  seguidores: 8555
+  seguidores: 8557
   seguidores_leidos: '2026-12-22'
   juego: GTA 6
   reglas:
@@ -6431,7 +6431,7 @@
   origen: twitch
   twitch_login: jade_hanami
   broadcaster_id: '140612076'
-  seguidores: 5514
+  seguidores: 5515
   seguidores_leidos: '2026-12-22'
   juego: GTA 6
   reglas:
@@ -7046,7 +7046,7 @@
   origen: twitch
   twitch_login: borjasilva44
   broadcaster_id: '218363007'
-  seguidores: 1760
+  seguidores: 1761
   seguidores_leidos: '2026-12-22'
   juego: GTA 6
   reglas:
@@ -12048,7 +12048,7 @@
   origen: twitch
   twitch_login: dokamdave
   broadcaster_id: '409898151'
-  seguidores: 74132
+  seguidores: 74138
   seguidores_leidos: '2026-12-22'
   juego: Dragon Ball Legends
   reglas:
@@ -23159,8 +23159,8 @@
   origen: twitch
   twitch_login: mayster_fit
   broadcaster_id: '756398645'
-  seguidores: 36436
-  seguidores_leidos: '2026-12-17'
+  seguidores: 36434
+  seguidores_leidos: '2026-12-22'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -23186,7 +23186,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-12-19'
+  vence: '2026-12-24'
   estado: vigente
   uso: produccion
   publicable: true
@@ -27416,3 +27416,44 @@
   notas: 'Ficha T generada por el buscador: sin permiso, con crédito. Sólo el clip
     de Twitch.'
   nombre_visible: xKaiserCanox
+- id: t-saulfrost10
+  tipo: T
+  creador: twitch.tv/saulfrost10
+  credito: twitch.tv/saulfrost10
+  origen: twitch
+  twitch_login: saulfrost10
+  broadcaster_id: '225743799'
+  seguidores: 1063
+  seguidores_leidos: '2026-12-22'
+  juego: GTA 6
+  reglas:
+    duracion_s:
+    - 10
+    - 45
+    plataformas:
+    - shorts
+    - tiktok
+    - reels
+    permite_descarga: true
+    solo_clip: true
+    etiquetas_obligatorias:
+    - '#GTA6'
+    - '#GTAVI'
+    - '#GrandTheftAutoVI'
+    divulgacion: ninguna
+    audiencia: sin restricción
+  pilares:
+  - primeras_veces
+  - momentos
+  campana: null
+  tarifa_usd_por_mil: null
+  minimo_por_clip_usd: null
+  tope_por_clip_usd: null
+  presupuesto_restante: null
+  vence: '2026-12-24'
+  estado: vigente
+  uso: produccion
+  publicable: true
+  notas: 'Ficha T generada por el buscador: sin permiso, con crédito. Sólo el clip
+    de Twitch.'
+  nombre_visible: SaulFrost10
