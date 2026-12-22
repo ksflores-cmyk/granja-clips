@@ -1288,7 +1288,8 @@
   },
   "video_id": "hjUb469SfF4",
   "registrado": true,
-  "publico": true
+  "publico": true,
+  "cerrado": true
  },
  {
   "id": "shorts|99|2026-12-21T01:00:00.000Z",
@@ -1325,7 +1326,8 @@
   },
   "video_id": "aFAU3DoGFNQ",
   "registrado": true,
-  "publico": true
+  "publico": true,
+  "cerrado": true
  },
  {
   "id": "shorts|100|2026-12-21T04:00:00.000Z",
@@ -1362,7 +1364,8 @@
   },
   "video_id": "Z3E8_1Gsk90",
   "registrado": true,
-  "publico": true
+  "publico": true,
+  "cerrado": true
  },
  {
   "id": "shorts|101|2026-12-21T22:00:00.000Z",
@@ -1398,6 +1401,7 @@
    "ficha_id": "t-lastsurvivorofcity"
   },
   "video_id": "ov7RT8fF2LA",
-  "registrado": true
+  "registrado": true,
+  "publico": true
  }
 ]
