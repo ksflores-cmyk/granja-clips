@@ -172,7 +172,7 @@
   twitch_login: zyrpesland
   broadcaster_id: '512025628'
   seguidores: 160177
-  seguidores_leidos: '2026-12-21'
+  seguidores_leidos: '2026-12-22'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -198,7 +198,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-12-23'
+  vence: '2026-12-24'
   estado: vigente
   uso: produccion
   publicable: true
@@ -294,8 +294,8 @@
   origen: twitch
   twitch_login: mada
   broadcaster_id: '59667627'
-  seguidores: 72356
-  seguidores_leidos: '2026-12-21'
+  seguidores: 72359
+  seguidores_leidos: '2026-12-22'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -321,7 +321,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-12-23'
+  vence: '2026-12-24'
   estado: vigente
   uso: produccion
   publicable: true
@@ -1192,8 +1192,8 @@
   origen: twitch
   twitch_login: agustinitita
   broadcaster_id: '547214346'
-  seguidores: 35991
-  seguidores_leidos: '2026-12-21'
+  seguidores: 35995
+  seguidores_leidos: '2026-12-22'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -1219,7 +1219,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-12-23'
+  vence: '2026-12-24'
   estado: vigente
   uso: produccion
   publicable: true
@@ -4914,8 +4914,8 @@
   origen: twitch
   twitch_login: pacodelmazo
   broadcaster_id: '471077270'
-  seguidores: 8514
-  seguidores_leidos: '2026-12-21'
+  seguidores: 8544
+  seguidores_leidos: '2026-12-22'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -4941,7 +4941,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-12-23'
+  vence: '2026-12-24'
   estado: vigente
   uso: produccion
   publicable: true
@@ -8809,8 +8809,8 @@
   origen: twitch
   twitch_login: soymazapann
   broadcaster_id: '186684157'
-  seguidores: 6665
-  seguidores_leidos: '2026-11-28'
+  seguidores: 6668
+  seguidores_leidos: '2026-12-22'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -8836,7 +8836,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-11-30'
+  vence: '2026-12-24'
   estado: vigente
   uso: produccion
   publicable: true
@@ -13443,7 +13443,7 @@
   twitch_login: zweit
   broadcaster_id: '431965461'
   seguidores: 2445
-  seguidores_leidos: '2026-12-20'
+  seguidores_leidos: '2026-12-22'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -13469,7 +13469,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-12-22'
+  vence: '2026-12-24'
   estado: vigente
   uso: produccion
   publicable: true
@@ -27136,8 +27136,8 @@
   origen: twitch
   twitch_login: zcar37
   broadcaster_id: '192903014'
-  seguidores: 2461
-  seguidores_leidos: '2026-12-21'
+  seguidores: 2462
+  seguidores_leidos: '2026-12-22'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -27163,7 +27163,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-12-23'
+  vence: '2026-12-24'
   estado: vigente
   uso: produccion
   publicable: true
@@ -27334,3 +27334,44 @@
   notas: 'Ficha T generada por el buscador: sin permiso, con crédito. Sólo el clip
     de Twitch.'
   nombre_visible: AlexAvellana
+- id: t-karlox-tv
+  tipo: T
+  creador: twitch.tv/karlox_tv
+  credito: twitch.tv/karlox_tv
+  origen: twitch
+  twitch_login: karlox_tv
+  broadcaster_id: '43292026'
+  seguidores: 1638
+  seguidores_leidos: '2026-12-22'
+  juego: GTA 6
+  reglas:
+    duracion_s:
+    - 10
+    - 45
+    plataformas:
+    - shorts
+    - tiktok
+    - reels
+    permite_descarga: true
+    solo_clip: true
+    etiquetas_obligatorias:
+    - '#GTA6'
+    - '#GTAVI'
+    - '#GrandTheftAutoVI'
+    divulgacion: ninguna
+    audiencia: sin restricción
+  pilares:
+  - primeras_veces
+  - momentos
+  campana: null
+  tarifa_usd_por_mil: null
+  minimo_por_clip_usd: null
+  tope_por_clip_usd: null
+  presupuesto_restante: null
+  vence: '2026-12-24'
+  estado: vigente
+  uso: produccion
+  publicable: true
+  notas: 'Ficha T generada por el buscador: sin permiso, con crédito. Sólo el clip
+    de Twitch.'
+  nombre_visible: KarloX_TV
