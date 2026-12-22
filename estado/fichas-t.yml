@@ -539,7 +539,7 @@
   origen: twitch
   twitch_login: itsmoura
   broadcaster_id: '110286144'
-  seguidores: 59844
+  seguidores: 59845
   seguidores_leidos: '2026-12-22'
   juego: GTA 6
   reglas:
@@ -1151,8 +1151,8 @@
   origen: twitch
   twitch_login: ishika
   broadcaster_id: '157248383'
-  seguidores: 30425
-  seguidores_leidos: '2026-12-20'
+  seguidores: 30430
+  seguidores_leidos: '2026-12-22'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -1178,7 +1178,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-12-22'
+  vence: '2026-12-24'
   estado: vigente
   uso: produccion
   publicable: true
@@ -4914,7 +4914,7 @@
   origen: twitch
   twitch_login: pacodelmazo
   broadcaster_id: '471077270'
-  seguidores: 8553
+  seguidores: 8555
   seguidores_leidos: '2026-12-22'
   juego: GTA 6
   reglas:
@@ -7046,8 +7046,8 @@
   origen: twitch
   twitch_login: borjasilva44
   broadcaster_id: '218363007'
-  seguidores: 1756
-  seguidores_leidos: '2026-12-17'
+  seguidores: 1760
+  seguidores_leidos: '2026-12-22'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -7073,7 +7073,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-12-19'
+  vence: '2026-12-24'
   estado: vigente
   uso: produccion
   publicable: true
@@ -8031,7 +8031,7 @@
   twitch_login: guniko7
   broadcaster_id: '8014184'
   seguidores: 1256
-  seguidores_leidos: '2026-12-21'
+  seguidores_leidos: '2026-12-22'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -8057,7 +8057,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-12-23'
+  vence: '2026-12-24'
   estado: vigente
   uso: produccion
   publicable: true
@@ -12048,7 +12048,7 @@
   origen: twitch
   twitch_login: dokamdave
   broadcaster_id: '409898151'
-  seguidores: 74125
+  seguidores: 74132
   seguidores_leidos: '2026-12-22'
   juego: Dragon Ball Legends
   reglas:
@@ -27382,7 +27382,7 @@
   origen: twitch
   twitch_login: xkaisercanox
   broadcaster_id: '57934295'
-  seguidores: 12345
+  seguidores: 12347
   seguidores_leidos: '2026-12-22'
   juego: Dragon Ball Legends
   reglas:
