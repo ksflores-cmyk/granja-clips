@@ -539,8 +539,8 @@
   origen: twitch
   twitch_login: itsmoura
   broadcaster_id: '110286144'
-  seguidores: 59831
-  seguidores_leidos: '2026-12-21'
+  seguidores: 59844
+  seguidores_leidos: '2026-12-22'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -566,7 +566,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-12-23'
+  vence: '2026-12-24'
   estado: vigente
   uso: produccion
   publicable: true
@@ -2173,8 +2173,8 @@
   origen: twitch
   twitch_login: ikiimartin
   broadcaster_id: '484249913'
-  seguidores: 111314
-  seguidores_leidos: '2026-12-21'
+  seguidores: 111312
+  seguidores_leidos: '2026-12-22'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -2200,7 +2200,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-12-23'
+  vence: '2026-12-24'
   estado: vigente
   uso: produccion
   publicable: true
@@ -2906,7 +2906,7 @@
   twitch_login: mastervland
   broadcaster_id: '120779507'
   seguidores: 11526
-  seguidores_leidos: '2026-12-21'
+  seguidores_leidos: '2026-12-22'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -2932,7 +2932,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-12-23'
+  vence: '2026-12-24'
   estado: vigente
   uso: produccion
   publicable: true
@@ -4217,8 +4217,8 @@
   origen: twitch
   twitch_login: elpintacaras
   broadcaster_id: '875011821'
-  seguidores: 1585
-  seguidores_leidos: '2026-12-17'
+  seguidores: 1588
+  seguidores_leidos: '2026-12-22'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -4244,7 +4244,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-12-19'
+  vence: '2026-12-24'
   estado: vigente
   uso: produccion
   publicable: true
@@ -4914,7 +4914,7 @@
   origen: twitch
   twitch_login: pacodelmazo
   broadcaster_id: '471077270'
-  seguidores: 8544
+  seguidores: 8553
   seguidores_leidos: '2026-12-22'
   juego: GTA 6
   reglas:
@@ -6431,8 +6431,8 @@
   origen: twitch
   twitch_login: jade_hanami
   broadcaster_id: '140612076'
-  seguidores: 5513
-  seguidores_leidos: '2026-12-21'
+  seguidores: 5514
+  seguidores_leidos: '2026-12-22'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -6458,7 +6458,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-12-23'
+  vence: '2026-12-24'
   estado: vigente
   uso: produccion
   publicable: true
@@ -12048,9 +12048,9 @@
   origen: twitch
   twitch_login: dokamdave
   broadcaster_id: '409898151'
-  seguidores: 73969
-  seguidores_leidos: '2026-12-19'
-  juego: GTA 6
+  seguidores: 74125
+  seguidores_leidos: '2026-12-22'
+  juego: Dragon Ball Legends
   reglas:
     duracion_s:
     - 10
@@ -12062,9 +12062,9 @@
     permite_descarga: true
     solo_clip: true
     etiquetas_obligatorias:
-    - '#GTA6'
-    - '#GTAVI'
-    - '#GrandTheftAutoVI'
+    - '#DragonBallLegends'
+    - '#Gaming'
+    - '#Clips'
     divulgacion: ninguna
     audiencia: sin restricción
   pilares:
@@ -12075,7 +12075,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-12-21'
+  vence: '2026-12-24'
   estado: vigente
   uso: produccion
   publicable: true
@@ -13975,9 +13975,9 @@
   origen: twitch
   twitch_login: sergynx_g
   broadcaster_id: '653286377'
-  seguidores: 3033
-  seguidores_leidos: '2026-12-05'
-  juego: GTA 6
+  seguidores: 3032
+  seguidores_leidos: '2026-12-22'
+  juego: Dragon Ball Legends
   reglas:
     duracion_s:
     - 10
@@ -13989,9 +13989,9 @@
     permite_descarga: true
     solo_clip: true
     etiquetas_obligatorias:
-    - '#GTA6'
-    - '#GTAVI'
-    - '#GrandTheftAutoVI'
+    - '#DragonBallLegends'
+    - '#Gaming'
+    - '#Clips'
     divulgacion: ninguna
     audiencia: sin restricción
   pilares:
@@ -14002,7 +14002,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-12-07'
+  vence: '2026-12-24'
   estado: vigente
   uso: produccion
   publicable: true
@@ -25004,8 +25004,8 @@
   origen: twitch
   twitch_login: joanmiii
   broadcaster_id: '205592886'
-  seguidores: 1065
-  seguidores_leidos: '2026-12-18'
+  seguidores: 1067
+  seguidores_leidos: '2026-12-22'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -25031,7 +25031,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-12-20'
+  vence: '2026-12-24'
   estado: vigente
   uso: produccion
   publicable: true
@@ -27375,3 +27375,44 @@
   notas: 'Ficha T generada por el buscador: sin permiso, con crédito. Sólo el clip
     de Twitch.'
   nombre_visible: KarloX_TV
+- id: t-xkaisercanox
+  tipo: T
+  creador: twitch.tv/xkaisercanox
+  credito: twitch.tv/xkaisercanox
+  origen: twitch
+  twitch_login: xkaisercanox
+  broadcaster_id: '57934295'
+  seguidores: 12345
+  seguidores_leidos: '2026-12-22'
+  juego: Dragon Ball Legends
+  reglas:
+    duracion_s:
+    - 10
+    - 45
+    plataformas:
+    - shorts
+    - tiktok
+    - reels
+    permite_descarga: true
+    solo_clip: true
+    etiquetas_obligatorias:
+    - '#DragonBallLegends'
+    - '#Gaming'
+    - '#Clips'
+    divulgacion: ninguna
+    audiencia: sin restricción
+  pilares:
+  - primeras_veces
+  - momentos
+  campana: null
+  tarifa_usd_por_mil: null
+  minimo_por_clip_usd: null
+  tope_por_clip_usd: null
+  presupuesto_restante: null
+  vence: '2026-12-24'
+  estado: vigente
+  uso: produccion
+  publicable: true
+  notas: 'Ficha T generada por el buscador: sin permiso, con crédito. Sólo el clip
+    de Twitch.'
+  nombre_visible: xKaiserCanox
