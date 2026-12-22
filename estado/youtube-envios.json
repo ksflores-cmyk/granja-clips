@@ -1440,5 +1440,41 @@
   "video_id": "sw2gXkhLCVw",
   "registrado": true,
   "publico": true
+ },
+ {
+  "id": "shorts|103|2026-12-22T19:00:00.000Z",
+  "plataforma": "shorts",
+  "via": "youtube",
+  "toma": 103,
+  "dueAt": "2026-12-22T19:00:00.000Z",
+  "estado": "creado",
+  "titulo": "Así se salta (o no) de un helicóptero",
+  "creado_en": "2026-12-22T18:19:26.940473+00:00",
+  "datos": {
+   "toma": {
+    "numero": 103,
+    "claves": [
+     "PluckyOpenQueleaDancingBaby-Cnmuscfwxo1eCxC1"
+    ],
+    "id_origen": "PluckyOpenQueleaDancingBaby-Cnmuscfwxo1eCxC1",
+    "pilar": "primeras_veces",
+    "gancho": "Salto fallido desde un helicóptero",
+    "duracion_s": 15.0,
+    "fuente_id": "t-zweit",
+    "campana": "",
+    "historia": "",
+    "prueba": "corta-10-14:control",
+    "prueba_nota": "",
+    "nota_edicion": ""
+   },
+   "textos": {
+    "texto": "Así se salta (o no) de un helicóptero\n\n🎥 twitch.tv/zweit\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "titulo": "Así se salta (o no) de un helicóptero",
+    "credito": "🎥 twitch.tv/zweit"
+   },
+   "ficha_id": "t-zweit"
+  },
+  "video_id": "hPMyIk5qyUo",
+  "registrado": true
  }
 ]
