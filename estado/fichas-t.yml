@@ -212,7 +212,7 @@
   origen: twitch
   twitch_login: sajonarco
   broadcaster_id: '93191106'
-  seguidores: 67570
+  seguidores: 67571
   seguidores_leidos: '2026-12-23'
   juego: GTA 6
   reglas:
@@ -294,7 +294,7 @@
   origen: twitch
   twitch_login: mada
   broadcaster_id: '59667627'
-  seguidores: 72372
+  seguidores: 72376
   seguidores_leidos: '2026-12-23'
   juego: GTA 6
   reglas:
@@ -743,7 +743,7 @@
   origen: twitch
   twitch_login: miriam_petricor
   broadcaster_id: '577594813'
-  seguidores: 89968
+  seguidores: 89970
   seguidores_leidos: '2026-12-23'
   juego: GTA 6
   reglas:
@@ -4914,7 +4914,7 @@
   origen: twitch
   twitch_login: pacodelmazo
   broadcaster_id: '471077270'
-  seguidores: 9397
+  seguidores: 9399
   seguidores_leidos: '2026-12-23'
   juego: GTA 6
   reglas:
@@ -17296,8 +17296,8 @@
   origen: twitch
   twitch_login: adcshiiro
   broadcaster_id: '74101321'
-  seguidores: 185406
-  seguidores_leidos: '2026-12-13'
+  seguidores: 185543
+  seguidores_leidos: '2026-12-23'
   juego: League of Legends
   reglas:
     duracion_s:
@@ -17323,7 +17323,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-12-15'
+  vence: '2026-12-25'
   estado: vigente
   uso: produccion
   publicable: true
@@ -18321,8 +18321,8 @@
   origen: twitch
   twitch_login: alvarostorm
   broadcaster_id: '419394030'
-  seguidores: 94555
-  seguidores_leidos: '2026-12-15'
+  seguidores: 94657
+  seguidores_leidos: '2026-12-23'
   juego: League of Legends
   reglas:
     duracion_s:
@@ -18348,7 +18348,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-12-17'
+  vence: '2026-12-25'
   estado: vigente
   uso: produccion
   publicable: true
@@ -27464,8 +27464,8 @@
   origen: twitch
   twitch_login: buggax
   broadcaster_id: '42990999'
-  seguidores: 48725
-  seguidores_leidos: '2026-12-22'
+  seguidores: 48728
+  seguidores_leidos: '2026-12-23'
   juego: League of Legends
   reglas:
     duracion_s:
@@ -27491,7 +27491,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-12-24'
+  vence: '2026-12-25'
   estado: vigente
   uso: produccion
   publicable: true
@@ -27751,8 +27751,8 @@
   origen: twitch
   twitch_login: kuentinlol
   broadcaster_id: '50244027'
-  seguidores: 136075
-  seguidores_leidos: '2026-12-22'
+  seguidores: 136082
+  seguidores_leidos: '2026-12-23'
   juego: League of Legends
   reglas:
     duracion_s:
@@ -27778,7 +27778,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-12-24'
+  vence: '2026-12-25'
   estado: vigente
   uso: produccion
   publicable: true
@@ -27833,8 +27833,8 @@
   origen: twitch
   twitch_login: anniie_tv
   broadcaster_id: '881094525'
-  seguidores: 79172
-  seguidores_leidos: '2026-12-22'
+  seguidores: 79218
+  seguidores_leidos: '2026-12-23'
   juego: League of Legends
   reglas:
     duracion_s:
@@ -27860,7 +27860,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-12-24'
+  vence: '2026-12-25'
   estado: vigente
   uso: produccion
   publicable: true
@@ -27956,8 +27956,8 @@
   origen: twitch
   twitch_login: protegod
   broadcaster_id: '51802734'
-  seguidores: 14406
-  seguidores_leidos: '2026-12-22'
+  seguidores: 14408
+  seguidores_leidos: '2026-12-23'
   juego: League of Legends
   reglas:
     duracion_s:
@@ -27983,7 +27983,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-12-24'
+  vence: '2026-12-25'
   estado: vigente
   uso: produccion
   publicable: true
