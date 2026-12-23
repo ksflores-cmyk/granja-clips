@@ -1,17 +1,11 @@
 {
- "medida": "2026-12-22T08:00:55-06:00",
+ "medida": "2026-12-23T08:01:16-06:00",
  "juegos": [
-  {
-   "id": "504921",
-   "nombre": "Dragon Ball Legends",
-   "espectadores": 3555,
-   "puntaje": 3555.0
-  },
   {
    "id": "21779",
    "nombre": "League of Legends",
-   "espectadores": 3296,
-   "puntaje": 3296.0
+   "espectadores": 3029,
+   "puntaje": 3029.0
   }
  ]
 }
