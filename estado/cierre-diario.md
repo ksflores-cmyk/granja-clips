@@ -2,6 +2,20 @@
 
 Lo escribe `.github/workflows/cierre-diario.yml` cada noche después de la corrida de las 23:00 GT y reemplaza lo que la tarea de Claude «Clips · Cierre diario» dejaba en cuartel-general (`estado/proyectos/clips.md`): desde Actions ya no se escribe allá. El Cuartel General lo lee aquí. Más nuevo arriba; se guardan 30 días.
 
+## 2026-12-22
+
+- Tomas del día: 3 (102 a 104) · posts: Shorts 3 · ciclos con toma: 3 de 11
+- Vistas de las 72 h (pisos): Reels 1 918 (4 lecturas) · Shorts 5 064 (6 lecturas) · TikTok 750 (4 lecturas); 107 likes.
+- Arriba: toma 100 «Choque fatal en las vías» (t-maxiraffa, 10.9 s, 22:00 GT) 1 360 en Reels. Abajo: toma 098 «Susto en la carretera con niebla» (t-donangelillo, 14 s, 16:00 GT) 155 en Reels.
+- Lecturas: Buffer 14 de 14 posts del marcador (hasta 22 Dec 21:35Z); YouTube 11 de 11 videos.
+- Lección: YouTube Shorts lideró con una media de 844.0 vistas, destacando la toma 97 con 1274 vistas.
+- Propuesta (no aplicada): (1) Publicar más contenido en YouTube Shorts debido a su alta media. (2) Programar publicaciones a las 22:00 horas por registrar la mayor media con 599.0 vistas. (3) Utilizar fuentes con mejor desempeño como t-maxiraffa. [Gemini gemini-3.5-flash-lite]
+- Vigilante: 2 relanzada(s), 0 problema(s).
+- Radar: 11 campañas nuevas (1 GTA 6; 2 de juegos sin choque con la marca), 10 cerradas, 9 streamers nuevos, 0 vetos nuevos
+- Alertas rojas abiertas: ninguna.
+- Minutos de Actions: 251 el 2026-12-21 (fabrica 168, cierre-diario 28, vigilante 28, radar 27); repo público, sin tope.
+- Para el Cuartel: Diario 2026-12-22 · 3 tomas · 7 732 vistas en 72 h · alertas rojas: 0.
+
 ## 2026-12-21
 
 - Tomas del día: 1 (101 a 101) · posts: Shorts 1 · ciclos con toma: 1 de 11
