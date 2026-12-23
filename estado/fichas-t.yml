@@ -294,7 +294,7 @@
   origen: twitch
   twitch_login: mada
   broadcaster_id: '59667627'
-  seguidores: 72376
+  seguidores: 72378
   seguidores_leidos: '2026-12-23'
   juego: GTA 6
   reglas:
@@ -743,7 +743,7 @@
   origen: twitch
   twitch_login: miriam_petricor
   broadcaster_id: '577594813'
-  seguidores: 89970
+  seguidores: 89973
   seguidores_leidos: '2026-12-23'
   juego: GTA 6
   reglas:
@@ -4914,7 +4914,7 @@
   origen: twitch
   twitch_login: pacodelmazo
   broadcaster_id: '471077270'
-  seguidores: 9399
+  seguidores: 9404
   seguidores_leidos: '2026-12-23'
   juego: GTA 6
   reglas:
@@ -10982,7 +10982,7 @@
   origen: twitch
   twitch_login: ariplaytc
   broadcaster_id: '136956910'
-  seguidores: 27954
+  seguidores: 27955
   seguidores_leidos: '2026-12-23'
   juego: GTA 6
   reglas:
@@ -11146,8 +11146,8 @@
   origen: twitch
   twitch_login: minimuhyt
   broadcaster_id: '114555326'
-  seguidores: 37185
-  seguidores_leidos: '2026-12-10'
+  seguidores: 37178
+  seguidores_leidos: '2026-12-23'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -11173,7 +11173,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-12-12'
+  vence: '2026-12-25'
   estado: vigente
   uso: produccion
   publicable: true
@@ -12335,8 +12335,8 @@
   origen: twitch
   twitch_login: hornetsparta
   broadcaster_id: '800922801'
-  seguidores: 10829
-  seguidores_leidos: '2026-12-19'
+  seguidores: 10830
+  seguidores_leidos: '2026-12-23'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -12362,7 +12362,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-12-21'
+  vence: '2026-12-25'
   estado: vigente
   uso: produccion
   publicable: true
@@ -17296,7 +17296,7 @@
   origen: twitch
   twitch_login: adcshiiro
   broadcaster_id: '74101321'
-  seguidores: 185543
+  seguidores: 185552
   seguidores_leidos: '2026-12-23'
   juego: League of Legends
   reglas:
@@ -18321,7 +18321,7 @@
   origen: twitch
   twitch_login: alvarostorm
   broadcaster_id: '419394030'
-  seguidores: 94657
+  seguidores: 94661
   seguidores_leidos: '2026-12-23'
   juego: League of Legends
   reglas:
@@ -27464,7 +27464,7 @@
   origen: twitch
   twitch_login: buggax
   broadcaster_id: '42990999'
-  seguidores: 48728
+  seguidores: 48729
   seguidores_leidos: '2026-12-23'
   juego: League of Legends
   reglas:
@@ -27833,7 +27833,7 @@
   origen: twitch
   twitch_login: anniie_tv
   broadcaster_id: '881094525'
-  seguidores: 79218
+  seguidores: 79219
   seguidores_leidos: '2026-12-23'
   juego: League of Legends
   reglas:
@@ -27956,7 +27956,7 @@
   origen: twitch
   twitch_login: protegod
   broadcaster_id: '51802734'
-  seguidores: 14408
+  seguidores: 14411
   seguidores_leidos: '2026-12-23'
   juego: League of Legends
   reglas:
