@@ -1440,7 +1440,8 @@
   },
   "video_id": "sw2gXkhLCVw",
   "registrado": true,
-  "publico": true
+  "publico": true,
+  "cerrado": true
  },
  {
   "id": "shorts|103|2026-12-22T19:00:00.000Z",
@@ -1515,5 +1516,41 @@
   "video_id": "SZMn7vE1RbQ",
   "registrado": true,
   "publico": true
+ },
+ {
+  "id": "shorts|105|2026-12-23T15:30:00.000Z",
+  "plataforma": "shorts",
+  "via": "youtube",
+  "toma": 105,
+  "dueAt": "2026-12-23T15:30:00.000Z",
+  "estado": "creado",
+  "titulo": "Así se pelea en clase de yoga",
+  "creado_en": "2026-12-23T15:11:20.147045+00:00",
+  "datos": {
+   "toma": {
+    "numero": 105,
+    "claves": [
+     "GlutenFreeFaintGaurPrimeMe-gJivu4xAlxW-ldGu"
+    ],
+    "id_origen": "GlutenFreeFaintGaurPrimeMe-gJivu4xAlxW-ldGu",
+    "pilar": "primeras_veces",
+    "gancho": "Pelea campal en clase de yoga",
+    "duracion_s": 22.0,
+    "fuente_id": "t-pacodelmazo",
+    "campana": "",
+    "historia": "",
+    "prueba": "corta-10-14:control",
+    "prueba_nota": "",
+    "nota_edicion": ""
+   },
+   "textos": {
+    "texto": "Así se pelea en clase de yoga\n\n🎥 twitch.tv/pacodelmazo\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "titulo": "Así se pelea en clase de yoga",
+    "credito": "🎥 twitch.tv/pacodelmazo"
+   },
+   "ficha_id": "t-pacodelmazo"
+  },
+  "video_id": "qyvgU6NZsyE",
+  "registrado": true
  }
 ]

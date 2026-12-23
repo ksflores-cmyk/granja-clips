@@ -212,8 +212,8 @@
   origen: twitch
   twitch_login: sajonarco
   broadcaster_id: '93191106'
-  seguidores: 67565
-  seguidores_leidos: '2026-12-16'
+  seguidores: 67570
+  seguidores_leidos: '2026-12-23'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -239,7 +239,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-12-18'
+  vence: '2026-12-25'
   estado: vigente
   uso: produccion
   publicable: true
@@ -294,7 +294,7 @@
   origen: twitch
   twitch_login: mada
   broadcaster_id: '59667627'
-  seguidores: 72369
+  seguidores: 72372
   seguidores_leidos: '2026-12-23'
   juego: GTA 6
   reglas:
@@ -4914,7 +4914,7 @@
   origen: twitch
   twitch_login: pacodelmazo
   broadcaster_id: '471077270'
-  seguidores: 9395
+  seguidores: 9397
   seguidores_leidos: '2026-12-23'
   juego: GTA 6
   reglas:
@@ -10982,7 +10982,7 @@
   origen: twitch
   twitch_login: ariplaytc
   broadcaster_id: '136956910'
-  seguidores: 27952
+  seguidores: 27954
   seguidores_leidos: '2026-12-23'
   juego: GTA 6
   reglas:
@@ -18732,7 +18732,7 @@
   twitch_login: claus_mo
   broadcaster_id: '593189535'
   seguidores: 1272
-  seguidores_leidos: '2026-12-19'
+  seguidores_leidos: '2026-12-23'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -18758,7 +18758,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-12-21'
+  vence: '2026-12-25'
   estado: vigente
   uso: produccion
   publicable: true
