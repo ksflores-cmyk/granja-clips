@@ -1555,5 +1555,41 @@
   "video_id": "qyvgU6NZsyE",
   "registrado": true,
   "publico": true
+ },
+ {
+  "id": "shorts|106|2026-12-24T15:30:00.000Z",
+  "plataforma": "shorts",
+  "via": "youtube",
+  "toma": 106,
+  "dueAt": "2026-12-24T15:30:00.000Z",
+  "estado": "creado",
+  "titulo": "PACODELMAZO descubre por qué Lucia se fue",
+  "creado_en": "2026-12-24T15:09:12.051210+00:00",
+  "datos": {
+   "toma": {
+    "numero": 106,
+    "claves": [
+     "ConfidentPuzzledBubbleteaKappaPride-fVh0rFozAXFlDP4H"
+    ],
+    "id_origen": "ConfidentPuzzledBubbleteaKappaPride-fVh0rFozAXFlDP4H",
+    "pilar": "primeras_veces",
+    "gancho": "Lucia abandona el apartamento",
+    "duracion_s": 11.0,
+    "fuente_id": "t-pacodelmazo",
+    "campana": "",
+    "historia": "",
+    "prueba": "corta-10-14:corta",
+    "prueba_nota": "",
+    "nota_edicion": "mods: Gemini marcó mods: true"
+   },
+   "textos": {
+    "texto": "PACODELMAZO descubre por qué Lucia se fue\n\n🎥 twitch.tv/pacodelmazo\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "titulo": "PACODELMAZO descubre por qué Lucia se fue",
+    "credito": "🎥 twitch.tv/pacodelmazo"
+   },
+   "ficha_id": "t-pacodelmazo"
+  },
+  "video_id": "Q4-lMkxSPeI",
+  "registrado": true
  }
 ]

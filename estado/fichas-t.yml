@@ -539,7 +539,7 @@
   origen: twitch
   twitch_login: itsmoura
   broadcaster_id: '110286144'
-  seguidores: 59866
+  seguidores: 59867
   seguidores_leidos: '2026-12-24'
   juego: GTA 6
   reglas:
@@ -580,7 +580,7 @@
   origen: twitch
   twitch_login: aaronjaureguii
   broadcaster_id: '1382351624'
-  seguidores: 39580
+  seguidores: 39583
   seguidores_leidos: '2026-12-24'
   juego: GTA 6
   reglas:
@@ -743,7 +743,7 @@
   origen: twitch
   twitch_login: miriam_petricor
   broadcaster_id: '577594813'
-  seguidores: 90001
+  seguidores: 90003
   seguidores_leidos: '2026-12-24'
   juego: GTA 6
   reglas:
@@ -2173,8 +2173,8 @@
   origen: twitch
   twitch_login: ikiimartin
   broadcaster_id: '484249913'
-  seguidores: 111339
-  seguidores_leidos: '2026-12-23'
+  seguidores: 111338
+  seguidores_leidos: '2026-12-24'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -2200,7 +2200,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-12-25'
+  vence: '2026-12-26'
   estado: vigente
   uso: produccion
   publicable: true
@@ -2905,8 +2905,8 @@
   origen: twitch
   twitch_login: mastervland
   broadcaster_id: '120779507'
-  seguidores: 11527
-  seguidores_leidos: '2026-12-23'
+  seguidores: 11528
+  seguidores_leidos: '2026-12-24'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -2932,7 +2932,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-12-25'
+  vence: '2026-12-26'
   estado: vigente
   uso: produccion
   publicable: true
@@ -4914,7 +4914,7 @@
   origen: twitch
   twitch_login: pacodelmazo
   broadcaster_id: '471077270'
-  seguidores: 9818
+  seguidores: 9820
   seguidores_leidos: '2026-12-24'
   juego: GTA 6
   reglas:
@@ -6431,7 +6431,7 @@
   origen: twitch
   twitch_login: jade_hanami
   broadcaster_id: '140612076'
-  seguidores: 5528
+  seguidores: 5529
   seguidores_leidos: '2026-12-24'
   juego: GTA 6
   reglas:
@@ -10531,7 +10531,7 @@
   origen: twitch
   twitch_login: sergio_mengu
   broadcaster_id: '1485057759'
-  seguidores: 6208
+  seguidores: 6209
   seguidores_leidos: '2026-12-24'
   juego: GTA 6
   reglas:
