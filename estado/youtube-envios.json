@@ -1628,6 +1628,43 @@
    "ficha_id": "t-alienwaifu-uwur"
   },
   "video_id": "Wos7A9RWa0E",
+  "registrado": true,
+  "publico": true
+ },
+ {
+  "id": "shorts|108|2026-12-24T19:30:00.000Z",
+  "plataforma": "shorts",
+  "via": "youtube",
+  "toma": 108,
+  "dueAt": "2026-12-24T19:30:00.000Z",
+  "estado": "creado",
+  "titulo": "TANAUSULORD descubre por qué ver la tele en GTA 6",
+  "creado_en": "2026-12-24T19:10:03.966618+00:00",
+  "datos": {
+   "toma": {
+    "numero": 108,
+    "claves": [
+     "RelievedSneakyCiderCharlieBitMe-vrUIn8iJ_xgdBfQi"
+    ],
+    "id_origen": "RelievedSneakyCiderCharlieBitMe-vrUIn8iJ_xgdBfQi",
+    "pilar": "primeras_veces",
+    "gancho": "Telenovelas dentro de GTA 6",
+    "duracion_s": 13.0,
+    "fuente_id": "t-tanausulord",
+    "campana": "",
+    "historia": "",
+    "prueba": "corta-10-14:corta",
+    "prueba_nota": "",
+    "nota_edicion": "cinematica: Gemini marcó cinematica: true"
+   },
+   "textos": {
+    "texto": "TANAUSULORD descubre por qué ver la tele en GTA 6\n\n🎥 twitch.tv/tanausulord\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "titulo": "TANAUSULORD descubre por qué ver la tele en GTA 6",
+    "credito": "🎥 twitch.tv/tanausulord"
+   },
+   "ficha_id": "t-tanausulord"
+  },
+  "video_id": "1RACkpJxknw",
   "registrado": true
  }
 ]
