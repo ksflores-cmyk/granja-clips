@@ -2,6 +2,20 @@
 
 Lo escribe `.github/workflows/cierre-diario.yml` cada noche después de la corrida de las 23:00 GT y reemplaza lo que la tarea de Claude «Clips · Cierre diario» dejaba en cuartel-general (`estado/proyectos/clips.md`): desde Actions ya no se escribe allá. El Cuartel General lo lee aquí. Más nuevo arriba; se guardan 30 días.
 
+## 2026-12-23
+
+- Tomas del día: 1 (105 a 105) · posts: Shorts 1 · ciclos con toma: 1 de 11
+- Vistas de las 72 h (pisos): Shorts 6 209 (5 lecturas); 36 likes.
+- Arriba: toma 104 «La máscara de pirata con huesos» (t-miriam-petricor, 10 s, 16:30 GT) 2 854 en Shorts. Abajo: toma 103 «Salto fallido desde un helicóptero» (t-zweit, 15 s, 13:00 GT) 351 en Shorts.
+- Lecturas: Buffer 8 de 8 posts del marcador (hasta 23 Dec 20:35Z); YouTube 9 de 9 videos.
+- Lección: La toma 104 funcionó muy bien en Shorts a las 16:30 alcanzando 2854 vistas.
+- Propuesta (no aplicada): (1) Publicar a las 16:30 en Shorts. (2) Usar la fuente t-miriam-petricor. (3) Mantener una duración de 10.0 segundos. [Gemini gemini-3.5-flash-lite]
+- Vigilante: 3 relanzada(s), 0 problema(s).
+- Radar: 8 campañas nuevas (1 GTA 6; 2 de juegos sin choque con la marca), 17 cerradas, 14 streamers nuevos, 0 vetos nuevos
+- Alertas rojas abiertas: ninguna.
+- Minutos de Actions: 261 el 2026-12-22 (fabrica 174, vigilante 30, cierre-diario 29, radar 28); repo público, sin tope.
+- Para el Cuartel: Diario 2026-12-23 · 1 tomas · 6 209 vistas en 72 h · alertas rojas: 0.
+
 ## 2026-12-22
 
 - Tomas del día: 3 (102 a 104) · posts: Shorts 3 · ciclos con toma: 3 de 11
