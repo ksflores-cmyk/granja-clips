@@ -1554,7 +1554,8 @@
   },
   "video_id": "qyvgU6NZsyE",
   "registrado": true,
-  "publico": true
+  "publico": true,
+  "cerrado": true
  },
  {
   "id": "shorts|106|2026-12-24T15:30:00.000Z",
@@ -1590,6 +1591,43 @@
    "ficha_id": "t-pacodelmazo"
   },
   "video_id": "Q4-lMkxSPeI",
+  "registrado": true,
+  "publico": true
+ },
+ {
+  "id": "shorts|107|2026-12-24T17:30:00.000Z",
+  "plataforma": "shorts",
+  "via": "youtube",
+  "toma": 107,
+  "dueAt": "2026-12-24T17:30:00.000Z",
+  "estado": "creado",
+  "titulo": "Así se conduce una moto en Vice City",
+  "creado_en": "2026-12-24T17:10:14.005061+00:00",
+  "datos": {
+   "toma": {
+    "numero": 107,
+    "claves": [
+     "SpinelessFurtiveQuailDoggo--lOeV9_WexqH5RVQ"
+    ],
+    "id_origen": "SpinelessFurtiveQuailDoggo--lOeV9_WexqH5RVQ",
+    "pilar": "primeras_veces",
+    "gancho": "Maniobras arriesgadas en motocicleta",
+    "duracion_s": 21.0,
+    "fuente_id": "t-alienwaifu-uwur",
+    "campana": "",
+    "historia": "",
+    "prueba": "corta-10-14:control",
+    "prueba_nota": "",
+    "nota_edicion": ""
+   },
+   "textos": {
+    "texto": "Así se conduce una moto en Vice City\n\n🎥 twitch.tv/alienwaifu_uwur\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "titulo": "Así se conduce una moto en Vice City",
+    "credito": "🎥 twitch.tv/alienwaifu_uwur"
+   },
+   "ficha_id": "t-alienwaifu-uwur"
+  },
+  "video_id": "Wos7A9RWa0E",
   "registrado": true
  }
 ]
