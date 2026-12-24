@@ -580,7 +580,7 @@
   origen: twitch
   twitch_login: aaronjaureguii
   broadcaster_id: '1382351624'
-  seguidores: 39605
+  seguidores: 39607
   seguidores_leidos: '2026-12-24'
   juego: GTA 6
   reglas:
@@ -4914,7 +4914,7 @@
   origen: twitch
   twitch_login: pacodelmazo
   broadcaster_id: '471077270'
-  seguidores: 10080
+  seguidores: 10203
   seguidores_leidos: '2026-12-24'
   juego: GTA 6
   reglas:
@@ -6431,7 +6431,7 @@
   origen: twitch
   twitch_login: jade_hanami
   broadcaster_id: '140612076'
-  seguidores: 5530
+  seguidores: 5531
   seguidores_leidos: '2026-12-24'
   juego: GTA 6
   reglas:
@@ -10531,7 +10531,7 @@
   origen: twitch
   twitch_login: sergio_mengu
   broadcaster_id: '1485057759'
-  seguidores: 6212
+  seguidores: 6211
   seguidores_leidos: '2026-12-24'
   juego: GTA 6
   reglas:
@@ -13032,8 +13032,8 @@
   origen: twitch
   twitch_login: christolp
   broadcaster_id: '803379948'
-  seguidores: 6671
-  seguidores_leidos: '2026-12-23'
+  seguidores: 6674
+  seguidores_leidos: '2026-12-24'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -13059,7 +13059,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-12-25'
+  vence: '2026-12-26'
   estado: vigente
   uso: produccion
   publicable: true
@@ -22421,7 +22421,7 @@
   origen: twitch
   twitch_login: mrgolden20
   broadcaster_id: '266893184'
-  seguidores: 1056
+  seguidores: 1057
   seguidores_leidos: '2026-12-24'
   juego: GTA 6
   reglas:
@@ -27710,8 +27710,8 @@
   origen: twitch
   twitch_login: laamomo
   broadcaster_id: '646596951'
-  seguidores: 15228
-  seguidores_leidos: '2026-12-22'
+  seguidores: 15229
+  seguidores_leidos: '2026-12-24'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -27737,7 +27737,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-12-24'
+  vence: '2026-12-26'
   estado: vigente
   uso: produccion
   publicable: true
@@ -28646,3 +28646,126 @@
   notas: 'Ficha T generada por el buscador: sin permiso, con crédito. Sólo el clip
     de Twitch.'
   nombre_visible: Jooy018
+- id: t-filipghoul
+  tipo: T
+  creador: twitch.tv/filipghoul
+  credito: twitch.tv/filipghoul
+  origen: twitch
+  twitch_login: filipghoul
+  broadcaster_id: '713377396'
+  seguidores: 1081
+  seguidores_leidos: '2026-12-24'
+  juego: GTA 6
+  reglas:
+    duracion_s:
+    - 10
+    - 45
+    plataformas:
+    - shorts
+    - tiktok
+    - reels
+    permite_descarga: true
+    solo_clip: true
+    etiquetas_obligatorias:
+    - '#GTA6'
+    - '#GTAVI'
+    - '#GrandTheftAutoVI'
+    divulgacion: ninguna
+    audiencia: sin restricción
+  pilares:
+  - primeras_veces
+  - momentos
+  campana: null
+  tarifa_usd_por_mil: null
+  minimo_por_clip_usd: null
+  tope_por_clip_usd: null
+  presupuesto_restante: null
+  vence: '2026-12-26'
+  estado: vigente
+  uso: produccion
+  publicable: true
+  notas: 'Ficha T generada por el buscador: sin permiso, con crédito. Sólo el clip
+    de Twitch.'
+  nombre_visible: FilipGhoul
+- id: t-leito-lf
+  tipo: T
+  creador: twitch.tv/leito_lf
+  credito: twitch.tv/leito_lf
+  origen: twitch
+  twitch_login: leito_lf
+  broadcaster_id: '821214642'
+  seguidores: 1465
+  seguidores_leidos: '2026-12-24'
+  juego: GTA 6
+  reglas:
+    duracion_s:
+    - 10
+    - 45
+    plataformas:
+    - shorts
+    - tiktok
+    - reels
+    permite_descarga: true
+    solo_clip: true
+    etiquetas_obligatorias:
+    - '#GTA6'
+    - '#GTAVI'
+    - '#GrandTheftAutoVI'
+    divulgacion: ninguna
+    audiencia: sin restricción
+  pilares:
+  - primeras_veces
+  - momentos
+  campana: null
+  tarifa_usd_por_mil: null
+  minimo_por_clip_usd: null
+  tope_por_clip_usd: null
+  presupuesto_restante: null
+  vence: '2026-12-26'
+  estado: vigente
+  uso: produccion
+  publicable: true
+  notas: 'Ficha T generada por el buscador: sin permiso, con crédito. Sólo el clip
+    de Twitch.'
+  nombre_visible: leito_lf
+- id: t-peladoteo
+  tipo: T
+  creador: twitch.tv/peladoteo
+  credito: twitch.tv/peladoteo
+  origen: twitch
+  twitch_login: peladoteo
+  broadcaster_id: '256053362'
+  seguidores: 3030
+  seguidores_leidos: '2026-12-24'
+  juego: GTA 6
+  reglas:
+    duracion_s:
+    - 10
+    - 45
+    plataformas:
+    - shorts
+    - tiktok
+    - reels
+    permite_descarga: true
+    solo_clip: true
+    etiquetas_obligatorias:
+    - '#GTA6'
+    - '#GTAVI'
+    - '#GrandTheftAutoVI'
+    divulgacion: ninguna
+    audiencia: sin restricción
+  pilares:
+  - primeras_veces
+  - momentos
+  campana: null
+  tarifa_usd_por_mil: null
+  minimo_por_clip_usd: null
+  tope_por_clip_usd: null
+  presupuesto_restante: null
+  vence: '2026-12-26'
+  estado: vigente
+  uso: produccion
+  publicable: true
+  notas: 'Ficha T generada por el buscador: sin permiso, con crédito. Sólo el clip
+    de Twitch.'
+  nombre_visible: PeladoTeo

@@ -1665,6 +1665,43 @@
    "ficha_id": "t-tanausulord"
   },
   "video_id": "1RACkpJxknw",
+  "registrado": true,
+  "publico": true
+ },
+ {
+  "id": "shorts|109|2026-12-24T22:30:00.000Z",
+  "plataforma": "shorts",
+  "via": "youtube",
+  "toma": 109,
+  "dueAt": "2026-12-24T22:30:00.000Z",
+  "estado": "creado",
+  "titulo": "LAAMOMO descubre por qué cuesta tanto subir",
+  "creado_en": "2026-12-24T22:09:21.680023+00:00",
+  "datos": {
+   "toma": {
+    "numero": 109,
+    "claves": [
+     "RenownedCleanSalmonPartyTime-7o5c-3N9jbkUCT_T"
+    ],
+    "id_origen": "RenownedCleanSalmonPartyTime-7o5c-3N9jbkUCT_T",
+    "pilar": "primeras_veces",
+    "gancho": "Intentando subir a la lancha",
+    "duracion_s": 13.3,
+    "fuente_id": "t-laamomo",
+    "campana": "",
+    "historia": "",
+    "prueba": "corta-10-14:control",
+    "prueba_nota": "",
+    "nota_edicion": "mods: Gemini marcó mods: true"
+   },
+   "textos": {
+    "texto": "LAAMOMO descubre por qué cuesta tanto subir\n\n🎥 twitch.tv/laamomo\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "titulo": "LAAMOMO descubre por qué cuesta tanto subir",
+    "credito": "🎥 twitch.tv/laamomo"
+   },
+   "ficha_id": "t-laamomo"
+  },
+  "video_id": "_YN2-kX76Pc",
   "registrado": true
  }
 ]
