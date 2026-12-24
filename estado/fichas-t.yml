@@ -212,7 +212,7 @@
   origen: twitch
   twitch_login: sajonarco
   broadcaster_id: '93191106'
-  seguidores: 67571
+  seguidores: 67572
   seguidores_leidos: '2026-12-23'
   juego: GTA 6
   reglas:
@@ -417,7 +417,7 @@
   origen: twitch
   twitch_login: caresapo
   broadcaster_id: '149107396'
-  seguidores: 276632
+  seguidores: 276639
   seguidores_leidos: '2026-12-23'
   juego: League of Legends
   reglas:
@@ -1683,8 +1683,8 @@
   origen: twitch
   twitch_login: jimrsng
   broadcaster_id: '24534372'
-  seguidores: 102152
-  seguidores_leidos: '2026-12-21'
+  seguidores: 102166
+  seguidores_leidos: '2026-12-23'
   juego: League of Legends
   reglas:
     duracion_s:
@@ -1710,7 +1710,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-12-23'
+  vence: '2026-12-25'
   estado: vigente
   uso: produccion
   publicable: true
@@ -4914,7 +4914,7 @@
   origen: twitch
   twitch_login: pacodelmazo
   broadcaster_id: '471077270'
-  seguidores: 9781
+  seguidores: 9789
   seguidores_leidos: '2026-12-23'
   juego: GTA 6
   reglas:
@@ -5160,7 +5160,7 @@
   origen: twitch
   twitch_login: manulanda
   broadcaster_id: '76344981'
-  seguidores: 6874
+  seguidores: 6879
   seguidores_leidos: '2026-12-23'
   juego: GTA 6
   reglas:
@@ -7497,8 +7497,8 @@
   origen: twitch
   twitch_login: finisia
   broadcaster_id: '740748628'
-  seguidores: 7738
-  seguidores_leidos: '2026-12-17'
+  seguidores: 7761
+  seguidores_leidos: '2026-12-23'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -7524,7 +7524,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-12-19'
+  vence: '2026-12-25'
   estado: vigente
   uso: produccion
   publicable: true
@@ -8645,7 +8645,7 @@
   origen: twitch
   twitch_login: luuuklz
   broadcaster_id: '523267558'
-  seguidores: 80920
+  seguidores: 80919
   seguidores_leidos: '2026-12-23'
   juego: GTA 6
   reglas:
@@ -16271,8 +16271,8 @@
   origen: twitch
   twitch_login: valdesmike
   broadcaster_id: '611280389'
-  seguidores: 35829
-  seguidores_leidos: '2026-12-22'
+  seguidores: 35840
+  seguidores_leidos: '2026-12-23'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -16298,7 +16298,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-12-24'
+  vence: '2026-12-25'
   estado: vigente
   uso: produccion
   publicable: true
@@ -17296,7 +17296,7 @@
   origen: twitch
   twitch_login: adcshiiro
   broadcaster_id: '74101321'
-  seguidores: 185572
+  seguidores: 185571
   seguidores_leidos: '2026-12-23'
   juego: League of Legends
   reglas:
@@ -21069,7 +21069,7 @@
   twitch_login: net_suki
   broadcaster_id: '746180009'
   seguidores: 3718
-  seguidores_leidos: '2026-12-20'
+  seguidores_leidos: '2026-12-23'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -21095,7 +21095,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-12-22'
+  vence: '2026-12-25'
   estado: vigente
   uso: produccion
   publicable: true
@@ -21807,7 +21807,7 @@
   twitch_login: soyediie
   broadcaster_id: '484365498'
   seguidores: 3795
-  seguidores_leidos: '2026-12-17'
+  seguidores_leidos: '2026-12-23'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -21833,7 +21833,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-12-19'
+  vence: '2026-12-25'
   estado: vigente
   uso: produccion
   publicable: true
@@ -27915,7 +27915,7 @@
   origen: twitch
   twitch_login: listh15
   broadcaster_id: '272682114'
-  seguidores: 7187
+  seguidores: 7186
   seguidores_leidos: '2026-12-23'
   juego: GTA 6
   reglas:
@@ -27997,7 +27997,7 @@
   origen: twitch
   twitch_login: alvaro710x
   broadcaster_id: '140153834'
-  seguidores: 26475
+  seguidores: 26476
   seguidores_leidos: '2026-12-23'
   juego: League of Legends
   reglas:
@@ -28079,7 +28079,7 @@
   origen: twitch
   twitch_login: nezumivy
   broadcaster_id: '143655015'
-  seguidores: 167291
+  seguidores: 167313
   seguidores_leidos: '2026-12-23'
   juego: League of Legends
   reglas:
@@ -28400,3 +28400,85 @@
   notas: 'Ficha T generada por el buscador: sin permiso, con crédito. Sólo el clip
     de Twitch.'
   nombre_visible: Fenrix_ZL
+- id: t-antonio009--
+  tipo: T
+  creador: twitch.tv/antonio009__
+  credito: twitch.tv/antonio009__
+  origen: twitch
+  twitch_login: antonio009__
+  broadcaster_id: '228907942'
+  seguidores: 10335
+  seguidores_leidos: '2026-12-23'
+  juego: GTA 6
+  reglas:
+    duracion_s:
+    - 10
+    - 45
+    plataformas:
+    - shorts
+    - tiktok
+    - reels
+    permite_descarga: true
+    solo_clip: true
+    etiquetas_obligatorias:
+    - '#GTA6'
+    - '#GTAVI'
+    - '#GrandTheftAutoVI'
+    divulgacion: ninguna
+    audiencia: sin restricción
+  pilares:
+  - primeras_veces
+  - momentos
+  campana: null
+  tarifa_usd_por_mil: null
+  minimo_por_clip_usd: null
+  tope_por_clip_usd: null
+  presupuesto_restante: null
+  vence: '2026-12-25'
+  estado: vigente
+  uso: produccion
+  publicable: true
+  notas: 'Ficha T generada por el buscador: sin permiso, con crédito. Sólo el clip
+    de Twitch.'
+  nombre_visible: Antonio009__
+- id: t-valentinavtt
+  tipo: T
+  creador: twitch.tv/valentinavtt
+  credito: twitch.tv/valentinavtt
+  origen: twitch
+  twitch_login: valentinavtt
+  broadcaster_id: '212132630'
+  seguidores: 7697
+  seguidores_leidos: '2026-12-23'
+  juego: GTA 6
+  reglas:
+    duracion_s:
+    - 10
+    - 45
+    plataformas:
+    - shorts
+    - tiktok
+    - reels
+    permite_descarga: true
+    solo_clip: true
+    etiquetas_obligatorias:
+    - '#GTA6'
+    - '#GTAVI'
+    - '#GrandTheftAutoVI'
+    divulgacion: ninguna
+    audiencia: sin restricción
+  pilares:
+  - primeras_veces
+  - momentos
+  campana: null
+  tarifa_usd_por_mil: null
+  minimo_por_clip_usd: null
+  tope_por_clip_usd: null
+  presupuesto_restante: null
+  vence: '2026-12-25'
+  estado: vigente
+  uso: produccion
+  publicable: true
+  notas: 'Ficha T generada por el buscador: sin permiso, con crédito. Sólo el clip
+    de Twitch.'
+  nombre_visible: ValentinaVTT
