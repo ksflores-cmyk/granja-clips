@@ -1741,5 +1741,41 @@
   "video_id": "xNaRAtxqiKI",
   "registrado": true,
   "publico": true
+ },
+ {
+  "id": "shorts|111|2026-12-25T15:30:00.000Z",
+  "plataforma": "shorts",
+  "via": "youtube",
+  "toma": 111,
+  "dueAt": "2026-12-25T15:30:00.000Z",
+  "estado": "creado",
+  "titulo": "JADE HANAMI descubre por qué no correr en la montaña",
+  "creado_en": "2026-12-25T15:09:07.658225+00:00",
+  "datos": {
+   "toma": {
+    "numero": 111,
+    "claves": [
+     "BusyEmpathicPangolinSmoocherZ-AmQtg8HqG68-i2uN"
+    ],
+    "id_origen": "BusyEmpathicPangolinSmoocherZ-AmQtg8HqG68-i2uN",
+    "pilar": "primeras_veces",
+    "gancho": "Caída mortal por la ladera",
+    "duracion_s": 13.47,
+    "fuente_id": "t-jade-hanami",
+    "campana": "",
+    "historia": "",
+    "prueba": "corta-10-14:control",
+    "prueba_nota": "",
+    "nota_edicion": ""
+   },
+   "textos": {
+    "texto": "JADE HANAMI descubre por qué no correr en la montaña\n\n🎥 twitch.tv/jade_hanami\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "titulo": "JADE HANAMI descubre por qué no correr en la montaña",
+    "credito": "🎥 twitch.tv/jade_hanami"
+   },
+   "ficha_id": "t-jade-hanami"
+  },
+  "video_id": "PtAsQ3F-ryQ",
+  "registrado": true
  }
 ]
