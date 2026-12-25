@@ -1668,7 +1668,8 @@
   },
   "video_id": "1RACkpJxknw",
   "registrado": true,
-  "publico": true
+  "publico": true,
+  "cerrado": true
  },
  {
   "id": "shorts|109|2026-12-24T22:30:00.000Z",
@@ -1852,6 +1853,43 @@
    "ficha_id": "t-pacodelmazo"
   },
   "video_id": "7YqDOB7wnP4",
+  "registrado": true,
+  "publico": true
+ },
+ {
+  "id": "shorts|114|2026-12-25T22:00:00.000Z",
+  "plataforma": "shorts",
+  "via": "youtube",
+  "toma": 114,
+  "dueAt": "2026-12-25T22:00:00.000Z",
+  "estado": "creado",
+  "titulo": "Por qué no debes rebasar así en la carretera",
+  "creado_en": "2026-12-25T21:06:00.815413+00:00",
+  "datos": {
+   "toma": {
+    "numero": 114,
+    "claves": [
+     "ProudCaringBibimbapPupper-sk0PB4zvkYiwVYuG"
+    ],
+    "id_origen": "ProudCaringBibimbapPupper-sk0PB4zvkYiwVYuG",
+    "pilar": "primeras_veces",
+    "gancho": "Motociclista termina bajo un camión",
+    "duracion_s": 11.0,
+    "fuente_id": "t-sergusvolk",
+    "campana": "",
+    "historia": "",
+    "prueba": "corta-10-14:corta",
+    "prueba_nota": "",
+    "nota_edicion": ""
+   },
+   "textos": {
+    "texto": "Por qué no debes rebasar así en la carretera\n\n🎥 twitch.tv/sergusvolk\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "titulo": "Por qué no debes rebasar así en la carretera",
+    "credito": "🎥 twitch.tv/sergusvolk"
+   },
+   "ficha_id": "t-sergusvolk"
+  },
+  "video_id": "NYPTzUhv-64",
   "registrado": true
  }
 ]
