@@ -1702,6 +1702,43 @@
    "ficha_id": "t-laamomo"
   },
   "video_id": "_YN2-kX76Pc",
+  "registrado": true,
+  "publico": true
+ },
+ {
+  "id": "shorts|110|2026-12-25T04:00:00.000Z",
+  "plataforma": "shorts",
+  "via": "youtube",
+  "toma": 110,
+  "dueAt": "2026-12-25T04:00:00.000Z",
+  "estado": "creado",
+  "titulo": "PACODELMAZO derriba helicópteros con bazuca",
+  "creado_en": "2026-12-25T03:08:58.253359+00:00",
+  "datos": {
+   "toma": {
+    "numero": 110,
+    "claves": [
+     "SlickAffluentMeatloafFrankerZ-5Nw9rXqH3iB0073O"
+    ],
+    "id_origen": "SlickAffluentMeatloafFrankerZ-5Nw9rXqH3iB0073O",
+    "pilar": "primeras_veces",
+    "gancho": "Bazuca contra helicópteros",
+    "duracion_s": 11.0,
+    "fuente_id": "t-pacodelmazo",
+    "campana": "",
+    "historia": "",
+    "prueba": "corta-10-14:corta",
+    "prueba_nota": "",
+    "nota_edicion": "spoiler: Gemini marcó spoiler: true; cinematica: Gemini marcó cinematica: true"
+   },
+   "textos": {
+    "texto": "PACODELMAZO derriba helicópteros con bazuca\n\n🎥 twitch.tv/pacodelmazo\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "titulo": "PACODELMAZO derriba helicópteros con bazuca",
+    "credito": "🎥 twitch.tv/pacodelmazo"
+   },
+   "ficha_id": "t-pacodelmazo"
+  },
+  "video_id": "xNaRAtxqiKI",
   "registrado": true
  }
 ]
