@@ -580,8 +580,8 @@
   origen: twitch
   twitch_login: aaronjaureguii
   broadcaster_id: '1382351624'
-  seguidores: 39612
-  seguidores_leidos: '2026-12-24'
+  seguidores: 39613
+  seguidores_leidos: '2026-12-25'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -607,7 +607,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-12-26'
+  vence: '2026-12-27'
   estado: vigente
   uso: produccion
   publicable: true
@@ -4914,8 +4914,8 @@
   origen: twitch
   twitch_login: pacodelmazo
   broadcaster_id: '471077270'
-  seguidores: 10302
-  seguidores_leidos: '2026-12-24'
+  seguidores: 10313
+  seguidores_leidos: '2026-12-25'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -4941,7 +4941,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-12-26'
+  vence: '2026-12-27'
   estado: vigente
   uso: produccion
   publicable: true
@@ -6431,8 +6431,8 @@
   origen: twitch
   twitch_login: jade_hanami
   broadcaster_id: '140612076'
-  seguidores: 5550
-  seguidores_leidos: '2026-12-24'
+  seguidores: 5569
+  seguidores_leidos: '2026-12-25'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -6458,7 +6458,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-12-26'
+  vence: '2026-12-27'
   estado: vigente
   uso: produccion
   publicable: true
@@ -8112,8 +8112,8 @@
   origen: twitch
   twitch_login: watilive
   broadcaster_id: '558531077'
-  seguidores: 34033
-  seguidores_leidos: '2026-12-10'
+  seguidores: 34126
+  seguidores_leidos: '2026-12-25'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -8139,7 +8139,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-12-12'
+  vence: '2026-12-27'
   estado: vigente
   uso: produccion
   publicable: true
@@ -8400,7 +8400,7 @@
   twitch_login: lastsurvivorofcity
   broadcaster_id: '435564979'
   seguidores: 1817
-  seguidores_leidos: '2026-12-24'
+  seguidores_leidos: '2026-12-25'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -8426,7 +8426,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-12-26'
+  vence: '2026-12-27'
   estado: vigente
   uso: produccion
   publicable: true
@@ -8481,8 +8481,8 @@
   origen: twitch
   twitch_login: extremebreaker1
   broadcaster_id: '35978160'
-  seguidores: 41262
-  seguidores_leidos: '2026-12-24'
+  seguidores: 41264
+  seguidores_leidos: '2026-12-25'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -8508,7 +8508,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-12-26'
+  vence: '2026-12-27'
   estado: vigente
   uso: produccion
   publicable: true
@@ -12581,8 +12581,8 @@
   origen: twitch
   twitch_login: sinimakeup
   broadcaster_id: '226022866'
-  seguidores: 1868
-  seguidores_leidos: '2026-12-24'
+  seguidores: 1869
+  seguidores_leidos: '2026-12-25'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -12608,7 +12608,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-12-26'
+  vence: '2026-12-27'
   estado: vigente
   uso: produccion
   publicable: true
@@ -24307,8 +24307,8 @@
   origen: twitch
   twitch_login: miltonpr11
   broadcaster_id: '1158600155'
-  seguidores: 1895
-  seguidores_leidos: '2026-12-15'
+  seguidores: 1916
+  seguidores_leidos: '2026-12-25'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -24334,7 +24334,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-12-17'
+  vence: '2026-12-27'
   estado: vigente
   uso: produccion
   publicable: true
@@ -27711,7 +27711,7 @@
   twitch_login: laamomo
   broadcaster_id: '646596951'
   seguidores: 15233
-  seguidores_leidos: '2026-12-24'
+  seguidores_leidos: '2026-12-25'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -27737,7 +27737,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-12-26'
+  vence: '2026-12-27'
   estado: vigente
   uso: produccion
   publicable: true
