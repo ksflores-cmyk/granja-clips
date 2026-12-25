@@ -4914,7 +4914,7 @@
   origen: twitch
   twitch_login: pacodelmazo
   broadcaster_id: '471077270'
-  seguidores: 10315
+  seguidores: 10323
   seguidores_leidos: '2026-12-25'
   juego: GTA 6
   reglas:
@@ -6431,7 +6431,7 @@
   origen: twitch
   twitch_login: jade_hanami
   broadcaster_id: '140612076'
-  seguidores: 5573
+  seguidores: 5579
   seguidores_leidos: '2026-12-25'
   juego: GTA 6
   reglas:
@@ -26522,7 +26522,7 @@
   twitch_login: gaerwenill
   broadcaster_id: '93197339'
   seguidores: 1310
-  seguidores_leidos: '2026-12-20'
+  seguidores_leidos: '2026-12-25'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -26548,7 +26548,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-12-22'
+  vence: '2026-12-27'
   estado: vigente
   uso: produccion
   publicable: true

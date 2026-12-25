@@ -1630,7 +1630,8 @@
   },
   "video_id": "Wos7A9RWa0E",
   "registrado": true,
-  "publico": true
+  "publico": true,
+  "cerrado": true
  },
  {
   "id": "shorts|108|2026-12-24T19:30:00.000Z",
@@ -1814,6 +1815,43 @@
    "ficha_id": "t-lastsurvivorofcity"
   },
   "video_id": "ZSmIDkKVSg8",
+  "registrado": true,
+  "publico": true
+ },
+ {
+  "id": "shorts|113|2026-12-25T19:00:00.000Z",
+  "plataforma": "shorts",
+  "via": "youtube",
+  "toma": 113,
+  "dueAt": "2026-12-25T19:00:00.000Z",
+  "estado": "creado",
+  "titulo": "Así se escapa de la policía en GTA 6",
+  "creado_en": "2026-12-25T18:08:00.307318+00:00",
+  "datos": {
+   "toma": {
+    "numero": 113,
+    "claves": [
+     "FriendlySmilingHedgehogMikeHogu-WyDl0fJnrZpDg4HQ"
+    ],
+    "id_origen": "FriendlySmilingHedgehogMikeHogu-WyDl0fJnrZpDg4HQ",
+    "pilar": "primeras_veces",
+    "gancho": "Huida accidentada por Vice City",
+    "duracion_s": 20.0,
+    "fuente_id": "t-pacodelmazo",
+    "campana": "",
+    "historia": "",
+    "prueba": "corta-10-14:control",
+    "prueba_nota": "",
+    "nota_edicion": ""
+   },
+   "textos": {
+    "texto": "Así se escapa de la policía en GTA 6\n\n🎥 twitch.tv/pacodelmazo\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "titulo": "Así se escapa de la policía en GTA 6",
+    "credito": "🎥 twitch.tv/pacodelmazo"
+   },
+   "ficha_id": "t-pacodelmazo"
+  },
+  "video_id": "7YqDOB7wnP4",
   "registrado": true
  }
 ]
