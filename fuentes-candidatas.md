@@ -2,17 +2,17 @@
 
 Campañas o permisos vistos que todavía no tienen alta en `fuentes.yml`. El alta la hace el Project con Kevin.
 
-## Top 5 de hoy (2026-12-24), ordenado por tarifa × presupuesto que queda
+## Top 5 de hoy (2026-12-25), ordenado por tarifa × presupuesto que queda
 
-Lo escribe el radar sin Claude (`.github/workflows/radar.yml`). Fuentes: [openclip-gta6](https://openclip.app/clipping/gta-6-clipping.md): 36 campañas, revisado 24 December 2026, 16:00 UTC; [cr-gtavi](https://contentrewards.com/c/discover/gtavi): 27 campañas; leída con código; [cr-clipping](https://contentrewards.com/c/discover/clipping): 100 campañas; leída con código; [clipeamos](https://www.clipeamos.com/): 1 campañas; títulos y cifras con Gemini gemini-3.5-flash-lite. Sin las que chocan con la marca por el título (logo, canción, IA, apuestas, producto). A igualdad, GTA 6 arriba. Las reglas de cada campaña no se leen: hay que abrir el brief antes de unirse.
+Lo escribe el radar sin Claude (`.github/workflows/radar.yml`). Fuentes: [openclip-gta6](https://openclip.app/clipping/gta-6-clipping.md): 32 campañas, revisado 25 December 2026, 16:00 UTC; [cr-gtavi](https://contentrewards.com/c/discover/gtavi): 27 ids; sin lectura hoy de títulos y cifras (Gemini en pausa por cuota); [cr-clipping](https://contentrewards.com/c/discover/clipping): 100 ids; sin lectura hoy de títulos y cifras (Gemini en pausa por cuota); [clipeamos](https://www.clipeamos.com/): sin campañas legibles. Sin las que chocan con la marca por el título (logo, canción, IA, apuestas, producto). A igualdad, GTA 6 arriba. Las reglas de cada campaña no se leen: hay que abrir el brief antes de unirse.
 
 | # | Campaña | Tarifa × queda (US$) | Juego | Redes | Aviso |
 |---|---|---|---|---|---|
-| 1 | [Modo Rips Clipping](https://contentrewards.com/c/campaigns/20d56579-a0c2-46dd-96d3-3f68df810602) | 1.50 × 117 900 = 176 850 | sin dato | sin dato | cr-clipping; reglas sin leer (radar sin Claude) |
-| 2 | [SEGA - STRANGER THAN HEAVEN Prologue Demo Clipping](https://contentrewards.com/c/campaigns/a41d2260-f9c7-4af3-9c69-a6cc9b13ce91) | 2.00 × 20 300 = 40 600 | sin dato | sin dato | cr-clipping; reglas sin leer (radar sin Claude) |
-| 3 | [Call of Duty - MW4 DMZ Action Extraction Clipping](https://contentrewards.com/c/campaigns/a3402d4f-c615-4805-b5b4-b00fa3572d99) | 2.00 × 7 400 = 14 800 | sin dato | sin dato | cr-clipping; reglas sin leer (radar sin Claude) |
-| 4 | [GTA 6 x Foltyn](https://contentrewards.com/c/campaigns/9e1b1db7-348a-4818-897e-3baf9590a71e) | 1.50 × 4 465 = 6 698 | GTA 6 | TikTok, YouTube | openclip-gta6; reglas sin leer (radar sin Claude) |
-| 5 | [NBA FRANCE](https://contentrewards.com/c/campaigns/214bf1e1-be34-4cb0-be20-2fff2e2c9c35) | 1.00 × 6 500 = 6 500 | sin dato | sin dato | cr-clipping; reglas sin leer (radar sin Claude) |
+| 1 | [SEGA - STRANGER THAN HEAVEN Prologue Demo Clipping](https://contentrewards.com/c/campaigns/a41d2260-f9c7-4af3-9c69-a6cc9b13ce91) | 2.00 × 20 300 = 40 600 | sin dato | sin dato | cr-clipping; reglas sin leer (radar sin Claude) |
+| 2 | [GTA 6 x Foltyn](https://contentrewards.com/c/campaigns/9e1b1db7-348a-4818-897e-3baf9590a71e) | 1.50 × 4 405 = 6 608 | GTA 6 | TikTok, YouTube | openclip-gta6; reglas sin leer (radar sin Claude) |
+| 3 | [GTA Clips](https://contentrewards.com/c/campaigns/6e9ca548-f36c-42c2-abc0-61f89b4b53ba) | 1.50 × 4 261 = 6 392 | GTA 6 | TikTok | openclip-gta6; reglas sin leer (radar sin Claude) |
+| 4 | [Clipping Hall of Fame](https://contentrewards.com/c/campaigns/f7ccafae-9229-4271-a843-e1356139c066) | 1.50 × 2 400 = 3 600 | GTA 6 | sin dato | cr-gtavi; reglas sin leer (radar sin Claude) |
+| 5 | [Pokemon Clipping !](https://contentrewards.com/c/campaigns/079cf4a5-9629-4a7a-b4e8-ca33d5b40258) | 1.50 × 2 400 = 3 600 | sin dato | sin dato | cr-clipping; reglas sin leer (radar sin Claude) |
 
 ## Campañas
 
@@ -576,3 +576,14 @@ Reclamos de derechos de autor: búsqueda del 20 nov sin casos nuevos confirmados
 - Reclamos de derechos: sin búsqueda web (Gemini gratis ya no busca en Google); retiros propios de los últimos 7 días: ninguno. `config/vetados.yml` sin cambios.
 - Resumen: 7 campañas nuevas (2 GTA 6; 0 de juegos sin choque con la marca), 11 cerradas, 14 streamers nuevos, 0 vetos nuevos.
 - Aviso a Kevin: no (ninguna campaña nueva que encaje).
+
+## Radar del 2026-12-25 (sin Claude)
+
+- Fuentes: [openclip-gta6](https://openclip.app/clipping/gta-6-clipping.md): 32 campañas, revisado 25 December 2026, 16:00 UTC; [cr-gtavi](https://contentrewards.com/c/discover/gtavi): 27 ids; sin lectura hoy de títulos y cifras (Gemini en pausa por cuota); [cr-clipping](https://contentrewards.com/c/discover/clipping): 100 ids; sin lectura hoy de títulos y cifras (Gemini en pausa por cuota); [clipeamos](https://www.clipeamos.com/): sin campañas legibles.
+- Nuevas de juegos que no chocan con la marca: [Subtrax - WFT | GTA VI, Premier League, Movies](https://contentrewards.com/c/campaigns/ebc1bc1d-5524-478d-a98f-6d29581d463a) · US$1.00/mil · queda US$1 000 · GTA 6; [Clip Don's Raids (Twitch Raids but on YT)](https://contentrewards.com/c/campaigns/e7d41210-0f7e-4385-87e7-f708d73f6720) · tarifa sin dato · queda US$785 · juego sin dato.
+- Otras nuevas: 2 que chocan con la marca (título, idioma, plataforma o descarte a mano) (logo, otro idioma), 5 de otros temas o sin clasificar. Temas sin clasificar: sin lectura hoy (Gemini en pausa por cuota).
+- Probables cierres (2 días sin aparecer): [Popov kliping kampanja "Puma"](https://contentrewards.com/c/campaigns/16df4a14-8baf-4898-a8ce-73b250f5bba7); [Winning Friends Podcast Clipping](https://contentrewards.com/c/campaigns/1845ff40-a3ea-4e43-b8be-bc97e648723f); [Drew Deals Live Blackjack Clips](https://contentrewards.com/c/campaigns/5f98d9ca-9fac-44c2-9a85-99e4fbc01b87); [Cloud Girl Movie Clipping](https://contentrewards.com/c/campaigns/97fc912b-9c74-4b32-91cf-6e944f87f878); [My Only Vice (feat. The Weeknd) (from GTAVI)](https://contentrewards.com/c/campaigns/9a1cf343-061c-4dce-a3f7-884a9fea9cd9); [Bladerunner 2099 - Final](https://contentrewards.com/c/campaigns/a39c7043-5912-4ba3-a17a-254bbf4a22dc); [J2 Hundred Clipping 2 | $1000 Refill](https://contentrewards.com/c/campaigns/a66e1d53-6c08-46dd-b291-a41f9fb643e6); [$20,000 TFUE Tournament Campaign](https://contentrewards.com/c/campaigns/cf35a4d1-bc1b-4806-9ea3-4562328254a4); [Clips Hablando - 1$ por cada 1000 visitas](https://contentrewards.com/c/campaigns/d6a4a39c-9c71-4d07-9f06-1539d4cd542e); [Clip for Sharp AI [Looksmaxxing Slideshows]](https://contentrewards.com/c/campaigns/d91c81b4-4420-4828-9cdc-8c71805070a8); [TROLLHEIM: GNOMES Clipping](https://contentrewards.com/c/campaigns/da1b48e8-d67c-43ad-8518-93ac6fa936f4); [WatchMeWin Clipping Portugal](https://contentrewards.com/c/campaigns/e9962d08-d9d3-4ae4-a81e-1bb85819ead3); [$2,300 'My Only Vice' GTA VI Sound Campaign](https://contentrewards.com/c/campaigns/f934ff1c-63e3-41db-9afb-9373c06e1940); [ISSUES [GTA EDITS]](https://www.clipster.com/discover?openedCampaignId=0ac597fe-3459-4c0f-ab2a-0673ac5b43bd).
+- Streamers nuevos del buscador T (1,000 a 300,000 seguidores, español): tanausulord (1773 seguidores, GTA 6); jooy018 (1009 seguidores, GTA 6); filipghoul (1081 seguidores, GTA 6); leito_lf (1465 seguidores, GTA 6); peladoteo (3030 seguidores, GTA 6); asamistuff (29725 seguidores, GTA 6); diewoo (34197 seguidores, GTA 6); ozmor (1366 seguidores, GTA 6); manawe33 (1548 seguidores, GTA 6); elbananok_ (1194 seguidores, GTA 6).
+- Reclamos de derechos: sin búsqueda web (Gemini gratis ya no busca en Google); retiros propios de los últimos 7 días: ninguno. `config/vetados.yml` sin cambios.
+- Resumen: 9 campañas nuevas (1 GTA 6; 2 de juegos sin choque con la marca), 14 cerradas, 13 streamers nuevos, 0 vetos nuevos.
+- Aviso a Kevin: sí, issue `radar` de hoy con 1 campaña(s).
