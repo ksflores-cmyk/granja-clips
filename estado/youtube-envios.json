@@ -1592,7 +1592,8 @@
   },
   "video_id": "Q4-lMkxSPeI",
   "registrado": true,
-  "publico": true
+  "publico": true,
+  "cerrado": true
  },
  {
   "id": "shorts|107|2026-12-24T17:30:00.000Z",
@@ -1776,6 +1777,43 @@
    "ficha_id": "t-jade-hanami"
   },
   "video_id": "PtAsQ3F-ryQ",
+  "registrado": true,
+  "publico": true
+ },
+ {
+  "id": "shorts|112|2026-12-25T17:00:00.000Z",
+  "plataforma": "shorts",
+  "via": "youtube",
+  "toma": 112,
+  "dueAt": "2026-12-25T17:00:00.000Z",
+  "estado": "creado",
+  "titulo": "LASTSURVIVOROFCITY descubre por qué llevar casco",
+  "creado_en": "2026-12-25T16:08:39.629905+00:00",
+  "datos": {
+   "toma": {
+    "numero": 112,
+    "claves": [
+     "CarefulElatedArmadilloCoolStoryBob-eHZkNWN_MiZ73kmA"
+    ],
+    "id_origen": "CarefulElatedArmadilloCoolStoryBob-eHZkNWN_MiZ73kmA",
+    "pilar": "primeras_veces",
+    "gancho": "Choque contra un camión",
+    "duracion_s": 14.0,
+    "fuente_id": "t-lastsurvivorofcity",
+    "campana": "",
+    "historia": "",
+    "prueba": "corta-10-14:corta",
+    "prueba_nota": "",
+    "nota_edicion": ""
+   },
+   "textos": {
+    "texto": "LASTSURVIVOROFCITY descubre por qué llevar casco\n\n🎥 twitch.tv/lastsurvivorofcity\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "titulo": "LASTSURVIVOROFCITY descubre por qué llevar casco",
+    "credito": "🎥 twitch.tv/lastsurvivorofcity"
+   },
+   "ficha_id": "t-lastsurvivorofcity"
+  },
+  "video_id": "ZSmIDkKVSg8",
   "registrado": true
  }
 ]
