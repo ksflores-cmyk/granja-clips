@@ -3356,7 +3356,7 @@
   origen: twitch
   twitch_login: wiccanatv
   broadcaster_id: '108034822'
-  seguidores: 5455
+  seguidores: 5456
   seguidores_leidos: '2026-12-26'
   juego: GTA 6
   reglas:
@@ -5898,8 +5898,8 @@
   origen: twitch
   twitch_login: penny_fer
   broadcaster_id: '216887520'
-  seguidores: 17423
-  seguidores_leidos: '2026-12-25'
+  seguidores: 17427
+  seguidores_leidos: '2026-12-26'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -5925,7 +5925,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-12-27'
+  vence: '2026-12-28'
   estado: vigente
   uso: produccion
   publicable: true
@@ -26234,8 +26234,8 @@
   origen: twitch
   twitch_login: pepe
   broadcaster_id: '488996078'
-  seguidores: 62496
-  seguidores_leidos: '2026-12-19'
+  seguidores: 63230
+  seguidores_leidos: '2026-12-26'
   juego: MARVEL Contest of Champions
   reglas:
     duracion_s:
@@ -26261,7 +26261,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-12-21'
+  vence: '2026-12-28'
   estado: vigente
   uso: produccion
   publicable: true
@@ -26275,8 +26275,8 @@
   origen: twitch
   twitch_login: anabanana
   broadcaster_id: '470975603'
-  seguidores: 18574
-  seguidores_leidos: '2026-12-19'
+  seguidores: 19438
+  seguidores_leidos: '2026-12-26'
   juego: MARVEL Contest of Champions
   reglas:
     duracion_s:
@@ -26302,7 +26302,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-12-21'
+  vence: '2026-12-28'
   estado: vigente
   uso: produccion
   publicable: true
@@ -26316,8 +26316,8 @@
   origen: twitch
   twitch_login: cesgod
   broadcaster_id: '582336589'
-  seguidores: 36261
-  seguidores_leidos: '2026-12-19'
+  seguidores: 36742
+  seguidores_leidos: '2026-12-26'
   juego: MARVEL Contest of Champions
   reglas:
     duracion_s:
@@ -26343,7 +26343,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-12-21'
+  vence: '2026-12-28'
   estado: vigente
   uso: produccion
   publicable: true
@@ -26480,8 +26480,8 @@
   origen: twitch
   twitch_login: cardefff
   broadcaster_id: '1505518613'
-  seguidores: 1081
-  seguidores_leidos: '2026-12-19'
+  seguidores: 1113
+  seguidores_leidos: '2026-12-26'
   juego: MARVEL Contest of Champions
   reglas:
     duracion_s:
@@ -26507,7 +26507,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-12-21'
+  vence: '2026-12-28'
   estado: vigente
   uso: produccion
   publicable: true
@@ -28079,7 +28079,7 @@
   origen: twitch
   twitch_login: nezumivy
   broadcaster_id: '143655015'
-  seguidores: 167493
+  seguidores: 167495
   seguidores_leidos: '2026-12-26'
   juego: GTA 6
   reglas:
@@ -28572,7 +28572,7 @@
   twitch_login: tanausulord
   broadcaster_id: '56016446'
   seguidores: 1773
-  seguidores_leidos: '2026-12-24'
+  seguidores_leidos: '2026-12-26'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -28598,7 +28598,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-12-26'
+  vence: '2026-12-28'
   estado: vigente
   uso: produccion
   publicable: true
