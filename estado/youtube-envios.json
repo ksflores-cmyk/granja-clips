@@ -1928,6 +1928,43 @@
    "ficha_id": "t-luuuklz"
   },
   "video_id": "FueIHwAgv6Y",
+  "registrado": true,
+  "publico": true
+ },
+ {
+  "id": "shorts|116|2026-12-26T04:00:00.000Z",
+  "plataforma": "shorts",
+  "via": "youtube",
+  "toma": 116,
+  "dueAt": "2026-12-26T04:00:00.000Z",
+  "estado": "creado",
+  "titulo": "VALDESMIKE descubre por qué Jason es un soldado",
+  "creado_en": "2026-12-26T03:10:02.525253+00:00",
+  "datos": {
+   "toma": {
+    "numero": 116,
+    "claves": [
+     "ConcernedSweetBibimbapGingerPower-3YzVQdPeoU9omKrI"
+    ],
+    "id_origen": "ConcernedSweetBibimbapGingerPower-3YzVQdPeoU9omKrI",
+    "pilar": "primeras_veces",
+    "gancho": "Granada sorpresa en el ascensor",
+    "duracion_s": 13.0,
+    "fuente_id": "t-valdesmike",
+    "campana": "",
+    "historia": "",
+    "prueba": "corta-10-14:corta",
+    "prueba_nota": "",
+    "nota_edicion": "spoiler: Gemini marcó spoiler: true; cinematica: Gemini marcó cinematica: true"
+   },
+   "textos": {
+    "texto": "VALDESMIKE descubre por qué Jason es un soldado\n\n🎥 twitch.tv/valdesmike\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "titulo": "VALDESMIKE descubre por qué Jason es un soldado",
+    "credito": "🎥 twitch.tv/valdesmike"
+   },
+   "ficha_id": "t-valdesmike"
+  },
+  "video_id": "T-PvBE_fuMk",
   "registrado": true
  }
 ]
