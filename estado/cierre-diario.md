@@ -2,6 +2,20 @@
 
 Lo escribe `.github/workflows/cierre-diario.yml` cada noche después de la corrida de las 23:00 GT y reemplaza lo que la tarea de Claude «Clips · Cierre diario» dejaba en cuartel-general (`estado/proyectos/clips.md`): desde Actions ya no se escribe allá. El Cuartel General lo lee aquí. Más nuevo arriba; se guardan 30 días.
 
+## 2026-12-25
+
+- Tomas del día: 6 (111 a 116) · posts: Shorts 6 · ciclos con toma: 6 de 7
+- Vistas de las 72 h (pisos): Shorts 8 073 (8 lecturas); 36 likes.
+- Arriba: toma 105 «Pelea campal en clase de yoga» (t-pacodelmazo, 22 s, 09:30 GT) 2 466 en Shorts. Abajo: toma 111 «Caída mortal por la ladera» (t-jade-hanami, 13.47 s, 09:30 GT) 83 en Shorts.
+- Lecturas: YouTube 15 de 15 videos.
+- Lección: La hora de las 09:30 funcionó mejor con una media de 1202.6 vistas, destacando la toma 105 con 2466 vistas.
+- Propuesta (no aplicada): (1) Publicar a las 09:30. (2) Usar la fuente t-pacodelmazo. (3) Probar ganchos tipo pelea campal. [Gemini gemini-3.5-flash-lite]
+- Vigilante: sin novedades.
+- Radar: 9 campañas nuevas (1 GTA 6; 2 de juegos sin choque con la marca), 14 cerradas, 13 streamers nuevos, 0 vetos nuevos
+- Alertas rojas abiertas: ninguna.
+- Minutos de Actions: 241 el 2026-12-24 (fabrica 154, vigilante 30, cierre-diario 29, radar 28); repo público, sin tope.
+- Para el Cuartel: Diario 2026-12-25 · 6 tomas · 8 073 vistas en 72 h · alertas rojas: 0.
+
 ## 2026-12-24
 
 - Tomas del día: 5 (106 a 110) · posts: Shorts 5 · ciclos con toma: 5 de 11
