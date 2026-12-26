@@ -743,8 +743,8 @@
   origen: twitch
   twitch_login: miriam_petricor
   broadcaster_id: '577594813'
-  seguidores: 90007
-  seguidores_leidos: '2026-12-24'
+  seguidores: 90085
+  seguidores_leidos: '2026-12-26'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -770,7 +770,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-12-26'
+  vence: '2026-12-28'
   estado: vigente
   uso: produccion
   publicable: true
@@ -3069,7 +3069,7 @@
   origen: twitch
   twitch_login: angeloso93
   broadcaster_id: '498408159'
-  seguidores: 10841
+  seguidores: 10844
   seguidores_leidos: '2026-12-26'
   juego: GTA 6
   reglas:
@@ -3397,7 +3397,7 @@
   origen: twitch
   twitch_login: donangelillo
   broadcaster_id: '513440587'
-  seguidores: 34369
+  seguidores: 34373
   seguidores_leidos: '2026-12-26'
   juego: GTA 6
   reglas:
@@ -6431,7 +6431,7 @@
   origen: twitch
   twitch_login: jade_hanami
   broadcaster_id: '140612076'
-  seguidores: 5612
+  seguidores: 5613
   seguidores_leidos: '2026-12-26'
   juego: GTA 6
   reglas:
@@ -8645,7 +8645,7 @@
   origen: twitch
   twitch_login: luuuklz
   broadcaster_id: '523267558'
-  seguidores: 80916
+  seguidores: 80915
   seguidores_leidos: '2026-12-26'
   juego: GTA 6
   reglas:
@@ -9506,7 +9506,7 @@
   origen: twitch
   twitch_login: relyk
   broadcaster_id: '204080849'
-  seguidores: 44212
+  seguidores: 44211
   seguidores_leidos: '2026-12-26'
   juego: GTA 6
   reglas:
@@ -24512,7 +24512,7 @@
   origen: twitch
   twitch_login: di_psd
   broadcaster_id: '229252099'
-  seguidores: 1344
+  seguidores: 1346
   seguidores_leidos: '2026-12-26'
   juego: GTA 6
   reglas:
@@ -26275,7 +26275,7 @@
   origen: twitch
   twitch_login: anabanana
   broadcaster_id: '470975603'
-  seguidores: 19458
+  seguidores: 19494
   seguidores_leidos: '2026-12-26'
   juego: MARVEL Contest of Champions
   reglas:
@@ -28079,7 +28079,7 @@
   origen: twitch
   twitch_login: nezumivy
   broadcaster_id: '143655015'
-  seguidores: 167501
+  seguidores: 167505
   seguidores_leidos: '2026-12-26'
   juego: GTA 6
   reglas:
@@ -29391,7 +29391,7 @@
   origen: twitch
   twitch_login: xumas
   broadcaster_id: '43133631'
-  seguidores: 5865
+  seguidores: 5866
   seguidores_leidos: '2026-12-26'
   juego: GTA 6
   reglas:
