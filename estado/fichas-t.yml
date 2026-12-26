@@ -2540,7 +2540,7 @@
   origen: twitch
   twitch_login: metapodparapresidente
   broadcaster_id: '564302532'
-  seguidores: 88234
+  seguidores: 88233
   seguidores_leidos: '2026-12-26'
   juego: GTA 6
   reglas:
@@ -5898,7 +5898,7 @@
   origen: twitch
   twitch_login: penny_fer
   broadcaster_id: '216887520'
-  seguidores: 17427
+  seguidores: 17428
   seguidores_leidos: '2026-12-26'
   juego: GTA 6
   reglas:
@@ -8031,7 +8031,7 @@
   twitch_login: guniko7
   broadcaster_id: '8014184'
   seguidores: 1256
-  seguidores_leidos: '2026-12-25'
+  seguidores_leidos: '2026-12-26'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -8057,7 +8057,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-12-27'
+  vence: '2026-12-28'
   estado: vigente
   uso: produccion
   publicable: true
@@ -9507,7 +9507,7 @@
   twitch_login: relyk
   broadcaster_id: '204080849'
   seguidores: 44212
-  seguidores_leidos: '2026-12-25'
+  seguidores_leidos: '2026-12-26'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -9533,7 +9533,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-12-27'
+  vence: '2026-12-28'
   estado: vigente
   uso: produccion
   publicable: true
@@ -26234,7 +26234,7 @@
   origen: twitch
   twitch_login: pepe
   broadcaster_id: '488996078'
-  seguidores: 63230
+  seguidores: 63242
   seguidores_leidos: '2026-12-26'
   juego: MARVEL Contest of Champions
   reglas:
@@ -26275,7 +26275,7 @@
   origen: twitch
   twitch_login: anabanana
   broadcaster_id: '470975603'
-  seguidores: 19438
+  seguidores: 19441
   seguidores_leidos: '2026-12-26'
   juego: MARVEL Contest of Champions
   reglas:
@@ -26316,7 +26316,7 @@
   origen: twitch
   twitch_login: cesgod
   broadcaster_id: '582336589'
-  seguidores: 36742
+  seguidores: 36743
   seguidores_leidos: '2026-12-26'
   juego: MARVEL Contest of Champions
   reglas:
@@ -28079,7 +28079,7 @@
   origen: twitch
   twitch_login: nezumivy
   broadcaster_id: '143655015'
-  seguidores: 167495
+  seguidores: 167499
   seguidores_leidos: '2026-12-26'
   juego: GTA 6
   reglas:
@@ -29343,3 +29343,44 @@
   notas: 'Ficha T generada por el buscador: sin permiso, con crédito. Sólo el clip
     de Twitch.'
   nombre_visible: BushidoYu
+- id: t-laquesitaa
+  tipo: T
+  creador: twitch.tv/laquesitaa
+  credito: twitch.tv/laquesitaa
+  origen: twitch
+  twitch_login: laquesitaa
+  broadcaster_id: '575221865'
+  seguidores: 1389
+  seguidores_leidos: '2026-12-26'
+  juego: GTA 6
+  reglas:
+    duracion_s:
+    - 10
+    - 45
+    plataformas:
+    - shorts
+    - tiktok
+    - reels
+    permite_descarga: true
+    solo_clip: true
+    etiquetas_obligatorias:
+    - '#GTA6'
+    - '#GTAVI'
+    - '#GrandTheftAutoVI'
+    divulgacion: ninguna
+    audiencia: sin restricción
+  pilares:
+  - primeras_veces
+  - momentos
+  campana: null
+  tarifa_usd_por_mil: null
+  minimo_por_clip_usd: null
+  tope_por_clip_usd: null
+  presupuesto_restante: null
+  vence: '2026-12-28'
+  estado: vigente
+  uso: produccion
+  publicable: true
+  notas: 'Ficha T generada por el buscador: sin permiso, con crédito. Sólo el clip
+    de Twitch.'
+  nombre_visible: laquesitaa
