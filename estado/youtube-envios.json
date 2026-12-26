@@ -1782,7 +1782,8 @@
   },
   "video_id": "PtAsQ3F-ryQ",
   "registrado": true,
-  "publico": true
+  "publico": true,
+  "cerrado": true
  },
  {
   "id": "shorts|112|2026-12-25T17:00:00.000Z",
@@ -1968,5 +1969,41 @@
   "video_id": "T-PvBE_fuMk",
   "registrado": true,
   "publico": true
+ },
+ {
+  "id": "shorts|117|2026-12-26T17:00:00.000Z",
+  "plataforma": "shorts",
+  "via": "youtube",
+  "toma": 117,
+  "dueAt": "2026-12-26T17:00:00.000Z",
+  "estado": "creado",
+  "titulo": "DONAAM descubre por qué no conducir distraído",
+  "creado_en": "2026-12-26T16:07:10.394921+00:00",
+  "datos": {
+   "toma": {
+    "numero": 117,
+    "claves": [
+     "BetterAnnoyingNoodleDuDudu-2aCKe30V7cmDtpmJ"
+    ],
+    "id_origen": "BetterAnnoyingNoodleDuDudu-2aCKe30V7cmDtpmJ",
+    "pilar": "primeras_veces",
+    "gancho": "Choque frontal en plena llamada",
+    "duracion_s": 13.67,
+    "fuente_id": "t-donaam-",
+    "campana": "",
+    "historia": "",
+    "prueba": "corta-10-14:control",
+    "prueba_nota": "",
+    "nota_edicion": ""
+   },
+   "textos": {
+    "texto": "DONAAM descubre por qué no conducir distraído\n\n🎥 twitch.tv/donaam_\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "titulo": "DONAAM descubre por qué no conducir distraído",
+    "credito": "🎥 twitch.tv/donaam_"
+   },
+   "ficha_id": "t-donaam-"
+  },
+  "video_id": "1lQAitvTRQw",
+  "registrado": true
  }
 ]
