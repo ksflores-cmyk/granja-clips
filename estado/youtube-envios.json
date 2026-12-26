@@ -1706,7 +1706,8 @@
   },
   "video_id": "_YN2-kX76Pc",
   "registrado": true,
-  "publico": true
+  "publico": true,
+  "cerrado": true
  },
  {
   "id": "shorts|110|2026-12-25T04:00:00.000Z",
@@ -1890,6 +1891,43 @@
    "ficha_id": "t-sergusvolk"
   },
   "video_id": "NYPTzUhv-64",
+  "registrado": true,
+  "publico": true
+ },
+ {
+  "id": "shorts|115|2026-12-26T01:00:00.000Z",
+  "plataforma": "shorts",
+  "via": "youtube",
+  "toma": 115,
+  "dueAt": "2026-12-26T01:00:00.000Z",
+  "estado": "creado",
+  "titulo": "LUUUKLZ descubre por qué lo insultan",
+  "creado_en": "2026-12-26T00:08:14.263647+00:00",
+  "datos": {
+   "toma": {
+    "numero": 115,
+    "claves": [
+     "CovertThankfulEndivePanicBasket-qNFQvx6uz_FRIAff"
+    ],
+    "id_origen": "CovertThankfulEndivePanicBasket-qNFQvx6uz_FRIAff",
+    "pilar": "primeras_veces",
+    "gancho": "Insulto argentino en el muelle",
+    "duracion_s": 21.7,
+    "fuente_id": "t-luuuklz",
+    "campana": "",
+    "historia": "",
+    "prueba": "corta-10-14:control",
+    "prueba_nota": "",
+    "nota_edicion": ""
+   },
+   "textos": {
+    "texto": "LUUUKLZ descubre por qué lo insultan\n\n🎥 twitch.tv/luuuklz\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "titulo": "LUUUKLZ descubre por qué lo insultan",
+    "credito": "🎥 twitch.tv/luuuklz"
+   },
+   "ficha_id": "t-luuuklz"
+  },
+  "video_id": "FueIHwAgv6Y",
   "registrado": true
  }
 ]
