@@ -1744,7 +1744,8 @@
   },
   "video_id": "xNaRAtxqiKI",
   "registrado": true,
-  "publico": true
+  "publico": true,
+  "cerrado": true
  },
  {
   "id": "shorts|111|2026-12-25T15:30:00.000Z",
@@ -1965,6 +1966,7 @@
    "ficha_id": "t-valdesmike"
   },
   "video_id": "T-PvBE_fuMk",
-  "registrado": true
+  "registrado": true,
+  "publico": true
  }
 ]
