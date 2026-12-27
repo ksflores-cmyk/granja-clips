@@ -1820,7 +1820,8 @@
   },
   "video_id": "ZSmIDkKVSg8",
   "registrado": true,
-  "publico": true
+  "publico": true,
+  "cerrado": true
  },
  {
   "id": "shorts|113|2026-12-25T19:00:00.000Z",
@@ -1857,7 +1858,8 @@
   },
   "video_id": "7YqDOB7wnP4",
   "registrado": true,
-  "publico": true
+  "publico": true,
+  "cerrado": true
  },
  {
   "id": "shorts|114|2026-12-25T22:00:00.000Z",
@@ -1894,7 +1896,8 @@
   },
   "video_id": "NYPTzUhv-64",
   "registrado": true,
-  "publico": true
+  "publico": true,
+  "cerrado": true
  },
  {
   "id": "shorts|115|2026-12-26T01:00:00.000Z",
@@ -1931,7 +1934,8 @@
   },
   "video_id": "FueIHwAgv6Y",
   "registrado": true,
-  "publico": true
+  "publico": true,
+  "cerrado": true
  },
  {
   "id": "shorts|116|2026-12-26T04:00:00.000Z",
@@ -2004,6 +2008,43 @@
    "ficha_id": "t-donaam-"
   },
   "video_id": "1lQAitvTRQw",
+  "registrado": true,
+  "publico": true
+ },
+ {
+  "id": "shorts|118|2026-12-27T01:25:00.000Z",
+  "plataforma": "shorts",
+  "via": "youtube",
+  "toma": 118,
+  "dueAt": "2026-12-27T01:25:00.000Z",
+  "estado": "creado",
+  "titulo": "Qué pasa si robas y huyes en moto en GTA 6",
+  "creado_en": "2026-12-27T01:05:00.658019+00:00",
+  "datos": {
+   "toma": {
+    "numero": 118,
+    "claves": [
+     "SneakyAbstemiousHerringTBTacoRight-IfMWqT9rpis9y5DM"
+    ],
+    "id_origen": "SneakyAbstemiousHerringTBTacoRight-IfMWqT9rpis9y5DM",
+    "pilar": "primeras_veces",
+    "gancho": "Choque frontal contra una patrulla",
+    "duracion_s": 10.0,
+    "fuente_id": "t-lastsurvivorofcity",
+    "campana": "",
+    "historia": "",
+    "prueba": "corta-10-14:corta",
+    "prueba_nota": "",
+    "nota_edicion": ""
+   },
+   "textos": {
+    "texto": "Qué pasa si robas y huyes en moto en GTA 6\n\n🎥 twitch.tv/lastsurvivorofcity\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "titulo": "Qué pasa si robas y huyes en moto en GTA 6",
+    "credito": "🎥 twitch.tv/lastsurvivorofcity"
+   },
+   "ficha_id": "t-lastsurvivorofcity"
+  },
+  "video_id": "2AyXhuYo_fk",
   "registrado": true
  }
 ]
