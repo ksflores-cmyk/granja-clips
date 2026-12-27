@@ -743,7 +743,7 @@
   origen: twitch
   twitch_login: miriam_petricor
   broadcaster_id: '577594813'
-  seguidores: 90158
+  seguidores: 90161
   seguidores_leidos: '2026-12-26'
   juego: GTA 6
   reglas:
@@ -8481,7 +8481,7 @@
   origen: twitch
   twitch_login: extremebreaker1
   broadcaster_id: '35978160'
-  seguidores: 41265
+  seguidores: 41267
   seguidores_leidos: '2026-12-26'
   juego: GTA 6
   reglas:
@@ -9712,7 +9712,7 @@
   twitch_login: chin0_capuchin0
   broadcaster_id: '595821454'
   seguidores: 12140
-  seguidores_leidos: '2026-12-22'
+  seguidores_leidos: '2026-12-26'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -9738,7 +9738,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-12-24'
+  vence: '2026-12-28'
   estado: vigente
   uso: produccion
   publicable: true
@@ -24307,8 +24307,8 @@
   origen: twitch
   twitch_login: miltonpr11
   broadcaster_id: '1158600155'
-  seguidores: 1917
-  seguidores_leidos: '2026-12-25'
+  seguidores: 1919
+  seguidores_leidos: '2026-12-26'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -24334,7 +24334,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-12-27'
+  vence: '2026-12-28'
   estado: vigente
   uso: produccion
   publicable: true
@@ -26726,7 +26726,7 @@
   origen: twitch
   twitch_login: stifanuwu
   broadcaster_id: '990761403'
-  seguidores: 1125
+  seguidores: 1127
   seguidores_leidos: '2026-12-26'
   juego: GTA 6
   reglas:
@@ -28079,7 +28079,7 @@
   origen: twitch
   twitch_login: nezumivy
   broadcaster_id: '143655015'
-  seguidores: 167518
+  seguidores: 167523
   seguidores_leidos: '2026-12-26'
   juego: GTA 6
   reglas:
@@ -29473,7 +29473,7 @@
   origen: twitch
   twitch_login: rishar21
   broadcaster_id: '172418459'
-  seguidores: 4161
+  seguidores: 4162
   seguidores_leidos: '2026-12-26'
   juego: GTA 6
   reglas:
