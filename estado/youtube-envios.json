@@ -1972,7 +1972,8 @@
   },
   "video_id": "T-PvBE_fuMk",
   "registrado": true,
-  "publico": true
+  "publico": true,
+  "cerrado": true
  },
  {
   "id": "shorts|117|2026-12-26T17:00:00.000Z",
@@ -2045,6 +2046,7 @@
    "ficha_id": "t-lastsurvivorofcity"
   },
   "video_id": "2AyXhuYo_fk",
-  "registrado": true
+  "registrado": true,
+  "publico": true
  }
 ]
