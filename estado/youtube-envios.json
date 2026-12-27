@@ -2010,7 +2010,8 @@
   },
   "video_id": "1lQAitvTRQw",
   "registrado": true,
-  "publico": true
+  "publico": true,
+  "cerrado": true
  },
  {
   "id": "shorts|118|2026-12-27T01:25:00.000Z",
@@ -2048,5 +2049,41 @@
   "video_id": "2AyXhuYo_fk",
   "registrado": true,
   "publico": true
+ },
+ {
+  "id": "shorts|119|2026-12-27T19:00:00.000Z",
+  "plataforma": "shorts",
+  "via": "youtube",
+  "toma": 119,
+  "dueAt": "2026-12-27T19:00:00.000Z",
+  "estado": "creado",
+  "titulo": "La verdadera razón de las pesadillas de ARANDANA",
+  "creado_en": "2026-12-27T18:09:59.375262+00:00",
+  "datos": {
+   "toma": {
+    "numero": 119,
+    "claves": [
+     "AmericanColdbloodedGarbageStoneLightning-sA1GxAybZNFfGhnP"
+    ],
+    "id_origen": "AmericanColdbloodedGarbageStoneLightning-sA1GxAybZNFfGhnP",
+    "pilar": "primeras_veces",
+    "gancho": "Pesadillas con la chica muerta",
+    "duracion_s": 15.17,
+    "fuente_id": "t-arandana-",
+    "campana": "",
+    "historia": "",
+    "prueba": "corta-10-14:control",
+    "prueba_nota": "",
+    "nota_edicion": "spoiler: Gemini marcó spoiler: true"
+   },
+   "textos": {
+    "texto": "La verdadera razón de las pesadillas de ARANDANA\n\n🎥 twitch.tv/arandana_\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "titulo": "La verdadera razón de las pesadillas de ARANDANA",
+    "credito": "🎥 twitch.tv/arandana_"
+   },
+   "ficha_id": "t-arandana-"
+  },
+  "video_id": "IGaPcnx9v_U",
+  "registrado": true
  }
 ]
