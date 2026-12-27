@@ -743,7 +743,7 @@
   origen: twitch
   twitch_login: miriam_petricor
   broadcaster_id: '577594813'
-  seguidores: 90180
+  seguidores: 90181
   seguidores_leidos: '2026-12-27'
   juego: GTA 6
   reglas:
@@ -4135,7 +4135,7 @@
   origen: twitch
   twitch_login: arandana_
   broadcaster_id: '274790501'
-  seguidores: 38942
+  seguidores: 38943
   seguidores_leidos: '2026-12-27'
   juego: GTA 6
   reglas:
@@ -13073,7 +13073,7 @@
   origen: twitch
   twitch_login: renna_vt
   broadcaster_id: '934042859'
-  seguidores: 6070
+  seguidores: 6071
   seguidores_leidos: '2026-12-27'
   juego: GTA 6
   reglas:
@@ -29309,7 +29309,7 @@
   origen: twitch
   twitch_login: bushidoyu
   broadcaster_id: '401345736'
-  seguidores: 10283
+  seguidores: 10284
   seguidores_leidos: '2026-12-27'
   juego: GTA 6
   reglas:
@@ -29712,3 +29712,85 @@
   notas: 'Ficha T generada por el buscador: sin permiso, con crédito. Sólo el clip
     de Twitch.'
   nombre_visible: sustillo
+- id: t-ciirecitoo
+  tipo: T
+  creador: twitch.tv/ciirecitoo
+  credito: twitch.tv/ciirecitoo
+  origen: twitch
+  twitch_login: ciirecitoo
+  broadcaster_id: '490976443'
+  seguidores: 2198
+  seguidores_leidos: '2026-12-27'
+  juego: GTA 6
+  reglas:
+    duracion_s:
+    - 10
+    - 45
+    plataformas:
+    - shorts
+    - tiktok
+    - reels
+    permite_descarga: true
+    solo_clip: true
+    etiquetas_obligatorias:
+    - '#GTA6'
+    - '#GTAVI'
+    - '#GrandTheftAutoVI'
+    divulgacion: ninguna
+    audiencia: sin restricción
+  pilares:
+  - primeras_veces
+  - momentos
+  campana: null
+  tarifa_usd_por_mil: null
+  minimo_por_clip_usd: null
+  tope_por_clip_usd: null
+  presupuesto_restante: null
+  vence: '2026-12-29'
+  estado: vigente
+  uso: produccion
+  publicable: true
+  notas: 'Ficha T generada por el buscador: sin permiso, con crédito. Sólo el clip
+    de Twitch.'
+  nombre_visible: Ciirecitoo
+- id: t-danydurant
+  tipo: T
+  creador: twitch.tv/danydurant
+  credito: twitch.tv/danydurant
+  origen: twitch
+  twitch_login: danydurant
+  broadcaster_id: '140444913'
+  seguidores: 5519
+  seguidores_leidos: '2026-12-27'
+  juego: GTA 6
+  reglas:
+    duracion_s:
+    - 10
+    - 45
+    plataformas:
+    - shorts
+    - tiktok
+    - reels
+    permite_descarga: true
+    solo_clip: true
+    etiquetas_obligatorias:
+    - '#GTA6'
+    - '#GTAVI'
+    - '#GrandTheftAutoVI'
+    divulgacion: ninguna
+    audiencia: sin restricción
+  pilares:
+  - primeras_veces
+  - momentos
+  campana: null
+  tarifa_usd_por_mil: null
+  minimo_por_clip_usd: null
+  tope_por_clip_usd: null
+  presupuesto_restante: null
+  vence: '2026-12-29'
+  estado: vigente
+  uso: produccion
+  publicable: true
+  notas: 'Ficha T generada por el buscador: sin permiso, con crédito. Sólo el clip
+    de Twitch.'
+  nombre_visible: danydurant
