@@ -2086,7 +2086,8 @@
   },
   "video_id": "IGaPcnx9v_U",
   "registrado": true,
-  "publico": true
+  "publico": true,
+  "cerrado": true
  },
  {
   "id": "shorts|120|2026-12-28T15:30:00.000Z",
@@ -2196,6 +2197,43 @@
    "ficha_id": "t-la-tribu-zombi"
   },
   "video_id": "XHYR3ipgLJA",
+  "registrado": true,
+  "publico": true
+ },
+ {
+  "id": "shorts|123|2026-12-28T22:30:00.000Z",
+  "plataforma": "shorts",
+  "via": "youtube",
+  "toma": 123,
+  "dueAt": "2026-12-28T22:30:00.000Z",
+  "estado": "creado",
+  "titulo": "Así se CELEBRA una misión en GTA 6",
+  "creado_en": "2026-12-28T22:10:36.337709+00:00",
+  "datos": {
+   "toma": {
+    "numero": 123,
+    "claves": [
+     "PopularWimpyPheasantMikeHogu-q60UtUOihAe_ZfPK"
+    ],
+    "id_origen": "PopularWimpyPheasantMikeHogu-q60UtUOihAe_ZfPK",
+    "pilar": "primeras_veces",
+    "gancho": "Celebración extrema tras la misión",
+    "duracion_s": 29.8,
+    "fuente_id": "t-aaronjaureguii",
+    "campana": "",
+    "historia": "",
+    "prueba": "corta-10-14:control",
+    "prueba_nota": "",
+    "nota_edicion": ""
+   },
+   "textos": {
+    "texto": "Así se CELEBRA una misión en GTA 6\n\n🎥 twitch.tv/aaronjaureguii\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "titulo": "Así se CELEBRA una misión en GTA 6",
+    "credito": "🎥 twitch.tv/aaronjaureguii"
+   },
+   "ficha_id": "t-aaronjaureguii"
+  },
+  "video_id": "CdGPKbN4GWo",
   "registrado": true
  }
 ]
