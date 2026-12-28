@@ -253,8 +253,8 @@
   origen: twitch
   twitch_login: lamejorclase
   broadcaster_id: '598808171'
-  seguidores: 67124
-  seguidores_leidos: '2026-12-15'
+  seguidores: 67193
+  seguidores_leidos: '2026-12-28'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -280,7 +280,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-12-17'
+  vence: '2026-12-30'
   estado: vigente
   uso: produccion
   publicable: true
@@ -743,7 +743,7 @@
   origen: twitch
   twitch_login: miriam_petricor
   broadcaster_id: '577594813'
-  seguidores: 90317
+  seguidores: 90316
   seguidores_leidos: '2026-12-28'
   juego: GTA 6
   reglas:
@@ -2905,8 +2905,8 @@
   origen: twitch
   twitch_login: mastervland
   broadcaster_id: '120779507'
-  seguidores: 11527
-  seguidores_leidos: '2026-12-25'
+  seguidores: 11526
+  seguidores_leidos: '2026-12-28'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -2932,7 +2932,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-12-27'
+  vence: '2026-12-30'
   estado: vigente
   uso: produccion
   publicable: true
@@ -3356,7 +3356,7 @@
   origen: twitch
   twitch_login: wiccanatv
   broadcaster_id: '108034822'
-  seguidores: 5458
+  seguidores: 5459
   seguidores_leidos: '2026-12-28'
   juego: GTA 6
   reglas:

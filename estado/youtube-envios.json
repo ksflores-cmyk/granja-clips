@@ -2122,6 +2122,43 @@
    "ficha_id": "t-jade-hanami"
   },
   "video_id": "_41m0wnKF6U",
+  "registrado": true,
+  "publico": true
+ },
+ {
+  "id": "shorts|121|2026-12-28T17:30:00.000Z",
+  "plataforma": "shorts",
+  "via": "youtube",
+  "toma": 121,
+  "dueAt": "2026-12-28T17:30:00.000Z",
+  "estado": "creado",
+  "titulo": "LAMEJORCLASE se infiltra en el AEROPUERTO",
+  "creado_en": "2026-12-28T17:07:00.318866+00:00",
+  "datos": {
+   "toma": {
+    "numero": 121,
+    "claves": [
+     "SmokyJollyBasenjiHassaanChop-bpwxPJxnXWlaSfLp"
+    ],
+    "id_origen": "SmokyJollyBasenjiHassaanChop-bpwxPJxnXWlaSfLp",
+    "pilar": "primeras_veces",
+    "gancho": "Infiltración nocturna en el aeropuerto",
+    "duracion_s": 21.03,
+    "fuente_id": "t-lamejorclase",
+    "campana": "",
+    "historia": "",
+    "prueba": "corta-10-14:control",
+    "prueba_nota": "",
+    "nota_edicion": "spoiler: Gemini marcó spoiler: true"
+   },
+   "textos": {
+    "texto": "LAMEJORCLASE se infiltra en el AEROPUERTO\n\n🎥 twitch.tv/lamejorclase\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "titulo": "LAMEJORCLASE se infiltra en el AEROPUERTO",
+    "credito": "🎥 twitch.tv/lamejorclase"
+   },
+   "ficha_id": "t-lamejorclase"
+  },
+  "video_id": "wwQZA14Vabk",
   "registrado": true
  }
 ]
