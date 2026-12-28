@@ -743,7 +743,7 @@
   origen: twitch
   twitch_login: miriam_petricor
   broadcaster_id: '577594813'
-  seguidores: 90304
+  seguidores: 90307
   seguidores_leidos: '2026-12-27'
   juego: GTA 6
   reglas:
@@ -1397,8 +1397,8 @@
   origen: twitch
   twitch_login: amir19k
   broadcaster_id: '189694540'
-  seguidores: 115214
-  seguidores_leidos: '2026-12-22'
+  seguidores: 115360
+  seguidores_leidos: '2026-12-27'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -1424,7 +1424,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-12-24'
+  vence: '2026-12-29'
   estado: vigente
   uso: produccion
   publicable: true
@@ -2541,7 +2541,7 @@
   twitch_login: metapodparapresidente
   broadcaster_id: '564302532'
   seguidores: 88232
-  seguidores_leidos: '2026-12-26'
+  seguidores_leidos: '2026-12-27'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -2567,7 +2567,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-12-28'
+  vence: '2026-12-29'
   estado: vigente
   uso: produccion
   publicable: true
@@ -7333,7 +7333,7 @@
   origen: twitch
   twitch_login: mariemoone
   broadcaster_id: '415006721'
-  seguidores: 164185
+  seguidores: 164187
   seguidores_leidos: '2026-12-27'
   juego: GTA 6
   reglas:
@@ -8481,7 +8481,7 @@
   origen: twitch
   twitch_login: extremebreaker1
   broadcaster_id: '35978160'
-  seguidores: 41272
+  seguidores: 41271
   seguidores_leidos: '2026-12-27'
   juego: GTA 6
   reglas:
@@ -18362,7 +18362,7 @@
   origen: twitch
   twitch_login: raketer_
   broadcaster_id: '424605327'
-  seguidores: 1725
+  seguidores: 1726
   seguidores_leidos: '2026-12-27'
   juego: GTA 6
   reglas:
@@ -19141,8 +19141,8 @@
   origen: twitch
   twitch_login: horror_scream_
   broadcaster_id: '47563456'
-  seguidores: 8737
-  seguidores_leidos: '2026-12-26'
+  seguidores: 8735
+  seguidores_leidos: '2026-12-27'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -19168,7 +19168,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-12-28'
+  vence: '2026-12-29'
   estado: vigente
   uso: produccion
   publicable: true
@@ -26726,7 +26726,7 @@
   origen: twitch
   twitch_login: stifanuwu
   broadcaster_id: '990761403'
-  seguidores: 1133
+  seguidores: 1134
   seguidores_leidos: '2026-12-27'
   juego: GTA 6
   reglas:
