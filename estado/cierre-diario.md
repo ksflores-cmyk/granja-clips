@@ -2,6 +2,20 @@
 
 Lo escribe `.github/workflows/cierre-diario.yml` cada noche después de la corrida de las 23:00 GT y reemplaza lo que la tarea de Claude «Clips · Cierre diario» dejaba en cuartel-general (`estado/proyectos/clips.md`): desde Actions ya no se escribe allá. El Cuartel General lo lee aquí. Más nuevo arriba; se guardan 30 días.
 
+## 2026-12-27
+
+- Tomas del día: 1 (119 a 119) · posts: Shorts 1 · ciclos con toma: 1 de 11
+- Vistas de las 72 h (pisos): Shorts 5 531 (8 lecturas); 25 likes.
+- Arriba: toma 112 «Choque contra un camión» (t-lastsurvivorofcity, 14 s, 11:00 GT) 2 081 en Shorts. Abajo: toma 114 «Motociclista termina bajo un camión» (t-sergusvolk, 11 s, 16:00 GT) 46 en Shorts.
+- Lecturas: YouTube 14 de 14 videos.
+- Lección: Funcionó publicar a las 11:00 con ganchos de acción intensa, logrando una media de 1223.5 vistas.
+- Propuesta (no aplicada): (1) Publicar a las 11:00 en YouTube Shorts. (2) Usar ganchos tipo choque o accidente similares a la toma 112 con 2081 vistas. (3) Mantener una duración cercana a los 14 segundos. [Gemini gemini-3.5-flash-lite]
+- Vigilante: 2 relanzada(s), 0 problema(s).
+- Radar: 4 campañas nuevas (0 GTA 6; 0 de juegos sin choque con la marca), 8 cerradas, 9 streamers nuevos, 0 vetos nuevos
+- Alertas rojas abiertas: ninguna.
+- Minutos de Actions: 244 el 2026-12-26 (fabrica 157, vigilante 30, cierre-diario 29, radar 28); repo público, sin tope.
+- Para el Cuartel: Diario 2026-12-27 · 1 tomas · 5 531 vistas en 72 h · alertas rojas: 0.
+
 ## 2026-12-26
 
 - Tomas del día: 2 (117 a 118) · posts: Shorts 2 · ciclos con toma: 2 de 11
