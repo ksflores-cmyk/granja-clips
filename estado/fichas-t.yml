@@ -743,7 +743,7 @@
   origen: twitch
   twitch_login: miriam_petricor
   broadcaster_id: '577594813'
-  seguidores: 90316
+  seguidores: 90317
   seguidores_leidos: '2026-12-28'
   juego: GTA 6
   reglas:
@@ -3357,7 +3357,7 @@
   twitch_login: wiccanatv
   broadcaster_id: '108034822'
   seguidores: 5458
-  seguidores_leidos: '2026-12-27'
+  seguidores_leidos: '2026-12-28'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -3383,7 +3383,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-12-29'
+  vence: '2026-12-30'
   estado: vigente
   uso: produccion
   publicable: true
@@ -6431,7 +6431,7 @@
   origen: twitch
   twitch_login: jade_hanami
   broadcaster_id: '140612076'
-  seguidores: 5661
+  seguidores: 5662
   seguidores_leidos: '2026-12-28'
   juego: GTA 6
   reglas:
@@ -29883,7 +29883,7 @@
   origen: twitch
   twitch_login: noqueto
   broadcaster_id: '514211851'
-  seguidores: 5435
+  seguidores: 5436
   seguidores_leidos: '2026-12-28'
   juego: GTA 6
   reglas:
