@@ -2048,7 +2048,8 @@
   },
   "video_id": "2AyXhuYo_fk",
   "registrado": true,
-  "publico": true
+  "publico": true,
+  "cerrado": true
  },
  {
   "id": "shorts|119|2026-12-27T19:00:00.000Z",
@@ -2084,6 +2085,7 @@
    "ficha_id": "t-arandana-"
   },
   "video_id": "IGaPcnx9v_U",
-  "registrado": true
+  "registrado": true,
+  "publico": true
  }
 ]
