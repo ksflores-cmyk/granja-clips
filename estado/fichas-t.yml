@@ -743,7 +743,7 @@
   origen: twitch
   twitch_login: miriam_petricor
   broadcaster_id: '577594813'
-  seguidores: 90314
+  seguidores: 90316
   seguidores_leidos: '2026-12-28'
   juego: GTA 6
   reglas:
@@ -29883,7 +29883,7 @@
   origen: twitch
   twitch_login: noqueto
   broadcaster_id: '514211851'
-  seguidores: 5436
+  seguidores: 5435
   seguidores_leidos: '2026-12-28'
   juego: GTA 6
   reglas:
@@ -30040,3 +30040,44 @@
   notas: 'Ficha T generada por el buscador: sin permiso, con crédito. Sólo el clip
     de Twitch.'
   nombre_visible: Ivany10
+- id: t-sitel-03
+  tipo: T
+  creador: twitch.tv/sitel_03
+  credito: twitch.tv/sitel_03
+  origen: twitch
+  twitch_login: sitel_03
+  broadcaster_id: '626772852'
+  seguidores: 2985
+  seguidores_leidos: '2026-12-28'
+  juego: GTA 6
+  reglas:
+    duracion_s:
+    - 10
+    - 45
+    plataformas:
+    - shorts
+    - tiktok
+    - reels
+    permite_descarga: true
+    solo_clip: true
+    etiquetas_obligatorias:
+    - '#GTA6'
+    - '#GTAVI'
+    - '#GrandTheftAutoVI'
+    divulgacion: ninguna
+    audiencia: sin restricción
+  pilares:
+  - primeras_veces
+  - momentos
+  campana: null
+  tarifa_usd_por_mil: null
+  minimo_por_clip_usd: null
+  tope_por_clip_usd: null
+  presupuesto_restante: null
+  vence: '2026-12-30'
+  estado: vigente
+  uso: produccion
+  publicable: true
+  notas: 'Ficha T generada por el buscador: sin permiso, con crédito. Sólo el clip
+    de Twitch.'
+  nombre_visible: sitel_03

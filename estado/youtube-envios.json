@@ -2087,5 +2087,41 @@
   "video_id": "IGaPcnx9v_U",
   "registrado": true,
   "publico": true
+ },
+ {
+  "id": "shorts|120|2026-12-28T15:30:00.000Z",
+  "plataforma": "shorts",
+  "via": "youtube",
+  "toma": 120,
+  "dueAt": "2026-12-28T15:30:00.000Z",
+  "estado": "creado",
+  "titulo": "Así se pelea en una clase de yoga",
+  "creado_en": "2026-12-28T15:11:11.994290+00:00",
+  "datos": {
+   "toma": {
+    "numero": 120,
+    "claves": [
+     "RelatedBusySandpiperRiPepperonis-Nn4YFo0-Ts2rXLj3"
+    ],
+    "id_origen": "RelatedBusySandpiperRiPepperonis-Nn4YFo0-Ts2rXLj3",
+    "pilar": "primeras_veces",
+    "gancho": "Pelea intensa en clase de yoga",
+    "duracion_s": 14.0,
+    "fuente_id": "t-jade-hanami",
+    "campana": "",
+    "historia": "",
+    "prueba": "corta-10-14:corta",
+    "prueba_nota": "",
+    "nota_edicion": "spoiler: Gemini marcó spoiler: true; cinematica: Gemini marcó cinematica: true"
+   },
+   "textos": {
+    "texto": "Así se pelea en una clase de yoga\n\n🎥 twitch.tv/jade_hanami\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "titulo": "Así se pelea en una clase de yoga",
+    "credito": "🎥 twitch.tv/jade_hanami"
+   },
+   "ficha_id": "t-jade-hanami"
+  },
+  "video_id": "_41m0wnKF6U",
+  "registrado": true
  }
 ]
