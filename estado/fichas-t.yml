@@ -743,7 +743,7 @@
   origen: twitch
   twitch_login: miriam_petricor
   broadcaster_id: '577594813'
-  seguidores: 90247
+  seguidores: 90304
   seguidores_leidos: '2026-12-27'
   juego: GTA 6
   reglas:
@@ -4135,7 +4135,7 @@
   origen: twitch
   twitch_login: arandana_
   broadcaster_id: '274790501'
-  seguidores: 38944
+  seguidores: 38945
   seguidores_leidos: '2026-12-27'
   juego: GTA 6
   reglas:
@@ -6431,7 +6431,7 @@
   origen: twitch
   twitch_login: jade_hanami
   broadcaster_id: '140612076'
-  seguidores: 5659
+  seguidores: 5660
   seguidores_leidos: '2026-12-27'
   juego: GTA 6
   reglas:
@@ -7333,7 +7333,7 @@
   origen: twitch
   twitch_login: mariemoone
   broadcaster_id: '415006721'
-  seguidores: 164182
+  seguidores: 164185
   seguidores_leidos: '2026-12-27'
   juego: GTA 6
   reglas:
@@ -8481,7 +8481,7 @@
   origen: twitch
   twitch_login: extremebreaker1
   broadcaster_id: '35978160'
-  seguidores: 41270
+  seguidores: 41272
   seguidores_leidos: '2026-12-27'
   juego: GTA 6
   reglas:
@@ -10490,7 +10490,7 @@
   origen: twitch
   twitch_login: jazcooo
   broadcaster_id: '430264847'
-  seguidores: 8287
+  seguidores: 8288
   seguidores_leidos: '2026-12-27'
   juego: GTA 6
   reglas:
@@ -13278,8 +13278,8 @@
   origen: twitch
   twitch_login: pipivelez
   broadcaster_id: '236108989'
-  seguidores: 11367
-  seguidores_leidos: '2026-12-19'
+  seguidores: 11366
+  seguidores_leidos: '2026-12-27'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -13305,7 +13305,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-12-21'
+  vence: '2026-12-29'
   estado: vigente
   uso: produccion
   publicable: true
@@ -16271,7 +16271,7 @@
   origen: twitch
   twitch_login: valdesmike
   broadcaster_id: '611280389'
-  seguidores: 36006
+  seguidores: 36031
   seguidores_leidos: '2026-12-27'
   juego: GTA 6
   reglas:
@@ -20986,7 +20986,7 @@
   origen: twitch
   twitch_login: tokkkyo_
   broadcaster_id: '514368751'
-  seguidores: 18141
+  seguidores: 18142
   seguidores_leidos: '2026-12-27'
   juego: GTA 6
   reglas:
@@ -21806,7 +21806,7 @@
   origen: twitch
   twitch_login: soyediie
   broadcaster_id: '484365498'
-  seguidores: 3797
+  seguidores: 3796
   seguidores_leidos: '2026-12-27'
   juego: GTA 6
   reglas:
@@ -26726,8 +26726,8 @@
   origen: twitch
   twitch_login: stifanuwu
   broadcaster_id: '990761403'
-  seguidores: 1127
-  seguidores_leidos: '2026-12-26'
+  seguidores: 1133
+  seguidores_leidos: '2026-12-27'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -26753,7 +26753,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-12-28'
+  vence: '2026-12-29'
   estado: vigente
   uso: produccion
   publicable: true
@@ -26808,8 +26808,8 @@
   origen: twitch
   twitch_login: mremmy_
   broadcaster_id: '145124988'
-  seguidores: 3625
-  seguidores_leidos: '2026-12-21'
+  seguidores: 3623
+  seguidores_leidos: '2026-12-27'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -26835,7 +26835,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-12-23'
+  vence: '2026-12-29'
   estado: vigente
   uso: produccion
   publicable: true
@@ -29999,3 +29999,44 @@
   notas: 'Ficha T generada por el buscador: sin permiso, con crédito. Sólo el clip
     de Twitch.'
   nombre_visible: mr_queson
+- id: t-ivany10
+  tipo: T
+  creador: twitch.tv/ivany10
+  credito: twitch.tv/ivany10
+  origen: twitch
+  twitch_login: ivany10
+  broadcaster_id: '1349924733'
+  seguidores: 1267
+  seguidores_leidos: '2026-12-27'
+  juego: GTA 6
+  reglas:
+    duracion_s:
+    - 10
+    - 45
+    plataformas:
+    - shorts
+    - tiktok
+    - reels
+    permite_descarga: true
+    solo_clip: true
+    etiquetas_obligatorias:
+    - '#GTA6'
+    - '#GTAVI'
+    - '#GrandTheftAutoVI'
+    divulgacion: ninguna
+    audiencia: sin restricción
+  pilares:
+  - primeras_veces
+  - momentos
+  campana: null
+  tarifa_usd_por_mil: null
+  minimo_por_clip_usd: null
+  tope_por_clip_usd: null
+  presupuesto_restante: null
+  vence: '2026-12-29'
+  estado: vigente
+  uso: produccion
+  publicable: true
+  notas: 'Ficha T generada por el buscador: sin permiso, con crédito. Sólo el clip
+    de Twitch.'
+  nombre_visible: Ivany10
