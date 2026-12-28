@@ -743,7 +743,7 @@
   origen: twitch
   twitch_login: miriam_petricor
   broadcaster_id: '577594813'
-  seguidores: 90316
+  seguidores: 90319
   seguidores_leidos: '2026-12-28'
   juego: GTA 6
   reglas:
@@ -3069,7 +3069,7 @@
   origen: twitch
   twitch_login: angeloso93
   broadcaster_id: '498408159'
-  seguidores: 10851
+  seguidores: 10852
   seguidores_leidos: '2026-12-28'
   juego: GTA 6
   reglas:
@@ -4504,8 +4504,8 @@
   origen: twitch
   twitch_login: gordoliv
   broadcaster_id: '126394685'
-  seguidores: 24840
-  seguidores_leidos: '2026-12-23'
+  seguidores: 24845
+  seguidores_leidos: '2026-12-28'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -4531,7 +4531,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-12-25'
+  vence: '2026-12-30'
   estado: vigente
   uso: produccion
   publicable: true
@@ -12910,7 +12910,7 @@
   twitch_login: la_tribu_zombi
   broadcaster_id: '76456733'
   seguidores: 1027
-  seguidores_leidos: '2026-12-23'
+  seguidores_leidos: '2026-12-28'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -12936,7 +12936,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-12-25'
+  vence: '2026-12-30'
   estado: vigente
   uso: produccion
   publicable: true
@@ -29309,7 +29309,7 @@
   origen: twitch
   twitch_login: bushidoyu
   broadcaster_id: '401345736'
-  seguidores: 10283
+  seguidores: 10282
   seguidores_leidos: '2026-12-28'
   juego: GTA 6
   reglas:

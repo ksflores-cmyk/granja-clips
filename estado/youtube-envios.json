@@ -2159,6 +2159,43 @@
    "ficha_id": "t-lamejorclase"
   },
   "video_id": "wwQZA14Vabk",
+  "registrado": true,
+  "publico": true
+ },
+ {
+  "id": "shorts|122|2026-12-28T19:00:00.000Z",
+  "plataforma": "shorts",
+  "via": "youtube",
+  "toma": 122,
+  "dueAt": "2026-12-28T19:00:00.000Z",
+  "estado": "creado",
+  "titulo": "Qué pasa si conduces mal en Vice Beach",
+  "creado_en": "2026-12-28T18:10:33.590909+00:00",
+  "datos": {
+   "toma": {
+    "numero": 122,
+    "claves": [
+     "EnjoyableJazzyDolphinBudStar-VqAu_3P6zg9wGqTw"
+    ],
+    "id_origen": "EnjoyableJazzyDolphinBudStar-VqAu_3P6zg9wGqTw",
+    "pilar": "primeras_veces",
+    "gancho": "Choque frontal en Vice Beach",
+    "duracion_s": 10.0,
+    "fuente_id": "t-la-tribu-zombi",
+    "campana": "",
+    "historia": "",
+    "prueba": "corta-10-14:corta",
+    "prueba_nota": "",
+    "nota_edicion": ""
+   },
+   "textos": {
+    "texto": "Qué pasa si conduces mal en Vice Beach\n\n🎥 twitch.tv/la_tribu_zombi\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "titulo": "Qué pasa si conduces mal en Vice Beach",
+    "credito": "🎥 twitch.tv/la_tribu_zombi"
+   },
+   "ficha_id": "t-la-tribu-zombi"
+  },
+  "video_id": "XHYR3ipgLJA",
   "registrado": true
  }
 ]
