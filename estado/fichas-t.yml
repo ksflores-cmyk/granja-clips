@@ -294,7 +294,7 @@
   origen: twitch
   twitch_login: mada
   broadcaster_id: '59667627'
-  seguidores: 72414
+  seguidores: 72412
   seguidores_leidos: '2026-12-29'
   juego: GTA 6
   reglas:
@@ -580,7 +580,7 @@
   origen: twitch
   twitch_login: aaronjaureguii
   broadcaster_id: '1382351624'
-  seguidores: 39772
+  seguidores: 39773
   seguidores_leidos: '2026-12-29'
   juego: GTA 6
   reglas:
@@ -3397,7 +3397,7 @@
   origen: twitch
   twitch_login: donangelillo
   broadcaster_id: '513440587'
-  seguidores: 34385
+  seguidores: 34387
   seguidores_leidos: '2026-12-29'
   juego: GTA 6
   reglas:
@@ -4053,7 +4053,7 @@
   origen: twitch
   twitch_login: pupidechocolate
   broadcaster_id: '1394920083'
-  seguidores: 31438
+  seguidores: 31439
   seguidores_leidos: '2026-12-29'
   juego: GTA 6
   reglas:
@@ -10080,8 +10080,8 @@
   origen: twitch
   twitch_login: nuriapikotre
   broadcaster_id: '243696791'
-  seguidores: 3158
-  seguidores_leidos: '2026-12-28'
+  seguidores: 3163
+  seguidores_leidos: '2026-12-29'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -10107,7 +10107,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-12-30'
+  vence: '2026-12-31'
   estado: vigente
   uso: produccion
   publicable: true
@@ -14713,7 +14713,7 @@
   origen: twitch
   twitch_login: itamich
   broadcaster_id: '171138951'
-  seguidores: 13599
+  seguidores: 13600
   seguidores_leidos: '2026-12-29'
   juego: GTA 6
   reglas:
@@ -16271,8 +16271,8 @@
   origen: twitch
   twitch_login: valdesmike
   broadcaster_id: '611280389'
-  seguidores: 36050
-  seguidores_leidos: '2026-12-28'
+  seguidores: 36053
+  seguidores_leidos: '2026-12-29'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -16298,7 +16298,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-12-30'
+  vence: '2026-12-31'
   estado: vigente
   uso: produccion
   publicable: true
@@ -28079,7 +28079,7 @@
   origen: twitch
   twitch_login: nezumivy
   broadcaster_id: '143655015'
-  seguidores: 167689
+  seguidores: 167690
   seguidores_leidos: '2026-12-29'
   juego: League of Legends
   reglas:
