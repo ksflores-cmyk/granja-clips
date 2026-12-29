@@ -253,7 +253,7 @@
   origen: twitch
   twitch_login: lamejorclase
   broadcaster_id: '598808171'
-  seguidores: 67196
+  seguidores: 67204
   seguidores_leidos: '2026-12-29'
   juego: GTA 6
   reglas:
@@ -580,7 +580,7 @@
   origen: twitch
   twitch_login: aaronjaureguii
   broadcaster_id: '1382351624'
-  seguidores: 39763
+  seguidores: 39762
   seguidores_leidos: '2026-12-29'
   juego: GTA 6
   reglas:
@@ -3069,7 +3069,7 @@
   origen: twitch
   twitch_login: angeloso93
   broadcaster_id: '498408159'
-  seguidores: 10854
+  seguidores: 10856
   seguidores_leidos: '2026-12-29'
   juego: GTA 6
   reglas:
@@ -4135,7 +4135,7 @@
   origen: twitch
   twitch_login: arandana_
   broadcaster_id: '274790501'
-  seguidores: 38955
+  seguidores: 38956
   seguidores_leidos: '2026-12-29'
   juego: GTA 6
   reglas:
@@ -23816,7 +23816,7 @@
   twitch_login: ruviola
   broadcaster_id: '193724869'
   seguidores: 4925
-  seguidores_leidos: '2026-12-28'
+  seguidores_leidos: '2026-12-29'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -23842,7 +23842,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-12-30'
+  vence: '2026-12-31'
   estado: vigente
   uso: produccion
   publicable: true
@@ -28079,7 +28079,7 @@
   origen: twitch
   twitch_login: nezumivy
   broadcaster_id: '143655015'
-  seguidores: 167679
+  seguidores: 167682
   seguidores_leidos: '2026-12-29'
   juego: GTA 6
   reglas:
@@ -30368,3 +30368,44 @@
   notas: 'Ficha T generada por el buscador: sin permiso, con crédito. Sólo el clip
     de Twitch.'
   nombre_visible: ChayanneGamer_
+- id: t-bymorty-lives
+  tipo: T
+  creador: twitch.tv/bymorty_lives
+  credito: twitch.tv/bymorty_lives
+  origen: twitch
+  twitch_login: bymorty_lives
+  broadcaster_id: '468182123'
+  seguidores: 1227
+  seguidores_leidos: '2026-12-29'
+  juego: GTA 6
+  reglas:
+    duracion_s:
+    - 10
+    - 45
+    plataformas:
+    - shorts
+    - tiktok
+    - reels
+    permite_descarga: true
+    solo_clip: true
+    etiquetas_obligatorias:
+    - '#GTA6'
+    - '#GTAVI'
+    - '#GrandTheftAutoVI'
+    divulgacion: ninguna
+    audiencia: sin restricción
+  pilares:
+  - primeras_veces
+  - momentos
+  campana: null
+  tarifa_usd_por_mil: null
+  minimo_por_clip_usd: null
+  tope_por_clip_usd: null
+  presupuesto_restante: null
+  vence: '2026-12-31'
+  estado: vigente
+  uso: produccion
+  publicable: true
+  notas: 'Ficha T generada por el buscador: sin permiso, con crédito. Sólo el clip
+    de Twitch.'
+  nombre_visible: ByMorty_LIVES
