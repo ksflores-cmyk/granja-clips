@@ -294,7 +294,7 @@
   origen: twitch
   twitch_login: mada
   broadcaster_id: '59667627'
-  seguidores: 72412
+  seguidores: 72414
   seguidores_leidos: '2026-12-29'
   juego: GTA 6
   reglas:
@@ -580,7 +580,7 @@
   origen: twitch
   twitch_login: aaronjaureguii
   broadcaster_id: '1382351624'
-  seguidores: 39763
+  seguidores: 39764
   seguidores_leidos: '2026-12-29'
   juego: GTA 6
   reglas:
@@ -2905,8 +2905,8 @@
   origen: twitch
   twitch_login: mastervland
   broadcaster_id: '120779507'
-  seguidores: 11526
-  seguidores_leidos: '2026-12-28'
+  seguidores: 11527
+  seguidores_leidos: '2026-12-29'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -2932,7 +2932,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-12-30'
+  vence: '2026-12-31'
   estado: vigente
   uso: produccion
   publicable: true
@@ -12335,7 +12335,7 @@
   origen: twitch
   twitch_login: hornetsparta
   broadcaster_id: '800922801'
-  seguidores: 10834
+  seguidores: 10835
   seguidores_leidos: '2026-12-29'
   juego: GTA 6
   reglas:
@@ -18116,8 +18116,8 @@
   origen: twitch
   twitch_login: callofmiikels_
   broadcaster_id: '1557372931'
-  seguidores: 1181
-  seguidores_leidos: '2026-12-20'
+  seguidores: 1420
+  seguidores_leidos: '2026-12-29'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -18143,7 +18143,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-12-22'
+  vence: '2026-12-31'
   estado: vigente
   uso: produccion
   publicable: true
@@ -28079,7 +28079,7 @@
   origen: twitch
   twitch_login: nezumivy
   broadcaster_id: '143655015'
-  seguidores: 167682
+  seguidores: 167684
   seguidores_leidos: '2026-12-29'
   juego: GTA 6
   reglas:
