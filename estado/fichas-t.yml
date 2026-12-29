@@ -8563,7 +8563,7 @@
   origen: twitch
   twitch_login: elkirols
   broadcaster_id: '158144220'
-  seguidores: 15384
+  seguidores: 15385
   seguidores_leidos: '2026-12-29'
   juego: GTA 6
   reglas:
@@ -18116,7 +18116,7 @@
   origen: twitch
   twitch_login: callofmiikels_
   broadcaster_id: '1557372931'
-  seguidores: 1419
+  seguidores: 1420
   seguidores_leidos: '2026-12-29'
   juego: GTA 6
   reglas:
@@ -30211,8 +30211,8 @@
   origen: twitch
   twitch_login: flopick3
   broadcaster_id: '157538611'
-  seguidores: 1477
-  seguidores_leidos: '2026-12-28'
+  seguidores: 1476
+  seguidores_leidos: '2026-12-29'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -30238,7 +30238,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-12-30'
+  vence: '2026-12-31'
   estado: vigente
   uso: produccion
   publicable: true
