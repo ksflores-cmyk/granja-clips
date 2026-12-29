@@ -661,7 +661,7 @@
   origen: twitch
   twitch_login: darcfalcon13
   broadcaster_id: '803417396'
-  seguidores: 9233
+  seguidores: 9236
   seguidores_leidos: '2026-12-28'
   juego: GTA 6
   reglas:
@@ -1520,7 +1520,7 @@
   origen: twitch
   twitch_login: superblazing_
   broadcaster_id: '573251394'
-  seguidores: 29436
+  seguidores: 29442
   seguidores_leidos: '2026-12-28'
   juego: GTA 6
   reglas:
@@ -4053,7 +4053,7 @@
   origen: twitch
   twitch_login: pupidechocolate
   broadcaster_id: '1394920083'
-  seguidores: 31429
+  seguidores: 31433
   seguidores_leidos: '2026-12-28'
   juego: GTA 6
   reglas:
@@ -4135,8 +4135,8 @@
   origen: twitch
   twitch_login: arandana_
   broadcaster_id: '274790501'
-  seguidores: 38945
-  seguidores_leidos: '2026-12-27'
+  seguidores: 38948
+  seguidores_leidos: '2026-12-28'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -4162,7 +4162,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-12-29'
+  vence: '2026-12-30'
   estado: vigente
   uso: produccion
   publicable: true
@@ -8563,8 +8563,8 @@
   origen: twitch
   twitch_login: elkirols
   broadcaster_id: '158144220'
-  seguidores: 15337
-  seguidores_leidos: '2026-12-24'
+  seguidores: 15382
+  seguidores_leidos: '2026-12-28'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -8590,7 +8590,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-12-26'
+  vence: '2026-12-30'
   estado: vigente
   uso: produccion
   publicable: true
@@ -8645,7 +8645,7 @@
   origen: twitch
   twitch_login: luuuklz
   broadcaster_id: '523267558'
-  seguidores: 80912
+  seguidores: 80914
   seguidores_leidos: '2026-12-28'
   juego: GTA 6
   reglas:
@@ -11351,7 +11351,7 @@
   origen: twitch
   twitch_login: georgierican
   broadcaster_id: '912945567'
-  seguidores: 13699
+  seguidores: 13698
   seguidores_leidos: '2026-12-28'
   juego: GTA 6
   reglas:
@@ -12048,7 +12048,7 @@
   origen: twitch
   twitch_login: dokamdave
   broadcaster_id: '409898151'
-  seguidores: 74309
+  seguidores: 74308
   seguidores_leidos: '2026-12-28'
   juego: GTA 6
   reglas:
@@ -15205,8 +15205,8 @@
   origen: twitch
   twitch_login: fleurha
   broadcaster_id: '512567495'
-  seguidores: 4387
-  seguidores_leidos: '2026-12-16'
+  seguidores: 4384
+  seguidores_leidos: '2026-12-28'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -15232,7 +15232,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-12-18'
+  vence: '2026-12-30'
   estado: vigente
   uso: produccion
   publicable: true
@@ -19141,7 +19141,7 @@
   origen: twitch
   twitch_login: horror_scream_
   broadcaster_id: '47563456'
-  seguidores: 8735
+  seguidores: 8734
   seguidores_leidos: '2026-12-28'
   juego: GTA 6
   reglas:
@@ -20986,7 +20986,7 @@
   origen: twitch
   twitch_login: tokkkyo_
   broadcaster_id: '514368751'
-  seguidores: 18144
+  seguidores: 18145
   seguidores_leidos: '2026-12-28'
   juego: GTA 6
   reglas:
@@ -22872,8 +22872,8 @@
   origen: twitch
   twitch_login: galitta
   broadcaster_id: '190032178'
-  seguidores: 15370
-  seguidores_leidos: '2026-12-15'
+  seguidores: 15356
+  seguidores_leidos: '2026-12-28'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -22899,7 +22899,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-12-17'
+  vence: '2026-12-30'
   estado: vigente
   uso: produccion
   publicable: true
@@ -28079,7 +28079,7 @@
   origen: twitch
   twitch_login: nezumivy
   broadcaster_id: '143655015'
-  seguidores: 167638
+  seguidores: 167641
   seguidores_leidos: '2026-12-28'
   juego: GTA 6
   reglas:
@@ -30327,3 +30327,44 @@
   notas: 'Ficha T generada por el buscador: sin permiso, con crédito. Sólo el clip
     de Twitch.'
   nombre_visible: yissvtuber
+- id: t-chayannegamer-
+  tipo: T
+  creador: twitch.tv/chayannegamer_
+  credito: twitch.tv/chayannegamer_
+  origen: twitch
+  twitch_login: chayannegamer_
+  broadcaster_id: '769981313'
+  seguidores: 1388
+  seguidores_leidos: '2026-12-28'
+  juego: GTA 6
+  reglas:
+    duracion_s:
+    - 10
+    - 45
+    plataformas:
+    - shorts
+    - tiktok
+    - reels
+    permite_descarga: true
+    solo_clip: true
+    etiquetas_obligatorias:
+    - '#GTA6'
+    - '#GTAVI'
+    - '#GrandTheftAutoVI'
+    divulgacion: ninguna
+    audiencia: sin restricción
+  pilares:
+  - primeras_veces
+  - momentos
+  campana: null
+  tarifa_usd_por_mil: null
+  minimo_por_clip_usd: null
+  tope_por_clip_usd: null
+  presupuesto_restante: null
+  vence: '2026-12-30'
+  estado: vigente
+  uso: produccion
+  publicable: true
+  notas: 'Ficha T generada por el buscador: sin permiso, con crédito. Sólo el clip
+    de Twitch.'
+  nombre_visible: ChayanneGamer_
