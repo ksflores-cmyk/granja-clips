@@ -2200,7 +2200,8 @@
   },
   "video_id": "XHYR3ipgLJA",
   "registrado": true,
-  "publico": true
+  "publico": true,
+  "cerrado": true
  },
  {
   "id": "shorts|123|2026-12-28T22:30:00.000Z",
@@ -2237,7 +2238,8 @@
   },
   "video_id": "CdGPKbN4GWo",
   "registrado": true,
-  "publico": true
+  "publico": true,
+  "cerrado": true
  },
  {
   "id": "shorts|124|2026-12-29T19:00:00.000Z",
@@ -2273,6 +2275,43 @@
    "ficha_id": "t-metapodparapresidente"
   },
   "video_id": "uTasbUMOcjQ",
+  "registrado": true,
+  "publico": true
+ },
+ {
+  "id": "shorts|125|2026-12-30T01:30:00.000Z",
+  "plataforma": "shorts",
+  "via": "youtube",
+  "toma": 125,
+  "dueAt": "2026-12-30T01:30:00.000Z",
+  "estado": "creado",
+  "titulo": "Qué le pasó a la partida de ADCSHIIRO",
+  "creado_en": "2026-12-30T01:09:52.678379+00:00",
+  "datos": {
+   "toma": {
+    "numero": 125,
+    "claves": [
+     "NurturingHorribleOilDoritosChip-4Nlr5wvxgP7i7Qnn"
+    ],
+    "id_origen": "NurturingHorribleOilDoritosChip-4Nlr5wvxgP7i7Qnn",
+    "pilar": "primeras_veces",
+    "gancho": "Ataque de risa en partida",
+    "duracion_s": 19.5,
+    "fuente_id": "t-adcshiiro",
+    "campana": "",
+    "historia": "",
+    "prueba": "corta-10-14:control",
+    "prueba_nota": "",
+    "nota_edicion": ""
+   },
+   "textos": {
+    "texto": "Qué le pasó a la partida de ADCSHIIRO\n\n🎥 twitch.tv/adcshiiro\n#LeagueOfLegends #Gaming #Clips",
+    "titulo": "Qué le pasó a la partida de ADCSHIIRO",
+    "credito": "🎥 twitch.tv/adcshiiro"
+   },
+   "ficha_id": "t-adcshiiro"
+  },
+  "video_id": "THpI9hjHtNI",
   "registrado": true
  }
 ]
