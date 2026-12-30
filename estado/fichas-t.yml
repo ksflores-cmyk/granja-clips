@@ -253,8 +253,8 @@
   origen: twitch
   twitch_login: lamejorclase
   broadcaster_id: '598808171'
-  seguidores: 67211
-  seguidores_leidos: '2026-12-29'
+  seguidores: 67210
+  seguidores_leidos: '2026-12-30'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -280,7 +280,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-12-31'
+  vence: '2027-01-01'
   estado: vigente
   uso: produccion
   publicable: true
@@ -294,8 +294,8 @@
   origen: twitch
   twitch_login: mada
   broadcaster_id: '59667627'
-  seguidores: 72411
-  seguidores_leidos: '2026-12-29'
+  seguidores: 72415
+  seguidores_leidos: '2026-12-30'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -321,7 +321,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-12-31'
+  vence: '2027-01-01'
   estado: vigente
   uso: produccion
   publicable: true
@@ -2173,8 +2173,8 @@
   origen: twitch
   twitch_login: ikiimartin
   broadcaster_id: '484249913'
-  seguidores: 111380
-  seguidores_leidos: '2026-12-28'
+  seguidores: 111409
+  seguidores_leidos: '2026-12-30'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -2200,7 +2200,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-12-30'
+  vence: '2027-01-01'
   estado: vigente
   uso: produccion
   publicable: true
@@ -4135,8 +4135,8 @@
   origen: twitch
   twitch_login: arandana_
   broadcaster_id: '274790501'
-  seguidores: 38960
-  seguidores_leidos: '2026-12-29'
+  seguidores: 38970
+  seguidores_leidos: '2026-12-30'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -4162,7 +4162,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-12-31'
+  vence: '2027-01-01'
   estado: vigente
   uso: produccion
   publicable: true
@@ -4258,8 +4258,8 @@
   origen: twitch
   twitch_login: sharkborjaesp
   broadcaster_id: '432380296'
-  seguidores: 7579
-  seguidores_leidos: '2026-12-02'
+  seguidores: 7797
+  seguidores_leidos: '2026-12-30'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -4285,7 +4285,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-12-04'
+  vence: '2027-01-01'
   estado: vigente
   uso: produccion
   publicable: true
@@ -7169,8 +7169,8 @@
   origen: twitch
   twitch_login: densitta
   broadcaster_id: '727834726'
-  seguidores: 23652
-  seguidores_leidos: '2026-12-29'
+  seguidores: 23672
+  seguidores_leidos: '2026-12-30'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -7196,7 +7196,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-12-31'
+  vence: '2027-01-01'
   estado: vigente
   uso: produccion
   publicable: true
@@ -7538,8 +7538,8 @@
   origen: twitch
   twitch_login: saratail
   broadcaster_id: '846855056'
-  seguidores: 18938
-  seguidores_leidos: '2026-11-27'
+  seguidores: 19279
+  seguidores_leidos: '2026-12-30'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -7565,7 +7565,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-11-29'
+  vence: '2027-01-01'
   estado: vigente
   uso: produccion
   publicable: true
@@ -25127,8 +25127,8 @@
   origen: twitch
   twitch_login: annysooul
   broadcaster_id: '752493219'
-  seguidores: 2353
-  seguidores_leidos: '2026-12-28'
+  seguidores: 2382
+  seguidores_leidos: '2026-12-30'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -25154,7 +25154,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-12-30'
+  vence: '2027-01-01'
   estado: vigente
   uso: produccion
   publicable: true
@@ -30778,3 +30778,44 @@
   notas: 'Ficha T generada por el buscador: sin permiso, con crédito. Sólo el clip
     de Twitch.'
   nombre_visible: NieRzu
+- id: t-monkeydepilsen
+  tipo: T
+  creador: twitch.tv/monkeydepilsen
+  credito: twitch.tv/monkeydepilsen
+  origen: twitch
+  twitch_login: monkeydepilsen
+  broadcaster_id: '716982959'
+  seguidores: 1575
+  seguidores_leidos: '2026-12-30'
+  juego: GTA 6
+  reglas:
+    duracion_s:
+    - 10
+    - 45
+    plataformas:
+    - shorts
+    - tiktok
+    - reels
+    permite_descarga: true
+    solo_clip: true
+    etiquetas_obligatorias:
+    - '#GTA6'
+    - '#GTAVI'
+    - '#GrandTheftAutoVI'
+    divulgacion: ninguna
+    audiencia: sin restricción
+  pilares:
+  - primeras_veces
+  - momentos
+  campana: null
+  tarifa_usd_por_mil: null
+  minimo_por_clip_usd: null
+  tope_por_clip_usd: null
+  presupuesto_restante: null
+  vence: '2027-01-01'
+  estado: vigente
+  uso: produccion
+  publicable: true
+  notas: 'Ficha T generada por el buscador: sin permiso, con crédito. Sólo el clip
+    de Twitch.'
+  nombre_visible: MonkeyDePilsen
