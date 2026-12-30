@@ -2,6 +2,20 @@
 
 Lo escribe `.github/workflows/cierre-diario.yml` cada noche después de la corrida de las 23:00 GT y reemplaza lo que la tarea de Claude «Clips · Cierre diario» dejaba en cuartel-general (`estado/proyectos/clips.md`): desde Actions ya no se escribe allá. El Cuartel General lo lee aquí. Más nuevo arriba; se guardan 30 días.
 
+## 2026-12-29
+
+- Tomas del día: 3 (124 a 126) · posts: Shorts 3 · ciclos con toma: 3 de 11
+- Vistas de las 72 h (pisos): Shorts 1 988 (5 lecturas); 19 likes.
+- Arriba: toma 123 «Celebración extrema tras la misión» (t-aaronjaureguii, 29.8 s, 16:30 GT) 821 en Shorts. Abajo: toma 122 «Choque frontal en Vice Beach» (t-la-tribu-zombi, 10 s, 13:00 GT) 55 en Shorts.
+- Lecturas: YouTube 10 de 10 videos.
+- Lección: Funcionó la hora 16:30 en Shorts con la toma 123 alcanzando 821 vistas gracias a una celebración extrema.
+- Propuesta (no aplicada): (1) Publicar a las 16:30 en YouTube Shorts. (2) Usar ganchos basados en celebraciones extremas. [Gemini gemini-3.5-flash-lite]
+- Vigilante: 2 relanzada(s), 0 problema(s).
+- Radar: 10 campañas nuevas (0 GTA 6; 3 de juegos sin choque con la marca), 15 cerradas, 8 streamers nuevos, 0 vetos nuevos
+- Alertas rojas abiertas: ninguna.
+- Minutos de Actions: 251 el 2026-12-28 (fabrica 167, cierre-diario 28, vigilante 28, radar 27); repo público, sin tope.
+- Para el Cuartel: Diario 2026-12-29 · 3 tomas · 1 988 vistas en 72 h · alertas rojas: 0.
+
 ## 2026-12-28
 
 - Tomas del día: 4 (120 a 123) · posts: Shorts 4 · ciclos con toma: 4 de 11
