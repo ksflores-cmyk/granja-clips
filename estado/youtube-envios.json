@@ -2351,5 +2351,41 @@
   "video_id": "sHZ3YtGswp0",
   "registrado": true,
   "publico": true
+ },
+ {
+  "id": "shorts|127|2026-12-30T19:00:00.000Z",
+  "plataforma": "shorts",
+  "via": "youtube",
+  "toma": 127,
+  "dueAt": "2026-12-30T19:00:00.000Z",
+  "estado": "creado",
+  "titulo": "«El primer stream de 2027 va a ser de 5 horas, ¿ya?», dice ARANDANA",
+  "creado_en": "2026-12-30T18:11:21.855831+00:00",
+  "datos": {
+   "toma": {
+    "numero": 127,
+    "claves": [
+     "SecretiveShakingClintmullinsNerfRedBlaster-_jry6ApMXh2dFqnj"
+    ],
+    "id_origen": "SecretiveShakingClintmullinsNerfRedBlaster-_jry6ApMXh2dFqnj",
+    "pilar": "primeras_veces",
+    "gancho": "Stream de diez horas",
+    "duracion_s": 12.0,
+    "fuente_id": "t-arandana-",
+    "campana": "",
+    "historia": "",
+    "prueba": "corta-10-14:control",
+    "prueba_nota": "",
+    "nota_edicion": ""
+   },
+   "textos": {
+    "texto": "«El primer stream de 2027 va a ser de 5 horas, ¿ya?», dice ARANDANA\n\n🎥 twitch.tv/arandana_\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "titulo": "«El primer stream de 2027 va a ser de 5 horas, ¿ya?», dice ARANDANA",
+    "credito": "🎥 twitch.tv/arandana_"
+   },
+   "ficha_id": "t-arandana-"
+  },
+  "video_id": "Z3oHRsHx-tQ",
+  "registrado": true
  }
 ]
