@@ -253,7 +253,7 @@
   origen: twitch
   twitch_login: lamejorclase
   broadcaster_id: '598808171'
-  seguidores: 67214
+  seguidores: 67217
   seguidores_leidos: '2026-12-30'
   juego: GTA 6
   reglas:
@@ -2173,7 +2173,7 @@
   origen: twitch
   twitch_login: ikiimartin
   broadcaster_id: '484249913'
-  seguidores: 111409
+  seguidores: 111410
   seguidores_leidos: '2026-12-30'
   juego: GTA 6
   reglas:
@@ -7169,7 +7169,7 @@
   origen: twitch
   twitch_login: densitta
   broadcaster_id: '727834726'
-  seguidores: 23672
+  seguidores: 23674
   seguidores_leidos: '2026-12-30'
   juego: GTA 6
   reglas:
@@ -8481,8 +8481,8 @@
   origen: twitch
   twitch_login: extremebreaker1
   broadcaster_id: '35978160'
-  seguidores: 41272
-  seguidores_leidos: '2026-12-28'
+  seguidores: 41270
+  seguidores_leidos: '2026-12-30'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -8508,7 +8508,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-12-30'
+  vence: '2027-01-01'
   estado: vigente
   uso: produccion
   publicable: true
@@ -11146,8 +11146,8 @@
   origen: twitch
   twitch_login: minimuhyt
   broadcaster_id: '114555326'
-  seguidores: 37178
-  seguidores_leidos: '2026-12-23'
+  seguidores: 37175
+  seguidores_leidos: '2026-12-30'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -11173,7 +11173,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-12-25'
+  vence: '2027-01-01'
   estado: vigente
   uso: produccion
   publicable: true
@@ -12335,8 +12335,8 @@
   origen: twitch
   twitch_login: hornetsparta
   broadcaster_id: '800922801'
-  seguidores: 10835
-  seguidores_leidos: '2026-12-29'
+  seguidores: 10836
+  seguidores_leidos: '2026-12-30'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -12362,7 +12362,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-12-31'
+  vence: '2027-01-01'
   estado: vigente
   uso: produccion
   publicable: true
@@ -28489,8 +28489,8 @@
   origen: twitch
   twitch_login: luansunshine
   broadcaster_id: '807633932'
-  seguidores: 6811
-  seguidores_leidos: '2026-12-24'
+  seguidores: 6823
+  seguidores_leidos: '2026-12-30'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -28516,7 +28516,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-12-26'
+  vence: '2027-01-01'
   estado: vigente
   uso: produccion
   publicable: true
