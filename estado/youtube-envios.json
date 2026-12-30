@@ -2312,6 +2312,43 @@
    "ficha_id": "t-adcshiiro"
   },
   "video_id": "THpI9hjHtNI",
+  "registrado": true,
+  "publico": true
+ },
+ {
+  "id": "shorts|126|2026-12-30T04:00:00.000Z",
+  "plataforma": "shorts",
+  "via": "youtube",
+  "toma": 126,
+  "dueAt": "2026-12-30T04:00:00.000Z",
+  "estado": "creado",
+  "titulo": "DENSITTA descubre por qué no debes conducir así",
+  "creado_en": "2026-12-30T03:08:28.320389+00:00",
+  "datos": {
+   "toma": {
+    "numero": 126,
+    "claves": [
+     "AntsyLightWrenchFeelsBadMan-RRIXFXKWzSqH_afb"
+    ],
+    "id_origen": "AntsyLightWrenchFeelsBadMan-RRIXFXKWzSqH_afb",
+    "pilar": "primeras_veces",
+    "gancho": "Salto al río en moto",
+    "duracion_s": 11.0,
+    "fuente_id": "t-densitta",
+    "campana": "",
+    "historia": "",
+    "prueba": "corta-10-14:corta",
+    "prueba_nota": "",
+    "nota_edicion": ""
+   },
+   "textos": {
+    "texto": "DENSITTA descubre por qué no debes conducir así\n\n🎥 twitch.tv/densitta\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "titulo": "DENSITTA descubre por qué no debes conducir así",
+    "credito": "🎥 twitch.tv/densitta"
+   },
+   "ficha_id": "t-densitta"
+  },
+  "video_id": "sHZ3YtGswp0",
   "registrado": true
  }
 ]

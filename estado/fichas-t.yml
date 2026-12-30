@@ -3397,7 +3397,7 @@
   origen: twitch
   twitch_login: donangelillo
   broadcaster_id: '513440587'
-  seguidores: 34395
+  seguidores: 34399
   seguidores_leidos: '2026-12-29'
   juego: GTA 6
   reglas:
@@ -4135,7 +4135,7 @@
   origen: twitch
   twitch_login: arandana_
   broadcaster_id: '274790501'
-  seguidores: 38957
+  seguidores: 38960
   seguidores_leidos: '2026-12-29'
   juego: GTA 6
   reglas:
@@ -5160,7 +5160,7 @@
   origen: twitch
   twitch_login: manulanda
   broadcaster_id: '76344981'
-  seguidores: 6883
+  seguidores: 6888
   seguidores_leidos: '2026-12-29'
   juego: GTA 6
   reglas:
@@ -8522,8 +8522,8 @@
   origen: twitch
   twitch_login: nicolefonseca08
   broadcaster_id: '517940242'
-  seguidores: 51955
-  seguidores_leidos: '2026-12-18'
+  seguidores: 51978
+  seguidores_leidos: '2026-12-29'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -8549,7 +8549,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-12-20'
+  vence: '2026-12-31'
   estado: vigente
   uso: produccion
   publicable: true
@@ -8563,7 +8563,7 @@
   origen: twitch
   twitch_login: elkirols
   broadcaster_id: '158144220'
-  seguidores: 15388
+  seguidores: 15395
   seguidores_leidos: '2026-12-29'
   juego: GTA 6
   reglas:
@@ -15205,8 +15205,8 @@
   origen: twitch
   twitch_login: fleurha
   broadcaster_id: '512567495'
-  seguidores: 4384
-  seguidores_leidos: '2026-12-28'
+  seguidores: 4387
+  seguidores_leidos: '2026-12-29'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -15232,7 +15232,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-12-30'
+  vence: '2026-12-31'
   estado: vigente
   uso: produccion
   publicable: true
@@ -17952,8 +17952,8 @@
   origen: twitch
   twitch_login: mrfranda
   broadcaster_id: '541775826'
-  seguidores: 1118
-  seguidores_leidos: '2026-12-21'
+  seguidores: 1120
+  seguidores_leidos: '2026-12-29'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -17979,7 +17979,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-12-23'
+  vence: '2026-12-31'
   estado: vigente
   uso: produccion
   publicable: true
@@ -20740,8 +20740,8 @@
   origen: twitch
   twitch_login: xamytc
   broadcaster_id: '565098819'
-  seguidores: 1974
-  seguidores_leidos: '2026-12-11'
+  seguidores: 1985
+  seguidores_leidos: '2026-12-29'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -20767,7 +20767,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-12-13'
+  vence: '2026-12-31'
   estado: vigente
   uso: produccion
   publicable: true
@@ -23405,8 +23405,8 @@
   origen: twitch
   twitch_login: spooniepaulie
   broadcaster_id: '738942645'
-  seguidores: 7536
-  seguidores_leidos: '2026-12-18'
+  seguidores: 7547
+  seguidores_leidos: '2026-12-29'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -23432,7 +23432,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-12-20'
+  vence: '2026-12-31'
   estado: vigente
   uso: produccion
   publicable: true
@@ -30737,3 +30737,44 @@
   notas: 'Ficha T generada por el buscador: sin permiso, con crédito. Sólo el clip
     de Twitch.'
   nombre_visible: DanLestWalker
+- id: t-nierzu
+  tipo: T
+  creador: twitch.tv/nierzu
+  credito: twitch.tv/nierzu
+  origen: twitch
+  twitch_login: nierzu
+  broadcaster_id: '145288364'
+  seguidores: 2182
+  seguidores_leidos: '2026-12-29'
+  juego: GTA 6
+  reglas:
+    duracion_s:
+    - 10
+    - 45
+    plataformas:
+    - shorts
+    - tiktok
+    - reels
+    permite_descarga: true
+    solo_clip: true
+    etiquetas_obligatorias:
+    - '#GTA6'
+    - '#GTAVI'
+    - '#GrandTheftAutoVI'
+    divulgacion: ninguna
+    audiencia: sin restricción
+  pilares:
+  - primeras_veces
+  - momentos
+  campana: null
+  tarifa_usd_por_mil: null
+  minimo_por_clip_usd: null
+  tope_por_clip_usd: null
+  presupuesto_restante: null
+  vence: '2026-12-31'
+  estado: vigente
+  uso: produccion
+  publicable: true
+  notas: 'Ficha T generada por el buscador: sin permiso, con crédito. Sólo el clip
+    de Twitch.'
+  nombre_visible: NieRzu
