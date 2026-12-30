@@ -2276,7 +2276,8 @@
   },
   "video_id": "uTasbUMOcjQ",
   "registrado": true,
-  "publico": true
+  "publico": true,
+  "cerrado": true
  },
  {
   "id": "shorts|125|2026-12-30T01:30:00.000Z",
@@ -2386,6 +2387,43 @@
    "ficha_id": "t-arandana-"
   },
   "video_id": "Z3oHRsHx-tQ",
+  "registrado": true,
+  "publico": true
+ },
+ {
+  "id": "shorts|128|2026-12-30T22:00:00.000Z",
+  "plataforma": "shorts",
+  "via": "youtube",
+  "toma": 128,
+  "dueAt": "2026-12-30T22:00:00.000Z",
+  "estado": "creado",
+  "titulo": "ARANDANA descubre por qué no debe prometer horas",
+  "creado_en": "2026-12-30T20:57:24.125042+00:00",
+  "datos": {
+   "toma": {
+    "numero": 128,
+    "claves": [
+     "TrustworthyBoxyDiscHotPokket-5tfD-nQtDc4yNwoQ"
+    ],
+    "id_origen": "TrustworthyBoxyDiscHotPokket-5tfD-nQtDc4yNwoQ",
+    "pilar": "primeras_veces",
+    "gancho": "Streamer planea directo de diez horas",
+    "duracion_s": 11.5,
+    "fuente_id": "t-arandana-",
+    "campana": "",
+    "historia": "",
+    "prueba": "corta-10-14:corta",
+    "prueba_nota": "",
+    "nota_edicion": ""
+   },
+   "textos": {
+    "texto": "ARANDANA descubre por qué no debe prometer horas\n\n🎥 twitch.tv/arandana_\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "titulo": "ARANDANA descubre por qué no debe prometer horas",
+    "credito": "🎥 twitch.tv/arandana_"
+   },
+   "ficha_id": "t-arandana-"
+  },
+  "video_id": "rEjntJ8CH4c",
   "registrado": true
  }
 ]
