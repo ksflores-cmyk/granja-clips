@@ -2465,5 +2465,41 @@
   "video_id": "lXOjf23nxx8",
   "registrado": true,
   "publico": true
+ },
+ {
+  "id": "shorts|130|2026-12-31T17:30:00.000Z",
+  "plataforma": "shorts",
+  "via": "youtube",
+  "toma": 130,
+  "dueAt": "2026-12-31T17:30:00.000Z",
+  "estado": "creado",
+  "titulo": "Qué pasa si lanzas un CUERPO en GTA 6",
+  "creado_en": "2026-12-31T17:07:54.994004+00:00",
+  "datos": {
+   "toma": {
+    "numero": 130,
+    "claves": [
+     "EsteemedPopularKangarooItsBoshyTime-1YmKusWnZEC_eLLu"
+    ],
+    "id_origen": "EsteemedPopularKangarooItsBoshyTime-1YmKusWnZEC_eLLu",
+    "pilar": "primeras_veces",
+    "gancho": "Cuerpo sale volando por error",
+    "duracion_s": 10.73,
+    "fuente_id": "t-zweit",
+    "campana": "",
+    "historia": "",
+    "prueba": "corta-10-14:corta",
+    "prueba_nota": "",
+    "nota_edicion": ""
+   },
+   "textos": {
+    "texto": "Qué pasa si lanzas un CUERPO en GTA 6\n\n🎥 twitch.tv/zweit\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "titulo": "Qué pasa si lanzas un CUERPO en GTA 6",
+    "credito": "🎥 twitch.tv/zweit"
+   },
+   "ficha_id": "t-zweit"
+  },
+  "video_id": "5Q_J8XdwcY0",
+  "registrado": true
  }
 ]
