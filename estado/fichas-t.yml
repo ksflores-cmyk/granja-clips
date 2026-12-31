@@ -661,8 +661,8 @@
   origen: twitch
   twitch_login: darcfalcon13
   broadcaster_id: '803417396'
-  seguidores: 9320
-  seguidores_leidos: '2026-12-30'
+  seguidores: 9432
+  seguidores_leidos: '2026-12-31'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -688,7 +688,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2027-01-01'
+  vence: '2027-01-02'
   estado: vigente
   uso: produccion
   publicable: true
@@ -743,7 +743,7 @@
   origen: twitch
   twitch_login: miriam_petricor
   broadcaster_id: '577594813'
-  seguidores: 90649
+  seguidores: 90658
   seguidores_leidos: '2026-12-31'
   juego: GTA 6
   reglas:
@@ -2540,7 +2540,7 @@
   origen: twitch
   twitch_login: metapodparapresidente
   broadcaster_id: '564302532'
-  seguidores: 88234
+  seguidores: 88236
   seguidores_leidos: '2026-12-31'
   juego: GTA 6
   reglas:
@@ -7538,7 +7538,7 @@
   origen: twitch
   twitch_login: saratail
   broadcaster_id: '846855056'
-  seguidores: 19295
+  seguidores: 19299
   seguidores_leidos: '2026-12-31'
   juego: GTA 6
   reglas:
@@ -30860,3 +30860,44 @@
   notas: 'Ficha T generada por el buscador: sin permiso, con crédito. Sólo el clip
     de Twitch.'
   nombre_visible: BarbaraaDuque
+- id: t-elpanxop95
+  tipo: T
+  creador: twitch.tv/elpanxop95
+  credito: twitch.tv/elpanxop95
+  origen: twitch
+  twitch_login: elpanxop95
+  broadcaster_id: '546107584'
+  seguidores: 1482
+  seguidores_leidos: '2026-12-31'
+  juego: GTA 6
+  reglas:
+    duracion_s:
+    - 10
+    - 45
+    plataformas:
+    - shorts
+    - tiktok
+    - reels
+    permite_descarga: true
+    solo_clip: true
+    etiquetas_obligatorias:
+    - '#GTA6'
+    - '#GTAVI'
+    - '#GrandTheftAutoVI'
+    divulgacion: ninguna
+    audiencia: sin restricción
+  pilares:
+  - primeras_veces
+  - momentos
+  campana: null
+  tarifa_usd_por_mil: null
+  minimo_por_clip_usd: null
+  tope_por_clip_usd: null
+  presupuesto_restante: null
+  vence: '2027-01-02'
+  estado: vigente
+  uso: produccion
+  publicable: true
+  notas: 'Ficha T generada por el buscador: sin permiso, con crédito. Sólo el clip
+    de Twitch.'
+  nombre_visible: elpanxop95

@@ -2390,7 +2390,8 @@
   },
   "video_id": "Z3oHRsHx-tQ",
   "registrado": true,
-  "publico": true
+  "publico": true,
+  "cerrado": true
  },
  {
   "id": "shorts|128|2026-12-30T22:00:00.000Z",
@@ -2537,6 +2538,43 @@
    "ficha_id": "t-zweit"
   },
   "video_id": "x9XePwJi-Bs",
+  "registrado": true,
+  "publico": true
+ },
+ {
+  "id": "shorts|132|2026-12-31T22:00:00.000Z",
+  "plataforma": "shorts",
+  "via": "youtube",
+  "toma": 132,
+  "dueAt": "2026-12-31T22:00:00.000Z",
+  "estado": "creado",
+  "titulo": "SARATAIL descubre por qué no aparcar mal",
+  "creado_en": "2026-12-31T21:04:36.205433+00:00",
+  "datos": {
+   "toma": {
+    "numero": 132,
+    "claves": [
+     "TenuousPunchyLEDPanicBasket-gxpHupWwM-jOdHP9"
+    ],
+    "id_origen": "TenuousPunchyLEDPanicBasket-gxpHupWwM-jOdHP9",
+    "pilar": "primeras_veces",
+    "gancho": "Arresto tras un choque absurdo",
+    "duracion_s": 14.0,
+    "fuente_id": "t-saratail",
+    "campana": "",
+    "historia": "",
+    "prueba": "corta-10-14:corta",
+    "prueba_nota": "",
+    "nota_edicion": ""
+   },
+   "textos": {
+    "texto": "SARATAIL descubre por qué no aparcar mal\n\n🎥 twitch.tv/saratail\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "titulo": "SARATAIL descubre por qué no aparcar mal",
+    "credito": "🎥 twitch.tv/saratail"
+   },
+   "ficha_id": "t-saratail"
+  },
+  "video_id": "-ya-YLY-bAw",
   "registrado": true
  }
 ]
