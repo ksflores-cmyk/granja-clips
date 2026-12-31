@@ -743,8 +743,8 @@
   origen: twitch
   twitch_login: miriam_petricor
   broadcaster_id: '577594813'
-  seguidores: 90631
-  seguidores_leidos: '2026-12-30'
+  seguidores: 90641
+  seguidores_leidos: '2026-12-31'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -770,7 +770,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2027-01-01'
+  vence: '2027-01-02'
   estado: vigente
   uso: produccion
   publicable: true
@@ -1151,8 +1151,8 @@
   origen: twitch
   twitch_login: ishika
   broadcaster_id: '157248383'
-  seguidores: 30433
-  seguidores_leidos: '2026-12-30'
+  seguidores: 30432
+  seguidores_leidos: '2026-12-31'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -1178,7 +1178,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2027-01-01'
+  vence: '2027-01-02'
   estado: vigente
   uso: produccion
   publicable: true
@@ -2541,7 +2541,7 @@
   twitch_login: metapodparapresidente
   broadcaster_id: '564302532'
   seguidores: 88234
-  seguidores_leidos: '2026-12-30'
+  seguidores_leidos: '2026-12-31'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -2567,7 +2567,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2027-01-01'
+  vence: '2027-01-02'
   estado: vigente
   uso: produccion
   publicable: true
@@ -3356,8 +3356,8 @@
   origen: twitch
   twitch_login: wiccanatv
   broadcaster_id: '108034822'
-  seguidores: 5459
-  seguidores_leidos: '2026-12-28'
+  seguidores: 5462
+  seguidores_leidos: '2026-12-31'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -3383,7 +3383,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-12-30'
+  vence: '2027-01-02'
   estado: vigente
   uso: produccion
   publicable: true
@@ -4258,8 +4258,8 @@
   origen: twitch
   twitch_login: sharkborjaesp
   broadcaster_id: '432380296'
-  seguidores: 7797
-  seguidores_leidos: '2026-12-30'
+  seguidores: 7801
+  seguidores_leidos: '2026-12-31'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -4285,7 +4285,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2027-01-01'
+  vence: '2027-01-02'
   estado: vigente
   uso: produccion
   publicable: true
@@ -7538,8 +7538,8 @@
   origen: twitch
   twitch_login: saratail
   broadcaster_id: '846855056'
-  seguidores: 19286
-  seguidores_leidos: '2026-12-30'
+  seguidores: 19294
+  seguidores_leidos: '2026-12-31'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -7565,7 +7565,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2027-01-01'
+  vence: '2027-01-02'
   estado: vigente
   uso: produccion
   publicable: true
@@ -13443,7 +13443,7 @@
   twitch_login: zweit
   broadcaster_id: '431965461'
   seguidores: 2441
-  seguidores_leidos: '2026-12-29'
+  seguidores_leidos: '2026-12-31'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -13469,7 +13469,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-12-31'
+  vence: '2027-01-02'
   estado: vigente
   uso: produccion
   publicable: true
@@ -29309,8 +29309,8 @@
   origen: twitch
   twitch_login: bushidoyu
   broadcaster_id: '401345736'
-  seguidores: 10278
-  seguidores_leidos: '2026-12-30'
+  seguidores: 10276
+  seguidores_leidos: '2026-12-31'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -29336,7 +29336,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2027-01-01'
+  vence: '2027-01-02'
   estado: vigente
   uso: produccion
   publicable: true
@@ -29883,8 +29883,8 @@
   origen: twitch
   twitch_login: noqueto
   broadcaster_id: '514211851'
-  seguidores: 5487
-  seguidores_leidos: '2026-12-30'
+  seguidores: 5513
+  seguidores_leidos: '2026-12-31'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -29910,7 +29910,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2027-01-01'
+  vence: '2027-01-02'
   estado: vigente
   uso: produccion
   publicable: true
