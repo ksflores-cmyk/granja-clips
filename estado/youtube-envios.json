@@ -2424,6 +2424,43 @@
    "ficha_id": "t-arandana-"
   },
   "video_id": "rEjntJ8CH4c",
+  "registrado": true,
+  "publico": true
+ },
+ {
+  "id": "shorts|129|2026-12-31T01:00:00.000Z",
+  "plataforma": "shorts",
+  "via": "youtube",
+  "toma": 129,
+  "dueAt": "2026-12-31T01:00:00.000Z",
+  "estado": "creado",
+  "titulo": "XAMYTC descubre por qué volar para los narcos",
+  "creado_en": "2026-12-31T00:10:54.113730+00:00",
+  "datos": {
+   "toma": {
+    "numero": 129,
+    "claves": [
+     "SneakyFurtiveCaribouKeyboardCat-tV9f9XmbIjYg0jwh"
+    ],
+    "id_origen": "SneakyFurtiveCaribouKeyboardCat-tV9f9XmbIjYg0jwh",
+    "pilar": "primeras_veces",
+    "gancho": "Entrega aérea perfecta en el pantano",
+    "duracion_s": 11.2,
+    "fuente_id": "t-xamytc",
+    "campana": "",
+    "historia": "",
+    "prueba": "corta-10-14:control",
+    "prueba_nota": "",
+    "nota_edicion": ""
+   },
+   "textos": {
+    "texto": "XAMYTC descubre por qué volar para los narcos\n\n🎥 twitch.tv/xamytc\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "titulo": "XAMYTC descubre por qué volar para los narcos",
+    "credito": "🎥 twitch.tv/xamytc"
+   },
+   "ficha_id": "t-xamytc"
+  },
+  "video_id": "lXOjf23nxx8",
   "registrado": true
  }
 ]
