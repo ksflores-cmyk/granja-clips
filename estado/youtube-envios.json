@@ -2500,6 +2500,43 @@
    "ficha_id": "t-zweit"
   },
   "video_id": "5Q_J8XdwcY0",
+  "registrado": true,
+  "publico": true
+ },
+ {
+  "id": "shorts|131|2026-12-31T19:00:00.000Z",
+  "plataforma": "shorts",
+  "via": "youtube",
+  "toma": 131,
+  "dueAt": "2026-12-31T19:00:00.000Z",
+  "estado": "creado",
+  "titulo": "Así se despide de sus enemigos",
+  "creado_en": "2026-12-31T18:10:19.890115+00:00",
+  "datos": {
+   "toma": {
+    "numero": 131,
+    "claves": [
+     "HumbleGentleArtichokeSSSsss-RgBHsTVAjrG4O4M-"
+    ],
+    "id_origen": "HumbleGentleArtichokeSSSsss-RgBHsTVAjrG4O4M-",
+    "pilar": "primeras_veces",
+    "gancho": "Despedida educada tras el tiroteo",
+    "duracion_s": 11.5,
+    "fuente_id": "t-zweit",
+    "campana": "",
+    "historia": "",
+    "prueba": "corta-10-14:control",
+    "prueba_nota": "",
+    "nota_edicion": "mods: Gemini marcó mods: true"
+   },
+   "textos": {
+    "texto": "Así se despide de sus enemigos\n\n🎥 twitch.tv/zweit\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "titulo": "Así se despide de sus enemigos",
+    "credito": "🎥 twitch.tv/zweit"
+   },
+   "ficha_id": "t-zweit"
+  },
+  "video_id": "x9XePwJi-Bs",
   "registrado": true
  }
 ]

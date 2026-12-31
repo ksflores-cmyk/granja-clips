@@ -8235,7 +8235,7 @@
   origen: twitch
   twitch_login: kataplunchis
   broadcaster_id: '126265458'
-  seguidores: 5273
+  seguidores: 5274
   seguidores_leidos: '2026-12-31'
   juego: GTA 6
   reglas:
@@ -11351,8 +11351,8 @@
   origen: twitch
   twitch_login: georgierican
   broadcaster_id: '912945567'
-  seguidores: 13702
-  seguidores_leidos: '2026-12-30'
+  seguidores: 13701
+  seguidores_leidos: '2026-12-31'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -11378,7 +11378,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2027-01-01'
+  vence: '2027-01-02'
   estado: vigente
   uso: produccion
   publicable: true
@@ -20167,7 +20167,7 @@
   twitch_login: joseluwuu
   broadcaster_id: '234139535'
   seguidores: 2175
-  seguidores_leidos: '2026-12-30'
+  seguidores_leidos: '2026-12-31'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -20193,7 +20193,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2027-01-01'
+  vence: '2027-01-02'
   estado: vigente
   uso: produccion
   publicable: true
@@ -29555,7 +29555,7 @@
   origen: twitch
   twitch_login: desheyy
   broadcaster_id: '625081066'
-  seguidores: 2143
+  seguidores: 2142
   seguidores_leidos: '2026-12-31'
   juego: GTA 6
   reglas:
