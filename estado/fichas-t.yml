@@ -6636,8 +6636,8 @@
   origen: twitch
   twitch_login: soyangela_5
   broadcaster_id: '584881227'
-  seguidores: 17685
-  seguidores_leidos: '2026-12-12'
+  seguidores: 17868
+  seguidores_leidos: '2026-12-30'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -6663,7 +6663,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-12-14'
+  vence: '2027-01-01'
   estado: vigente
   uso: produccion
   publicable: true
@@ -7169,7 +7169,7 @@
   origen: twitch
   twitch_login: densitta
   broadcaster_id: '727834726'
-  seguidores: 23676
+  seguidores: 23678
   seguidores_leidos: '2026-12-30'
   juego: GTA 6
   reglas:
@@ -7538,7 +7538,7 @@
   origen: twitch
   twitch_login: saratail
   broadcaster_id: '846855056'
-  seguidores: 19284
+  seguidores: 19286
   seguidores_leidos: '2026-12-30'
   juego: GTA 6
   reglas:
@@ -9957,8 +9957,8 @@
   origen: twitch
   twitch_login: yocapi_pr
   broadcaster_id: '614345026'
-  seguidores: 4502
-  seguidores_leidos: '2026-12-20'
+  seguidores: 4665
+  seguidores_leidos: '2026-12-30'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -9984,7 +9984,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-12-22'
+  vence: '2027-01-01'
   estado: vigente
   uso: produccion
   publicable: true
@@ -11925,7 +11925,7 @@
   origen: twitch
   twitch_login: roosterarg
   broadcaster_id: '245799932'
-  seguidores: 2004
+  seguidores: 2005
   seguidores_leidos: '2026-12-30'
   juego: GTA 6
   reglas:
@@ -16271,8 +16271,8 @@
   origen: twitch
   twitch_login: valdesmike
   broadcaster_id: '611280389'
-  seguidores: 36108
-  seguidores_leidos: '2026-12-29'
+  seguidores: 36164
+  seguidores_leidos: '2026-12-30'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -16298,7 +16298,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-12-31'
+  vence: '2027-01-01'
   estado: vigente
   uso: produccion
   publicable: true
@@ -21191,8 +21191,8 @@
   origen: twitch
   twitch_login: anini_chu
   broadcaster_id: '126837201'
-  seguidores: 1589
-  seguidores_leidos: '2026-12-13'
+  seguidores: 1591
+  seguidores_leidos: '2026-12-30'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -21218,7 +21218,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-12-15'
+  vence: '2027-01-01'
   estado: vigente
   uso: produccion
   publicable: true
