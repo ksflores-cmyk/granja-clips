@@ -2314,7 +2314,8 @@
   },
   "video_id": "THpI9hjHtNI",
   "registrado": true,
-  "publico": true
+  "publico": true,
+  "cerrado": true
  },
  {
   "id": "shorts|126|2026-12-30T04:00:00.000Z",
@@ -2351,7 +2352,8 @@
   },
   "video_id": "sHZ3YtGswp0",
   "registrado": true,
-  "publico": true
+  "publico": true,
+  "cerrado": true
  },
  {
   "id": "shorts|127|2026-12-30T19:00:00.000Z",
@@ -2461,6 +2463,7 @@
    "ficha_id": "t-xamytc"
   },
   "video_id": "lXOjf23nxx8",
-  "registrado": true
+  "registrado": true,
+  "publico": true
  }
 ]
