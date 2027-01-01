@@ -2,6 +2,20 @@
 
 Lo escribe `.github/workflows/cierre-diario.yml` cada noche después de la corrida de las 23:00 GT y reemplaza lo que la tarea de Claude «Clips · Cierre diario» dejaba en cuartel-general (`estado/proyectos/clips.md`): desde Actions ya no se escribe allá. El Cuartel General lo lee aquí. Más nuevo arriba; se guardan 30 días.
 
+## 2026-12-31
+
+- Tomas del día: 5 (130 a 134) · posts: Shorts 5 · ciclos con toma: 5 de 9
+- Vistas de las 72 h (pisos): Shorts 4 051 (6 lecturas); 20 likes.
+- Arriba: toma 126 «Salto al río en moto» (t-densitta, 11 s, 22:00 GT) 1 286 en Shorts. Abajo: toma 125 «Ataque de risa en partida» (t-adcshiiro, 19.5 s, 19:30 GT) 120 en Shorts.
+- Lecturas: YouTube 15 de 15 videos.
+- Lección: Funcionó publicar a las 22:00 con 1286 vistas y falló a las 19:30 con 120 vistas.
+- Propuesta (no aplicada): (1) Publicar a las 22:00 en Shorts. (2) Mantener la duración cerca de 11 segundos. (3) Usar ganchos de acción como en la toma 126. [Gemini gemini-3.5-flash-lite]
+- Vigilante: sin novedades.
+- Radar: 6 campañas nuevas (1 GTA 6; 3 de juegos sin choque con la marca), 7 cerradas, 1 streamers nuevos, 0 vetos nuevos
+- Alertas rojas abiertas: ninguna.
+- Minutos de Actions: 230 el 2026-12-30 (fabrica 143, vigilante 30, cierre-diario 29, radar 28); repo público, sin tope.
+- Para el Cuartel: Diario 2026-12-31 · 5 tomas · 4 051 vistas en 72 h · alertas rojas: 0.
+
 ## 2026-12-30
 
 - Tomas del día: 3 (127 a 129) · posts: Shorts 3 · ciclos con toma: 3 de 9
