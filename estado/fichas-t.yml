@@ -7538,7 +7538,7 @@
   origen: twitch
   twitch_login: saratail
   broadcaster_id: '846855056'
-  seguidores: 19299
+  seguidores: 19305
   seguidores_leidos: '2026-12-31'
   juego: GTA 6
   reglas:
@@ -16271,8 +16271,8 @@
   origen: twitch
   twitch_login: valdesmike
   broadcaster_id: '611280389'
-  seguidores: 36164
-  seguidores_leidos: '2026-12-30'
+  seguidores: 36242
+  seguidores_leidos: '2026-12-31'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -16298,7 +16298,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2027-01-01'
+  vence: '2027-01-02'
   estado: vigente
   uso: produccion
   publicable: true
@@ -26849,8 +26849,8 @@
   origen: twitch
   twitch_login: el_kevinplay
   broadcaster_id: '614868121'
-  seguidores: 1138
-  seguidores_leidos: '2026-12-24'
+  seguidores: 1139
+  seguidores_leidos: '2026-12-31'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -26876,7 +26876,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-12-26'
+  vence: '2027-01-02'
   estado: vigente
   uso: produccion
   publicable: true
@@ -30901,3 +30901,44 @@
   notas: 'Ficha T generada por el buscador: sin permiso, con crédito. Sólo el clip
     de Twitch.'
   nombre_visible: elpanxop95
+- id: t-karlagamer100
+  tipo: T
+  creador: twitch.tv/karlagamer100
+  credito: twitch.tv/karlagamer100
+  origen: twitch
+  twitch_login: karlagamer100
+  broadcaster_id: '44043991'
+  seguidores: 3026
+  seguidores_leidos: '2026-12-31'
+  juego: GTA 6
+  reglas:
+    duracion_s:
+    - 10
+    - 45
+    plataformas:
+    - shorts
+    - tiktok
+    - reels
+    permite_descarga: true
+    solo_clip: true
+    etiquetas_obligatorias:
+    - '#GTA6'
+    - '#GTAVI'
+    - '#GrandTheftAutoVI'
+    divulgacion: ninguna
+    audiencia: sin restricción
+  pilares:
+  - primeras_veces
+  - momentos
+  campana: null
+  tarifa_usd_por_mil: null
+  minimo_por_clip_usd: null
+  tope_por_clip_usd: null
+  presupuesto_restante: null
+  vence: '2027-01-02'
+  estado: vigente
+  uso: produccion
+  publicable: true
+  notas: 'Ficha T generada por el buscador: sin permiso, con crédito. Sólo el clip
+    de Twitch.'
+  nombre_visible: KarlaGamer100
