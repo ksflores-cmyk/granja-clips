@@ -2653,5 +2653,41 @@
   "video_id": "zRSf5rtl72c",
   "registrado": true,
   "publico": true
+ },
+ {
+  "id": "shorts|135|2027-01-01T15:30:00.000Z",
+  "plataforma": "shorts",
+  "via": "youtube",
+  "toma": 135,
+  "dueAt": "2027-01-01T15:30:00.000Z",
+  "estado": "creado",
+  "titulo": "NICOLEFONSECA08 descubre por qué no sobornar",
+  "creado_en": "2027-01-01T15:10:34.750810+00:00",
+  "datos": {
+   "toma": {
+    "numero": 135,
+    "claves": [
+     "BoringAgitatedTrollCoolStoryBro-Hpa7FykPS02c5mSO"
+    ],
+    "id_origen": "BoringAgitatedTrollCoolStoryBro-Hpa7FykPS02c5mSO",
+    "pilar": "primeras_veces",
+    "gancho": "Soborno fallido en el motel",
+    "duracion_s": 19.93,
+    "fuente_id": "t-nicolefonseca08",
+    "campana": "",
+    "historia": "",
+    "prueba": "corta-10-14:control",
+    "prueba_nota": "",
+    "nota_edicion": ""
+   },
+   "textos": {
+    "texto": "NICOLEFONSECA08 descubre por qué no sobornar\n\n🎥 twitch.tv/nicolefonseca08\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "titulo": "NICOLEFONSECA08 descubre por qué no sobornar",
+    "credito": "🎥 twitch.tv/nicolefonseca08"
+   },
+   "ficha_id": "t-nicolefonseca08"
+  },
+  "video_id": "SM1Ijc1tNTI",
+  "registrado": true
  }
 ]
