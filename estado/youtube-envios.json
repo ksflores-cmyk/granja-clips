@@ -2688,6 +2688,43 @@
    "ficha_id": "t-nicolefonseca08"
   },
   "video_id": "SM1Ijc1tNTI",
+  "registrado": true,
+  "publico": true
+ },
+ {
+  "id": "shorts|136|2027-01-01T17:30:00.000Z",
+  "plataforma": "shorts",
+  "via": "youtube",
+  "toma": 136,
+  "dueAt": "2027-01-01T17:30:00.000Z",
+  "estado": "creado",
+  "titulo": "VALDESMIKE se frustra con la escena de GTA 6",
+  "creado_en": "2027-01-01T17:09:47.220431+00:00",
+  "datos": {
+   "toma": {
+    "numero": 136,
+    "claves": [
+     "TemperedAuspiciousLEDDancingBaby-0xHVUR-5hEkcuJ-5"
+    ],
+    "id_origen": "TemperedAuspiciousLEDDancingBaby-0xHVUR-5hEkcuJ-5",
+    "pilar": "primeras_veces",
+    "gancho": "La frustración en GTA 6",
+    "duracion_s": 10.0,
+    "fuente_id": "t-valdesmike",
+    "campana": "",
+    "historia": "",
+    "prueba": "corta-10-14:corta",
+    "prueba_nota": "",
+    "nota_edicion": ""
+   },
+   "textos": {
+    "texto": "VALDESMIKE se frustra con la escena de GTA 6\n\n🎥 twitch.tv/valdesmike\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "titulo": "VALDESMIKE se frustra con la escena de GTA 6",
+    "credito": "🎥 twitch.tv/valdesmike"
+   },
+   "ficha_id": "t-valdesmike"
+  },
+  "video_id": "OB0BDNwDWvg",
   "registrado": true
  }
 ]

@@ -16271,8 +16271,8 @@
   origen: twitch
   twitch_login: valdesmike
   broadcaster_id: '611280389'
-  seguidores: 36306
-  seguidores_leidos: '2026-12-31'
+  seguidores: 36307
+  seguidores_leidos: '2027-01-01'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -16298,7 +16298,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2027-01-02'
+  vence: '2027-01-03'
   estado: vigente
   uso: produccion
   publicable: true
