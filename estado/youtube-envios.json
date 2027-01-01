@@ -2504,7 +2504,8 @@
   },
   "video_id": "5Q_J8XdwcY0",
   "registrado": true,
-  "publico": true
+  "publico": true,
+  "cerrado": true
  },
  {
   "id": "shorts|131|2026-12-31T19:00:00.000Z",
@@ -2725,6 +2726,43 @@
    "ficha_id": "t-valdesmike"
   },
   "video_id": "OB0BDNwDWvg",
+  "registrado": true,
+  "publico": true
+ },
+ {
+  "id": "shorts|137|2027-01-01T19:00:00.000Z",
+  "plataforma": "shorts",
+  "via": "youtube",
+  "toma": 137,
+  "dueAt": "2027-01-01T19:00:00.000Z",
+  "estado": "creado",
+  "titulo": "WICCANATV descubre por qué hay fuego",
+  "creado_en": "2027-01-01T18:07:13.508667+00:00",
+  "datos": {
+   "toma": {
+    "numero": 137,
+    "claves": [
+     "OpenSwissBatDeIlluminati-QDb99_e3WRyNihJi"
+    ],
+    "id_origen": "OpenSwissBatDeIlluminati-QDb99_e3WRyNihJi",
+    "pilar": "primeras_veces",
+    "gancho": "Rayo impacta torre de comunicaciones",
+    "duracion_s": 13.5,
+    "fuente_id": "t-wiccanatv",
+    "campana": "",
+    "historia": "",
+    "prueba": "corta-10-14:control",
+    "prueba_nota": "",
+    "nota_edicion": ""
+   },
+   "textos": {
+    "texto": "WICCANATV descubre por qué hay fuego\n\n🎥 twitch.tv/wiccanatv\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "titulo": "WICCANATV descubre por qué hay fuego",
+    "credito": "🎥 twitch.tv/wiccanatv"
+   },
+   "ficha_id": "t-wiccanatv"
+  },
+  "video_id": "MRJF4P9-95o",
   "registrado": true
  }
 ]

@@ -1765,7 +1765,7 @@
   origen: twitch
   twitch_login: josefattv
   broadcaster_id: '488087884'
-  seguidores: 46334
+  seguidores: 46335
   seguidores_leidos: '2027-01-01'
   juego: GTA 6
   reglas:
@@ -3356,8 +3356,8 @@
   origen: twitch
   twitch_login: wiccanatv
   broadcaster_id: '108034822'
-  seguidores: 5462
-  seguidores_leidos: '2026-12-31'
+  seguidores: 5466
+  seguidores_leidos: '2027-01-01'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -3383,7 +3383,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2027-01-02'
+  vence: '2027-01-03'
   estado: vigente
   uso: produccion
   publicable: true
@@ -8399,8 +8399,8 @@
   origen: twitch
   twitch_login: lastsurvivorofcity
   broadcaster_id: '435564979'
-  seguidores: 1822
-  seguidores_leidos: '2026-12-28'
+  seguidores: 1825
+  seguidores_leidos: '2027-01-01'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -8426,7 +8426,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-12-30'
+  vence: '2027-01-03'
   estado: vigente
   uso: produccion
   publicable: true
