@@ -2428,7 +2428,8 @@
   },
   "video_id": "rEjntJ8CH4c",
   "registrado": true,
-  "publico": true
+  "publico": true,
+  "cerrado": true
  },
  {
   "id": "shorts|129|2026-12-31T01:00:00.000Z",
@@ -2465,7 +2466,8 @@
   },
   "video_id": "lXOjf23nxx8",
   "registrado": true,
-  "publico": true
+  "publico": true,
+  "cerrado": true
  },
  {
   "id": "shorts|130|2026-12-31T17:30:00.000Z",
@@ -2575,6 +2577,43 @@
    "ficha_id": "t-saratail"
   },
   "video_id": "-ya-YLY-bAw",
+  "registrado": true,
+  "publico": true
+ },
+ {
+  "id": "shorts|133|2027-01-01T01:30:00.000Z",
+  "plataforma": "shorts",
+  "via": "youtube",
+  "toma": 133,
+  "dueAt": "2027-01-01T01:30:00.000Z",
+  "estado": "creado",
+  "titulo": "MANU SNK7 descubre por qué no nadar aquí",
+  "creado_en": "2027-01-01T01:06:12.638032+00:00",
+  "datos": {
+   "toma": {
+    "numero": 133,
+    "claves": [
+     "AntediluvianLightWeaselFunRun-q2NVQzxKSu1J1nkP"
+    ],
+    "id_origen": "AntediluvianLightWeaselFunRun-q2NVQzxKSu1J1nkP",
+    "pilar": "primeras_veces",
+    "gancho": "Ataque de cocodrilo en el río",
+    "duracion_s": 12.8,
+    "fuente_id": "t-manu-snk7",
+    "campana": "",
+    "historia": "",
+    "prueba": "corta-10-14:control",
+    "prueba_nota": "",
+    "nota_edicion": "mods: Gemini marcó mods: true"
+   },
+   "textos": {
+    "texto": "MANU SNK7 descubre por qué no nadar aquí\n\n🎥 twitch.tv/manu_snk7\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "titulo": "MANU SNK7 descubre por qué no nadar aquí",
+    "credito": "🎥 twitch.tv/manu_snk7"
+   },
+   "ficha_id": "t-manu-snk7"
+  },
+  "video_id": "AMhv8vZ2nEw",
   "registrado": true
  }
 ]
