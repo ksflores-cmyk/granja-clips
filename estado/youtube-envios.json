@@ -2614,6 +2614,43 @@
    "ficha_id": "t-manu-snk7"
   },
   "video_id": "AMhv8vZ2nEw",
+  "registrado": true,
+  "publico": true
+ },
+ {
+  "id": "shorts|134|2027-01-01T04:00:00.000Z",
+  "plataforma": "shorts",
+  "via": "youtube",
+  "toma": 134,
+  "dueAt": "2027-01-01T04:00:00.000Z",
+  "estado": "creado",
+  "titulo": "JOSEFATTV descubre por qué no muere el enemigo",
+  "creado_en": "2027-01-01T03:10:13.307603+00:00",
+  "datos": {
+   "toma": {
+    "numero": 134,
+    "claves": [
+     "HonestDelightfulRuffRiPepperonis-wvBEaTxiZa7Y_6jV"
+    ],
+    "id_origen": "HonestDelightfulRuffRiPepperonis-wvBEaTxiZa7Y_6jV",
+    "pilar": "primeras_veces",
+    "gancho": "Enemigo que se niega a morir",
+    "duracion_s": 12.0,
+    "fuente_id": "t-josefattv",
+    "campana": "",
+    "historia": "",
+    "prueba": "corta-10-14:corta",
+    "prueba_nota": "",
+    "nota_edicion": "spoiler: Gemini marcó spoiler: true; cinematica: Gemini marcó cinematica: true; mods: Gemini marcó mods: true"
+   },
+   "textos": {
+    "texto": "JOSEFATTV descubre por qué no muere el enemigo\n\n🎥 twitch.tv/josefattv\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "titulo": "JOSEFATTV descubre por qué no muere el enemigo",
+    "credito": "🎥 twitch.tv/josefattv"
+   },
+   "ficha_id": "t-josefattv"
+  },
+  "video_id": "zRSf5rtl72c",
   "registrado": true
  }
 ]

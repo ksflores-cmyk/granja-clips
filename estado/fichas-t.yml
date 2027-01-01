@@ -1765,8 +1765,8 @@
   origen: twitch
   twitch_login: josefattv
   broadcaster_id: '488087884'
-  seguidores: 46284
-  seguidores_leidos: '2026-12-30'
+  seguidores: 46318
+  seguidores_leidos: '2026-12-31'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -1792,7 +1792,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2027-01-01'
+  vence: '2027-01-02'
   estado: vigente
   uso: produccion
   publicable: true
@@ -2540,7 +2540,7 @@
   origen: twitch
   twitch_login: metapodparapresidente
   broadcaster_id: '564302532'
-  seguidores: 88236
+  seguidores: 88238
   seguidores_leidos: '2026-12-31'
   juego: GTA 6
   reglas:
@@ -6636,8 +6636,8 @@
   origen: twitch
   twitch_login: soyangela_5
   broadcaster_id: '584881227'
-  seguidores: 17868
-  seguidores_leidos: '2026-12-30'
+  seguidores: 17876
+  seguidores_leidos: '2026-12-31'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -6663,7 +6663,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2027-01-01'
+  vence: '2027-01-02'
   estado: vigente
   uso: produccion
   publicable: true
@@ -7538,7 +7538,7 @@
   origen: twitch
   twitch_login: saratail
   broadcaster_id: '846855056'
-  seguidores: 19305
+  seguidores: 19307
   seguidores_leidos: '2026-12-31'
   juego: GTA 6
   reglas:
@@ -9957,7 +9957,7 @@
   origen: twitch
   twitch_login: yocapi_pr
   broadcaster_id: '614345026'
-  seguidores: 4673
+  seguidores: 4677
   seguidores_leidos: '2026-12-31'
   juego: GTA 6
   reglas:
@@ -16271,7 +16271,7 @@
   origen: twitch
   twitch_login: valdesmike
   broadcaster_id: '611280389'
-  seguidores: 36275
+  seguidores: 36306
   seguidores_leidos: '2026-12-31'
   juego: GTA 6
   reglas:
@@ -22790,8 +22790,8 @@
   origen: twitch
   twitch_login: jevitaa_
   broadcaster_id: '512649257'
-  seguidores: 24327
-  seguidores_leidos: '2026-12-13'
+  seguidores: 24749
+  seguidores_leidos: '2026-12-31'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -22817,7 +22817,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-12-15'
+  vence: '2027-01-02'
   estado: vigente
   uso: produccion
   publicable: true
@@ -30983,3 +30983,85 @@
   notas: 'Ficha T generada por el buscador: sin permiso, con crédito. Sólo el clip
     de Twitch.'
   nombre_visible: josemagames96
+- id: t-sullyban-
+  tipo: T
+  creador: twitch.tv/sullyban_
+  credito: twitch.tv/sullyban_
+  origen: twitch
+  twitch_login: sullyban_
+  broadcaster_id: '162594056'
+  seguidores: 2167
+  seguidores_leidos: '2026-12-31'
+  juego: GTA 6
+  reglas:
+    duracion_s:
+    - 10
+    - 45
+    plataformas:
+    - shorts
+    - tiktok
+    - reels
+    permite_descarga: true
+    solo_clip: true
+    etiquetas_obligatorias:
+    - '#GTA6'
+    - '#GTAVI'
+    - '#GrandTheftAutoVI'
+    divulgacion: ninguna
+    audiencia: sin restricción
+  pilares:
+  - primeras_veces
+  - momentos
+  campana: null
+  tarifa_usd_por_mil: null
+  minimo_por_clip_usd: null
+  tope_por_clip_usd: null
+  presupuesto_restante: null
+  vence: '2027-01-02'
+  estado: vigente
+  uso: produccion
+  publicable: true
+  notas: 'Ficha T generada por el buscador: sin permiso, con crédito. Sólo el clip
+    de Twitch.'
+  nombre_visible: SullyBan_
+- id: t-myrina-b
+  tipo: T
+  creador: twitch.tv/myrina_b
+  credito: twitch.tv/myrina_b
+  origen: twitch
+  twitch_login: myrina_b
+  broadcaster_id: '45394231'
+  seguidores: 5315
+  seguidores_leidos: '2026-12-31'
+  juego: GTA 6
+  reglas:
+    duracion_s:
+    - 10
+    - 45
+    plataformas:
+    - shorts
+    - tiktok
+    - reels
+    permite_descarga: true
+    solo_clip: true
+    etiquetas_obligatorias:
+    - '#GTA6'
+    - '#GTAVI'
+    - '#GrandTheftAutoVI'
+    divulgacion: ninguna
+    audiencia: sin restricción
+  pilares:
+  - primeras_veces
+  - momentos
+  campana: null
+  tarifa_usd_por_mil: null
+  minimo_por_clip_usd: null
+  tope_por_clip_usd: null
+  presupuesto_restante: null
+  vence: '2027-01-02'
+  estado: vigente
+  uso: produccion
+  publicable: true
+  notas: 'Ficha T generada por el buscador: sin permiso, con crédito. Sólo el clip
+    de Twitch.'
+  nombre_visible: Myrina_b
