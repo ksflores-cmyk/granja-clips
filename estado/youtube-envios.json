@@ -2542,7 +2542,8 @@
   },
   "video_id": "x9XePwJi-Bs",
   "registrado": true,
-  "publico": true
+  "publico": true,
+  "cerrado": true
  },
  {
   "id": "shorts|132|2026-12-31T22:00:00.000Z",
@@ -2763,6 +2764,43 @@
    "ficha_id": "t-wiccanatv"
   },
   "video_id": "MRJF4P9-95o",
+  "registrado": true,
+  "publico": true
+ },
+ {
+  "id": "shorts|138|2027-01-01T22:00:00.000Z",
+  "plataforma": "shorts",
+  "via": "youtube",
+  "toma": 138,
+  "dueAt": "2027-01-01T22:00:00.000Z",
+  "estado": "creado",
+  "titulo": "Nunca te duermas en un restaurante de GTA 6",
+  "creado_en": "2027-01-01T21:04:47.170591+00:00",
+  "datos": {
+   "toma": {
+    "numero": 138,
+    "claves": [
+     "CrypticChillyPepperTheTarFu-nRnVdeVuZbUyqO0e"
+    ],
+    "id_origen": "CrypticChillyPepperTheTarFu-nRnVdeVuZbUyqO0e",
+    "pilar": "primeras_veces",
+    "gancho": "Susto en el restaurante",
+    "duracion_s": 10.0,
+    "fuente_id": "t-lastsurvivorofcity",
+    "campana": "",
+    "historia": "",
+    "prueba": "corta-10-14:corta",
+    "prueba_nota": "",
+    "nota_edicion": ""
+   },
+   "textos": {
+    "texto": "Nunca te duermas en un restaurante de GTA 6\n\n🎥 twitch.tv/lastsurvivorofcity\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "titulo": "Nunca te duermas en un restaurante de GTA 6",
+    "credito": "🎥 twitch.tv/lastsurvivorofcity"
+   },
+   "ficha_id": "t-lastsurvivorofcity"
+  },
+  "video_id": "1LG_rr_ITns",
   "registrado": true
  }
 ]

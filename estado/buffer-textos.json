@@ -1,10 +1,5 @@
 [
  {
-  "fecha": "2026-11-18",
-  "plataforma": "reels",
-  "huella": "91d8bd4ccae85d0a87d1b1df810f8aba33b8ec1fc7d65ecf078d88475d8d4351"
- },
- {
   "fecha": "2026-11-20",
   "plataforma": "shorts",
   "huella": "1d0d09876f8426569c6756106cfc1b24bfcab56b137039ea8d450bbb838f2e75"
@@ -1498,5 +1493,10 @@
   "fecha": "2027-01-01",
   "plataforma": "shorts",
   "huella": "c17fc0b9cfcdfc09f8ce2c35df2c007e27bad258d28576c9cec91c66b6fe7185"
+ },
+ {
+  "fecha": "2027-01-01",
+  "plataforma": "shorts",
+  "huella": "b9bb6278a5dcedcc17508e3d1d8e42ffda7e5c4b7e29523dbcbebf64d30e7de7"
  }
 ]
