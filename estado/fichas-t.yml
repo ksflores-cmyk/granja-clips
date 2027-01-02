@@ -743,8 +743,8 @@
   origen: twitch
   twitch_login: miriam_petricor
   broadcaster_id: '577594813'
-  seguidores: 90792
-  seguidores_leidos: '2027-01-01'
+  seguidores: 90806
+  seguidores_leidos: '2027-01-02'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -770,7 +770,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2027-01-03'
+  vence: '2027-01-04'
   estado: vigente
   uso: produccion
   publicable: true
@@ -2541,7 +2541,7 @@
   twitch_login: metapodparapresidente
   broadcaster_id: '564302532'
   seguidores: 88239
-  seguidores_leidos: '2027-01-01'
+  seguidores_leidos: '2027-01-02'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -2567,7 +2567,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2027-01-03'
+  vence: '2027-01-04'
   estado: vigente
   uso: produccion
   publicable: true
@@ -3356,8 +3356,8 @@
   origen: twitch
   twitch_login: wiccanatv
   broadcaster_id: '108034822'
-  seguidores: 5466
-  seguidores_leidos: '2027-01-01'
+  seguidores: 5468
+  seguidores_leidos: '2027-01-02'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -3383,7 +3383,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2027-01-03'
+  vence: '2027-01-04'
   estado: vigente
   uso: produccion
   publicable: true
@@ -3397,8 +3397,8 @@
   origen: twitch
   twitch_login: donangelillo
   broadcaster_id: '513440587'
-  seguidores: 34426
-  seguidores_leidos: '2027-01-01'
+  seguidores: 34427
+  seguidores_leidos: '2027-01-02'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -3424,7 +3424,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2027-01-03'
+  vence: '2027-01-04'
   estado: vigente
   uso: produccion
   publicable: true
@@ -6431,8 +6431,8 @@
   origen: twitch
   twitch_login: jade_hanami
   broadcaster_id: '140612076'
-  seguidores: 5716
-  seguidores_leidos: '2027-01-01'
+  seguidores: 5726
+  seguidores_leidos: '2027-01-02'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -6458,7 +6458,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2027-01-03'
+  vence: '2027-01-04'
   estado: vigente
   uso: produccion
   publicable: true
@@ -11884,8 +11884,8 @@
   origen: twitch
   twitch_login: grocugame
   broadcaster_id: '1021646367'
-  seguidores: 3235
-  seguidores_leidos: '2026-12-17'
+  seguidores: 3279
+  seguidores_leidos: '2027-01-02'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -11911,7 +11911,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-12-19'
+  vence: '2027-01-04'
   estado: vigente
   uso: produccion
   publicable: true
@@ -12582,7 +12582,7 @@
   twitch_login: sinimakeup
   broadcaster_id: '226022866'
   seguidores: 1894
-  seguidores_leidos: '2027-01-01'
+  seguidores_leidos: '2027-01-02'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -12608,7 +12608,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2027-01-03'
+  vence: '2027-01-04'
   estado: vigente
   uso: produccion
   publicable: true
@@ -12827,8 +12827,8 @@
   origen: twitch
   twitch_login: soresann
   broadcaster_id: '230093216'
-  seguidores: 3732
-  seguidores_leidos: '2026-12-03'
+  seguidores: 3804
+  seguidores_leidos: '2027-01-02'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -12854,7 +12854,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-12-05'
+  vence: '2027-01-04'
   estado: vigente
   uso: produccion
   publicable: true
@@ -28079,9 +28079,9 @@
   origen: twitch
   twitch_login: nezumivy
   broadcaster_id: '143655015'
-  seguidores: 167701
-  seguidores_leidos: '2026-12-29'
-  juego: League of Legends
+  seguidores: 167912
+  seguidores_leidos: '2027-01-02'
+  juego: GTA 6
   reglas:
     duracion_s:
     - 10
@@ -28093,9 +28093,9 @@
     permite_descarga: true
     solo_clip: true
     etiquetas_obligatorias:
-    - '#LeagueOfLegends'
-    - '#Gaming'
-    - '#Clips'
+    - '#GTA6'
+    - '#GTAVI'
+    - '#GrandTheftAutoVI'
     divulgacion: ninguna
     audiencia: sin restricción
   pilares:
@@ -28106,7 +28106,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-12-31'
+  vence: '2027-01-04'
   estado: vigente
   uso: produccion
   publicable: true
@@ -31270,3 +31270,85 @@
   notas: 'Ficha T generada por el buscador: sin permiso, con crédito. Sólo el clip
     de Twitch.'
   nombre_visible: FuegoPlayy
+- id: t-abuzzpick
+  tipo: T
+  creador: twitch.tv/abuzzpick
+  credito: twitch.tv/abuzzpick
+  origen: twitch
+  twitch_login: abuzzpick
+  broadcaster_id: '226687545'
+  seguidores: 1206
+  seguidores_leidos: '2027-01-02'
+  juego: GTA 6
+  reglas:
+    duracion_s:
+    - 10
+    - 45
+    plataformas:
+    - shorts
+    - tiktok
+    - reels
+    permite_descarga: true
+    solo_clip: true
+    etiquetas_obligatorias:
+    - '#GTA6'
+    - '#GTAVI'
+    - '#GrandTheftAutoVI'
+    divulgacion: ninguna
+    audiencia: sin restricción
+  pilares:
+  - primeras_veces
+  - momentos
+  campana: null
+  tarifa_usd_por_mil: null
+  minimo_por_clip_usd: null
+  tope_por_clip_usd: null
+  presupuesto_restante: null
+  vence: '2027-01-04'
+  estado: vigente
+  uso: produccion
+  publicable: true
+  notas: 'Ficha T generada por el buscador: sin permiso, con crédito. Sólo el clip
+    de Twitch.'
+  nombre_visible: AbuzzPick
+- id: t-ivetirri
+  tipo: T
+  creador: twitch.tv/ivetirri
+  credito: twitch.tv/ivetirri
+  origen: twitch
+  twitch_login: ivetirri
+  broadcaster_id: '1017624885'
+  seguidores: 5401
+  seguidores_leidos: '2027-01-02'
+  juego: GTA 6
+  reglas:
+    duracion_s:
+    - 10
+    - 45
+    plataformas:
+    - shorts
+    - tiktok
+    - reels
+    permite_descarga: true
+    solo_clip: true
+    etiquetas_obligatorias:
+    - '#GTA6'
+    - '#GTAVI'
+    - '#GrandTheftAutoVI'
+    divulgacion: ninguna
+    audiencia: sin restricción
+  pilares:
+  - primeras_veces
+  - momentos
+  campana: null
+  tarifa_usd_por_mil: null
+  minimo_por_clip_usd: null
+  tope_por_clip_usd: null
+  presupuesto_restante: null
+  vence: '2027-01-04'
+  estado: vigente
+  uso: produccion
+  publicable: true
+  notas: 'Ficha T generada por el buscador: sin permiso, con crédito. Sólo el clip
+    de Twitch.'
+  nombre_visible: ivetirri
