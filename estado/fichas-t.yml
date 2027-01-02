@@ -8522,7 +8522,7 @@
   origen: twitch
   twitch_login: nicolefonseca08
   broadcaster_id: '517940242'
-  seguidores: 52029
+  seguidores: 52034
   seguidores_leidos: '2027-01-01'
   juego: GTA 6
   reglas:
@@ -25701,8 +25701,8 @@
   origen: twitch
   twitch_login: brihela
   broadcaster_id: '1025613052'
-  seguidores: 2261
-  seguidores_leidos: '2026-12-30'
+  seguidores: 2265
+  seguidores_leidos: '2027-01-01'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -25728,7 +25728,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2027-01-01'
+  vence: '2027-01-03'
   estado: vigente
   uso: produccion
   publicable: true
@@ -27915,8 +27915,8 @@
   origen: twitch
   twitch_login: listh15
   broadcaster_id: '272682114'
-  seguidores: 7186
-  seguidores_leidos: '2026-12-23'
+  seguidores: 7190
+  seguidores_leidos: '2027-01-01'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -27942,7 +27942,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-12-25'
+  vence: '2027-01-03'
   estado: vigente
   uso: produccion
   publicable: true

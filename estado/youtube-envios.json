@@ -2618,7 +2618,8 @@
   },
   "video_id": "AMhv8vZ2nEw",
   "registrado": true,
-  "publico": true
+  "publico": true,
+  "cerrado": true
  },
  {
   "id": "shorts|134|2027-01-01T04:00:00.000Z",
@@ -2655,7 +2656,8 @@
   },
   "video_id": "zRSf5rtl72c",
   "registrado": true,
-  "publico": true
+  "publico": true,
+  "cerrado": true
  },
  {
   "id": "shorts|135|2027-01-01T15:30:00.000Z",
@@ -2839,6 +2841,43 @@
    "ficha_id": "t-jade-hanami"
   },
   "video_id": "RSa-NLMkVWc",
+  "registrado": true,
+  "publico": true
+ },
+ {
+  "id": "shorts|140|2027-01-02T04:30:00.000Z",
+  "plataforma": "shorts",
+  "via": "youtube",
+  "toma": 140,
+  "dueAt": "2027-01-02T04:30:00.000Z",
+  "estado": "creado",
+  "titulo": "Qué pasa cuando conduces de esta forma",
+  "creado_en": "2027-01-02T04:08:42.359318+00:00",
+  "datos": {
+   "toma": {
+    "numero": 140,
+    "claves": [
+     "CorrectHonestPonyHassanChop-vS8j5cbzQIdhTjYj"
+    ],
+    "id_origen": "CorrectHonestPonyHassanChop-vS8j5cbzQIdhTjYj",
+    "pilar": "primeras_veces",
+    "gancho": "Conduciendo la furgoneta al atardecer",
+    "duracion_s": 10.0,
+    "fuente_id": "t-dianapau123",
+    "campana": "",
+    "historia": "",
+    "prueba": "corta-10-14:corta",
+    "prueba_nota": "",
+    "nota_edicion": ""
+   },
+   "textos": {
+    "texto": "Qué pasa cuando conduces de esta forma\n\n🎥 twitch.tv/dianapau123\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "titulo": "Qué pasa cuando conduces de esta forma",
+    "credito": "🎥 twitch.tv/dianapau123"
+   },
+   "ficha_id": "t-dianapau123"
+  },
+  "video_id": "RGUc7U8TA5U",
   "registrado": true
  }
 ]
