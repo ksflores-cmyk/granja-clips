@@ -743,7 +743,7 @@
   origen: twitch
   twitch_login: miriam_petricor
   broadcaster_id: '577594813'
-  seguidores: 90806
+  seguidores: 90804
   seguidores_leidos: '2027-01-02'
   juego: GTA 6
   reglas:
@@ -2540,7 +2540,7 @@
   origen: twitch
   twitch_login: metapodparapresidente
   broadcaster_id: '564302532'
-  seguidores: 88239
+  seguidores: 88240
   seguidores_leidos: '2027-01-02'
   juego: GTA 6
   reglas:
@@ -11884,7 +11884,7 @@
   origen: twitch
   twitch_login: grocugame
   broadcaster_id: '1021646367'
-  seguidores: 3279
+  seguidores: 3280
   seguidores_leidos: '2027-01-02'
   juego: GTA 6
   reglas:
@@ -12827,7 +12827,7 @@
   origen: twitch
   twitch_login: soresann
   broadcaster_id: '230093216'
-  seguidores: 3804
+  seguidores: 3807
   seguidores_leidos: '2027-01-02'
   juego: GTA 6
   reglas:
@@ -13114,8 +13114,8 @@
   origen: twitch
   twitch_login: renrizevods
   broadcaster_id: '1217151441'
-  seguidores: 15800
-  seguidores_leidos: '2026-12-17'
+  seguidores: 15811
+  seguidores_leidos: '2027-01-02'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -13141,7 +13141,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-12-19'
+  vence: '2027-01-04'
   estado: vigente
   uso: produccion
   publicable: true
@@ -28079,7 +28079,7 @@
   origen: twitch
   twitch_login: nezumivy
   broadcaster_id: '143655015'
-  seguidores: 167912
+  seguidores: 167913
   seguidores_leidos: '2027-01-02'
   juego: GTA 6
   reglas:
@@ -30375,8 +30375,8 @@
   origen: twitch
   twitch_login: bymorty_lives
   broadcaster_id: '468182123'
-  seguidores: 1227
-  seguidores_leidos: '2026-12-29'
+  seguidores: 1233
+  seguidores_leidos: '2027-01-02'
   juego: GTA 6
   reglas:
     duracion_s:
@@ -30402,7 +30402,7 @@
   minimo_por_clip_usd: null
   tope_por_clip_usd: null
   presupuesto_restante: null
-  vence: '2026-12-31'
+  vence: '2027-01-04'
   estado: vigente
   uso: produccion
   publicable: true
@@ -31318,7 +31318,7 @@
   origen: twitch
   twitch_login: ivetirri
   broadcaster_id: '1017624885'
-  seguidores: 5401
+  seguidores: 5406
   seguidores_leidos: '2027-01-02'
   juego: GTA 6
   reglas:
