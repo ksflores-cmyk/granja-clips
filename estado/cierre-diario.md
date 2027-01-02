@@ -2,6 +2,20 @@
 
 Lo escribe `.github/workflows/cierre-diario.yml` cada noche después de la corrida de las 23:00 GT y reemplaza lo que la tarea de Claude «Clips · Cierre diario» dejaba en cuartel-general (`estado/proyectos/clips.md`): desde Actions ya no se escribe allá. El Cuartel General lo lee aquí. Más nuevo arriba; se guardan 30 días.
 
+## 2027-01-01
+
+- Tomas del día: 6 (135 a 140) · posts: Shorts 6 · ciclos con toma: 6 de 10
+- Vistas de las 72 h (pisos): Shorts 2 667 (9 lecturas); 11 likes.
+- Arriba: toma 128 «Streamer planea directo de diez horas» (t-arandana-, 11.5 s, 16:00 GT) 987 en Shorts. Abajo: toma 133 «Ataque de cocodrilo en el río» (t-manu-snk7, 12.8 s, 19:30 GT) 32 en Shorts.
+- Lecturas: YouTube 17 de 17 videos.
+- Lección: Las 16:00 funcionaron mejor con 708.5 vistas promedio, destacando la toma 128 con 987 vistas.
+- Propuesta (no aplicada): (1) Publicar a las 16:00 en YouTube Shorts (2) Usar la fuente t-arandana- (3) Mantener la duración entre 11 y 14 segundos [Gemini gemini-3.5-flash-lite]
+- Vigilante: sin novedades.
+- Radar: 7 campañas nuevas (0 GTA 6; 1 de juegos sin choque con la marca), 10 cerradas, 5 streamers nuevos, 0 vetos nuevos
+- Alertas rojas abiertas: ninguna.
+- Minutos de Actions: 219 el 2026-12-31 (fabrica 135, vigilante 29, cierre-diario 28, radar 27); repo público, sin tope.
+- Para el Cuartel: Diario 2027-01-01 · 6 tomas · 2 667 vistas en 72 h · alertas rojas: 0.
+
 ## 2026-12-31
 
 - Tomas del día: 5 (130 a 134) · posts: Shorts 5 · ciclos con toma: 5 de 9
