@@ -2580,7 +2580,8 @@
   },
   "video_id": "-ya-YLY-bAw",
   "registrado": true,
-  "publico": true
+  "publico": true,
+  "cerrado": true
  },
  {
   "id": "shorts|133|2027-01-01T01:30:00.000Z",
@@ -2801,6 +2802,43 @@
    "ficha_id": "t-lastsurvivorofcity"
   },
   "video_id": "1LG_rr_ITns",
+  "registrado": true,
+  "publico": true
+ },
+ {
+  "id": "shorts|139|2027-01-02T01:30:00.000Z",
+  "plataforma": "shorts",
+  "via": "youtube",
+  "toma": 139,
+  "dueAt": "2027-01-02T01:30:00.000Z",
+  "estado": "creado",
+  "titulo": "Así se abre una puerta en GTA 6",
+  "creado_en": "2027-01-02T01:08:15.596035+00:00",
+  "datos": {
+   "toma": {
+    "numero": 139,
+    "claves": [
+     "ObeseGrossYogurtKeepo-PTxPSiIUGncBoXB_"
+    ],
+    "id_origen": "ObeseGrossYogurtKeepo-PTxPSiIUGncBoXB_",
+    "pilar": "primeras_veces",
+    "gancho": "Pala contra puerta de madera",
+    "duracion_s": 24.0,
+    "fuente_id": "t-jade-hanami",
+    "campana": "",
+    "historia": "",
+    "prueba": "corta-10-14:control",
+    "prueba_nota": "",
+    "nota_edicion": ""
+   },
+   "textos": {
+    "texto": "Así se abre una puerta en GTA 6\n\n🎥 twitch.tv/jade_hanami\n#GTA6 #GTAVI #GrandTheftAutoVI",
+    "titulo": "Así se abre una puerta en GTA 6",
+    "credito": "🎥 twitch.tv/jade_hanami"
+   },
+   "ficha_id": "t-jade-hanami"
+  },
+  "video_id": "RSa-NLMkVWc",
   "registrado": true
  }
 ]

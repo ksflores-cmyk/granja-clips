@@ -1,11 +1,6 @@
 [
  {
   "fecha": "2026-11-20",
-  "plataforma": "shorts",
-  "huella": "1d0d09876f8426569c6756106cfc1b24bfcab56b137039ea8d450bbb838f2e75"
- },
- {
-  "fecha": "2026-11-20",
   "plataforma": "tiktok",
   "huella": "b4a0c1bfdfee64de901308e1baaca47a6f9ecb14dc97cf58e4980a88a3436314"
  },
@@ -1498,5 +1493,10 @@
   "fecha": "2027-01-01",
   "plataforma": "shorts",
   "huella": "b9bb6278a5dcedcc17508e3d1d8e42ffda7e5c4b7e29523dbcbebf64d30e7de7"
+ },
+ {
+  "fecha": "2027-01-01",
+  "plataforma": "shorts",
+  "huella": "b1e3d4db0e526e40eec252b4faeb84b02799dc42ab7612c212f54ae9f02b01d4"
  }
 ]
